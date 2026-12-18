@@ -1,7 +1,7 @@
 window.COURSE = {
     title: 'Chủ nghĩa Xã hội Khoa học',
     banner: {
-        desc: 'Mô phỏng kỳ thi kết thúc học phần với 40 câu hỏi trắc nghiệm ngẫu nhiên bao quát 7 chương, thời gian làm bài chuẩn 50 phút. Tự động chấm điểm theo thang điểm 10.'
+        desc: 'Hệ thống 229 câu hỏi trắc nghiệm bao quát đầy đủ 7 chương. Mô phỏng kỳ thi kết thúc học phần với 40 câu hỏi ngẫu nhiên, thời gian làm bài chuẩn 50 phút, tự động chấm điểm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Chủ nghĩa Xã hội Khoa học',
