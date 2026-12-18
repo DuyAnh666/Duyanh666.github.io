@@ -1,50 +1,49 @@
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
 
 :root {
-    /* HNUE Academic Palette — Deep Navy, Warm Paper & Crisp Slate */
-    --primary: #0f2d52;
-    --primary-light: #1b467a;
-    --primary-hover: #0a203c;
-    --primary-soft: #eef3f8;
-    --primary-border: #c5d3e3;
-    --accent-crimson: #8f1d2c;
+    /* HNUE Institutional Palette — Deep Navy, Crisp White, Cool Paper & Subtle Gold */
+    --primary: #102a4c;
+    --primary-light: #1e4b84;
+    --primary-hover: #193c6b;
+    --primary-soft: #eef3f9;
+    --primary-border: #c6d5e7;
+    --accent-gold: #e2c275;
 
-    --bg-page: #f5f6f4;
+    --bg-page: #f2f4f7;
     --bg-card: #ffffff;
-    --bg-subtle: #f8f9fa;
-    --bg-muted: #f0f2f4;
+    --bg-subtle: #f8fafc;
+    --bg-muted: #eef1f5;
 
-    --text-main: #111827;
-    --text-secondary: #374151;
-    --text-muted: #6b7280;
+    --text-main: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
 
-    --border: #dfe3e8;
-    --border-hover: #c4ccd6;
-    --border-strong: #9ca3af;
+    --border: #dfe4ec;
+    --border-hover: #c5cedb;
+    --border-strong: #94a3b8;
 
-    --success: #166534;
-    --success-bg: #f2fbf5;
-    --success-border: #a7dfba;
+    --success: #157347;
+    --success-bg: #f2fbf6;
+    --success-border: #b3e2c9;
 
-    --danger: #991b1b;
-    --danger-bg: #fef5f5;
-    --danger-border: #f5bcbc;
+    --danger: #b42318;
+    --danger-bg: #fef4f3;
+    --danger-border: #f3c4c0;
 
-    --warning: #9a3412;
-    --warning-bg: #fff8f1;
-    --warning-border: #f3c18b;
+    --warning: #b54708;
+    --warning-bg: #fffaeb;
+    --warning-border: #f5ce87;
 
     --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-serif: 'Source Serif 4', Georgia, "Times New Roman", serif;
 
-    --radius-lg: 10px;
-    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-md: 10px;
     --radius-sm: 6px;
 
-    --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
-    --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.06), 0 1px 2px rgba(17, 24, 39, 0.03);
-    --shadow-md: 0 10px 28px -8px rgba(17, 24, 39, 0.14), 0 2px 6px rgba(17, 24, 39, 0.05);
-    --shadow-hover: 0 4px 12px -2px rgba(15, 45, 82, 0.09);
+    --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.03);
+    --shadow-md: 0 12px 28px -8px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.05);
+    --shadow-hover: 0 8px 20px -8px rgba(16, 42, 76, 0.14), 0 2px 6px rgba(15, 23, 42, 0.04);
 
     --container-max: 1160px;
 }
@@ -79,9 +78,9 @@ body.login-page {
     align-items: center;
     min-height: 100svh;
     padding: 28px 18px;
-    background-color: #10233d;
+    background-color: #0d213d;
     background-image:
-        linear-gradient(180deg, rgba(11, 24, 43, 0.56) 0%, rgba(11, 24, 43, 0.68) 100%),
+        linear-gradient(180deg, rgba(11, 27, 50, 0.58) 0%, rgba(11, 27, 50, 0.72) 100%),
         url('../Logo/bg-hnue.jpg');
     background-size: cover;
     background-position: center 45%;
@@ -89,13 +88,12 @@ body.login-page {
 }
 
 .login-card {
-    width: min(100%, 428px);
+    width: min(100%, 432px);
     background: var(--bg-card);
     padding: 36px 34px 32px;
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(15, 45, 82, 0.16);
-    border-top: 4px solid var(--primary);
-    box-shadow: 0 20px 44px -14px rgba(9, 20, 38, 0.45);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    box-shadow: 0 24px 48px -16px rgba(8, 20, 38, 0.48);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -118,24 +116,23 @@ body.login-page {
 }
 
 .login-logo {
-    width: 52px;
-    height: 52px;
+    width: 54px;
+    height: 54px;
     object-fit: contain;
     display: block;
 }
 
 .login-card h2 {
     margin: 0;
-    font-family: var(--font-serif);
     color: var(--primary);
-    font-size: 1.48rem;
+    font-size: 1.32rem;
     font-weight: 700;
-    letter-spacing: -0.015em;
-    line-height: 1.25;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
 }
 
 .login-subtitle {
-    margin: 5px 0 0;
+    margin: 4px 0 0;
     font-size: 0.84rem;
     color: var(--text-muted);
     font-weight: 500;
@@ -146,7 +143,7 @@ body.login-page {
     grid-template-columns: 1fr 1fr;
     background: var(--bg-muted);
     padding: 3px;
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     border: 1px solid var(--border);
     margin-bottom: 20px;
 }
@@ -158,9 +155,9 @@ body.login-page {
     font-size: 0.85rem;
     font-weight: 600;
     color: var(--text-muted);
-    border-radius: 4px;
+    border-radius: 6px;
     cursor: pointer;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transition: background-color 0.14s ease, color 0.14s ease;
     white-space: nowrap;
 }
 
@@ -183,7 +180,7 @@ body.login-page {
 
 .form-group label {
     display: block;
-    margin-bottom: 5px;
+    margin-bottom: 6px;
     font-weight: 600;
     color: var(--text-secondary);
     font-size: 0.82rem;
@@ -203,9 +200,9 @@ body.login-page {
 
 .form-group input {
     width: 100%;
-    padding: 10px 12px;
+    padding: 10px 13px;
     min-height: 42px;
-    background: var(--bg-card);
+    background: var(--bg-subtle);
 }
 
 .form-group input:disabled {
@@ -218,8 +215,8 @@ body.login-page {
 .filter-select:focus,
 .filter-search:focus {
     background: var(--bg-card);
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(15, 45, 82, 0.1);
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(30, 75, 132, 0.12);
 }
 
 .btn-login {
@@ -310,8 +307,8 @@ body.login-page {
     top: 0;
     z-index: 400;
     background: var(--bg-card);
-    border-top: 3px solid var(--primary);
     border-bottom: 1px solid var(--border);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     padding: 0 20px;
 }
 
@@ -319,7 +316,7 @@ body.login-page {
     width: 100%;
     max-width: var(--container-max);
     margin: 0 auto;
-    min-height: 64px;
+    min-height: 66px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -354,28 +351,27 @@ body.login-page {
 }
 
 .navbar-eyebrow {
-    font-size: 0.67rem;
+    font-size: 0.66rem;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.07em;
     color: var(--text-muted);
-    line-height: 1.2;
+    line-height: 1.25;
 }
 
 .navbar-title {
-    font-family: var(--font-serif);
-    font-size: 1.06rem;
+    font-size: 0.98rem;
     font-weight: 700;
     color: var(--primary);
-    letter-spacing: -0.01em;
-    line-height: 1.2;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
 }
 
 /* Navigation Menu */
 .navbar-menu {
     display: flex;
     align-items: center;
-    gap: 2px;
+    gap: 4px;
 }
 
 .nav-item-link {
@@ -384,7 +380,7 @@ body.login-page {
     gap: 7px;
     padding: 8px 12px;
     border-radius: var(--radius-sm);
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     font-weight: 500;
     color: var(--text-secondary);
     text-decoration: none;
@@ -414,7 +410,7 @@ body.login-page {
     background: var(--bg-muted);
     color: var(--text-secondary);
     padding: 1px 6px;
-    border-radius: 4px;
+    border-radius: 5px;
     border: 1px solid var(--border);
     white-space: nowrap;
 }
@@ -489,7 +485,7 @@ body.login-page {
 }
 
 .nav-parent-title {
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--text-main);
 }
@@ -541,7 +537,7 @@ body.login-page {
 }
 
 .nav-sublink-title {
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     font-weight: 500;
     color: var(--text-main);
     white-space: nowrap;
@@ -563,17 +559,17 @@ body.login-page {
     display: flex;
     align-items: center;
     gap: 9px;
-    background: var(--bg-card);
+    background: var(--bg-subtle);
     border: 1px solid var(--border);
-    padding: 4px 11px 4px 5px;
-    border-radius: var(--radius-md);
+    padding: 4px 12px 4px 5px;
+    border-radius: 8px;
     cursor: pointer;
     transition: border-color 0.14s ease, background-color 0.14s ease;
 }
 
 .user-avatar-btn:hover,
 .user-avatar-btn.active {
-    background: var(--bg-subtle);
+    background: var(--bg-card);
     border-color: var(--border-hover);
 }
 
@@ -681,23 +677,22 @@ body.login-page {
 .user-dropdown-stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
     padding: 10px 0;
     border-bottom: 1px solid var(--border);
 }
 
 .user-mini-stat {
-    padding: 2px 6px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 4px;
     text-align: center;
-    border-right: 1px solid var(--border);
-}
-
-.user-mini-stat:last-child {
-    border-right: none;
 }
 
 .user-mini-val {
     display: block;
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--primary);
@@ -768,77 +763,75 @@ body.login-page {
 }
 
 /* ==========================================================================
-   3. INSTITUTIONAL HOME HEADER & COURSE SUB-HEADER
+   3. UNIFIED HNUE NAVY HERO & COURSE SUB-HEADER
    ========================================================================== */
 .home-hero-banner {
-    background: var(--bg-card);
-    color: var(--text-main);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--primary);
-    border-radius: var(--radius-md);
-    padding: 22px 26px;
+    background-color: var(--primary);
+    background-image:
+        linear-gradient(105deg, rgba(16, 42, 76, 0.94) 0%, rgba(16, 42, 76, 0.86) 55%, rgba(25, 60, 107, 0.8) 100%),
+        url('../Logo/bg-hnue.jpg');
+    background-size: cover;
+    background-position: center 45%;
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 26px 30px;
     margin-bottom: 22px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 24px;
     flex-wrap: wrap;
-    box-shadow: var(--shadow-xs);
+    box-shadow: 0 10px 24px -12px rgba(16, 42, 76, 0.34);
 }
 
 .home-hero-badge {
     display: inline-block;
     font-size: 0.72rem;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--accent-crimson);
-    margin-bottom: 4px;
+    color: var(--accent-gold);
+    margin-bottom: 6px;
 }
 
 .home-hero-content h1 {
     margin: 0;
-    font-family: var(--font-serif);
-    font-size: clamp(1.38rem, 2.2vw, 1.7rem);
+    font-size: clamp(1.38rem, 2.2vw, 1.66rem);
     font-weight: 700;
-    color: var(--text-main);
-    letter-spacing: -0.015em;
+    color: #ffffff;
+    letter-spacing: -0.02em;
     line-height: 1.25;
 }
 
 .home-hero-stats {
     display: flex;
     align-items: stretch;
-    gap: 0;
+    gap: 10px;
     flex-wrap: wrap;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: var(--bg-subtle);
 }
 
 .hero-stat-box {
-    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    padding: 11px 16px;
     min-width: 132px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 2px;
-    border-right: 1px solid var(--border);
-}
-
-.hero-stat-box:last-child {
-    border-right: none;
+    box-shadow: 0 2px 8px rgba(8, 20, 38, 0.14);
 }
 
 .hero-stat-label {
     font-size: 0.73rem;
-    font-weight: 500;
+    font-weight: 600;
     color: var(--text-muted);
     white-space: nowrap;
 }
 
 .hero-stat-value {
-    font-size: 1.04rem;
+    font-size: 1.06rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--primary);
@@ -869,12 +862,13 @@ body.login-page {
     font-size: 0.78rem;
     font-weight: 500;
     color: var(--text-muted);
-    margin-bottom: 5px;
+    margin-bottom: 4px;
 }
 
 .course-breadcrumb a {
     color: var(--primary-light);
     text-decoration: none;
+    font-weight: 600;
 }
 
 .course-breadcrumb a:hover {
@@ -883,17 +877,16 @@ body.login-page {
 
 .course-subbanner h1 {
     margin: 0;
-    font-family: var(--font-serif);
-    font-size: clamp(1.32rem, 2vw, 1.62rem);
+    font-size: clamp(1.28rem, 2vw, 1.54rem);
     font-weight: 700;
     color: var(--text-main);
-    letter-spacing: -0.015em;
-    line-height: 1.25;
+    letter-spacing: -0.02em;
+    line-height: 1.28;
 }
 
 .brand-subtitle {
-    margin: 4px 0 0;
-    font-size: 0.86rem;
+    margin: 3px 0 0;
+    font-size: 0.85rem;
     color: var(--text-muted);
 }
 
@@ -908,9 +901,9 @@ body.login-page {
     font-size: 0.8rem;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
-    color: var(--text-secondary);
-    background: var(--bg-subtle);
-    border: 1px solid var(--border);
+    color: var(--primary);
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
     padding: 7px 12px;
     border-radius: var(--radius-sm);
     white-space: nowrap;
@@ -923,8 +916,8 @@ body.login-page {
     border: 1px solid var(--border-hover);
     padding: 7px 13px;
     border-radius: var(--radius-sm);
-    font-weight: 500;
-    font-size: 0.82rem;
+    font-weight: 600;
+    font-size: 0.81rem;
     transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
     white-space: nowrap;
 }
@@ -932,16 +925,16 @@ body.login-page {
 .back-home:hover {
     background: var(--bg-subtle);
     color: var(--primary);
-    border-color: var(--primary);
+    border-color: var(--primary-light);
 }
 
 /* ==========================================================================
-   4. CONTAINERS, CATEGORY TABS & ARCHITECTURAL CARDS
+   4. CONTAINERS, CATEGORY TABS & TWO-ZONE CARDS
    ========================================================================== */
 #main-app {
     flex: 1 0 auto;
     width: 100%;
-    padding-top: 24px;
+    padding-top: 22px;
 }
 
 .content-container,
@@ -967,6 +960,7 @@ body.login-page {
     justify-content: space-between;
     align-items: center;
     gap: 14px;
+    box-shadow: var(--shadow-xs);
     flex-wrap: wrap;
 }
 
@@ -981,13 +975,13 @@ body.login-page {
     background: transparent;
     border: 1px solid transparent;
     color: var(--text-secondary);
-    padding: 7px 12px;
+    padding: 7px 13px;
     border-radius: var(--radius-sm);
     font-size: 0.84rem;
     font-weight: 500;
     cursor: pointer;
     white-space: nowrap;
-    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    transition: background-color 0.14s ease, color 0.14s ease;
 }
 
 .cat-tab:hover {
@@ -1008,7 +1002,7 @@ body.login-page {
 }
 
 .catalog-section {
-    margin-bottom: 34px;
+    margin-bottom: 32px;
 }
 
 .catalog-section-header {
@@ -1023,16 +1017,15 @@ body.login-page {
 
 .catalog-section-title {
     margin: 0;
-    font-family: var(--font-serif);
-    font-size: 1.2rem;
+    font-size: 1.08rem;
     font-weight: 700;
     color: var(--text-main);
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
 }
 
 .home-count-badge {
     font-size: 0.8rem;
-    font-weight: 500;
+    font-weight: 600;
     font-variant-numeric: tabular-nums;
     color: var(--text-muted);
     white-space: nowrap;
@@ -1041,24 +1034,25 @@ body.login-page {
 .home-container,
 .topics-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(336px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 18px;
     align-content: start;
 }
 
-/* Course & Topic Cards */
+/* Structured Two-Zone Cards (Identical across Home & Course Pages) */
 .course-card,
 .topic-card {
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 20px 22px 18px;
+    padding: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     box-shadow: var(--shadow-xs);
     transition: border-color 0.16s ease, box-shadow 0.16s ease;
     position: relative;
+    overflow: hidden;
     text-decoration: none;
     color: inherit;
 }
@@ -1070,29 +1064,30 @@ body.login-page {
 }
 
 .card-body {
-    margin-bottom: 16px;
+    padding: 20px 22px 18px;
+    flex: 1;
 }
 
 .course-card h2,
 .topic-title {
-    margin: 0 0 7px 0;
+    margin: 0 0 8px 0;
     font-size: 1.02rem;
     font-weight: 700;
     color: var(--text-main);
-    line-height: 1.42;
+    line-height: 1.44;
     letter-spacing: -0.01em;
     transition: color 0.14s ease;
 }
 
 .course-card:hover h2,
 .topic-card:hover .topic-title {
-    color: var(--primary);
+    color: var(--primary-light);
 }
 
 .course-card p,
 .topic-desc {
     margin: 0;
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     color: var(--text-muted);
     line-height: 1.6;
 }
@@ -1102,8 +1097,9 @@ body.login-page {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-top: 13px;
-    border-top: 1px solid var(--bg-muted);
+    padding: 12px 22px;
+    background: var(--bg-subtle);
+    border-top: 1px solid #e8ecf2;
     width: 100%;
     gap: 10px;
     flex-wrap: nowrap;
@@ -1114,7 +1110,7 @@ body.login-page {
     font-size: 0.8rem;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
-    color: var(--text-muted);
+    color: var(--text-secondary);
     white-space: nowrap;
     flex-shrink: 0;
 }
@@ -1122,12 +1118,12 @@ body.login-page {
 .topic-actions {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     flex-shrink: 0;
 }
 
 /* ==========================================================================
-   5. BUTTONS, EXAM SPECIFICATION CARD & FILTERS
+   5. BUTTONS, UNIFIED EXAM BANNER & FILTERS
    ========================================================================== */
 .btn-enter,
 .btn-topic-test,
@@ -1146,7 +1142,7 @@ body.login-page {
 .btn-enter,
 .btn-topic-test {
     display: inline-block;
-    padding: 6px 13px;
+    padding: 6px 14px;
     font-size: 0.82rem;
     flex-shrink: 0;
 }
@@ -1163,7 +1159,7 @@ body.login-page {
     background: var(--bg-card);
     color: var(--primary);
     border: 1px solid var(--border-hover);
-    padding: 6px 12px;
+    padding: 6px 13px;
     border-radius: var(--radius-sm);
     font-size: 0.82rem;
     font-weight: 600;
@@ -1177,20 +1173,23 @@ body.login-page {
     border-color: var(--primary-light);
 }
 
-/* Exam Specification Banner (Structured Institutional Card) */
+/* Exam Banner — Same Deep HNUE Navy Identity as Home Hero */
 .exam-banner-card {
-    background: var(--bg-card);
-    color: var(--text-main);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--primary);
-    border-radius: var(--radius-md);
-    padding: 22px 26px;
+    background-color: var(--primary);
+    background-image:
+        linear-gradient(105deg, rgba(16, 42, 76, 0.96) 0%, rgba(16, 42, 76, 0.9) 60%, rgba(25, 60, 107, 0.86) 100%),
+        url('../Logo/bg-hnue.jpg');
+    background-size: cover;
+    background-position: center 50%;
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 26px 30px;
     margin-bottom: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 24px;
-    box-shadow: var(--shadow-xs);
+    box-shadow: 0 10px 24px -12px rgba(16, 42, 76, 0.34);
 }
 
 .exam-banner-eyebrow {
@@ -1199,25 +1198,25 @@ body.login-page {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--accent-crimson);
-    margin-bottom: 5px;
+    color: var(--accent-gold);
+    margin-bottom: 6px;
 }
 
 .exam-banner-info h2 {
-    margin: 0 0 6px 0;
-    font-family: var(--font-serif);
+    margin: 0 0 7px 0;
     font-size: 1.24rem;
     font-weight: 700;
-    letter-spacing: -0.01em;
-    color: var(--text-main);
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    line-height: 1.3;
 }
 
 .exam-banner-info p {
-    margin: 0 0 12px 0;
-    color: var(--text-secondary);
+    margin: 0 0 14px 0;
+    color: #dbe4f0;
     font-size: 0.87rem;
     line-height: 1.6;
-    max-width: 700px;
+    max-width: 680px;
 }
 
 .exam-banner-specs {
@@ -1227,33 +1226,34 @@ body.login-page {
 }
 
 .exam-spec-pill {
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
-    color: var(--text-secondary);
-    background: var(--bg-subtle);
-    border: 1px solid var(--border);
+    color: #f1f5f9;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     padding: 4px 10px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
 .btn-exam-start {
-    background: var(--primary);
-    color: #ffffff;
-    border: 1px solid var(--primary);
+    background: #ffffff;
+    color: var(--primary);
+    border: 1px solid #ffffff;
     padding: 11px 22px;
     border-radius: var(--radius-sm);
-    font-size: 0.87rem;
-    font-weight: 600;
+    font-size: 0.88rem;
+    font-weight: 700;
     cursor: pointer;
     white-space: nowrap;
-    transition: background-color 0.14s ease, border-color 0.14s ease;
+    transition: background-color 0.14s ease, color 0.14s ease;
+    box-shadow: 0 2px 8px rgba(8, 20, 38, 0.18);
 }
 
 .btn-exam-start:hover {
-    background: var(--primary-hover);
-    border-color: var(--primary-hover);
+    background: var(--primary-soft);
+    border-color: var(--primary-soft);
 }
 
 /* Filters Bar */
@@ -1262,6 +1262,7 @@ body.login-page {
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
     padding: 12px 16px;
+    box-shadow: var(--shadow-xs);
     margin-bottom: 20px;
 }
 
@@ -1275,7 +1276,7 @@ body.login-page {
 .filter-group {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
 }
 
 .filter-group-search {
@@ -1293,7 +1294,7 @@ body.login-page {
     padding: 6px 11px;
     height: 36px;
     cursor: pointer;
-    background-color: var(--bg-card);
+    background-color: var(--bg-subtle);
     font-weight: 500;
 }
 
@@ -1301,14 +1302,14 @@ body.login-page {
     padding: 6px 12px;
     height: 36px;
     width: 100%;
-    background-color: var(--bg-card);
+    background-color: var(--bg-subtle);
 }
 
 .filter-counter {
     margin-left: auto;
     font-size: 0.8rem;
     color: var(--text-muted);
-    font-weight: 500;
+    font-weight: 600;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
@@ -1360,8 +1361,9 @@ body.login-page {
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 11px 18px;
-    margin-bottom: 16px;
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow-xs);
     flex-wrap: wrap;
     gap: 12px;
 }
@@ -1377,12 +1379,12 @@ body.login-page {
     font-size: 0.72rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     color: var(--primary);
     background: var(--primary-soft);
     border: 1px solid var(--primary-border);
     padding: 3px 9px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -1454,7 +1456,7 @@ body.login-page {
 }
 
 .quiz-side-column {
-    width: 292px;
+    width: 296px;
     flex-shrink: 0;
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -1514,6 +1516,10 @@ body.login-page {
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--primary);
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    padding: 4px 10px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -1522,8 +1528,8 @@ body.login-page {
     font-weight: 500;
     color: var(--text-muted);
     background: var(--bg-subtle);
-    padding: 3px 9px;
-    border-radius: 4px;
+    padding: 4px 9px;
+    border-radius: 5px;
     border: 1px solid var(--border);
     white-space: nowrap;
 }
@@ -1535,7 +1541,7 @@ body.login-page {
     padding: 5px 12px;
     border-radius: var(--radius-sm);
     font-size: 0.8rem;
-    font-weight: 500;
+    font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
     transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
@@ -1551,7 +1557,6 @@ body.login-page {
     background: var(--warning-bg);
     border-color: #d97706;
     color: var(--warning);
-    font-weight: 600;
 }
 
 .q-text {
@@ -1587,16 +1592,16 @@ body.login-page {
 .options-list {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 10px;
 }
 
 .option-item {
     display: flex;
     align-items: flex-start;
     gap: 13px;
-    padding: 13px 15px;
+    padding: 13px 16px;
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     background: var(--bg-card);
     cursor: pointer;
     transition: background-color 0.12s ease, border-color 0.12s ease;
@@ -1609,7 +1614,7 @@ body.login-page {
 .option-letter {
     width: 26px;
     height: 26px;
-    border-radius: 4px;
+    border-radius: 5px;
     background: var(--bg-subtle);
     border: 1px solid var(--border-hover);
     color: var(--text-secondary);
@@ -1678,14 +1683,13 @@ body.login-page {
     color: #ffffff !important;
 }
 
-/* Editorial Practice Feedback Callout (Single Clean Container) */
+/* Practice Feedback Panel — Uniform Crisp Border (No Thick Left Line) */
 .practice-feedback {
     margin-top: 18px;
-    padding: 15px 18px;
-    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    border-radius: 8px;
     background: var(--bg-subtle);
     border: 1px solid var(--border);
-    border-left: 3px solid var(--primary);
     font-size: 0.88rem;
     color: var(--text-main);
     display: none;
@@ -1693,13 +1697,13 @@ body.login-page {
 }
 
 .practice-feedback.is-correct {
-    border-left-color: var(--success);
-    background: #f7fcf9;
+    background: var(--success-bg);
+    border-color: var(--success-border);
 }
 
 .practice-feedback.is-incorrect {
-    border-left-color: var(--danger);
-    background: #fdf9f9;
+    background: var(--danger-bg);
+    border-color: var(--danger-border);
 }
 
 .practice-feedback.show {
@@ -1721,9 +1725,9 @@ body.login-page {
 }
 
 .fb-block {
-    margin-top: 8px;
-    padding-top: 8px;
-    border-top: 1px solid rgba(17, 24, 39, 0.08);
+    margin-top: 9px;
+    padding-top: 9px;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
     font-size: 0.86rem;
     line-height: 1.6;
     color: var(--text-secondary);
@@ -1732,10 +1736,6 @@ body.login-page {
 .fb-analysis,
 .fb-explain {
     background: transparent;
-    border-left: none;
-    border-right: none;
-    border-bottom: none;
-    border-radius: 0;
 }
 
 .fb-label {
@@ -1745,8 +1745,8 @@ body.login-page {
 
 .fb-meta {
     margin-top: 9px;
-    padding-top: 7px;
-    border-top: 1px solid rgba(17, 24, 39, 0.06);
+    padding-top: 8px;
+    border-top: 1px solid rgba(15, 23, 42, 0.06);
     color: var(--text-muted);
     font-size: 0.79rem;
     font-weight: 500;
@@ -1803,8 +1803,8 @@ body.login-page {
 }
 
 .btn-submit-quiz:hover {
-    background: #14532d;
-    border-color: #14532d;
+    background: #115c38;
+    border-color: #115c38;
 }
 
 /* Palette Sidebar */
@@ -1828,7 +1828,10 @@ body.login-page {
     font-size: 0.78rem;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
-    color: var(--text-muted);
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 2px 8px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -1842,7 +1845,7 @@ body.login-page {
 }
 
 .palette-btn {
-    height: 34px;
+    height: 35px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1933,7 +1936,7 @@ body.login-page {
 
 .review-pill {
     padding: 4px 9px;
-    border-radius: 4px;
+    border-radius: 5px;
     border: 1px solid var(--border);
     background: var(--bg-subtle);
     font-size: 0.75rem;
@@ -2001,11 +2004,11 @@ body.login-page {
 
 .modal-title {
     margin: 0 0 8px 0;
-    font-family: var(--font-serif);
-    font-size: 1.24rem;
+    font-size: 1.18rem;
     font-weight: 700;
     color: var(--text-main);
-    line-height: 1.35;
+    line-height: 1.38;
+    letter-spacing: -0.015em;
 }
 
 .modal-desc {
@@ -2020,7 +2023,7 @@ body.login-page {
     padding: 12px;
     background: var(--bg-subtle);
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     text-align: left;
 }
 
@@ -2062,19 +2065,18 @@ body.login-page {
 }
 
 .modal-score {
-    font-family: var(--font-serif);
-    font-size: 2.25rem;
-    font-weight: 700;
+    font-size: 2.15rem;
+    font-weight: 800;
     font-variant-numeric: tabular-nums;
     color: var(--primary);
     margin-bottom: 16px;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
 }
 
 .modal-stats {
     background: var(--bg-subtle);
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     padding: 13px 16px;
     margin-bottom: 18px;
     text-align: left;
@@ -2139,7 +2141,7 @@ body.login-page {
 .level-stat-col {
     background: var(--bg-card);
     padding: 7px 6px;
-    border-radius: 4px;
+    border-radius: 5px;
     border: 1px solid var(--border);
 }
 
@@ -2189,26 +2191,25 @@ body.login-page {
 
 .history-modal-header h3 {
     margin: 0;
-    font-family: var(--font-serif);
-    font-size: 1.18rem;
+    font-size: 1.12rem;
     font-weight: 700;
     color: var(--text-main);
+    letter-spacing: -0.015em;
 }
 
 .profile-hero-box {
     display: flex;
     align-items: center;
     gap: 14px;
-    background: var(--bg-subtle);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--primary);
-    border-radius: var(--radius-sm);
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    border-radius: 8px;
     padding: 14px 16px;
     margin-bottom: 16px;
 }
 
 .profile-hero-name {
-    font-size: 1.06rem;
+    font-size: 1.04rem;
     font-weight: 700;
     color: var(--text-main);
 }
@@ -2218,7 +2219,7 @@ body.login-page {
     align-items: center;
     gap: 7px;
     font-size: 0.81rem;
-    color: var(--text-muted);
+    color: var(--text-secondary);
     font-weight: 500;
     margin-top: 2px;
 }
@@ -2271,7 +2272,7 @@ body.login-page {
 .history-stat-card {
     background: var(--bg-subtle);
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     padding: 10px 12px;
     text-align: center;
 }
@@ -2314,7 +2315,7 @@ body.login-page {
     padding: 13px 15px;
     background: var(--bg-card);
     border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
+    border-radius: 8px;
     transition: border-color 0.14s ease;
 }
 
@@ -2357,7 +2358,7 @@ body.login-page {
     background: var(--primary-soft);
     border: 1px solid var(--primary-border);
     padding: 5px 10px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -2402,14 +2403,14 @@ body.login-page {
    ========================================================================== */
 .nav-item-admin {
     color: var(--primary);
-    background: transparent;
+    background: var(--bg-subtle);
     border: 1px solid var(--border);
 }
 
 .nav-item-admin:hover {
-    background: var(--bg-muted);
+    background: var(--primary-soft);
     color: var(--primary);
-    border-color: var(--border-hover);
+    border-color: var(--primary-border);
 }
 
 .nav-pill-admin {
@@ -2509,7 +2510,7 @@ body.login-page {
     width: 24px;
     height: 24px;
     font-size: 0.7rem;
-    border-radius: 4px;
+    border-radius: 5px;
 }
 
 .admin-username-badge {
@@ -2519,7 +2520,7 @@ body.login-page {
     background: var(--primary-soft);
     border: 1px solid var(--primary-border);
     padding: 1px 7px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -2530,7 +2531,7 @@ body.login-page {
     background: var(--bg-subtle);
     border: 1px solid var(--border);
     padding: 1px 7px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -2559,7 +2560,7 @@ body.login-page {
     background: var(--bg-subtle);
     border: 1px solid var(--border);
     padding: 2px 8px;
-    border-radius: 4px;
+    border-radius: 5px;
     white-space: nowrap;
 }
 
@@ -2576,7 +2577,7 @@ body.login-page {
         padding: 28px 24px;
     }
     .home-hero-banner {
-        padding: 18px 20px;
+        padding: 22px 22px;
     }
     .home-hero-stats {
         width: 100%;
@@ -2610,7 +2611,7 @@ body.login-page {
     .exam-banner-card {
         flex-direction: column;
         align-items: flex-start;
-        padding: 20px;
+        padding: 22px 20px;
     }
     .btn-exam-start {
         width: 100%;
