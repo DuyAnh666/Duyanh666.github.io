@@ -270,7 +270,7 @@
 
     <footer class="site-footer">
         <div>Hệ thống Ôn tập và Thi thử Trực tuyến — Trường Đại học Sư phạm Hà Nội</div>
-        <div class="site-footer-sub">Monlabs - FIT - SMCS - HNUE</div>
+        <div class="site-footer-sub">MonTeams - FIT - SMCS - HNUE</div>
     </footer>
 
     <div class="modal-overlay" id="start-modal">
