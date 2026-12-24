@@ -5,10 +5,8 @@
 (function () {
     'use strict';
 
-    if (window.QuizAuth) {
-        if (!QuizAuth.requireAuth()) return;
-    } else if (localStorage.getItem('isLoggedIn') !== 'true') {
-        window.location.href = 'index.html';
+    if (!window.QuizAuth || !QuizAuth.requireAuth()) {
+        if (!window.QuizAuth) window.location.href = 'index.html';
         return;
     }
 
@@ -64,7 +62,20 @@
     const isGraded = q => Number.isInteger(q.correctIndex);
     const esc = (window.QuizAuth && QuizAuth.escHtml)
         ? QuizAuth.escHtml
-        : (s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'));
+        : (s => String(s || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;'));
+
+    function safeImageSrc(src) {
+        const s = String(src || '').trim();
+        if (!s || /^(?:javascript|vbscript|data):/i.test(s) || s.includes('..') || /^https?:\/\//i.test(s)) {
+            return '';
+        }
+        return esc(s);
+    }
 
     function stripSourcePrefix(text) {
         if (!text) return '';
@@ -655,8 +666,9 @@
         }
 
         const cleanText = stripSourcePrefix(q.question);
-        const imgHtml = q.image
-            ? `<div class="q-image-wrap"><img class="q-image" src="${q.image}" alt="Hình minh họa câu hỏi"></div>`
+        const safeImg = safeImageSrc(q.image);
+        const imgHtml = safeImg
+            ? `<div class="q-image-wrap"><img class="q-image" src="${safeImg}" alt="Hình minh họa câu hỏi"></div>`
             : '';
         $('q-text').innerHTML = `<span class="q-num">Câu ${i + 1}.</span> ${esc(cleanText)}${imgHtml}`;
 

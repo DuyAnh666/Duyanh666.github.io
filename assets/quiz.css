@@ -2551,6 +2551,57 @@ body.login-page {
     border-color: #f3d28f;
 }
 
+.admin-role-badge.is-disabled {
+    color: var(--danger);
+    background: var(--danger-bg);
+    border-color: var(--danger-border);
+}
+
+.admin-user-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.btn-admin-action {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-hover);
+    padding: 5px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 0.77rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.btn-admin-action:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-color: var(--primary-border);
+}
+
+.btn-admin-action.is-danger:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--danger-border);
+}
+
+.btn-admin-action.is-unlock {
+    color: var(--success);
+    border-color: var(--success-border);
+    background: var(--success-bg);
+}
+
+.btn-admin-action.is-unlock:hover {
+    background: var(--success);
+    color: #ffffff;
+    border-color: var(--success);
+}
+
 .admin-attempt-user {
     font-size: 0.83rem;
     font-weight: 600;

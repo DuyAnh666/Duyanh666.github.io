@@ -1,0 +1,12 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": false,
+    "user_admin": {
+      ".write": "newData.exists() && newData.child('username').val() === 'admin' && newData.child('role').val() === 'Quản trị viên' && newData.child('displayName').isString() && newData.child('displayName').val().length >= 1 && newData.child('displayName').val().length <= 80 && ((newData.child('passHashV2').isString() && newData.child('passHashV2').val().length >= 32 && newData.child('passHashV2').val().length <= 256) || (newData.child('passHash').isString() && newData.child('passHash').val().length >= 3 && newData.child('passHash').val().length <= 128))"
+    },
+    "$key": {
+      ".write": "($key.beginsWith('user_') && $key !== 'user_admin' && newData.exists() && newData.child('username').isString() && $key === 'user_' + newData.child('username').val() && newData.child('username').val().matches(/^[a-z0-9_]{3,24}$/) && newData.child('displayName').isString() && newData.child('displayName').val().length >= 1 && newData.child('displayName').val().length <= 80 && newData.child('role').val() === 'Sinh viên HNUE' && ((newData.child('passHashV2').isString() && newData.child('passHashV2').val().length >= 32 && newData.child('passHashV2').val().length <= 256) || (newData.child('passHash').isString() && newData.child('passHash').val().length >= 3 && newData.child('passHash').val().length <= 128)) && (!newData.child('disabled').exists() || newData.child('disabled').isBoolean())) || ($key.matches(/^history_[a-z0-9_]{3,24}$/))"
+    }
+  }
+}

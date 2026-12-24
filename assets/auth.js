@@ -14,10 +14,11 @@
     const STORAGE_USERS_KEY = 'hnue_users_v1';
     const STORAGE_SESSION_KEY = 'hnue_current_user_v1';
     const STORAGE_HISTORY_PREFIX = 'hnue_history_v1_';
-
-    const DEFAULT_ACCOUNTS = [
-        { user: 'admin', displayName: 'Quản trị viên', passHash: '14aeb4dxZ', role: 'Quản trị viên' }
-    ];
+    const STORAGE_LOCKOUT_KEY = 'hnue_login_guard_v1';
+    const PBKDF2_ITERATIONS = 120000;
+    const SESSION_TTL_MS = 12 * 60 * 60 * 1000; // 12 gio
+    const IDLE_TTL_MS = 2 * 60 * 60 * 1000;     // 2 gio khong hoat dong
+    const MIN_NEW_PASSWORD_LEN = 6;
 
     const COURSE_CATALOG = [
         {
@@ -102,7 +103,12 @@
             .replace(/&/g, '&amp;')
             .replace(/</g, '&lt;')
             .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;');
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function isValidCourseId(courseId) {
+        return getAllCourses().some(c => c.id === courseId);
     }
 
     function getAllCourses() {
@@ -111,12 +117,172 @@
         );
     }
 
-    function hashPassword(pass) {
+    function legacyHashPassword(pass) {
         let sum = 0;
         for (let i = 0; i < pass.length; i++) {
             sum += pass.charCodeAt(i) * Math.pow(13, i);
         }
         return sum.toString(16) + 'xZ';
+    }
+
+    function bytesToHex(bytes) {
+        return Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function hexToBytes(hex) {
+        const clean = String(hex || '').trim();
+        if (!clean || clean.length % 2 !== 0 || !/^[0-9a-f]+$/i.test(clean)) return null;
+        const out = new Uint8Array(clean.length / 2);
+        for (let i = 0; i < out.length; i++) {
+            out[i] = parseInt(clean.slice(i * 2, i * 2 + 2), 16);
+        }
+        return out;
+    }
+
+    function timingSafeEqual(a, b) {
+        const sa = String(a || '');
+        const sb = String(b || '');
+        if (sa.length !== sb.length) return false;
+        let diff = 0;
+        for (let i = 0; i < sa.length; i++) {
+            diff |= sa.charCodeAt(i) ^ sb.charCodeAt(i);
+        }
+        return diff === 0;
+    }
+
+    function getWebCrypto() {
+        if (typeof globalThis !== 'undefined' && globalThis.crypto && globalThis.crypto.subtle) {
+            return globalThis.crypto;
+        }
+        return null;
+    }
+
+    async function sha256Hex(input) {
+        const wc = getWebCrypto();
+        const text = String(input || '');
+        if (wc) {
+            const buf = new TextEncoder().encode(text);
+            const digest = await wc.subtle.digest('SHA-256', buf);
+            return bytesToHex(new Uint8Array(digest));
+        }
+        return legacyHashPassword(text);
+    }
+
+    async function hashPasswordV2(pass) {
+        const wc = getWebCrypto();
+        if (!wc) {
+            throw new Error('Trình duyệt không hỗ trợ Web Crypto API (HTTPS yêu cầu).');
+        }
+        const salt = new Uint8Array(16);
+        wc.getRandomValues(salt);
+        const keyMaterial = await wc.subtle.importKey(
+            'raw',
+            new TextEncoder().encode(String(pass || '')),
+            'PBKDF2',
+            false,
+            ['deriveBits']
+        );
+        const bits = await wc.subtle.deriveBits(
+            { name: 'PBKDF2', salt, iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
+            keyMaterial,
+            256
+        );
+        return `pbkdf2$${PBKDF2_ITERATIONS}$${bytesToHex(salt)}$${bytesToHex(new Uint8Array(bits))}`;
+    }
+
+    async function verifyPassword(pass, record) {
+        if (!record) return { valid: false, needsUpgrade: false };
+        const p = String(pass || '');
+        if (record.passHashV2 && String(record.passHashV2).startsWith('pbkdf2$')) {
+            const parts = String(record.passHashV2).split('$');
+            if (parts.length !== 4) return { valid: false, needsUpgrade: false };
+            const iters = parseInt(parts[1], 10);
+            const salt = hexToBytes(parts[2]);
+            const expectedHex = parts[3];
+            const wc = getWebCrypto();
+            if (!wc || !salt || !Number.isFinite(iters) || iters < 10000) {
+                return { valid: false, needsUpgrade: false };
+            }
+            const keyMaterial = await wc.subtle.importKey(
+                'raw',
+                new TextEncoder().encode(p),
+                'PBKDF2',
+                false,
+                ['deriveBits']
+            );
+            const bits = await wc.subtle.deriveBits(
+                { name: 'PBKDF2', salt, iterations: iters, hash: 'SHA-256' },
+                keyMaterial,
+                256
+            );
+            const actualHex = bytesToHex(new Uint8Array(bits));
+            return { valid: timingSafeEqual(actualHex, expectedHex), needsUpgrade: false };
+        }
+        if (record.passHash) {
+            const ok = timingSafeEqual(legacyHashPassword(p), String(record.passHash));
+            return { valid: ok, needsUpgrade: ok && !!getWebCrypto() };
+        }
+        return { valid: false, needsUpgrade: false };
+    }
+
+    // ---------- Login Brute-Force Rate Limiter ----------
+    function getLockoutStore() {
+        try {
+            const raw = localStorage.getItem(STORAGE_LOCKOUT_KEY);
+            return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function saveLockoutStore(obj) {
+        try {
+            localStorage.setItem(STORAGE_LOCKOUT_KEY, JSON.stringify(obj));
+        } catch (e) {}
+    }
+
+    function checkLoginLockout(username) {
+        const store = getLockoutStore();
+        const now = Date.now();
+        const keys = [username, '__global__'].filter(Boolean);
+        let maxRemainMs = 0;
+        keys.forEach(k => {
+            const entry = store[k];
+            if (entry && entry.lockedUntil && entry.lockedUntil > now) {
+                maxRemainMs = Math.max(maxRemainMs, entry.lockedUntil - now);
+            }
+        });
+        return Math.ceil(maxRemainMs / 1000);
+    }
+
+    function recordFailedLogin(username) {
+        const store = getLockoutStore();
+        const now = Date.now();
+        [username, '__global__'].filter(Boolean).forEach(k => {
+            const prev = store[k] || { fails: 0, lockedUntil: 0 };
+            const fails = (prev.lockedUntil && prev.lockedUntil <= now && prev.fails >= 5) ? prev.fails + 1 : prev.fails + 1;
+            let lockSec = 0;
+            if (k === '__global__') {
+                if (fails >= 15) lockSec = 300;
+                else if (fails >= 10) lockSec = 60;
+            } else {
+                if (fails >= 10) lockSec = 300;
+                else if (fails >= 8) lockSec = 120;
+                else if (fails >= 5) lockSec = 30;
+            }
+            store[k] = {
+                fails,
+                lockedUntil: lockSec > 0 ? now + lockSec * 1000 : 0
+            };
+        });
+        saveLockoutStore(store);
+    }
+
+    function clearFailedLogin(username) {
+        const store = getLockoutStore();
+        if (username) delete store[username];
+        delete store.__global__;
+        saveLockoutStore(store);
     }
 
     function normalizeUser(u) {
@@ -229,7 +395,7 @@
 
         if (getCloudMode() !== 'local') {
             const cloudUser = await cloudGet(`user_${u}`);
-            if (cloudUser && cloudUser.passHash) {
+            if (cloudUser && (cloudUser.passHashV2 || cloudUser.passHash)) {
                 const localUsers = getLocalCustomUsers();
                 localUsers[u] = cloudUser;
                 saveLocalCustomUsers(localUsers);
@@ -238,48 +404,96 @@
         }
 
         const localUsers = getLocalCustomUsers();
-        if (localUsers[u] && localUsers[u].passHash) return localUsers[u];
+        if (localUsers[u] && (localUsers[u].passHashV2 || localUsers[u].passHash)) return localUsers[u];
+        return null;
+    }
 
-        const builtIn = DEFAULT_ACCOUNTS.find(a => a.user === u);
-        return builtIn ? {
-            username: builtIn.user,
-            displayName: builtIn.displayName,
-            passHash: builtIn.passHash,
-            role: builtIn.role || 'Sinh viên HNUE',
-            createdAt: 'Tài khoản hệ thống'
-        } : null;
+    async function computeSessionSig(username, role, credRaw, issuedAt, expiresAt) {
+        const credFinger = (await sha256Hex('fp|' + String(credRaw || ''))).slice(0, 24);
+        return sha256Hex(`hnue_sess_v2|${username}|${role}|${credFinger}|${issuedAt}|${expiresAt}`);
     }
 
     function getCurrentUser() {
         try {
             const raw = localStorage.getItem(STORAGE_SESSION_KEY);
-            if (raw) {
-                const parsed = JSON.parse(raw);
-                if (parsed && parsed.username) return parsed;
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            if (!parsed || !parsed.username || !parsed.sig || !parsed.expiresAt) {
+                localStorage.removeItem(STORAGE_SESSION_KEY);
+                localStorage.removeItem('isLoggedIn');
+                return null;
             }
-            if (localStorage.getItem('isLoggedIn') === 'true') {
-                const fallback = { username: 'khach', displayName: 'Học viên HNUE', role: 'Sinh viên HNUE' };
-                localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(fallback));
-                return fallback;
+            const now = Date.now();
+            if (now > parsed.expiresAt || (parsed.lastActivityAt && (now - parsed.lastActivityAt) > IDLE_TTL_MS)) {
+                localStorage.removeItem(STORAGE_SESSION_KEY);
+                localStorage.removeItem('isLoggedIn');
+                return null;
             }
-        } catch (e) {}
-        return null;
+            // Cap nhat moc hoat dong gan nhat
+            if (!parsed.lastActivityAt || (now - parsed.lastActivityAt) > 60000) {
+                parsed.lastActivityAt = now;
+                localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(parsed));
+            }
+            return parsed;
+        } catch (e) {
+            return null;
+        }
     }
 
-    function setCurrentUser(userObj) {
-        localStorage.setItem('isLoggedIn', 'true');
+    async function setCurrentUser(userObj, credRaw) {
+        const now = Date.now();
+        const username = normalizeUser(userObj.username);
+        const role = username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
+        const expiresAt = now + SESSION_TTL_MS;
+        const sig = await computeSessionSig(username, role, credRaw, now, expiresAt);
+        localStorage.removeItem('isLoggedIn');
         localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify({
-            username: userObj.username,
-            displayName: userObj.displayName || userObj.username,
-            role: userObj.role || (userObj.username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE'),
-            createdAt: userObj.createdAt || ''
+            username,
+            displayName: userObj.displayName || username,
+            role,
+            createdAt: userObj.createdAt || '',
+            issuedAt: now,
+            expiresAt,
+            lastActivityAt: now,
+            sig
         }));
+    }
+
+    let sessionVerifiedPromise = null;
+
+    async function verifySessionIntegrity() {
+        const sess = getCurrentUser();
+        if (!sess) return false;
+        const record = await resolveUserRecord(sess.username);
+        if (!record || record.disabled === true) {
+            logout();
+            return false;
+        }
+        const expectedRole = normalizeUser(record.username) === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
+        if (sess.role !== expectedRole) {
+            logout();
+            return false;
+        }
+        const credRaw = record.passHashV2 || record.passHash || '';
+        const expectedSig = await computeSessionSig(sess.username, expectedRole, credRaw, sess.issuedAt, sess.expiresAt);
+        if (!timingSafeEqual(sess.sig, expectedSig)) {
+            logout();
+            return false;
+        }
+        return true;
+    }
+
+    async function verifyAdminLive() {
+        const sess = getCurrentUser();
+        if (!sess || !isAdmin(sess)) return false;
+        const ok = await verifySessionIntegrity();
+        return ok && isAdmin(getCurrentUser());
     }
 
     function isAdmin(userOptional) {
         const u = userOptional || getCurrentUser();
-        if (!u) return false;
-        return normalizeUser(u.username) === 'admin' || u.role === 'Quản trị viên';
+        if (!u || !u.sig) return false;
+        return normalizeUser(u.username) === 'admin' && u.role === 'Quản trị viên';
     }
 
     function requireAuth() {
@@ -288,13 +502,20 @@
             window.location.href = 'index.html';
             return null;
         }
+        if (!sessionVerifiedPromise) {
+            sessionVerifiedPromise = verifySessionIntegrity().catch(() => false);
+        }
         return u;
     }
 
     function logout() {
+        sessionVerifiedPromise = null;
         localStorage.removeItem('isLoggedIn');
         localStorage.removeItem(STORAGE_SESSION_KEY);
-        window.location.href = 'index.html';
+        try { sessionStorage.removeItem('hnue_admin_review_attempt'); } catch (e) {}
+        if (typeof window !== 'undefined' && window.location && !/index\.html$/i.test(window.location.pathname)) {
+            window.location.href = 'index.html';
+        }
     }
 
     async function persistUserRecord(username, record) {
@@ -302,8 +523,9 @@
         localUsers[username] = record;
         saveLocalCustomUsers(localUsers);
         if (getCloudMode() !== 'local') {
-            await cloudSet(`user_${username}`, record);
+            return await cloudSet(`user_${username}`, record);
         }
+        return true;
     }
 
     async function login(usernameInput, passwordInput) {
@@ -313,36 +535,53 @@
             return { ok: false, message: 'Vui lòng nhập đầy đủ tên tài khoản và mật khẩu.' };
         }
 
-        const record = await resolveUserRecord(username);
-        const inputHash = hashPassword(pass);
-        const isDefaultAdminLogin = username === 'admin' && pass === '123456';
-        if ((record && record.passHash === inputHash) || isDefaultAdminLogin) {
-            const baseRecord = record || {
-                username: 'admin',
-                displayName: 'Quản trị viên',
-                passHash: inputHash,
-                role: 'Quản trị viên',
-                createdAt: 'Tài khoản hệ thống'
-            };
-            const userObj = {
-                username,
-                displayName: baseRecord.displayName || username,
-                role: username === 'admin' ? 'Quản trị viên' : (baseRecord.role || 'Sinh viên HNUE'),
-                createdAt: baseRecord.createdAt || ''
-            };
-            setCurrentUser(userObj);
-            persistUserRecord(username, {
-                ...baseRecord,
-                username,
-                displayName: userObj.displayName,
-                role: userObj.role,
-                passHash: baseRecord.passHash || inputHash,
-                lastActiveAt: new Date().toISOString()
-            });
-            await syncHistoryFromCloud(username);
-            return { ok: true, user: userObj };
+        const waitSec = checkLoginLockout(username);
+        if (waitSec > 0) {
+            return { ok: false, message: `Bạn đã nhập sai nhiều lần. Vui lòng thử lại sau ${waitSec} giây.` };
         }
-        return { ok: false, message: 'Tài khoản hoặc mật khẩu không chính xác.' };
+
+        const record = await resolveUserRecord(username);
+        if (!record) {
+            recordFailedLogin(username);
+            return { ok: false, message: 'Tài khoản hoặc mật khẩu không chính xác.' };
+        }
+        if (record.disabled === true) {
+            return { ok: false, message: 'Tài khoản này đang bị tạm khóa. Vui lòng liên hệ quản trị viên.' };
+        }
+
+        const check = await verifyPassword(pass, record);
+        if (!check.valid) {
+            recordFailedLogin(username);
+            const nextLock = checkLoginLockout(username);
+            if (nextLock > 0) {
+                return { ok: false, message: `Nhập sai mật khẩu quá số lần cho phép. Vui lòng thử lại sau ${nextLock} giây.` };
+            }
+            return { ok: false, message: 'Tài khoản hoặc mật khẩu không chính xác.' };
+        }
+
+        clearFailedLogin(username);
+
+        const role = username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
+        const updatedRecord = {
+            ...record,
+            username,
+            displayName: record.displayName || username,
+            role,
+            lastActiveAt: new Date().toISOString()
+        };
+
+        // Tu dong nang cap tu hash cu sang PBKDF2-SHA256 co salt khi dang nhap thanh cong
+        if (check.needsUpgrade) {
+            try {
+                updatedRecord.passHashV2 = await hashPasswordV2(pass);
+                delete updatedRecord.passHash;
+            } catch (e) {}
+        }
+
+        await persistUserRecord(username, updatedRecord);
+        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash);
+        await syncHistoryFromCloud(username);
+        return { ok: true, user: getCurrentUser() };
     }
 
     async function register() {
@@ -353,10 +592,10 @@
     }
 
     async function adminCreateAccount(displayNameInput, usernameInput, passwordInput) {
-        const current = getCurrentUser();
-        if (!isAdmin(current)) {
-            return { ok: false, message: 'Chỉ quản trị viên mới có quyền cấp tài khoản mới.' };
+        if (!(await verifyAdminLive())) {
+            return { ok: false, message: 'Chỉ quản trị viên hợp lệ mới có quyền cấp tài khoản mới.' };
         }
+        const current = getCurrentUser();
 
         const displayName = String(displayNameInput || '').trim();
         const username = normalizeUser(usernameInput);
@@ -365,22 +604,24 @@
         if (displayName.length < 2 || displayName.length > 50) {
             return { ok: false, message: 'Họ và tên hiển thị cần từ 2 đến 50 ký tự.' };
         }
-        if (!/^[a-z0-9_]{3,24}$/.test(username)) {
+        if (!/^[a-z0-9_]{3,24}$/.test(username) || username === 'admin') {
             return { ok: false, message: 'Tên tài khoản cần từ 3 đến 24 ký tự (chữ cái không dấu, chữ số hoặc dấu gạch dưới).' };
         }
-        if (pass.length < 4) {
-            return { ok: false, message: 'Mật khẩu cần có ít nhất 4 ký tự.' };
+        if (pass.length < MIN_NEW_PASSWORD_LEN) {
+            return { ok: false, message: `Mật khẩu cần có ít nhất ${MIN_NEW_PASSWORD_LEN} ký tự.` };
         }
 
         if (await resolveUserRecord(username)) {
             return { ok: false, message: 'Tên tài khoản này đã tồn tại trên hệ thống. Vui lòng chọn tên khác.' };
         }
 
+        const passHashV2 = await hashPasswordV2(pass);
         const newUserRecord = {
             username,
             displayName,
-            passHash: hashPassword(pass),
+            passHashV2,
             role: 'Sinh viên HNUE',
+            disabled: false,
             createdAt: new Date().toISOString(),
             createdBy: current.username
         };
@@ -393,6 +634,65 @@
         };
     }
 
+    async function adminToggleDisableUser(targetUsername) {
+        if (!(await verifyAdminLive())) {
+            return { ok: false, message: 'Không có quyền quản trị.' };
+        }
+        const u = normalizeUser(targetUsername);
+        if (!u || u === 'admin') {
+            return { ok: false, message: 'Không thể khóa tài khoản Quản trị viên.' };
+        }
+        const record = await resolveUserRecord(u);
+        if (!record) return { ok: false, message: 'Không tìm thấy tài khoản.' };
+        const nextDisabled = !record.disabled;
+        const updatedRecord = {
+            ...record,
+            username: u,
+            role: 'Sinh viên HNUE',
+            disabled: nextDisabled,
+            updatedAt: new Date().toISOString()
+        };
+        await persistUserRecord(u, updatedRecord);
+        await refreshAdminData();
+        return { ok: true, disabled: nextDisabled };
+    }
+
+    async function adminResetPassword(targetUsername) {
+        if (!(await verifyAdminLive())) {
+            return { ok: false, message: 'Không có quyền quản trị.' };
+        }
+        const u = normalizeUser(targetUsername);
+        if (!u || u === 'admin') {
+            return { ok: false, message: 'Vui lòng dùng mục Đổi mật khẩu để đổi mật khẩu Quản trị viên.' };
+        }
+        const record = await resolveUserRecord(u);
+        if (!record) return { ok: false, message: 'Không tìm thấy tài khoản.' };
+
+        const newPass = generateSecurePassword(8);
+        if (!confirm(`Đặt lại mật khẩu mới cho tài khoản @${u}?\nMật khẩu mới sẽ là: ${newPass}\n(Phiên đăng nhập cũ của tài khoản này sẽ tự động bị đăng xuất.)`)) {
+            return { ok: false };
+        }
+
+        const passHashV2 = await hashPasswordV2(newPass);
+        const updatedRecord = {
+            ...record,
+            username: u,
+            role: 'Sinh viên HNUE',
+            passHashV2,
+            updatedAt: new Date().toISOString()
+        };
+        delete updatedRecord.passHash;
+        await persistUserRecord(u, updatedRecord);
+
+        const credText = `Tài khoản: ${u}\nMật khẩu mới: ${newPass}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(credText).catch(() => {});
+        }
+        alert(`Đã đặt lại mật khẩu thành công cho @${u}.\nMật khẩu mới: ${newPass}\n(Đã tự động sao chép vào bộ nhớ tạm nếu trình duyệt hỗ trợ.)`);
+        await refreshAdminData();
+        return { ok: true, newPass };
+    }
+
     async function updateProfile(newDisplayNameInput) {
         const current = getCurrentUser();
         if (!current) return { ok: false, message: 'Phiên đăng nhập đã hết hạn.' };
@@ -403,16 +703,12 @@
         }
 
         const username = normalizeUser(current.username);
-        const record = (await resolveUserRecord(username)) || {
-            username,
-            passHash: '',
-            role: current.role || 'Sinh viên HNUE',
-            createdAt: current.createdAt || new Date().toISOString()
-        };
+        const record = await resolveUserRecord(username);
+        if (!record) return { ok: false, message: 'Không tìm thấy dữ liệu tài khoản.' };
 
         const updatedRecord = { ...record, username, displayName, updatedAt: new Date().toISOString() };
         await persistUserRecord(username, updatedRecord);
-        setCurrentUser(updatedRecord);
+        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash);
         refreshNavbarUserUI();
         return { ok: true, user: getCurrentUser(), message: 'Đã cập nhật thông tin cá nhân thành công.' };
     }
@@ -428,26 +724,34 @@
         if (!oldPass || !newPass || !confirmPass) {
             return { ok: false, message: 'Vui lòng nhập đầy đủ mật khẩu hiện tại và mật khẩu mới.' };
         }
-        if (newPass.length < 4) return { ok: false, message: 'Mật khẩu mới cần có ít nhất 4 ký tự.' };
+        if (newPass.length < MIN_NEW_PASSWORD_LEN) {
+            return { ok: false, message: `Mật khẩu mới cần có ít nhất ${MIN_NEW_PASSWORD_LEN} ký tự.` };
+        }
         if (newPass !== confirmPass) return { ok: false, message: 'Mật khẩu mới và xác nhận mật khẩu không khớp.' };
         if (oldPass === newPass) return { ok: false, message: 'Mật khẩu mới cần khác mật khẩu hiện tại.' };
 
         const username = normalizeUser(current.username);
         const record = await resolveUserRecord(username);
         if (!record) return { ok: false, message: 'Không tìm thấy dữ liệu tài khoản để đổi mật khẩu.' };
-        if (record.passHash !== hashPassword(oldPass)) {
+
+        const check = await verifyPassword(oldPass, record);
+        if (!check.valid) {
             return { ok: false, message: 'Mật khẩu hiện tại không chính xác.' };
         }
 
+        const passHashV2 = await hashPasswordV2(newPass);
         const updatedRecord = {
             ...record,
             username,
             displayName: current.displayName || record.displayName || username,
-            passHash: hashPassword(newPass),
+            role: username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE',
+            passHashV2,
             updatedAt: new Date().toISOString()
         };
+        delete updatedRecord.passHash;
         await persistUserRecord(username, updatedRecord);
-        return { ok: true, message: 'Đổi mật khẩu thành công! Mật khẩu mới đã được đồng bộ.' };
+        await setCurrentUser(updatedRecord, passHashV2);
+        return { ok: true, message: 'Đổi mật khẩu thành công! Mật khẩu mới đã được mã hóa PBKDF2-SHA256 và đồng bộ.' };
     }
 
     // ---------- Quiz History ----------
@@ -806,7 +1110,7 @@
                         </div>
                         <div class="form-group">
                             <label for="pwd-new">Mật khẩu mới</label>
-                            <input type="password" id="pwd-new" placeholder="Ít nhất 4 ký tự...">
+                            <input type="password" id="pwd-new" placeholder="Ít nhất 6 ký tự...">
                         </div>
                         <div class="form-group">
                             <label for="pwd-confirm">Xác nhận mật khẩu mới</label>
@@ -977,7 +1281,7 @@
                             <div class="form-group">
                                 <label for="admin-new-password">Mật khẩu cấp ban đầu</label>
                                 <div class="admin-pwd-row">
-                                    <input type="text" id="admin-new-password" placeholder="Nhập mật khẩu ít nhất 4 ký tự...">
+                                    <input type="text" id="admin-new-password" placeholder="Nhập mật khẩu ít nhất 6 ký tự...">
                                     <button type="button" class="btn-modal-secondary" onclick="QuizAuth.generateRandomPassword()">Tạo ngẫu nhiên</button>
                                 </div>
                             </div>
@@ -1117,6 +1421,7 @@
     }
 
     function handleReviewAttempt(courseId, attemptId) {
+        if (!isValidCourseId(courseId)) return;
         closeAccountModal('account-history-modal');
         if (currentPageId === courseId && window.Quiz && typeof window.Quiz.reviewAttempt === 'function') {
             window.Quiz.reviewAttempt(attemptId);
@@ -1318,6 +1623,7 @@
                 username: u,
                 displayName: uObj.displayName || u,
                 role: u === 'admin' ? 'Quản trị viên' : (uObj.role || 'Sinh viên HNUE'),
+                disabled: uObj.disabled === true,
                 createdAt: uObj.createdAt || '',
                 lastActiveAt: lastActiveMs > 0 ? new Date(lastActiveMs).toISOString() : '',
                 lastActiveMs,
@@ -1342,8 +1648,7 @@
     }
 
     async function openAdminModal() {
-        const user = getCurrentUser();
-        if (!isAdmin(user)) return;
+        if (!(await verifyAdminLive())) return;
         closeUserDropdown();
         ensureAccountModalsMounted();
         $('account-admin-modal').style.display = 'flex';
@@ -1415,14 +1720,28 @@
 
     let lastCreatedCredText = '';
 
-    function generateRandomPassword() {
-        const chars = 'abcdefghjkmnpqrstuvwxyz23456789';
+    function generateSecurePassword(len) {
+        const length = len || 8;
+        const chars = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789';
+        const wc = getWebCrypto();
         let pwd = '';
-        for (let i = 0; i < 6; i++) {
-            pwd += chars.charAt(Math.floor(Math.random() * chars.length));
+        if (wc) {
+            const bytes = new Uint8Array(length);
+            wc.getRandomValues(bytes);
+            for (let i = 0; i < length; i++) {
+                pwd += chars.charAt(bytes[i] % chars.length);
+            }
+        } else {
+            for (let i = 0; i < length; i++) {
+                pwd += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
         }
+        return pwd;
+    }
+
+    function generateRandomPassword() {
         const input = $('admin-new-password');
-        if (input) input.value = pwd;
+        if (input) input.value = generateSecurePassword(8);
     }
 
     async function submitAdminCreateUser() {
@@ -1529,6 +1848,7 @@
                             <span class="history-item-title">${escHtml(u.displayName)}</span>
                             <span class="admin-username-badge">@${escHtml(u.username)}</span>
                             <span class="admin-role-badge${u.username === 'admin' ? ' is-admin' : ''}">${escHtml(u.role)}</span>
+                            ${u.disabled ? '<span class="admin-role-badge is-disabled">Đã khóa</span>' : ''}
                         </div>
                         <div class="history-item-sub">
                             <span>Đã làm: <strong>${u.count} bài</strong></span>
@@ -1539,9 +1859,10 @@
                         </div>
                         ${breakdownHtml}
                     </div>
-                    <div class="history-item-right">
-                        <span class="history-score-badge">${u.count} bài</span>
-                        ${u.count > 0 ? `<button type="button" class="btn-history-review" onclick="QuizAuth.inspectUserAttempts('${escHtml(u.username)}')">Xem lịch sử (${u.count})</button>` : ''}
+                    <div class="history-item-right admin-user-actions">
+                        ${u.count > 0 ? `<button type="button" class="btn-history-review" onclick="QuizAuth.inspectUserAttempts('${escHtml(u.username)}')">Xem lịch sử (${u.count})</button>` : '<span class="history-score-badge">0 bài</span>'}
+                        ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.adminResetPassword('${escHtml(u.username)}')">Đặt lại MK</button>` : ''}
+                        ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action ${u.disabled ? 'is-unlock' : 'is-danger'}" onclick="QuizAuth.adminToggleDisableUser('${escHtml(u.username)}')">${u.disabled ? 'Mở khóa' : 'Khóa TK'}</button>` : ''}
                     </div>
                 </div>
             `;
@@ -1611,6 +1932,7 @@
     }
 
     function handleAdminReviewAttempt(courseId, attemptId) {
+        if (!isValidCourseId(courseId)) return;
         const record = adminCache.attemptMap[attemptId];
         if (record) {
             try {
@@ -1645,6 +1967,9 @@
         login,
         register,
         adminCreateAccount,
+        adminToggleDisableUser,
+        adminResetPassword,
+        verifySessionIntegrity,
         updateProfile,
         changePassword,
         logout,
