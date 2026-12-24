@@ -345,18 +345,32 @@
         return { ok: false, message: 'Tài khoản hoặc mật khẩu không chính xác.' };
     }
 
-    async function register(displayNameInput, usernameInput, passwordInput, confirmPasswordInput) {
+    async function register() {
+        return {
+            ok: false,
+            message: 'Tính năng tự đăng ký đã được đóng. Vui lòng liên hệ quản trị viên để được cấp tài khoản.'
+        };
+    }
+
+    async function adminCreateAccount(displayNameInput, usernameInput, passwordInput) {
+        const current = getCurrentUser();
+        if (!isAdmin(current)) {
+            return { ok: false, message: 'Chỉ quản trị viên mới có quyền cấp tài khoản mới.' };
+        }
+
         const displayName = String(displayNameInput || '').trim();
         const username = normalizeUser(usernameInput);
         const pass = String(passwordInput || '').trim();
-        const confirmPass = String(confirmPasswordInput || '').trim();
 
-        if (!displayName) return { ok: false, message: 'Vui lòng nhập họ và tên hoặc tên hiển thị.' };
+        if (displayName.length < 2 || displayName.length > 50) {
+            return { ok: false, message: 'Họ và tên hiển thị cần từ 2 đến 50 ký tự.' };
+        }
         if (!/^[a-z0-9_]{3,24}$/.test(username)) {
             return { ok: false, message: 'Tên tài khoản cần từ 3 đến 24 ký tự (chữ cái không dấu, chữ số hoặc dấu gạch dưới).' };
         }
-        if (pass.length < 4) return { ok: false, message: 'Mật khẩu cần có ít nhất 4 ký tự.' };
-        if (pass !== confirmPass) return { ok: false, message: 'Mật khẩu xác nhận không khớp.' };
+        if (pass.length < 4) {
+            return { ok: false, message: 'Mật khẩu cần có ít nhất 4 ký tự.' };
+        }
 
         if (await resolveUserRecord(username)) {
             return { ok: false, message: 'Tên tài khoản này đã tồn tại trên hệ thống. Vui lòng chọn tên khác.' };
@@ -367,11 +381,16 @@
             displayName,
             passHash: hashPassword(pass),
             role: 'Sinh viên HNUE',
-            createdAt: new Date().toISOString()
+            createdAt: new Date().toISOString(),
+            createdBy: current.username
         };
         await persistUserRecord(username, newUserRecord);
-        setCurrentUser(newUserRecord);
-        return { ok: true, user: newUserRecord };
+        return {
+            ok: true,
+            user: newUserRecord,
+            plainPassword: pass,
+            message: `Đã cấp tài khoản @${username} thành công.`
+        };
     }
 
     async function updateProfile(newDisplayNameInput) {
@@ -882,6 +901,7 @@
                     <div class="admin-tabs">
                         <button type="button" class="admin-tab-btn active" id="admin-tab-btn-users" onclick="QuizAuth.switchAdminTab('users')">Thống kê theo tài khoản</button>
                         <button type="button" class="admin-tab-btn" id="admin-tab-btn-attempts" onclick="QuizAuth.switchAdminTab('attempts')">Nhật ký bài làm toàn web</button>
+                        <button type="button" class="admin-tab-btn" id="admin-tab-btn-create" onclick="QuizAuth.switchAdminTab('create')">Cấp tài khoản mới</button>
                     </div>
 
                     <div id="admin-panel-users" class="admin-tab-panel">
@@ -936,6 +956,37 @@
                             </div>
                         </div>
                         <div class="history-list admin-list" id="admin-attempts-list"></div>
+                    </div>
+
+                    <div id="admin-panel-create" class="admin-tab-panel" style="display: none;">
+                        <div class="account-form-section admin-create-card">
+                            <div class="account-form-title">Tạo và cấp tài khoản học viên mới</div>
+                            <p class="account-modal-subtitle">
+                                Tài khoản được cấp sẽ có quyền sử dụng tương đương mọi tài khoản học viên khác (ôn tập, thi thử, lưu lịch sử bài làm, cập nhật tên hiển thị và đổi mật khẩu).
+                            </p>
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="admin-new-fullname">Họ và tên hiển thị</label>
+                                    <input type="text" id="admin-new-fullname" placeholder="Ví dụ: Nguyễn Văn A">
+                                </div>
+                                <div class="form-group">
+                                    <label for="admin-new-username">Tên tài khoản đăng nhập</label>
+                                    <input type="text" id="admin-new-username" placeholder="3-24 ký tự thường, số hoặc _">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="admin-new-password">Mật khẩu cấp ban đầu</label>
+                                <div class="admin-pwd-row">
+                                    <input type="text" id="admin-new-password" placeholder="Nhập mật khẩu ít nhất 4 ký tự...">
+                                    <button type="button" class="btn-modal-secondary" onclick="QuizAuth.generateRandomPassword()">Tạo ngẫu nhiên</button>
+                                </div>
+                            </div>
+                            <div id="admin-create-error" class="error-msg"></div>
+                            <div id="admin-create-success" class="admin-created-box" style="display: none;"></div>
+                            <div class="account-modal-actions">
+                                <button type="button" class="btn-modal-primary" id="btn-admin-create-user" onclick="QuizAuth.submitAdminCreateUser()">Tạo &amp; cấp tài khoản</button>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1345,15 +1396,90 @@
 
     function switchAdminTab(tab) {
         const isUsers = tab === 'users';
+        const isAttempts = tab === 'attempts';
+        const isCreate = tab === 'create';
         const btnUsers = $('admin-tab-btn-users');
         const btnAttempts = $('admin-tab-btn-attempts');
+        const btnCreate = $('admin-tab-btn-create');
         const panelUsers = $('admin-panel-users');
         const panelAttempts = $('admin-panel-attempts');
+        const panelCreate = $('admin-panel-create');
 
         if (btnUsers) btnUsers.classList.toggle('active', isUsers);
-        if (btnAttempts) btnAttempts.classList.toggle('active', !isUsers);
+        if (btnAttempts) btnAttempts.classList.toggle('active', isAttempts);
+        if (btnCreate) btnCreate.classList.toggle('active', isCreate);
         if (panelUsers) panelUsers.style.display = isUsers ? 'block' : 'none';
-        if (panelAttempts) panelAttempts.style.display = isUsers ? 'none' : 'block';
+        if (panelAttempts) panelAttempts.style.display = isAttempts ? 'block' : 'none';
+        if (panelCreate) panelCreate.style.display = isCreate ? 'block' : 'none';
+    }
+
+    let lastCreatedCredText = '';
+
+    function generateRandomPassword() {
+        const chars = 'abcdefghjkmnpqrstuvwxyz23456789';
+        let pwd = '';
+        for (let i = 0; i < 6; i++) {
+            pwd += chars.charAt(Math.floor(Math.random() * chars.length));
+        }
+        const input = $('admin-new-password');
+        if (input) input.value = pwd;
+    }
+
+    async function submitAdminCreateUser() {
+        const errEl = $('admin-create-error');
+        const sucEl = $('admin-create-success');
+        const btn = $('btn-admin-create-user');
+        if (errEl) errEl.style.display = 'none';
+        if (sucEl) sucEl.style.display = 'none';
+
+        const fullName = ($('admin-new-fullname') && $('admin-new-fullname').value) || '';
+        const username = ($('admin-new-username') && $('admin-new-username').value) || '';
+        const password = ($('admin-new-password') && $('admin-new-password').value) || '';
+
+        if (btn) {
+            btn.disabled = true;
+            btn.textContent = 'Đang tạo tài khoản...';
+        }
+        const res = await adminCreateAccount(fullName, username, password);
+        if (btn) {
+            btn.disabled = false;
+            btn.textContent = 'Tạo & cấp tài khoản';
+        }
+
+        if (!res.ok) {
+            if (errEl) {
+                errEl.textContent = res.message;
+                errEl.style.display = 'block';
+            }
+            return;
+        }
+
+        lastCreatedCredText = `Họ tên: ${res.user.displayName}\nTài khoản: ${res.user.username}\nMật khẩu: ${res.plainPassword}`;
+        if ($('admin-new-fullname')) $('admin-new-fullname').value = '';
+        if ($('admin-new-username')) $('admin-new-username').value = '';
+        if ($('admin-new-password')) $('admin-new-password').value = '';
+
+        if (sucEl) {
+            sucEl.innerHTML = `
+                <div class="admin-created-info">
+                    <strong>Đã cấp tài khoản thành công!</strong>
+                    <div>Họ tên: <span>${escHtml(res.user.displayName)}</span> • Tài khoản: <code>${escHtml(res.user.username)}</code> • Mật khẩu: <code>${escHtml(res.plainPassword)}</code></div>
+                </div>
+                <button type="button" class="btn-modal-secondary btn-copy-cred" id="btn-copy-cred" onclick="QuizAuth.copyCreatedCredentials()">Sao chép</button>
+            `;
+            sucEl.style.display = 'flex';
+        }
+        await refreshAdminData();
+    }
+
+    function copyCreatedCredentials() {
+        if (!lastCreatedCredText) return;
+        const btn = $('btn-copy-cred');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastCreatedCredText).then(() => {
+                if (btn) btn.textContent = 'Đã sao chép';
+            }).catch(() => {});
+        }
     }
 
     function renderAdminUsersList() {
@@ -1518,6 +1644,7 @@
         requireAuth,
         login,
         register,
+        adminCreateAccount,
         updateProfile,
         changePassword,
         logout,
@@ -1547,6 +1674,9 @@
         openAdminModal,
         refreshAdminData,
         switchAdminTab,
+        generateRandomPassword,
+        submitAdminCreateUser,
+        copyCreatedCredentials,
         renderAdminUsersList,
         renderAdminAttemptsList,
         inspectUserAttempts,

@@ -251,6 +251,16 @@ body.login-page {
     color: var(--text-muted);
 }
 
+.auth-notice {
+    margin: 16px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
 .btn-link-inline {
     background: none;
     border: none;
@@ -2567,6 +2577,55 @@ body.login-page {
 .admin-course-tag-muted {
     color: var(--text-muted);
     font-style: italic;
+}
+
+.admin-create-card {
+    margin-top: 4px;
+}
+
+.admin-pwd-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.admin-pwd-row input {
+    flex: 1;
+}
+
+.admin-created-box {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--success-bg);
+    border: 1px solid var(--success-border);
+    color: var(--success);
+    font-size: 0.83rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.admin-created-info {
+    line-height: 1.55;
+}
+
+.admin-created-info code {
+    background: #ffffff;
+    border: 1px solid var(--success-border);
+    color: var(--text-main);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.btn-copy-cred {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    flex-shrink: 0;
 }
 
 /* ==========================================================================

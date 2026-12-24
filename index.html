@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng nhập &amp; Đăng ký - Cổng Ôn tập HNUE</title>
-    <link rel="icon" type="image/png" href="Logo/favicon.png?v=36">
-    <link rel="apple-touch-icon" href="Logo/favicon.png?v=36">
-    <link rel="stylesheet" href="assets/quiz.css?v=36">
+    <title>Đăng nhập - Cổng Ôn tập HNUE</title>
+    <link rel="icon" type="image/png" href="Logo/favicon.png?v=38">
+    <link rel="apple-touch-icon" href="Logo/favicon.png?v=38">
+    <link rel="stylesheet" href="assets/quiz.css?v=38">
 </head>
 <body class="login-page">
 
@@ -17,11 +17,6 @@
             </div>
             <h2>Cổng Ôn tập Trực tuyến</h2>
             <p class="login-subtitle">Trường Đại học Sư phạm Hà Nội</p>
-        </div>
-
-        <div class="auth-tabs">
-            <button type="button" class="auth-tab active" id="tab-login" onclick="switchTab('login')">Đăng nhập</button>
-            <button type="button" class="auth-tab" id="tab-register" onclick="switchTab('register')">Tạo tài khoản</button>
         </div>
 
         <div id="form-login">
@@ -36,34 +31,14 @@
             <button type="button" class="btn-login" id="btn-login-submit" onclick="handleLogin()">Đăng nhập</button>
         </div>
 
-        <div id="form-register" style="display: none;">
-            <div class="form-group">
-                <label for="reg-fullname">Họ và tên hiển thị</label>
-                <input type="text" id="reg-fullname" placeholder="Ví dụ: Nguyễn Văn A" onkeypress="handleRegisterKey(event)">
-            </div>
-            <div class="form-group">
-                <label for="reg-username">Tên tài khoản</label>
-                <input type="text" id="reg-username" placeholder="3-24 ký tự chữ thường hoặc số..." onkeypress="handleRegisterKey(event)">
-            </div>
-            <div class="form-row-2">
-                <div class="form-group">
-                    <label for="reg-password">Mật khẩu</label>
-                    <input type="password" id="reg-password" placeholder="Ít nhất 4 ký tự..." onkeypress="handleRegisterKey(event)">
-                </div>
-                <div class="form-group">
-                    <label for="reg-confirm">Xác nhận mật khẩu</label>
-                    <input type="password" id="reg-confirm" placeholder="Nhập lại mật khẩu..." onkeypress="handleRegisterKey(event)">
-                </div>
-            </div>
-            <button type="button" class="btn-login" id="btn-register-submit" onclick="handleRegister()">Tạo tài khoản</button>
-        </div>
+        <p class="auth-notice">Tài khoản đăng nhập do quản trị viên cấp. Vui lòng liên hệ quản trị viên nếu bạn chưa có tài khoản.</p>
 
         <div id="error-msg" class="error-msg"></div>
         <div id="success-msg" class="success-msg"></div>
     </div>
 
-    <script src="assets/cloud-config.js?v=36"></script>
-    <script src="assets/auth.js?v=36"></script>
+    <script src="assets/cloud-config.js?v=38"></script>
+    <script src="assets/auth.js?v=38"></script>
     <script>
         window.onload = function() {
             if (window.QuizAuth && QuizAuth.getCurrentUser()) {
@@ -83,21 +58,8 @@
             err.style.display = 'block';
         }
 
-        function switchTab(mode) {
-            clearMessages();
-            const isLogin = mode === 'login';
-            document.getElementById('tab-login').classList.toggle('active', isLogin);
-            document.getElementById('tab-register').classList.toggle('active', !isLogin);
-            document.getElementById('form-login').style.display = isLogin ? 'block' : 'none';
-            document.getElementById('form-register').style.display = isLogin ? 'none' : 'block';
-        }
-
         function handleLoginKey(e) {
             if (e.key === 'Enter') handleLogin();
-        }
-
-        function handleRegisterKey(e) {
-            if (e.key === 'Enter') handleRegister();
         }
 
         async function handleLogin() {
@@ -111,27 +73,6 @@
             const res = await QuizAuth.login(user, pass);
             btn.disabled = false;
             btn.textContent = 'Đăng nhập';
-
-            if (res.ok) {
-                window.location.href = 'home.html';
-            } else {
-                showError(res.message);
-            }
-        }
-
-        async function handleRegister() {
-            clearMessages();
-            const btn = document.getElementById('btn-register-submit');
-            const fullName = document.getElementById('reg-fullname').value;
-            const user = document.getElementById('reg-username').value;
-            const pass = document.getElementById('reg-password').value;
-            const confirmPass = document.getElementById('reg-confirm').value;
-
-            btn.disabled = true;
-            btn.textContent = 'Đang khởi tạo...';
-            const res = await QuizAuth.register(fullName, user, pass, confirmPass);
-            btn.disabled = false;
-            btn.textContent = 'Tạo tài khoản';
 
             if (res.ok) {
                 window.location.href = 'home.html';
