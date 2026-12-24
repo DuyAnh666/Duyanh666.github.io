@@ -63,6 +63,7 @@
             categoryId: 'nvsp',
             categoryName: 'Khối Nghiệp vụ & Chuyên ngành',
             courses: [
+                /* Tạm ẩn theo yêu cầu (giữ nguyên dữ liệu để có thể mở lại bất cứ lúc nào):
                 {
                     id: 'hbhnue',
                     href: 'hbhnue.html',
@@ -79,6 +80,7 @@
                     title: 'Xây dựng kế hoạch dạy học Tin học',
                     desc: 'Tìm hiểu nguyên tắc, quy trình thiết kế kế hoạch dạy học môn Tin học theo Chương trình GDPT 2018 và định hướng phát triển năng lực học sinh.'
                 },
+                */
                 {
                     id: 'dggd',
                     href: 'dggd.html',
@@ -137,8 +139,10 @@
             .replace(/'/g, '&#39;');
     }
 
+    const HIDDEN_COURSE_IDS = ['hbhnue', 'xdkhdh'];
+
     function isValidCourseId(courseId) {
-        return getAllCourses().some(c => c.id === courseId);
+        return getAllCourses().some(c => c.id === courseId) || HIDDEN_COURSE_IDS.includes(courseId);
     }
 
     function getAllCourses() {
