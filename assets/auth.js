@@ -28,6 +28,14 @@
             categoryName: 'Khối Lý luận chính trị',
             courses: [
                 {
+                    id: 'thmln',
+                    href: 'thmln.html',
+                    meta: '3 chương • 25 đề • Đề 40 câu',
+                    examSpec: '40 câu / 50 phút',
+                    title: 'Triết học Mác - Lênin',
+                    desc: 'Hệ thống 677 câu hỏi về khái luận triết học, chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử chia thành 25 đề ôn tập.'
+                },
+                {
                     id: 'tthcm',
                     href: 'tthcm.html',
                     meta: '6 chương • Đề 40 câu',
