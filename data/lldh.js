@@ -1220,5 +1220,616 @@ window.QUESTIONS = [
     ],
     "correctIndex": 1,
     "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án B: \"Dạy học tích hợp\"."
+  },
+  {
+    "id": 95,
+    "category": "chu_de_2",
+    "question": "Nguyên tắc nào đảm bảo sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học?",
+    "options": [
+      "A. Bắt đầu từ cái cụ thể và phản ánh đúng bản chất của cái cụ thể.",
+      "B. Bắt đầu từ cái trừu tượng và đi đến cái cụ thể.",
+      "C. Kết hợp cả hai cách tiếp cận trên một cách linh hoạt.",
+      "D. Cả A, B và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+  },
+  {
+    "id": 96,
+    "category": "chu_de_2",
+    "question": "Nguyên tắc nào đòi hỏi giáo viên phải có trình độ chuyên môn và nghiệp vụ vững vàng?",
+    "options": [
+      "A. Nguyên tắc đảm bảo tính khoa học trong dạy học.",
+      "B. Nguyên tắc đảm bảo tính thực tiễn trong dạy học.",
+      "C. Nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính thực tiễn.",
+      "D. Nguyên tắc đảm bảo tính vừa sức."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính thực tiễn\"."
+  },
+  {
+    "id": 97,
+    "category": "chu_de_2",
+    "question": "Nguyên tắc nào yêu cầu giáo viên cần tận dụng tối đa các hình thức tổ chức dạy học ở vườn trường, xưởng trường, cơ sở sản xuất?",
+    "options": [
+      "A. Nguyên tắc đảm bảo tính khoa học.",
+      "B. Nguyên tắc đảm bảo tính thực tiễn.",
+      "C. Nguyên tắc đảm bảo sự thống nhất giữa lý thuyết và thực hành.",
+      "D. Nguyên tắc đảm bảo sự thống nhất giữa vai trò chỉ đạo của giáo viên và vai trò tự giác của học sinh."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo sự thống nhất giữa lý thuyết và thực hành\"."
+  },
+  {
+    "id": 98,
+    "category": "chu_de_2",
+    "question": "Trong quá trình dạy học, giáo viên cần tránh điều gì để đảm bảo nguyên tắc thống nhất giữa vai trò chỉ đạo của giáo viên và vai trò tự giác của học sinh?",
+    "options": [
+      "A. Áp đặt ý kiến cá nhân lên học sinh.",
+      "B. Làm thay công việc của học sinh.",
+      "C. Cả A và B.",
+      "D. Chỉ tập trung vào việc truyền đạt kiến thức."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B\"."
+  },
+  {
+    "id": 99,
+    "category": "chu_de_2",
+    "question": "Để thực hiện tốt nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học, giáo viên cần làm gì?",
+    "options": [
+      "A. Chỉ tập trung vào việc truyền đạt kiến thức khoa học.",
+      "B. Chỉ chú trọng đến việc giáo dục đạo đức cho học sinh.",
+      "C. Đảm bảo học sinh nắm vững kiến thức khoa học và hình thành thế giới quan khoa học, phẩm chất đạo đức.",
+      "D. Tạo điều kiện cho học sinh tự do phát triển."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính giáo dục yêu cầu giáo viên đảm bảo học sinh nắm vững kiến thức khoa học đồng thời hình thành thế giới quan khoa học và phẩm chất đạo đức (phương án C)."
+  },
+  {
+    "id": 100,
+    "category": "chu_de_2",
+    "question": "Trong quá trình dạy học, nguyên tắc nào đòi hỏi giáo viên phải lựa chọn nội dung, phương pháp phù hợp với trình độ chung của cả lớp và trình độ riêng của từng học sinh?",
+    "options": [
+      "A. Nguyên tắc đảm bảo tính vừa sức.",
+      "B. Nguyên tắc đảm bảo tính khoa học.",
+      "C. Nguyên tắc đảm bảo tính hệ thống.",
+      "D. Nguyên tắc đảm bảo tính trực quan."
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án A: \"Nguyên tắc đảm bảo tính vừa sức\"."
+  },
+  {
+    "id": 101,
+    "category": "chu_de_2",
+    "question": "Theo tài liệu, nội dung dạy học bao gồm mấy thành phần chính?",
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 4",
+      "D. 5"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"4\"."
+  },
+  {
+    "id": 102,
+    "category": "chu_de_2",
+    "question": "Văn bản nào quy định hệ thống các môn học, vị trí, mục đích môn học trong nhà trường?",
+    "options": [
+      "A. Sách giáo khoa.",
+      "B. Kế hoạch dạy học.",
+      "C. Chương trình dạy học.",
+      "D. Tài liệu tham khảo."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Chương trình dạy học\"."
+  },
+  {
+    "id": 103,
+    "category": "chu_de_4",
+    "question": "Phương pháp dạy học được hiểu là gì?",
+    "options": [
+      "A. Cách thức truyền đạt kiến thức của giáo viên.",
+      "B. Cách thức hoạt động của học sinh.",
+      "C. Tổ hợp các cách thức hoạt động của thầy và trò để đạt được mục đích dạy học.",
+      "D. Các phương tiện trực quan được sử dụng trong dạy học."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Tổ hợp các cách thức hoạt động của thầy và trò để đạt được mục đích dạy học\"."
+  },
+  {
+    "id": 104,
+    "category": "chu_de_4",
+    "question": "Đặc điểm nào sau đây không phải là đặc điểm của phương pháp dạy học?",
+    "options": [
+      "A. Vừa mang tính chủ quan, vừa mang tính khách quan.",
+      "B. Chịu sự quy định của mục đích và nội dung dạy học.",
+      "C. Chỉ bao hàm mặt trí dục, không bao hàm mặt đức dục.",
+      "D. Chứa đựng phép biện chứng giữa chủ thể và khách thể."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án C (\"Chỉ bao hàm mặt trí dục, không bao hàm mặt đức dục\") là đáp án chính xác."
+  },
+  {
+    "id": 105,
+    "category": "chu_de_4",
+    "question": "Phương pháp dạy học dùng lời là gì?",
+    "options": [
+      "A. Phương pháp chỉ sử dụng lời nói của giáo viên.",
+      "B. Phương pháp sử dụng lời nói kết hợp với hình ảnh.",
+      "C. Phương pháp mà phương tiện cơ bản là lời nói sinh động của giáo viên.",
+      "D. Phương pháp chỉ dành cho các môn khoa học xã hội."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Phương pháp mà phương tiện cơ bản là lời nói sinh động của giáo viên\"."
+  },
+  {
+    "id": 106,
+    "category": "chu_de_4",
+    "question": "Phương pháp giảng thuật (kể chuyện) thường được sử dụng hiệu quả nhất ở cấp học nào?",
+    "options": [
+      "A. Tiểu học.",
+      "B. Trung học cơ sở.",
+      "C. Trung học phổ thông.",
+      "D. Đại học."
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án A: \"Tiểu học\"."
+  },
+  {
+    "id": 107,
+    "category": "chu_de_4",
+    "question": "Nét đặc trưng của phương pháp giảng giải là gì?",
+    "options": [
+      "A. Chứa đựng yếu tố trần thuật và mô tả.",
+      "B. Chứa đựng yếu tố giải thích, minh họa và trả lời câu hỏi tại sao.",
+      "C. Tạo điều kiện cho học sinh tự tìm tòi kiến thức.",
+      "D. Rèn luyện kĩ năng thực hành cho học sinh."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Chứa đựng yếu tố giải thích, minh họa và trả lời câu hỏi tại sao\"."
+  },
+  {
+    "id": 108,
+    "category": "chu_de_4",
+    "question": "Trong phương pháp vấn đáp, hình thức nào được sử dụng khi giảng tài liệu mới?",
+    "options": [
+      "A. Vấn đáp ôn tập củng cố.",
+      "B. Vấn đáp tổng kết.",
+      "C. Vấn đáp gợi mở.",
+      "D. Vấn đáp kiểm tra đánh giá."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Vấn đáp gợi mở\"."
+  },
+  {
+    "id": 109,
+    "category": "chu_de_2",
+    "question": "Nguyên tắc đảm bảo tính khoa học trong dạy học là gì?",
+    "options": [
+      "A. Đảm bảo sự thống nhất giữa lý thuyết và thực hành.",
+      "B. Đảm bảo dạy đúng, dạy đủ những tri thức khoa học đã được quy định.",
+      "C. Đảm bảo sự phù hợp giữa nội dung dạy học và trình độ học sinh.",
+      "D. Đảm bảo sự phát triển toàn diện của học sinh."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án B: \"Đảm bảo dạy đúng, dạy đủ những tri thức khoa học đã được quy định\"."
+  },
+  {
+    "id": 110,
+    "category": "chu_de_2",
+    "question": "Để giúp học sinh nắm vững tri thức khoa học một cách hiệu quả, giáo viên cần chú ý điều gì?",
+    "options": [
+      "A. Truyền đạt kiến thức một cách máy móc.",
+      "B. Tạo điều kiện cho học sinh tự tìm hiểu kiến thức.",
+      "C. Giúp học sinh hiểu rõ cơ sở khoa học của tri thức và mối liên hệ giữa chúng.",
+      "D. Tập trung vào việc ghi nhớ các công thức và định lý."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Giúp học sinh hiểu rõ cơ sở khoa học của tri thức và mối liên hệ giữa chúng\"."
+  },
+  {
+    "id": 111,
+    "category": "chu_de_4",
+    "question": "Theo tài liệu, phương pháp nào giúp phát huy tính tự giác, tích cực và tự lực của học sinh?",
+    "options": [
+      "A. Phương pháp thuyết trình.",
+      "B. Phương pháp giảng giải.",
+      "C. Phương pháp nêu vấn đề và phương pháp thảo luận nhóm.",
+      "D. Phương pháp trực quan."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Phương pháp nêu vấn đề và phương pháp thảo luận nhóm\"."
+  },
+  {
+    "id": 112,
+    "category": "chu_de_4",
+    "question": "Khi xây dựng phương pháp dạy học, cần căn cứ vào yếu tố nào?",
+    "options": [
+      "A. Kinh nghiệm cá nhân của giáo viên.",
+      "B. Mục đích và nội dung hoạt động.",
+      "C. Sở thích của học sinh.",
+      "D. Điều kiện cơ sở vật chất của nhà trường."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Mục đích và nội dung hoạt động\"."
+  },
+  {
+    "id": 113,
+    "category": "chu_de_4",
+    "question": "Khi sử dụng phương pháp thuyết trình, giáo viên cần đảm bảo yếu tố nào để đạt hiệu quả cao?",
+    "options": [
+      "A. Giọng nói to, rõ ràng.",
+      "B. Sử dụng nhiều hình ảnh minh họa.",
+      "C. Đảm bảo tính giáo dục, tính thực tiễn và tính khoa học của nội dung thuyết trình.",
+      "D. Trình bày nội dung một cách nhanh chóng."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Đảm bảo tính giáo dục, tính thực tiễn và tính khoa học của nội dung thuyết trình\"."
+  },
+  {
+    "id": 114,
+    "category": "chu_de_4",
+    "question": "Đâu là một trong những nhược điểm của phương pháp thuyết trình?",
+    "options": [
+      "A. Khó khăn trong việc truyền đạt kiến thức.",
+      "B. Học sinh dễ bị thụ động và mệt mỏi.",
+      "C. Giáo viên mất nhiều thời gian chuẩn bị.",
+      "D. Khó đánh giá được khả năng của học sinh."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Học sinh dễ bị thụ động và mệt mỏi\"."
+  },
+  {
+    "id": 115,
+    "category": "chu_de_2",
+    "question": "Trong quá trình dạy học, giáo viên cần làm gì để đảm bảo tính mềm dẻo của tư duy cho học sinh?",
+    "options": [
+      "A. Chỉ tập trung vào việc truyền đạt kiến thức.",
+      "B. Khuyến khích học sinh học thuộc lòng các định nghĩa.",
+      "C. Hình thành cho học sinh khả năng tư duy linh hoạt, năng động và sáng tạo.",
+      "D. Hạn chế việc sử dụng các phương pháp dạy học trực quan."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Hình thành cho học sinh khả năng tư duy linh hoạt, năng động và sáng tạo\"."
+  },
+  {
+    "id": 116,
+    "category": "chu_de_2",
+    "question": "Nguyên tắc nào nhấn mạnh sự cần thiết của việc liên kết kiến thức trong các lớp và cấp học khác nhau?",
+    "options": [
+      "A. Nguyên tắc đảm bảo tính mục đích.",
+      "B. Nguyên tắc đảm bảo tính thực tiễn.",
+      "C. Nguyên tắc đảm bảo tính liên thông.",
+      "D. Nguyên tắc đảm bảo tính toàn diện."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo tính liên thông\"."
+  },
+  {
+    "id": 117,
+    "category": "chu_de_4",
+    "question": "Trong các phương pháp dạy học dùng lời, phương pháp nào chú trọng yếu tố giải thích và minh họa?",
+    "options": [
+      "A. Phương pháp giảng thuật (kể chuyện).",
+      "B. Phương pháp giảng giải.",
+      "C. Phương pháp vấn đáp (đàm thoại).",
+      "D. Phương pháp thảo luận nhóm."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Phương pháp giảng giải\"."
+  },
+  {
+    "id": 118,
+    "category": "chu_de_1",
+    "question": "Nhân tố nào đóng vai trò quan trọng nhất trong việc khởi đầu quá trình dạy học?",
+    "options": [
+      "A. Giáo viên (G)",
+      "B. Học sinh (H)",
+      "C. Mục đích dạy học",
+      "D. Phương pháp dạy học (PP)"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mục đích dạy học\"."
+  },
+  {
+    "id": 119,
+    "category": "chu_de_1",
+    "question": "Trong quá trình dạy học, giáo viên tác động đến học sinh thông qua những yếu tố nào?",
+    "options": [
+      "A. Nội dung dạy học",
+      "B. Phương pháp dạy học",
+      "C. Nhân cách của giáo viên",
+      "D. Cả A, B và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+  },
+  {
+    "id": 120,
+    "category": "chu_de_2",
+    "question": "Mục đích của quá trình dạy học hướng đến điều gì?",
+    "options": [
+      "A. Đạt được mục đích kiến thức",
+      "B. Đạt được mục đích kỹ năng",
+      "C. Đạt được mục đích thái độ",
+      "D. Cả A, B và C đều đúng"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+  },
+  {
+    "id": 121,
+    "category": "chu_de_2",
+    "question": "Tri thức khoa học phổ thông cơ bản hiện đại là gì?",
+    "options": [
+      "A. Tri thức khoa học tối thiểu học sinh cần nắm vững",
+      "B. Tri thức khoa học phản ánh thành tựu khoa học mới nhất",
+      "C. Tri thức khoa học phù hợp đặc điểm tâm sinh lí học sinh",
+      "D. Tất cả tri thức khoa học mà loài người đã phát hiện."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án B: \"Tri thức khoa học phản ánh thành tựu khoa học mới nhất\"."
+  },
+  {
+    "id": 122,
+    "category": "chu_de_2",
+    "question": "Điều gì cần lưu ý khi lựa chọn tri thức khoa học phổ thông cơ bản hiện đại để dạy học?",
+    "options": [
+      "A. Phù hợp với đặc điểm tâm sinh lí học sinh Việt Nam",
+      "B. Phù hợp với tình hình thực tiễn của đất nước và địa phương",
+      "C. Cả A và B đều đúng",
+      "D. Càng mới càng tốt"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+  },
+  {
+    "id": 123,
+    "category": "chu_de_1",
+    "question": "Năng lực nhận thức của học sinh bao gồm điều gì?",
+    "options": [
+      "A. Khả năng sử dụng các giác quan để tri giác tài liệu học tập",
+      "B. Khả năng sử dụng các thao tác tư duy để lĩnh hội khái niệm",
+      "C. Cả A và B đều đúng",
+      "D. Khả năng vận dụng tri thức để giải quyết vấn đề"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+  },
+  {
+    "id": 124,
+    "category": "chu_de_2",
+    "question": "Mục đích thái độ (Giáo dục) trong quá trình dạy học là gì?",
+    "options": [
+      "A. Hình thành thế giới quan khoa học",
+      "B. Hình thành phẩm chất đạo đức",
+      "C. Cả A và B đều đúng",
+      "D. Hình thành kỹ năng, kỹ xảo"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+  },
+  {
+    "id": 125,
+    "category": "chu_de_2",
+    "question": "Thế giới quan giai cấp là gì?",
+    "options": [
+      "A. Hệ thống quan điểm về tự nhiên, xã hội của giai cấp",
+      "B. Hệ tư tưởng của giai cấp vô sản",
+      "C. Học thuyết Mác - Lênin",
+      "D. Tất cả các đáp án trên"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Tất cả các đáp án trên\"."
+  },
+  {
+    "id": 126,
+    "category": "chu_de_2",
+    "question": "Thế giới quan cá nhân khoa học được hình thành trên cơ sở nào?",
+    "options": [
+      "A. Thế giới quan giai cấp",
+      "B. Kinh nghiệm cá nhân",
+      "C. Trực giác",
+      "D. Cảm tính"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án A: \"Thế giới quan giai cấp\"."
+  },
+  {
+    "id": 127,
+    "category": "chu_de_1",
+    "question": "Ba nhiệm vụ của quá trình dạy học (Giáo dưỡng, Phát triển, Giáo dục) có mối quan hệ như thế nào?",
+    "options": [
+      "A. Độc lập với nhau",
+      "B. Mâu thuẫn với nhau",
+      "C. Biện chứng và tác động lẫn nhau",
+      "D. Tuần tự trước sau"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Biện chứng và tác động lẫn nhau\"."
+  },
+  {
+    "id": 128,
+    "category": "chu_de_1",
+    "question": "Tính chất đặc trưng của quá trình dạy học là gì?",
+    "options": [
+      "A. Tính chất hai mặt: hoạt động dạy và hoạt động học",
+      "B. Tính chất tự giác của học sinh",
+      "C. Tính chất chủ động của giáo viên",
+      "D. Tính chất tương tác giữa giáo viên và học sinh"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án A: \"Tính chất hai mặt: hoạt động dạy và hoạt động học\"."
+  },
+  {
+    "id": 129,
+    "category": "chu_de_1",
+    "question": "Trong quá trình dạy học, hoạt động dạy giữ vai trò gì?",
+    "options": [
+      "A. Tự giác, tích cực",
+      "B. Bổ trợ, hỗ trợ",
+      "C. Chỉ đạo, điều khiển",
+      "D. Tham gia, đóng góp"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Chỉ đạo, điều khiển\"."
+  },
+  {
+    "id": 130,
+    "category": "chu_de_1",
+    "question": "Các nhân tố cấu thành quá trình dạy học bao gồm?",
+    "options": [
+      "A. Mục đích và nhiệm vụ dạy học",
+      "B. Nội dung dạy học, giáo viên và hoạt động dạy",
+      "C. Học sinh và hoạt động học, phương pháp và phương tiện dạy học",
+      "D. Tất cả các đáp án trên"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Tất cả các đáp án trên\"."
+  },
+  {
+    "id": 131,
+    "category": "chu_de_1",
+    "question": "Nhân tố nào xuyên suốt toàn bộ quá trình dạy học?",
+    "options": [
+      "A. Giáo viên (G)",
+      "B. Học sinh (H)",
+      "C. Phương pháp (PP)",
+      "D. Mục đích (M)"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Mục đích (M)\"."
+  },
+  {
+    "id": 132,
+    "category": "chu_de_1",
+    "question": "Hai nhân tố trung tâm của quá trình dạy học là gì?",
+    "options": [
+      "A. Mục đích và nội dung",
+      "B. Giáo viên và học sinh",
+      "C. Phương pháp và phương tiện",
+      "D. Kiểm tra và đánh giá"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Giáo viên và học sinh\"."
+  },
+  {
+    "id": 133,
+    "category": "chu_de_1",
+    "question": "Mối quan hệ giữa các nhân tố cấu trúc của quá trình dạy học là gì?",
+    "options": [
+      "A. Độc lập, tách rời",
+      "B. Tác động một chiều",
+      "C. Biện chứng, tác động qua lại",
+      "D. Song song, không liên quan"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Biện chứng, tác động qua lại\"."
+  },
+  {
+    "id": 134,
+    "category": "chu_de_1",
+    "question": "Trong các mối quan hệ giữa các nhân tố cấu trúc của quá trình dạy học, mối quan hệ nào được gọi là 'mối quan hệ xuôi'?",
+    "options": [
+      "A. M → G → N → P → K",
+      "B. K → M",
+      "C. K → H",
+      "D. M → H"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án A: \"M → G → N → P → K\"."
+  },
+  {
+    "id": 135,
+    "category": "chu_de_1",
+    "question": "Hoạt động nào diễn ra trước trong xã hội loài người?",
+    "options": [
+      "A. Hoạt động dạy học",
+      "B. Hoạt động nhận thức",
+      "C. Cả hai diễn ra đồng thời",
+      "D. Không xác định được"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Hoạt động nhận thức\"."
+  },
+  {
+    "id": 136,
+    "category": "chu_de_1",
+    "question": "Đâu không phải là một giai đoạn trong quá trình khám phá thế giới khách quan của cả nhà khoa học và học sinh?",
+    "options": [
+      "A. Từ trực quan sinh động đến tư duy trừu tượng",
+      "B. Từ tư duy trừu tượng trở về thực tiễn",
+      "C. Huy động ở mức độ cao nhất của các thao tác trí tuệ",
+      "D. Thử và sai nhiều lần để đi đến chân lý"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án D (\"Thử và sai nhiều lần để đi đến chân lý\") là đáp án chính xác."
+  },
+  {
+    "id": 137,
+    "category": "chu_de_1",
+    "question": "Yếu tố thúc đẩy mọi hoạt động của con người được gọi là gì?",
+    "options": [
+      "A. Động cơ",
+      "B. Mục tiêu",
+      "C. Động lực",
+      "D. Nhu cầu"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Động lực\"."
+  },
+  {
+    "id": 138,
+    "category": "chu_de_1",
+    "question": "Động lực của quá trình dạy học là gì?",
+    "options": [
+      "A. Mâu thuẫn giữa giáo viên và học sinh",
+      "B. Mâu thuẫn giữa nội dung dạy học và phương pháp dạy học",
+      "C. Mâu thuẫn bên trong và việc giải quyết các mâu thuẫn bên trong quá trình dạy học",
+      "D. Mâu thuẫn bên ngoài và việc giải quyết các mâu thuẫn bên ngoài quá trình dạy học"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mâu thuẫn bên trong và việc giải quyết các mâu thuẫn bên trong quá trình dạy học\"."
+  },
+  {
+    "id": 139,
+    "category": "chu_de_1",
+    "question": "Mâu thuẫn cơ bản của quá trình dạy học là mâu thuẫn giữa yếu tố nào và yếu tố nào?",
+    "options": [
+      "A. Giáo viên và học sinh",
+      "B. Mục đích và phương pháp",
+      "C. Mục đích và trò (Học sinh)",
+      "D. Nội dung và phương tiện"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mục đích và trò (Học sinh)\"."
+  },
+  {
+    "id": 140,
+    "category": "chu_de_1",
+    "question": "Lôgíc của quá trình dạy học là gì?",
+    "options": [
+      "A. Trình tự các bước lên lớp của giáo viên",
+      "B. Trình tự vận động hợp quy luật tối ưu của quá trình dạy học",
+      "C. Kế hoạch bài dạy của giáo viên",
+      "D. Phương pháp kiểm tra đánh giá kết quả học tập"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Trình tự vận động hợp quy luật tối ưu của quá trình dạy học\"."
+  },
+  {
+    "id": 141,
+    "category": "chu_de_5",
+    "question": "Khâu nào trong quá trình dạy học có mục đích phát hiện ra trình độ tri thức, kĩ năng, kĩ xảo của học sinh sau một quá trình dạy học?",
+    "options": [
+      "A. Kích thích học sinh học tập",
+      "B. Tổ chức cho học sinh lĩnh hội tri thức mới",
+      "C. Tổ chức hình thành kĩ năng kĩ xảo",
+      "D. Kiểm tra và đánh giá"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác là phương án D: \"Kiểm tra và đánh giá\"."
   }
 ];

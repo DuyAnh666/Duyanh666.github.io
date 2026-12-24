@@ -2039,5 +2039,56 @@ window.QUESTIONS = [
     ],
     "correctIndex": 3,
     "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+  },
+  {
+    "id": 158,
+    "category": "chu_de_4",
+    "question": "Chức năng trội của quá trình GD (nghĩa hẹp) là:",
+    "options": [
+      "A. Xây dựng hệ thống niềm tin, lý tưởng, động cơ, thái độ, tính cách, thói quen",
+      "B. Hình thành và phát triển những phẩm chất về thế giới quan khoa học, chính trị, đạo đức, thẩm mỹ, .. của cá nhân người học",
+      "C. Cả a, b"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Cả a, b\"."
+  },
+  {
+    "id": 159,
+    "category": "chu_de_1",
+    "question": "Trong quá trình dạy học, vai trò chủ thể của người học thể hiện ở chỗ:",
+    "options": [
+      "A. Người học tiếp thu một cách có ý thức hệ thống kiến thức, kỹ năng và kỹ xảo hoạt động",
+      "B. Năng lực tiếp thu một cách độc lập và sáng tạo hệ thống kiến thức, kỹ năng và kỹ xảo hoạt động",
+      "C. Người học hình thành năng lực và thái độ học tập đúng đắn",
+      "D. Cả a, b, c"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+  },
+  {
+    "id": 160,
+    "category": "chu_de_2",
+    "question": "GD có khả năng hạn chế những ảnh hưởng không thuận lợi của bẩm sinh di truyền nhằm đảm bảo cho sự phát triển con người ngày càng hoàn hảo hơn. Điều đó thể hiện ở chỗ:",
+    "options": [
+      "A. Dạy học cho những trẻ em bị mù",
+      "B. Dạy học cho những trẻ em bị câm",
+      "C. Dạy học cho những trẻ em bị điếc",
+      "D. Cả a, b, c"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+  },
+  {
+    "id": 161,
+    "category": "chu_de_3",
+    "question": "Mục đích của giáo dục phổ thông được nêu trong tài liệu là gì?",
+    "options": [
+      "A. Trang bị kiến thức chuyên sâu cho học sinh.",
+      "B. Giúp học sinh phát triển toàn diện về đạo đức, trí tuệ, thể chất, thẩm mỹ và các kỹ năng cơ bản.",
+      "C. Đào tạo nguồn nhân lực chất lượng cao cho đất nước.",
+      "D. Chuẩn bị cho học sinh tham gia các kỳ thi quốc tế."
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Giúp học sinh phát triển toàn diện về đạo đức, trí tuệ, thể chất, thẩm mỹ và các kỹ năng cơ bản\"."
   }
 ];

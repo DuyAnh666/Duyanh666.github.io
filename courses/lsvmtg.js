@@ -2,7 +2,7 @@ window.COURSE = {
     title: 'Lịch sử Văn minh Thế giới',
     unit: 'chủ đề',
     banner: {
-        desc: 'Hệ thống 207 câu hỏi trắc nghiệm đã kiểm định đáp án theo 6 chủ đề văn minh lớn từ cổ đại đến trung đại và Phục hưng. Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
+        desc: 'Hệ thống 242 câu hỏi trắc nghiệm đã kiểm định đáp án theo 6 chủ đề văn minh lớn từ cổ đại đến trung đại và Phục hưng. Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Lịch sử Văn minh Thế giới',

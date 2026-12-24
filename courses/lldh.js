@@ -2,7 +2,7 @@ window.COURSE = {
     title: 'Lý luận Dạy học',
     unit: 'chủ đề',
     banner: {
-        desc: 'Hệ thống 94 câu hỏi trắc nghiệm đã rà soát đáp án chuẩn theo 5 chủ đề cốt lõi của học phần Lý luận dạy học (HNUE). Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
+        desc: 'Hệ thống 141 câu hỏi trắc nghiệm đã rà soát đáp án chuẩn theo 5 chủ đề cốt lõi của học phần Lý luận dạy học (HNUE). Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Lý luận Dạy học',

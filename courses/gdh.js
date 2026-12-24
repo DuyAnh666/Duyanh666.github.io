@@ -2,7 +2,7 @@ window.COURSE = {
     title: 'Giáo dục học',
     unit: 'chủ đề',
     banner: {
-        desc: 'Hệ thống 157 câu hỏi trắc nghiệm đã kiểm định đáp án theo 5 chủ đề trọng tâm của học phần Giáo dục học (HNUE). Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
+        desc: 'Hệ thống 161 câu hỏi trắc nghiệm đã kiểm định đáp án theo 5 chủ đề trọng tâm của học phần Giáo dục học (HNUE). Đề thi thử gồm 40 câu hỏi ngẫu nhiên trong 50 phút, tự động chấm điểm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Giáo dục học',

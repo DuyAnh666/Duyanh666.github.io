@@ -2689,5 +2689,460 @@ window.QUESTIONS = [
     ],
     "correctIndex": 2,
     "explain": "Theo Hòa ước Verdun năm 843 (thế kỷ IX), đế quốc Charlemagne chia thành ba phần, đặt nền móng hình thành các quốc gia Pháp, Đức và Italia ngày nay (phương án C)."
+  },
+  {
+    "id": 208,
+    "category": "tay_au_khai_luan",
+    "question": "Nhận định nào sau đây về văn minh là đúng:",
+    "options": [
+      "A. Văn minh có bề dày lịch sử từ khi con người xuất hiện",
+      "B. Văn minh chỉ xuất hiện ở giai đoạn phát triển cao của văn hóa",
+      "C. Văn minh xuất hiện khi xã hội có phân hóa giàu nghèo",
+      "D. Khái niệm văn minh và văn hóa không có sự khác biệt"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Văn minh chỉ xuất hiện ở giai đoạn phát triển cao của văn hóa\"."
+  },
+  {
+    "id": 209,
+    "category": "a_rap_chau_my",
+    "question": "Mục đích xây dựng Kim tự tháp của người Maya là:",
+    "options": [
+      "A. Làm lăng mộ",
+      "B. Làm công trình quân sự",
+      "C. Làm nơi ở cho hoàng tộc",
+      "D. Làm nơi tiến hành các nghi lễ tế thần"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), đáp án chính xác là phương án D: \"Làm nơi tiến hành các nghi lễ tế thần\"."
+  },
+  {
+    "id": 210,
+    "category": "a_rap_chau_my",
+    "question": "Văn minh Ả Rập xuất hiện từ thời kỳ:",
+    "options": [
+      "A. Cổ đại",
+      "B. Trung đại",
+      "C. Cận đại",
+      "D. Hiện đại"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), đáp án chính xác là phương án B: \"Trung đại\"."
+  },
+  {
+    "id": 211,
+    "category": "tay_au_khai_luan",
+    "question": "Trong số các nhận định sau, nhận định nào đúng nhất đối với khái niệm văn minh?",
+    "options": [
+      "A. Văn minh là dấu hiệu để phân biệt quốc gia này so với quốc gia khác",
+      "B. Văn minh là khái niệm thuộc về phương Tây",
+      "C. Văn minh là lát cắt đồng đại của lịch sử",
+      "D. Dân tộc nào cũng có văn minh"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Văn minh là lát cắt đồng đại của lịch sử\"."
+  },
+  {
+    "id": 212,
+    "category": "ai_cap_luong_ha",
+    "question": "Thời Trung và Tân Vương quốc, văn học người Ai Cập tập trung phản ánh:",
+    "options": [
+      "A. Đời sống các vị thần",
+      "B. Đời sống các Pharaon và hoàng tộc",
+      "C. Đời sống tâm linh, nghi lễ thờ cúng",
+      "D. Mâu thuẫn xã hội, nỗi khổ của người lao động"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Mâu thuẫn xã hội, nỗi khổ của người lao động\"."
+  },
+  {
+    "id": 213,
+    "category": "ai_cap_luong_ha",
+    "question": "Văn học buổi đầu của người Ai Cập tập trung ca ngợi:",
+    "options": [
+      "A. Các chiến binh",
+      "B. Các Pharaon",
+      "C. Những người xây dựng kim tự tháp",
+      "D. Các vị thần"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Các vị thần\"."
+  },
+  {
+    "id": 214,
+    "category": "tay_au_khai_luan",
+    "question": "Nhận định nào sau đây đúng nhất đối với khái niệm văn minh?",
+    "options": [
+      "A. Văn minh là nét riêng thuộc về một quốc gia",
+      "B. Văn minh có tính siêu dân tộc",
+      "C. Văn minh là nét riêng thuộc về một khu vực",
+      "D. Văn minh là nét riêng thuộc về một giai cấp"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Văn minh có tính siêu dân tộc\"."
+  },
+  {
+    "id": 215,
+    "category": "ai_cap_luong_ha",
+    "question": "Kim tự tháp Ai Cập được xây dựng nhiều vào vương triều:",
+    "options": [
+      "A. Thứ I và II",
+      "B. Thứ IV và V",
+      "C. Thứ II và III",
+      "D. Thứ III và IV"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Thứ III và IV\"."
+  },
+  {
+    "id": 216,
+    "category": "an_do_dna",
+    "question": "Trong số các quốc gia cổ đại sau, quốc gia nào có công phát minh ra chữ số không?",
+    "options": [
+      "A. Ấn Độ",
+      "B. Ai Cập",
+      "C. Lưỡng Hà",
+      "D. La Mã"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Ấn Độ\"."
+  },
+  {
+    "id": 217,
+    "category": "trung_quoc",
+    "question": "Nhân công xây dựng Vạn lý trường thành chủ yếu là:",
+    "options": [
+      "A. Tù nhân và nông dân",
+      "B. Tù nhân và binh lính",
+      "C. Binh lính và quân chư hầu",
+      "D. Nông dân và binh lính"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án B: \"Tù nhân và binh lính\"."
+  },
+  {
+    "id": 218,
+    "category": "an_do_dna",
+    "question": "Trong buổi đầu ra đời, tư tưởng của Phật giáo là:",
+    "options": [
+      "A. Đa thần giáo",
+      "B. Vô thần",
+      "C. Duy tâm khách quan",
+      "D. Duy tâm chủ quan"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Vô thần\"."
+  },
+  {
+    "id": 219,
+    "category": "an_do_dna",
+    "question": "Stupa Sanchi là bảo tháp có kiến trúc:",
+    "options": [
+      "A. Hình kim tự tháp",
+      "B. Hình bát úp",
+      "C. Hình tháp nhiều tầng",
+      "D. Hình trụ đứng"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Hình bát úp\"."
+  },
+  {
+    "id": 220,
+    "category": "an_do_dna",
+    "question": "Phù điêu của công trình Borobudur ở Indonesia tả cảnh:",
+    "options": [
+      "A. Chiến tranh giữa các tiểu quốc",
+      "B. Thế giới nhà Phật",
+      "C. Truyền thuyết “khuấy động biển sữa”",
+      "D. Trong sử thi Ramayana"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Thế giới nhà Phật\"."
+  },
+  {
+    "id": 221,
+    "category": "trung_quoc",
+    "question": "Phong hỏa đài được xây dựng trên Vạn lý trường thành có chức năng chủ yếu là:",
+    "options": [
+      "A. Nơi đồn trú của quân đội",
+      "B. Kho vũ khí",
+      "C. Kho lương thực",
+      "D. Điểm phát hiệu lệnh có kẻ địch"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án D: \"Điểm phát hiệu lệnh có kẻ địch\"."
+  },
+  {
+    "id": 222,
+    "category": "an_do_dna",
+    "question": "Stupa là công trình Phật giáo dùng để:",
+    "options": [
+      "A. Thờ tượng đức Phật",
+      "B. Làm nơi ở tu hành suốt đời của các tín đồ",
+      "C. Hành lễ hàng ngày của các tín đồ",
+      "D. Đặt thánh tích của đức Phật"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án D: \"Đặt thánh tích của đức Phật\"."
+  },
+  {
+    "id": 223,
+    "category": "an_do_dna",
+    "question": "Theo quan niệm của Hindu giáo, Linga là biểu tượng của:",
+    "options": [
+      "A. Thần Siva",
+      "B. Không của thần nào",
+      "C. Thần Brahma",
+      "D. Thần Vishnu"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Thần Siva\"."
+  },
+  {
+    "id": 224,
+    "category": "an_do_dna",
+    "question": "Loro Gionggrang ở Indonesia là công trình kiến trúc:",
+    "options": [
+      "A. Hindu giáo",
+      "B. Phật giáo",
+      "C. Thiên chúa giáo",
+      "D. Hồi giáo"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Hindu giáo\"."
+  },
+  {
+    "id": 225,
+    "category": "hy_lap_la_ma",
+    "question": "Khải hoàn môn được cư dân nền văn minh nào dựng nên?",
+    "options": [
+      "A. Lưỡng Hà",
+      "B. La Mã",
+      "C. Hy Lạp",
+      "D. Ai Cập"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"La Mã\"."
+  },
+  {
+    "id": 226,
+    "category": "hy_lap_la_ma",
+    "question": "Thông tin nào sau đây về đấu trường Colosseum là không chính xác:",
+    "options": [
+      "A. Là nơi diễn ra các trận quyết đấu giữa người với thú dữ",
+      "B. Được xây dựng trên mặt bằng hình tròn",
+      "C. Được xây dựng vào thế kỷ đầu công nguyên",
+      "D. Nơi đây từng được Giáo hội Công giáo dùng làm nơi phong thánh"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án B (\"Được xây dựng trên mặt bằng hình tròn\") là đáp án chính xác."
+  },
+  {
+    "id": 227,
+    "category": "hy_lap_la_ma",
+    "question": "Nhà tắm Caracalla ở Roma là công trình công cộng nổi tiếng bởi:",
+    "options": [
+      "A. Nghệ thuật kiến trúc của công trình",
+      "B. Chất liệu làm nên công trình",
+      "C. Các tác phẩm nghệ thuật có trong công trình",
+      "D. Công năng sử dụng của công trình"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"Công năng sử dụng của công trình\"."
+  },
+  {
+    "id": 228,
+    "category": "an_do_dna",
+    "question": "Angkor Wat là công trình kiến trúc:",
+    "options": [
+      "A. Đền thờ thần",
+      "B. Quân sự",
+      "C. Cung điện",
+      "D. Lăng mộ"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Đền thờ thần\"."
+  },
+  {
+    "id": 229,
+    "category": "trung_quoc",
+    "question": "Thời cổ đại, người Hoa Hạ gọi khối cư dân cư trú ở phía Đông khu vực mình sinh sống là:",
+    "options": [
+      "A. Người Nhung",
+      "B. Người Địch",
+      "C. Người Man",
+      "D. Người Di"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án D: \"Người Di\"."
+  },
+  {
+    "id": 230,
+    "category": "tay_au_khai_luan",
+    "question": "Tiêu chí hàng đầu xác định một nền văn minh là khi có sự xuất hiện của:",
+    "options": [
+      "A. Con người",
+      "B. Chữ viết",
+      "C. Nhà nước",
+      "D. Cả b và c đều đúng"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Nhà nước\"."
+  },
+  {
+    "id": 231,
+    "category": "hy_lap_la_ma",
+    "question": "Nhà nước Athen thống nhất chữ viết vào thời gian nào:",
+    "options": [
+      "A. TK VIII TCN",
+      "B. TK VII TCN",
+      "C. TK III TCN",
+      "D. TK V TCN"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"TK V TCN\"."
+  },
+  {
+    "id": 232,
+    "category": "hy_lap_la_ma",
+    "question": "Văn minh Crete - Mycenae bị hủy diệt vào thời gian nào?",
+    "options": [
+      "A. TK 15 TCN",
+      "B. TK 14 TCN",
+      "C. TK 13 TCN",
+      "D. TK 12 TCN"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"TK 12 TCN\"."
+  },
+  {
+    "id": 233,
+    "category": "hy_lap_la_ma",
+    "question": "Nhà y học nổi tiếng Hy Lạp cổ đại là ai?",
+    "options": [
+      "A. Heraclitus",
+      "B. Hippocrates",
+      "C. Ibn Sina",
+      "D. Avicenne"
+    ],
+    "correctIndex": 1,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"Hippocrates\"."
+  },
+  {
+    "id": 234,
+    "category": "hy_lap_la_ma",
+    "question": "Ai là người giải mã thành công chữ cổ Hy Lạp loại B (1600 - 1200 năm trước đây; loại A chưa giải đươc) là?",
+    "options": [
+      "A. Ventris",
+      "B. Champollion",
+      "C. Vetruvius",
+      "D. Kuterois"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), học giả người Anh Michael Ventris là người giải mã thành công chữ cổ Hy Lạp tuyến tính loại B (Linear B) vào năm 1952 (phương án A)."
+  },
+  {
+    "id": 235,
+    "category": "hy_lap_la_ma",
+    "question": "Cư dân La Mã thời kỳ trước khi thành lập nhà nước La Mã năm 753 TCN gồm những cư dân nào?",
+    "options": [
+      "A. người Ligures, người Etrusque",
+      "B. người Latinh, người La Mã",
+      "C. người Ligures, người La Mã",
+      "D. người Etrusque, người La Mã"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), trước khi nhà nước La Mã thành lập năm 753 TCN, bán đảo Ý có nhiều tộc người sinh sống như người Ligures, người Etrusque, người Italici/Latinh và người Hy Lạp (phương án A)."
+  },
+  {
+    "id": 236,
+    "category": "hy_lap_la_ma",
+    "question": "Thời cổ đại, người Hy Lạp và La Mã đã đem các sản phẩm thủ công nghiệp bán ở đâu?",
+    "options": [
+      "A. Các nước phương Đông.",
+      "B. Khắp thế giới",
+      "C. Trung Quốc và Ấn độ.",
+      "D. Khắp mọi miền Địa Trung Hải."
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"Khắp mọi miền Địa Trung Hải\"."
+  },
+  {
+    "id": 237,
+    "category": "tay_au_khai_luan",
+    "question": "Các quốc gia Pháp, Đức, Italia, Anh chính thức được hình thành trong:",
+    "options": [
+      "A. Thế kỷ 7.",
+      "B. Thế kỷ 8.",
+      "C. Thế kỷ 9.",
+      "D. Thế kỷ 10."
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), vào thế kỷ IX (năm 843 với Hiệp ước Verdun phân chia đế quốc Charlemagne và quá trình thống nhất nước Anh năm 829), các quốc gia Pháp, Đức, Italia, Anh từng bước được hình thành (phương án C)."
+  },
+  {
+    "id": 238,
+    "category": "a_rap_chau_my",
+    "question": "Nền văn minh A rập hình thành trong khoảng thời gian nửa đầu của?",
+    "options": [
+      "A. Thế kỷ 5",
+      "B. Thế kỷ 6",
+      "C. Thế kỷ 7",
+      "D. Thế kỷ 8"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), nền văn minh Ả Rập gắn liền với sự ra đời của đạo Hồi và nhà nước Ả Rập vào nửa đầu thế kỷ VII (610–632) (phương án C)."
+  },
+  {
+    "id": 239,
+    "category": "hy_lap_la_ma",
+    "question": "Luật viễn - cận là phát minh của ai?",
+    "options": [
+      "A. Archimedes",
+      "B. Apollonios",
+      "C. Apollodor",
+      "D. Newton"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), họa sĩ Apollodor (Apôlôđo, thế kỷ V TCN) là người phát minh ra luật viễn - cận (luật xa gần) và kỹ thuật sáng tối trong hội họa Hy Lạp cổ đại (phương án C)."
+  },
+  {
+    "id": 240,
+    "category": "trung_quoc",
+    "question": "Nhà nước chiếm hữu nô lệ đầu tiên trong lịch sử Trung Quốc?",
+    "options": [
+      "A. Nhà Hạ",
+      "B. Nhà Thương",
+      "C. Nhà Chu",
+      "D. Nhà Tần"
+    ],
+    "correctIndex": 0,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), Nhà Hạ (khoảng thế kỷ XXI–XVI TCN) được coi là triều đại / nhà nước chiếm hữu nô lệ đầu tiên trong lịch sử Trung Quốc (phương án A)."
+  },
+  {
+    "id": 241,
+    "category": "hy_lap_la_ma",
+    "question": "Nơi sinh của Archimedes?",
+    "options": [
+      "A. Illion",
+      "B. Sparte",
+      "C. Tyre",
+      "D. Syracuse"
+    ],
+    "correctIndex": 3,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), nhà toán học, vật lý học vĩ đại Archimedes sinh ra tại thành phố Syracuse trên đảo Sicily (phương án D)."
+  },
+  {
+    "id": 242,
+    "category": "hy_lap_la_ma",
+    "question": "Người đầu tiên tìm ra thuyết Địa tâm là?",
+    "options": [
+      "A. Socrates",
+      "B. Platon",
+      "C. Aristotle",
+      "D. Ptolemee"
+    ],
+    "correctIndex": 2,
+    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), Aristotle (thế kỷ IV TCN) là người đầu tiên hệ thống hóa thuyết Địa tâm (sau đó được Claudius Ptolemy hoàn thiện vào thế kỷ II SCN) (phương án C)."
   }
 ];
