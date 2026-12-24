@@ -86,6 +86,36 @@
                     examSpec: '40 câu / 50 phút',
                     title: 'Đánh giá trong giáo dục',
                     desc: 'Nghiên cứu các nguyên tắc, phương pháp, công cụ kiểm tra đánh giá và cách vận dụng trong đo lường kết quả học tập, phát triển năng lực học sinh.'
+                },
+                {
+                    id: 'lldh',
+                    href: 'lldh.html',
+                    meta: '5 chủ đề • Đề 40 câu',
+                    examSpec: '40 câu / 50 phút',
+                    title: 'Lý luận dạy học',
+                    desc: 'Hệ thống kiến thức về bản chất, động lực, nguyên tắc, các lý thuyết học tập hiện đại, phương pháp và hình thức tổ chức dạy học phát triển năng lực.'
+                },
+                {
+                    id: 'gdh',
+                    href: 'gdh.html',
+                    meta: '5 chủ đề • Đề 40 câu',
+                    examSpec: '40 câu / 50 phút',
+                    title: 'Giáo dục học',
+                    desc: 'Tổng hợp những vấn đề chung về giáo dục học, sự phát triển nhân cách, mục đích - hệ thống giáo dục, quá trình giáo dục và công tác chủ nhiệm lớp.'
+                }
+            ]
+        },
+        {
+            categoryId: 'khxh',
+            categoryName: 'Khối Kiến thức đại cương & Lịch sử',
+            courses: [
+                {
+                    id: 'lsvmtg',
+                    href: 'lsvmtg.html',
+                    meta: '6 chủ đề • Đề 40 câu',
+                    examSpec: '40 câu / 50 phút',
+                    title: 'Lịch sử văn minh thế giới',
+                    desc: 'Khái quát các nền văn minh tiêu biểu từ cổ đại đến trung đại và Phục hưng: Ai Cập, Lưỡng Hà, Ấn Độ, Đông Nam Á, Trung Quốc, Hy Lạp - La Mã, A Rập, châu Mỹ và Tây Âu.'
                 }
             ]
         }

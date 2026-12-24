@@ -13,7 +13,11 @@
       "node_modules/**",
       "Trắc nghiệm các nhóm/**",
       "Học Liệu học phần Lịch sử Đảng/**",
+      "Giáo dục học/**",
+      "Lý luận dạy học/**",
+      "Lịch sử văn minh thế giới/**",
       "**/*.docx",
+      "**/*.doc",
       "**/*.pdf",
       "**/*.py"
     ],

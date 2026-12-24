@@ -87,7 +87,7 @@
 
     function stripOptionLabel(text) {
         if (!text) return '';
-        return String(text).replace(/^[A-Da-d][\.\:\)]\s*/, '').trim();
+        return String(text).replace(/^[A-Fa-f][\.\:\)]\s*/, '').trim();
     }
 
     function shuffle(arr) {
@@ -588,7 +588,7 @@
     function analyzeWrongChoice(q, chosenIdx, chosenText, correctLetter, correctText) {
         const stem = stripSourcePrefix(q.question || '');
         const stemLower = stem.toLowerCase();
-        const chosenLetter = 'ABCD'[chosenIdx] || '';
+        const chosenLetter = 'ABCDEF'[chosenIdx] || '';
         const chosenClean = chosenText.replace(/\.$/, '');
         const correctClean = correctText.replace(/\.$/, '');
 
@@ -620,9 +620,9 @@
     function buildDynamicFeedbackHtml(q, chosenIdx, topic) {
         const ok = chosenIdx === q.correctIndex;
         const unans = chosenIdx === null;
-        const correctLetter = 'ABCD'[q.correctIndex] || '';
+        const correctLetter = 'ABCDEF'[q.correctIndex] || '';
         const correctText = stripOptionLabel((q.options && q.options[q.correctIndex]) || '');
-        const chosenLetter = !unans ? ('ABCD'[chosenIdx] || '') : '';
+        const chosenLetter = !unans ? ('ABCDEF'[chosenIdx] || '') : '';
         const chosenText = !unans ? stripOptionLabel((q.options && q.options[chosenIdx]) || '') : '';
         const explainText = (q.explain || q.explanation || '').trim();
         const sourceMeta = FEEDBACK_INFO(q, topic);
@@ -689,7 +689,7 @@
                 if (k === q.correctIndex) cl += ' correct';
                 else if (selected) cl += ' incorrect';
             }
-            const letter = 'ABCD'[k] || String(k + 1);
+            const letter = 'ABCDEF'[k] || String(k + 1);
             const body = stripOptionLabel(text);
             return `
                 <div class="${cl}" onclick="Quiz.select(${k})">
