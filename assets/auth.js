@@ -18,6 +18,7 @@
     const PBKDF2_ITERATIONS = 120000;
     const SESSION_TTL_MS = 12 * 60 * 60 * 1000; // 12 gio
     const IDLE_TTL_MS = 2 * 60 * 60 * 1000;     // 2 gio khong hoat dong
+    const SESSION_POLL_MS = 15000;              // Kiem tra phien duy nhat moi 15 giay
     const MIN_NEW_PASSWORD_LEN = 6;
 
     const COURSE_CATALOG = [
@@ -347,31 +348,39 @@
         return 'local';
     }
 
-    async function cloudGet(key) {
+    async function cloudGetRaw(key, options) {
         const mode = getCloudMode();
         const cfg = window.CLOUD_CONFIG || {};
+        const noStore = Boolean(options && options.noStore);
         try {
             if (mode === 'firebase') {
                 const base = cfg.firebaseDatabaseURL.trim().replace(/\/+$/, '');
-                const res = await fetch(`${base}/${encodeURIComponent(key)}.json`);
-                return res.ok ? await res.json() : null;
+                const res = await fetch(`${base}/${encodeURIComponent(key)}.json`, noStore ? { cache: 'no-store' } : undefined);
+                if (!res.ok) return { ok: false, value: null };
+                return { ok: true, value: await res.json() };
             }
             if (mode === 'supabase') {
                 const base = cfg.supabaseUrl.trim().replace(/\/+$/, '');
                 const res = await fetch(`${base}/rest/v1/kv_store?key=eq.${encodeURIComponent(key)}&select=value`, {
+                    cache: noStore ? 'no-store' : 'default',
                     headers: {
                         apikey: cfg.supabaseAnonKey.trim(),
                         Authorization: `Bearer ${cfg.supabaseAnonKey.trim()}`
                     }
                 });
-                if (!res.ok) return null;
+                if (!res.ok) return { ok: false, value: null };
                 const rows = await res.json();
-                return rows && rows.length ? rows[0].value : null;
+                return { ok: true, value: rows && rows.length ? rows[0].value : null };
             }
         } catch (err) {
             console.warn('Cloud read fallback to local:', err);
         }
-        return null;
+        return { ok: false, value: null };
+    }
+
+    async function cloudGet(key, options) {
+        const res = await cloudGetRaw(key, options);
+        return res.ok ? res.value : null;
     }
 
     async function cloudSet(key, value) {
@@ -442,9 +451,43 @@
         return null;
     }
 
-    async function computeSessionSig(username, role, credRaw, issuedAt, expiresAt) {
+    function generateSessionId() {
+        const wc = getWebCrypto();
+        if (wc) {
+            const bytes = new Uint8Array(16);
+            wc.getRandomValues(bytes);
+            return 's_' + bytesToHex(bytes);
+        }
+        return 's_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 12);
+    }
+
+    function getDeviceSummary() {
+        try {
+            const ua = (navigator && navigator.userAgent) || '';
+            let os = 'Thiết bị khác';
+            if (/Windows/i.test(ua)) os = 'Windows';
+            else if (/Android/i.test(ua)) os = 'Android';
+            else if (/iPhone|iPad|iPod/i.test(ua)) os = /iPad/i.test(ua) ? 'iPad' : 'iPhone';
+            else if (/Mac OS X|Macintosh/i.test(ua)) os = 'macOS';
+            else if (/Linux/i.test(ua)) os = 'Linux';
+
+            let browser = 'Trình duyệt';
+            if (/Edg\//i.test(ua)) browser = 'Edge';
+            else if (/OPR\/|Opera/i.test(ua)) browser = 'Opera';
+            else if (/coc_coc_browser/i.test(ua)) browser = 'Cốc Cốc';
+            else if (/Firefox\//i.test(ua)) browser = 'Firefox';
+            else if (/Chrome\/|CriOS\//i.test(ua)) browser = 'Chrome';
+            else if (/Safari\//i.test(ua)) browser = 'Safari';
+
+            return `${os} • ${browser}`;
+        } catch (e) {
+            return 'Trình duyệt web';
+        }
+    }
+
+    async function computeSessionSig(username, role, credRaw, issuedAt, expiresAt, sessionId) {
         const credFinger = (await sha256Hex('fp|' + String(credRaw || ''))).slice(0, 24);
-        return sha256Hex(`hnue_sess_v2|${username}|${role}|${credFinger}|${issuedAt}|${expiresAt}`);
+        return sha256Hex(`hnue_sess_v3|${username}|${role}|${credFinger}|${issuedAt}|${expiresAt}|${sessionId || ''}`);
     }
 
     function getCurrentUser() {
@@ -452,7 +495,7 @@
             const raw = localStorage.getItem(STORAGE_SESSION_KEY);
             if (!raw) return null;
             const parsed = JSON.parse(raw);
-            if (!parsed || !parsed.username || !parsed.sig || !parsed.expiresAt) {
+            if (!parsed || !parsed.username || !parsed.sig || !parsed.expiresAt || !parsed.sessionId) {
                 localStorage.removeItem(STORAGE_SESSION_KEY);
                 localStorage.removeItem('isLoggedIn');
                 return null;
@@ -474,18 +517,20 @@
         }
     }
 
-    async function setCurrentUser(userObj, credRaw) {
+    async function setCurrentUser(userObj, credRaw, sessionIdInput) {
         const now = Date.now();
         const username = normalizeUser(userObj.username);
         const role = username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
         const expiresAt = now + SESSION_TTL_MS;
-        const sig = await computeSessionSig(username, role, credRaw, now, expiresAt);
+        const sessionId = String(sessionIdInput || userObj.activeSessionId || generateSessionId());
+        const sig = await computeSessionSig(username, role, credRaw, now, expiresAt, sessionId);
         localStorage.removeItem('isLoggedIn');
         localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify({
             username,
             displayName: userObj.displayName || username,
             role,
             createdAt: userObj.createdAt || '',
+            sessionId,
             issuedAt: now,
             expiresAt,
             lastActivityAt: now,
@@ -494,27 +539,150 @@
     }
 
     let sessionVerifiedPromise = null;
+    let sessionPollTimer = null;
+    let sessionMonitorStarted = false;
+    let lastSessionCheckAt = 0;
+    let activeSessionCheckPromise = null;
+    let isKickingOut = false;
+
+    function stopSessionMonitor() {
+        if (sessionPollTimer) {
+            clearInterval(sessionPollTimer);
+            sessionPollTimer = null;
+        }
+    }
+
+    function forceLogoutWithReason(reason) {
+        if (isKickingOut) return;
+        isKickingOut = true;
+        stopSessionMonitor();
+        sessionVerifiedPromise = null;
+        localStorage.removeItem('isLoggedIn');
+        localStorage.removeItem(STORAGE_SESSION_KEY);
+        try { sessionStorage.removeItem('hnue_admin_review_attempt'); } catch (e) {}
+        if (typeof window !== 'undefined' && window.location) {
+            const q = reason ? `?kicked=${encodeURIComponent(reason)}` : '';
+            window.location.href = `index.html${q}`;
+        }
+    }
+
+    async function checkActiveSession(options) {
+        const opts = options || {};
+        if (isKickingOut) return false;
+        const sess = getCurrentUser();
+        if (!sess) {
+            forceLogoutWithReason('expired');
+            return false;
+        }
+
+        const now = Date.now();
+        if (!opts.force && opts.minIntervalMs && (now - lastSessionCheckAt) < opts.minIntervalMs) {
+            return true;
+        }
+
+        if (activeSessionCheckPromise) {
+            return activeSessionCheckPromise;
+        }
+
+        activeSessionCheckPromise = (async () => {
+            lastSessionCheckAt = Date.now();
+            const u = normalizeUser(sess.username);
+
+            if (getCloudMode() === 'local') {
+                const localRecord = getLocalCustomUsers()[u];
+                if (!localRecord || localRecord.disabled === true) {
+                    forceLogoutWithReason(localRecord && localRecord.disabled ? 'disabled' : 'expired');
+                    return false;
+                }
+                return true;
+            }
+
+            const res = await cloudGetRaw(`user_${u}`, { noStore: true });
+            if (!res.ok) {
+                // Loi mang tam thoi: khong dang xuat oan nguoi dung
+                return true;
+            }
+
+            const record = res.value;
+            if (!record) {
+                forceLogoutWithReason('expired');
+                return false;
+            }
+            if (record.disabled === true) {
+                forceLogoutWithReason('disabled');
+                return false;
+            }
+
+            const cloudSessionId = String(record.activeSessionId || '');
+            if (cloudSessionId && cloudSessionId !== sess.sessionId) {
+                if (cloudSessionId.startsWith('revoked_')) {
+                    forceLogoutWithReason('admin');
+                } else {
+                    forceLogoutWithReason('other_device');
+                }
+                return false;
+            }
+
+            const expectedRole = normalizeUser(record.username) === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
+            if (sess.role !== expectedRole) {
+                forceLogoutWithReason('expired');
+                return false;
+            }
+
+            const credRaw = record.passHashV2 || record.passHash || '';
+            const expectedSig = await computeSessionSig(sess.username, expectedRole, credRaw, sess.issuedAt, sess.expiresAt, sess.sessionId);
+            if (!timingSafeEqual(sess.sig, expectedSig)) {
+                forceLogoutWithReason('expired');
+                return false;
+            }
+
+            const localUsers = getLocalCustomUsers();
+            localUsers[u] = record;
+            saveLocalCustomUsers(localUsers);
+            return true;
+        })().finally(() => {
+            activeSessionCheckPromise = null;
+        });
+
+        return activeSessionCheckPromise;
+    }
+
+    function startSessionMonitor() {
+        if (sessionMonitorStarted || typeof window === 'undefined') return;
+        sessionMonitorStarted = true;
+
+        stopSessionMonitor();
+        sessionPollTimer = setInterval(() => {
+            if (document.visibilityState === 'visible' && getCurrentUser()) {
+                checkActiveSession({ force: true }).catch(() => {});
+            }
+        }, SESSION_POLL_MS);
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible' && getCurrentUser()) {
+                checkActiveSession({ minIntervalMs: 3000 }).catch(() => {});
+            }
+        });
+
+        window.addEventListener('focus', () => {
+            if (getCurrentUser()) {
+                checkActiveSession({ minIntervalMs: 5000 }).catch(() => {});
+            }
+        });
+
+        window.addEventListener('storage', e => {
+            if (e.key !== STORAGE_SESSION_KEY) return;
+            if (!e.newValue) {
+                if (!/index\.html$/i.test(window.location.pathname)) {
+                    stopSessionMonitor();
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    }
 
     async function verifySessionIntegrity() {
-        const sess = getCurrentUser();
-        if (!sess) return false;
-        const record = await resolveUserRecord(sess.username);
-        if (!record || record.disabled === true) {
-            logout();
-            return false;
-        }
-        const expectedRole = normalizeUser(record.username) === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
-        if (sess.role !== expectedRole) {
-            logout();
-            return false;
-        }
-        const credRaw = record.passHashV2 || record.passHash || '';
-        const expectedSig = await computeSessionSig(sess.username, expectedRole, credRaw, sess.issuedAt, sess.expiresAt);
-        if (!timingSafeEqual(sess.sig, expectedSig)) {
-            logout();
-            return false;
-        }
-        return true;
+        return checkActiveSession({ force: true });
     }
 
     async function verifyAdminLive() {
@@ -536,17 +704,37 @@
             window.location.href = 'index.html';
             return null;
         }
+        startSessionMonitor();
         if (!sessionVerifiedPromise) {
             sessionVerifiedPromise = verifySessionIntegrity().catch(() => false);
         }
         return u;
     }
 
-    function logout() {
+    async function logout() {
+        stopSessionMonitor();
+        const sess = getCurrentUser();
         sessionVerifiedPromise = null;
         localStorage.removeItem('isLoggedIn');
         localStorage.removeItem(STORAGE_SESSION_KEY);
         try { sessionStorage.removeItem('hnue_admin_review_attempt'); } catch (e) {}
+
+        if (sess && sess.username && sess.sessionId && getCloudMode() !== 'local') {
+            try {
+                const u = normalizeUser(sess.username);
+                const res = await cloudGetRaw(`user_${u}`, { noStore: true });
+                if (res.ok && res.value && res.value.activeSessionId === sess.sessionId) {
+                    const clearedRecord = {
+                        ...res.value,
+                        activeSessionId: '',
+                        activeSessionDevice: '',
+                        activeSessionAt: ''
+                    };
+                    await persistUserRecord(u, clearedRecord);
+                }
+            } catch (e) {}
+        }
+
         if (typeof window !== 'undefined' && window.location && !/index\.html$/i.test(window.location.pathname)) {
             window.location.href = 'index.html';
         }
@@ -596,12 +784,17 @@
         clearFailedLogin(username);
 
         const role = username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE';
+        const nowIso = new Date().toISOString();
+        const sessionId = generateSessionId();
         const updatedRecord = {
             ...record,
             username,
             displayName: record.displayName || username,
             role,
-            lastActiveAt: new Date().toISOString()
+            activeSessionId: sessionId,
+            activeSessionDevice: getDeviceSummary(),
+            activeSessionAt: nowIso,
+            lastActiveAt: nowIso
         };
 
         // Tu dong nang cap tu hash cu sang PBKDF2-SHA256 co salt khi dang nhap thanh cong
@@ -613,7 +806,7 @@
         }
 
         await persistUserRecord(username, updatedRecord);
-        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash);
+        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash, sessionId);
         await syncHistoryFromCloud(username);
         return { ok: true, user: getCurrentUser() };
     }
@@ -684,11 +877,39 @@
             username: u,
             role: 'Sinh viên HNUE',
             disabled: nextDisabled,
+            activeSessionId: nextDisabled ? `revoked_${Date.now()}` : (record.activeSessionId || ''),
             updatedAt: new Date().toISOString()
         };
         await persistUserRecord(u, updatedRecord);
         await refreshAdminData();
         return { ok: true, disabled: nextDisabled };
+    }
+
+    async function adminKickSession(targetUsername) {
+        if (!(await verifyAdminLive())) {
+            return { ok: false, message: 'Không có quyền quản trị.' };
+        }
+        const u = normalizeUser(targetUsername);
+        if (!u || u === 'admin') {
+            return { ok: false, message: 'Không áp dụng thao tác này cho Quản trị viên.' };
+        }
+        const record = await resolveUserRecord(u);
+        if (!record) return { ok: false, message: 'Không tìm thấy tài khoản.' };
+        if (!confirm(`Ngắt phiên đăng nhập hiện tại của tài khoản @${u}?\nThiết bị đang đăng nhập sẽ tự động bị đăng xuất.`)) {
+            return { ok: false };
+        }
+        const updatedRecord = {
+            ...record,
+            username: u,
+            role: 'Sinh viên HNUE',
+            activeSessionId: `revoked_${Date.now()}`,
+            activeSessionDevice: '',
+            activeSessionAt: '',
+            updatedAt: new Date().toISOString()
+        };
+        await persistUserRecord(u, updatedRecord);
+        await refreshAdminData();
+        return { ok: true };
     }
 
     async function adminResetPassword(targetUsername) {
@@ -713,6 +934,9 @@
             username: u,
             role: 'Sinh viên HNUE',
             passHashV2,
+            activeSessionId: `revoked_${Date.now()}`,
+            activeSessionDevice: '',
+            activeSessionAt: '',
             updatedAt: new Date().toISOString()
         };
         delete updatedRecord.passHash;
@@ -742,7 +966,7 @@
 
         const updatedRecord = { ...record, username, displayName, updatedAt: new Date().toISOString() };
         await persistUserRecord(username, updatedRecord);
-        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash);
+        await setCurrentUser(updatedRecord, updatedRecord.passHashV2 || updatedRecord.passHash, current.sessionId);
         refreshNavbarUserUI();
         return { ok: true, user: getCurrentUser(), message: 'Đã cập nhật thông tin cá nhân thành công.' };
     }
@@ -774,17 +998,22 @@
         }
 
         const passHashV2 = await hashPasswordV2(newPass);
+        const nowIso = new Date().toISOString();
+        const newSessionId = generateSessionId();
         const updatedRecord = {
             ...record,
             username,
             displayName: current.displayName || record.displayName || username,
             role: username === 'admin' ? 'Quản trị viên' : 'Sinh viên HNUE',
             passHashV2,
-            updatedAt: new Date().toISOString()
+            activeSessionId: newSessionId,
+            activeSessionDevice: getDeviceSummary(),
+            activeSessionAt: nowIso,
+            updatedAt: nowIso
         };
         delete updatedRecord.passHash;
         await persistUserRecord(username, updatedRecord);
-        await setCurrentUser(updatedRecord, passHashV2);
+        await setCurrentUser(updatedRecord, passHashV2, newSessionId);
         return { ok: true, message: 'Đổi mật khẩu thành công! Mật khẩu mới đã được mã hóa PBKDF2-SHA256 và đồng bộ.' };
     }
 
@@ -1653,11 +1882,15 @@
                 .filter(t => !isNaN(t));
             const lastActiveMs = timestamps.length > 0 ? Math.max(...timestamps) : 0;
 
+            const hasActiveSession = typeof uObj.activeSessionId === 'string' && uObj.activeSessionId.startsWith('s_');
             usersList.push({
                 username: u,
                 displayName: uObj.displayName || u,
                 role: u === 'admin' ? 'Quản trị viên' : (uObj.role || 'Sinh viên HNUE'),
                 disabled: uObj.disabled === true,
+                hasActiveSession,
+                activeSessionDevice: hasActiveSession ? (uObj.activeSessionDevice || 'Thiết bị web') : '',
+                activeSessionAt: hasActiveSession ? (uObj.activeSessionAt || '') : '',
                 createdAt: uObj.createdAt || '',
                 lastActiveAt: lastActiveMs > 0 ? new Date(lastActiveMs).toISOString() : '',
                 lastActiveMs,
@@ -1890,11 +2123,13 @@
                             <span>Cao nhất: <strong>${u.best} / 10</strong></span>
                             <span>Số môn đã ôn: <strong>${u.coursesPracticed} môn</strong></span>
                             <span>Hoạt động gần nhất: <strong>${u.lastActiveAt ? formatDateTime(u.lastActiveAt) : 'Chưa ghi nhận'}</strong></span>
+                            ${u.hasActiveSession ? `<span>Phiên đang mở: <strong>${escHtml(u.activeSessionDevice)}${u.activeSessionAt ? ` (${formatDateTime(u.activeSessionAt)})` : ''}</strong></span>` : ''}
                         </div>
                         ${breakdownHtml}
                     </div>
                     <div class="history-item-right admin-user-actions">
                         ${u.count > 0 ? `<button type="button" class="btn-history-review" onclick="QuizAuth.inspectUserAttempts('${escHtml(u.username)}')">Xem lịch sử (${u.count})</button>` : '<span class="history-score-badge">0 bài</span>'}
+                        ${u.username !== 'admin' && u.hasActiveSession ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.adminKickSession('${escHtml(u.username)}')">Đá phiên</button>` : ''}
                         ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.adminResetPassword('${escHtml(u.username)}')">Đặt lại MK</button>` : ''}
                         ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action ${u.disabled ? 'is-unlock' : 'is-danger'}" onclick="QuizAuth.adminToggleDisableUser('${escHtml(u.username)}')">${u.disabled ? 'Mở khóa' : 'Khóa TK'}</button>` : ''}
                     </div>
@@ -2002,7 +2237,9 @@
         register,
         adminCreateAccount,
         adminToggleDisableUser,
+        adminKickSession,
         adminResetPassword,
+        checkActiveSession,
         verifySessionIntegrity,
         updateProfile,
         changePassword,

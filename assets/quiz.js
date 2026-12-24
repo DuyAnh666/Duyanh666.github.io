@@ -113,6 +113,7 @@
     let startedAt = 0;
     let pending = null;
     let pendingContext = null; // { type: 'exam' | 'topic', topicId, selectedMode, activeSet }
+    let submitting = false;
 
     // ---------- Filters ----------
     function filterValues() {
@@ -522,9 +523,14 @@
 
     function closeModal(id) { show(id, 'none'); }
 
-    function confirmStart() {
+    async function confirmStart() {
         closeModal('start-modal');
-        if (pending) startSession(pending);
+        if (!pending) return;
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            const ok = await QuizAuth.checkActiveSession({ force: true });
+            if (!ok) return;
+        }
+        startSession(pending);
     }
 
     // ---------- Session ----------
@@ -721,6 +727,9 @@
         if (mode === 'practice' && answers[idx] !== null && isGraded(q)) return;
         answers[idx] = k;
         loadQuestion(idx);
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+        }
     }
 
     function toggleFlag() {
@@ -729,6 +738,9 @@
     }
 
     function nav(delta) {
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+        }
         const next = idx + delta;
         if (next >= 0 && next < quiz.length) loadQuestion(next);
         else if (next >= quiz.length) reviewing ? toTopics() : submit(false);
@@ -768,60 +780,74 @@
     }
 
     // ---------- Submit / review ----------
-    function submit(force) {
+    async function submit(force) {
         if (reviewing) { toTopics(); return; }
+        if (submitting) return;
 
         const unanswered = answers.filter(a => a === null).length;
         if (!force && unanswered > 0 && !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài?`)) return;
-        stopTimer();
 
-        let correct = 0, graded = 0;
-        const levels = { NB: [0, 0], TH: [0, 0], VD: [0, 0] }; // [correct, total]
-        quiz.forEach((q, i) => {
-            if (!isGraded(q)) return;
-            graded++;
-            const ok = answers[i] === q.correctIndex;
-            if (ok) correct++;
-            if (levels[q.level]) {
-                levels[q.level][1]++;
-                if (ok) levels[q.level][0]++;
+        submitting = true;
+        try {
+            if (window.QuizAuth && QuizAuth.checkActiveSession) {
+                const ok = await QuizAuth.checkActiveSession({ force: true });
+                if (!ok) {
+                    stopTimer();
+                    return;
+                }
             }
-        });
+            stopTimer();
 
-        const total = graded > 0 ? graded : quiz.length;
-        const score = total > 0 ? ((correct / total) * 10).toFixed(2) : '0.00';
-        const elapsedSec = startedAt > 0 ? Math.max(1, Math.round((Date.now() - startedAt) / 1000)) : 0;
-        const timeSpentStr = mode === 'test' && initial > 0
-            ? fmtTime(initial - remaining)
-            : (elapsedSec > 0 ? fmtTime(elapsedSec) : 'Không giới hạn');
-
-        // Luu lich su lam bai cua tai khoan
-        if (window.QuizAuth) {
-            const records = quiz.map((q, i) => [ALL.indexOf(q), answers[i], flags[i] ? 1 : 0]);
-            QuizAuth.saveAttempt({
-                courseId: COURSE_ID,
-                courseTitle: C.title,
-                title: $('quiz-topic-title').textContent || C.title,
-                mode,
-                score,
-                correct,
-                total: quiz.length,
-                timeSpent: timeSpentStr,
-                records
-            }).then(() => {
-                updateCourseHistoryBtn();
+            let correct = 0, graded = 0;
+            const levels = { NB: [0, 0], TH: [0, 0], VD: [0, 0] }; // [correct, total]
+            quiz.forEach((q, i) => {
+                if (!isGraded(q)) return;
+                graded++;
+                const ok = answers[i] === q.correctIndex;
+                if (ok) correct++;
+                if (levels[q.level]) {
+                    levels[q.level][1]++;
+                    if (ok) levels[q.level][0]++;
+                }
             });
-        }
 
-        $('res-score').textContent = `${score} / 10`;
-        $('res-correct').textContent = `${correct} câu`;
-        $('res-incorrect').textContent = `${total - correct} câu`;
-        $('res-total').textContent = `${quiz.length} câu`;
-        $('res-time').textContent = timeSpentStr;
-        if (C.levelStats) {
-            Object.entries(levels).forEach(([k, [c, t]]) => { $('res-' + k).textContent = `${c} / ${t}`; });
+            const total = graded > 0 ? graded : quiz.length;
+            const score = total > 0 ? ((correct / total) * 10).toFixed(2) : '0.00';
+            const elapsedSec = startedAt > 0 ? Math.max(1, Math.round((Date.now() - startedAt) / 1000)) : 0;
+            const timeSpentStr = mode === 'test' && initial > 0
+                ? fmtTime(initial - remaining)
+                : (elapsedSec > 0 ? fmtTime(elapsedSec) : 'Không giới hạn');
+
+            // Luu lich su lam bai cua tai khoan
+            if (window.QuizAuth) {
+                const records = quiz.map((q, i) => [ALL.indexOf(q), answers[i], flags[i] ? 1 : 0]);
+                QuizAuth.saveAttempt({
+                    courseId: COURSE_ID,
+                    courseTitle: C.title,
+                    title: $('quiz-topic-title').textContent || C.title,
+                    mode,
+                    score,
+                    correct,
+                    total: quiz.length,
+                    timeSpent: timeSpentStr,
+                    records
+                }).then(() => {
+                    updateCourseHistoryBtn();
+                });
+            }
+
+            $('res-score').textContent = `${score} / 10`;
+            $('res-correct').textContent = `${correct} câu`;
+            $('res-incorrect').textContent = `${total - correct} câu`;
+            $('res-total').textContent = `${quiz.length} câu`;
+            $('res-time').textContent = timeSpentStr;
+            if (C.levelStats) {
+                Object.entries(levels).forEach(([k, [c, t]]) => { $('res-' + k).textContent = `${c} / ${t}`; });
+            }
+            show('result-modal', 'flex');
+        } finally {
+            submitting = false;
         }
-        show('result-modal', 'flex');
     }
 
     function enterReview() {
