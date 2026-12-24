@@ -28,6 +28,10 @@
     const UNIT_CAP = UNIT.charAt(0).toUpperCase() + UNIT.slice(1);
     const TOPIC_MINUTES = C.topicMinutes || (n => (n <= 30 ? 25 : 40));
     const FEEDBACK_INFO = C.feedbackInfo || ((q, topic) => `${UNIT_CAP}: ${topic ? topic.title : ''}`);
+    const IS_GUEST = Boolean(window.QuizAuth && QuizAuth.isGuest && QuizAuth.isGuest());
+    const GUEST_TOPIC_LIMIT = 10;
+    const GUEST_EXAM_TOTAL = 10;
+    const GUEST_EXAM_MINUTES = 15;
 
     const FILTERS = (C.filters || [
         {
@@ -168,7 +172,11 @@
     // ---------- Page skeleton ----------
     function renderApp() {
         document.title = `${C.title} - Ôn tập HNUE`;
-        const bannerDesc = (C.banner && C.banner.desc) || '';
+        const bannerDesc = IS_GUEST
+            ? `Bản trải nghiệm cho phép thi thử đề mini ${GUEST_EXAM_TOTAL} câu (${GUEST_EXAM_MINUTES} phút) và luyện tập tối đa ${GUEST_TOPIC_LIMIT} câu mẫu mỗi ${UNIT}. Đăng nhập tài khoản chính thức để mở khóa toàn bộ ngân hàng câu hỏi.`
+            : ((C.banner && C.banner.desc) || '');
+        const displayExamTotal = IS_GUEST ? GUEST_EXAM_TOTAL : EXAM.total;
+        const displayExamMinutes = IS_GUEST ? GUEST_EXAM_MINUTES : EXAM.minutes;
         $('app').innerHTML = `
     <div id="course-navbar-root"></div>
 
@@ -184,7 +192,7 @@
                 <div class="brand-subtitle">${SUBTITLE}</div>
             </div>
             <div class="course-subbanner-right">
-                <span class="course-header-meta">Đề chuẩn: ${EXAM.total} câu / ${EXAM.minutes} phút</span>
+                <span class="course-header-meta">${IS_GUEST ? `Trải nghiệm: ${displayExamTotal} câu / ${displayExamMinutes} phút` : `Đề chuẩn: ${EXAM.total} câu / ${EXAM.minutes} phút`}</span>
                 <a href="home.html" class="back-home">Danh mục học phần</a>
             </div>
         </div>
@@ -194,17 +202,17 @@
         <div id="topics-view" class="content-container">
             <div class="exam-banner-card">
                 <div class="exam-banner-info">
-                    <span class="exam-banner-eyebrow">Đề thi thử tổng hợp</span>
+                    <span class="exam-banner-eyebrow">${IS_GUEST ? 'Đề thi thử trải nghiệm (Mini)' : 'Đề thi thử tổng hợp'}</span>
                     <h2>${EXAM.title}</h2>
                     <p>${bannerDesc}</p>
                     <div class="exam-banner-specs">
-                        <span class="exam-spec-pill">Số lượng: ${EXAM.total} câu hỏi</span>
-                        <span class="exam-spec-pill">Thời gian: ${EXAM.minutes} phút</span>
+                        <span class="exam-spec-pill">Số lượng: ${displayExamTotal} câu hỏi${IS_GUEST ? ' (dùng thử)' : ''}</span>
+                        <span class="exam-spec-pill">Thời gian: ${displayExamMinutes} phút</span>
                         <span class="exam-spec-pill">Chấm điểm: Thang điểm 10</span>
                     </div>
                 </div>
                 <div>
-                    <button class="btn-exam-start" onclick="Quiz.promptExam()">Bắt đầu thi thử</button>
+                    <button class="btn-exam-start" onclick="Quiz.promptExam()">${IS_GUEST ? `Thi thử nhanh (${displayExamTotal} câu)` : 'Bắt đầu thi thử'}</button>
                 </div>
             </div>
 
@@ -313,6 +321,11 @@
                 </div>` : ''}
             </div>
             <div class="modal-actions">
+                ${IS_GUEST ? `
+                <div class="guest-result-cta">
+                    <span>Bạn đang ở chế độ trải nghiệm giới hạn. Đăng nhập tài khoản chính thức để mở khóa toàn bộ ngân hàng câu hỏi và đồng bộ kết quả.</span>
+                    <button type="button" class="btn-guest-login" onclick="QuizAuth.logout()">Đăng nhập tài khoản chính thức</button>
+                </div>` : ''}
                 <button class="btn-modal-primary" onclick="Quiz.enterReview()">Xem lại chi tiết bài làm</button>
                 <button class="btn-modal-secondary" onclick="Quiz.restart()">Làm lại đề này</button>
                 <button class="btn-modal-secondary" onclick="Quiz.toTopics()">Về danh sách ${UNIT}</button>
@@ -357,7 +370,7 @@
                         <p class="topic-desc">${topic.desc}</p>
                     </div>
                     <div class="topic-footer">
-                        <span class="topic-count">${qs.length} câu hỏi</span>
+                        <span class="topic-count">${IS_GUEST ? (qs.length > GUEST_TOPIC_LIMIT ? `Mở thử ${GUEST_TOPIC_LIMIT} / ${qs.length} câu hỏi` : `Mở thử ${qs.length} câu hỏi`) : `${qs.length} câu hỏi`}</span>
                         <div class="topic-actions">
                             <button class="btn-topic-practice" onclick="Quiz.promptTopic('${topic.id}', 'practice')">Luyện tập</button>
                             <button class="btn-topic-test" onclick="Quiz.promptTopic('${topic.id}', 'test')">Thi thử</button>
@@ -437,7 +450,8 @@
         pendingContext = { type: 'topic', topicId, selectedMode, activeSet };
 
         let qs = applyQuestionFilters(ALL.filter(q => q.category === topicId), vals);
-        if (selectedMode === 'test') {
+        const fullTopicCount = qs.length;
+        if (selectedMode === 'test' || IS_GUEST) {
             const graded = qs.filter(isGraded);
             if (graded.length > 0) qs = graded;
         }
@@ -445,26 +459,34 @@
             alert('Chưa có câu hỏi trong mục này theo bộ lọc hiện tại.');
             return;
         }
+        if (IS_GUEST && qs.length > GUEST_TOPIC_LIMIT) {
+            qs = qs.slice(0, GUEST_TOPIC_LIMIT);
+        }
 
         const setObj = QUESTION_SETS ? QUESTION_SETS.find(s => s.value === activeSet) : null;
         const setSuffix = setObj ? ` — ${setObj.label.replace(/\s*\(\d+\s*câu\)/i, '')}` : '';
-        const minutes = selectedMode === 'test' ? TOPIC_MINUTES(qs.length) : 0;
+        const baseMinutes = selectedMode === 'test' ? TOPIC_MINUTES(qs.length) : 0;
+        const minutes = IS_GUEST && selectedMode === 'test' ? Math.min(baseMinutes, GUEST_EXAM_MINUTES) : baseMinutes;
         pending = {
-            title: topic.title + setSuffix,
+            title: topic.title + setSuffix + (IS_GUEST ? ' (Trải nghiệm)' : ''),
             questions: selectedMode === 'test' ? shuffle(qs) : qs,
             mode: selectedMode,
             timeMinutes: minutes
         };
 
+        const guestNote = IS_GUEST && fullTopicCount > qs.length
+            ? ` (Bản trải nghiệm mở thử ${qs.length}/${fullTopicCount} câu; đăng nhập tài khoản chính thức để mở khóa toàn bộ).`
+            : '';
+
         if (selectedMode === 'practice') {
             openStartModal(
                 topic.title,
-                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Chế độ luyện tập không giới hạn thời gian và hiển thị đáp án ngay sau mỗi câu trả lời.`,
+                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Chế độ luyện tập không giới hạn thời gian và hiển thị đáp án ngay sau mỗi câu trả lời.${guestNote}`,
                 'Bắt đầu luyện tập');
         } else {
             openStartModal(
                 topic.title,
-                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Thời gian làm bài ${minutes} phút, hệ thống chấm điểm theo thang điểm 10 sau khi nộp bài.`,
+                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Thời gian làm bài ${minutes} phút, hệ thống chấm điểm theo thang điểm 10 sau khi nộp bài.${guestNote}`,
                 'Bắt đầu làm bài thi');
         }
     }
@@ -473,16 +495,38 @@
         prepareTopicSession(topicId, selectedMode, null);
     }
 
-    function buildExam(pool) {
+    function buildExam(pool, targetTotal) {
+        const limit = targetTotal || EXAM.total;
+        if (IS_GUEST) {
+            // Chon deu cac cau mau o dau moi chuong/nhom de khach trai nghiem tong quat ma van bao ve ngan hang cau hoi
+            const byKey = new Map();
+            pool.forEach(q => {
+                const k = q[EXAM.by] || q.category || 'default';
+                if (!byKey.has(k)) byKey.set(k, []);
+                if (byKey.get(k).length < GUEST_TOPIC_LIMIT) byKey.get(k).push(q);
+            });
+            const picked = [];
+            const buckets = Array.from(byKey.values());
+            let round = 0;
+            while (picked.length < limit && buckets.some(b => round < b.length)) {
+                for (let bIdx = 0; bIdx < buckets.length && picked.length < limit; bIdx++) {
+                    if (round < buckets[bIdx].length) {
+                        picked.push(buckets[bIdx][round]);
+                    }
+                }
+                round++;
+            }
+            return shuffle(picked).slice(0, limit);
+        }
         const picked = [];
         const used = new Set();
         Object.entries(EXAM.matrix).forEach(([key, n]) => {
             shuffle(pool.filter(q => q[EXAM.by] === key)).slice(0, n).forEach(q => { picked.push(q); used.add(q); });
         });
-        if (picked.length < EXAM.total) {
-            shuffle(pool.filter(q => !used.has(q))).slice(0, EXAM.total - picked.length).forEach(q => picked.push(q));
+        if (picked.length < limit) {
+            shuffle(pool.filter(q => !used.has(q))).slice(0, limit - picked.length).forEach(q => picked.push(q));
         }
-        return shuffle(picked).slice(0, EXAM.total);
+        return shuffle(picked).slice(0, limit);
     }
 
     function prepareExamSession(forcedSet) {
@@ -505,15 +549,19 @@
             .filter(v => v && v !== 'all');
         const allTags = [setLabel, ...otherSuffix].filter(Boolean);
 
+        const targetExamTotal = IS_GUEST ? Math.min(GUEST_EXAM_TOTAL, pool.length) : EXAM.total;
+        const targetExamMinutes = IS_GUEST ? GUEST_EXAM_MINUTES : EXAM.minutes;
         pending = {
-            title: EXAM.title + (allTags.length ? ` (${allTags.join(', ')})` : ''),
-            questions: buildExam(pool),
+            title: EXAM.title + (allTags.length ? ` (${allTags.join(', ')})` : '') + (IS_GUEST ? ' — Mini trải nghiệm' : ''),
+            questions: buildExam(pool, targetExamTotal),
             mode: 'test',
-            timeMinutes: EXAM.minutes
+            timeMinutes: targetExamMinutes
         };
         openStartModal(
             EXAM.title,
-            `Đề thi gồm ${EXAM.total} câu hỏi ${EXAM.note}${setLabel ? ` trích xuất độc lập từ ${setLabel}` : ''}. Thời gian làm bài ${EXAM.minutes} phút, tự động nộp bài khi hết giờ và chấm theo thang điểm 10.`,
+            IS_GUEST
+                ? `Đề thi thử trải nghiệm gồm ${targetExamTotal} câu hỏi mẫu${setLabel ? ` từ ${setLabel}` : ''}, thời gian làm bài ${targetExamMinutes} phút. Đăng nhập tài khoản chính thức để làm đề chuẩn ${EXAM.total} câu / ${EXAM.minutes} phút.`
+                : `Đề thi gồm ${EXAM.total} câu hỏi ${EXAM.note}${setLabel ? ` trích xuất độc lập từ ${setLabel}` : ''}. Thời gian làm bài ${EXAM.minutes} phút, tự động nộp bài khi hết giờ và chấm theo thang điểm 10.`,
             'Bắt đầu làm bài thi');
     }
 

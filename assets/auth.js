@@ -17,6 +17,7 @@
     const STORAGE_LOCKOUT_KEY = 'hnue_login_guard_v1';
     const PBKDF2_ITERATIONS = 120000;
     const SESSION_TTL_MS = 12 * 60 * 60 * 1000; // 12 gio
+    const GUEST_TTL_MS = 4 * 60 * 60 * 1000;    // 4 gio trai nghiem
     const IDLE_TTL_MS = 2 * 60 * 60 * 1000;     // 2 gio khong hoat dong
     const SESSION_POLL_MS = 15000;              // Kiem tra phien duy nhat moi 15 giay
     const MIN_NEW_PASSWORD_LEN = 6;
@@ -566,6 +567,33 @@
         }
     }
 
+    function isGuest(userOptional) {
+        const u = userOptional || getCurrentUser();
+        return Boolean(u && u.isGuest === true && normalizeUser(u.username) === 'guest');
+    }
+
+    function enterGuestMode() {
+        stopSessionMonitor();
+        sessionVerifiedPromise = null;
+        isKickingOut = false;
+        const now = Date.now();
+        localStorage.removeItem('isLoggedIn');
+        try { sessionStorage.removeItem('hnue_admin_review_attempt'); } catch (e) {}
+        const guestSession = {
+            username: 'guest',
+            displayName: 'Khách trải nghiệm',
+            role: 'Chế độ trải nghiệm',
+            isGuest: true,
+            sessionId: 'guest_local',
+            issuedAt: now,
+            expiresAt: now + GUEST_TTL_MS,
+            lastActivityAt: now,
+            sig: 'guest_mode_local'
+        };
+        localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(guestSession));
+        return guestSession;
+    }
+
     async function checkActiveSession(options) {
         const opts = options || {};
         if (isKickingOut) return false;
@@ -573,6 +601,9 @@
         if (!sess) {
             forceLogoutWithReason('expired');
             return false;
+        }
+        if (isGuest(sess)) {
+            return true;
         }
 
         const now = Date.now();
@@ -694,7 +725,7 @@
 
     function isAdmin(userOptional) {
         const u = userOptional || getCurrentUser();
-        if (!u || !u.sig) return false;
+        if (!u || !u.sig || isGuest(u)) return false;
         return normalizeUser(u.username) === 'admin' && u.role === 'Quản trị viên';
     }
 
@@ -703,6 +734,9 @@
         if (!u) {
             window.location.href = 'index.html';
             return null;
+        }
+        if (isGuest(u)) {
+            return u;
         }
         startSessionMonitor();
         if (!sessionVerifiedPromise) {
@@ -714,12 +748,13 @@
     async function logout() {
         stopSessionMonitor();
         const sess = getCurrentUser();
+        const wasGuest = isGuest(sess);
         sessionVerifiedPromise = null;
         localStorage.removeItem('isLoggedIn');
         localStorage.removeItem(STORAGE_SESSION_KEY);
         try { sessionStorage.removeItem('hnue_admin_review_attempt'); } catch (e) {}
 
-        if (sess && sess.username && sess.sessionId && getCloudMode() !== 'local') {
+        if (!wasGuest && sess && sess.username && sess.sessionId && getCloudMode() !== 'local') {
             try {
                 const u = normalizeUser(sess.username);
                 const res = await cloudGetRaw(`user_${u}`, { noStore: true });
@@ -954,6 +989,9 @@
     async function updateProfile(newDisplayNameInput) {
         const current = getCurrentUser();
         if (!current) return { ok: false, message: 'Phiên đăng nhập đã hết hạn.' };
+        if (isGuest(current)) {
+            return { ok: false, message: 'Chế độ trải nghiệm không hỗ trợ đổi thông tin. Vui lòng đăng nhập tài khoản chính thức.' };
+        }
 
         const displayName = String(newDisplayNameInput || '').trim();
         if (displayName.length < 2 || displayName.length > 50) {
@@ -974,6 +1012,9 @@
     async function changePassword(currentPassInput, newPassInput, confirmPassInput) {
         const current = getCurrentUser();
         if (!current) return { ok: false, message: 'Phiên đăng nhập đã hết hạn.' };
+        if (isGuest(current)) {
+            return { ok: false, message: 'Chế độ trải nghiệm không hỗ trợ đổi mật khẩu. Vui lòng đăng nhập tài khoản chính thức.' };
+        }
 
         const oldPass = String(currentPassInput || '').trim();
         const newPass = String(newPassInput || '').trim();
@@ -1053,7 +1094,7 @@
         const u = normalizeUser(usernameOptional || (user && user.username));
         if (!u) return [];
         const localList = getLocalHistory(u);
-        if (getCloudMode() === 'local') return localList;
+        if (isGuest(user) || u === 'guest' || getCloudMode() === 'local') return localList;
 
         const cloudList = await cloudGet(`history_${u}`);
         if (Array.isArray(cloudList)) {
@@ -1095,7 +1136,7 @@
         saveLocalHistory(u, updated);
         refreshNavbarHistoryCount();
 
-        if (getCloudMode() !== 'local') {
+        if (!isGuest(user) && u !== 'guest' && getCloudMode() !== 'local') {
             cloudSet(`history_${u}`, updated);
         }
         return record;
@@ -1128,7 +1169,7 @@
         const updated = getLocalHistory(u).filter(item => item.id !== attemptId);
         saveLocalHistory(u, updated);
         refreshNavbarHistoryCount();
-        if (getCloudMode() !== 'local') {
+        if (!isGuest(user) && u !== 'guest' && getCloudMode() !== 'local') {
             await cloudSet(`history_${u}`, updated);
         }
         return updated;
@@ -1177,7 +1218,7 @@
         const quickExamHtml = allCourses.map(c => `
             <a href="${c.href}?autoExam=1" class="nav-quick-link">
                 <span class="nav-sublink-title">${escHtml(c.title)}</span>
-                <span class="nav-pill-count">${escHtml(c.examSpec)}</span>
+                <span class="nav-pill-count">${isGuest(user) ? '10 câu / 15 phút' : escHtml(c.examSpec)}</span>
             </a>
         `).join('');
 
@@ -1267,25 +1308,38 @@
                                     <span class="dropdown-item-title">Quản trị &amp; Thống kê hệ thống</span>
                                 </button>
                                 ` : ''}
+                                ${!isGuest(user) ? `
                                 <button type="button" class="user-dropdown-item" onclick="QuizAuth.openProfileModal()">
                                     <span class="dropdown-item-title">Thông tin cá nhân</span>
                                 </button>
+                                ` : ''}
                                 <button type="button" class="user-dropdown-item" onclick="QuizAuth.openHistoryModal()">
                                     <span class="dropdown-item-title">Lịch sử làm bài</span>
                                 </button>
+                                ${!isGuest(user) ? `
                                 <button type="button" class="user-dropdown-item" onclick="QuizAuth.openPasswordModal()">
                                     <span class="dropdown-item-title">Đổi mật khẩu</span>
                                 </button>
+                                ` : ''}
                             </div>
 
                             <div class="user-dropdown-footer">
-                                <button type="button" class="user-dropdown-logout" onclick="QuizAuth.logout()">Đăng xuất tài khoản</button>
+                                <button type="button" class="user-dropdown-logout" onclick="QuizAuth.logout()">${isGuest(user) ? 'Đăng nhập tài khoản chính thức' : 'Đăng xuất tài khoản'}</button>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </header>`;
+        </header>
+        ${isGuest(user) ? `
+        <div class="guest-trial-banner" role="status">
+            <div class="guest-trial-inner">
+                <div class="guest-trial-text">
+                    <strong>Chế độ trải nghiệm thử:</strong> Bạn đang xem trước tối đa 10 câu hỏi mỗi chương và đề thi thử mini 10 câu. Đăng nhập tài khoản chính thức để mở khóa toàn bộ ngân hàng câu hỏi và đồng bộ lịch sử.
+                </div>
+                <button type="button" class="btn-guest-login" onclick="QuizAuth.logout()">Đăng nhập ngay</button>
+            </div>
+        </div>` : ''}`;
     }
 
     function ensureAccountModalsMounted() {
@@ -2232,6 +2286,8 @@
         getCloudMode,
         getCurrentUser,
         isAdmin,
+        isGuest,
+        enterGuestMode,
         requireAuth,
         login,
         register,
