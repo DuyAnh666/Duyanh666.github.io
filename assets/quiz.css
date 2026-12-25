@@ -2960,6 +2960,110 @@ body.login-page {
 }
 
 /* ==========================================================================
+   7C. STREAMLINED UI ENHANCEMENTS (Password Toggle, Visual Progress & Bars)
+   ========================================================================== */
+.password-field-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-field-wrap input {
+    padding-right: 58px;
+}
+
+.btn-toggle-pwd {
+    position: absolute;
+    right: 8px;
+    background: transparent;
+    border: none;
+    color: var(--primary-light);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.14s ease;
+}
+
+.btn-toggle-pwd:hover {
+    background: var(--primary-soft);
+}
+
+.card-progress-chip {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 10px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--success-bg);
+    border: 1px solid var(--success-border);
+    color: var(--success);
+    font-size: 0.74rem;
+    font-weight: 600;
+}
+
+.topics-section-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 6px 0 16px;
+}
+
+.topics-section-heading {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.side-live-stats {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.live-stat-pill {
+    flex: 1;
+    text-align: center;
+    padding: 5px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.live-stat-pill.is-ok {
+    background: var(--success-bg);
+    border: 1px solid var(--success-border);
+    color: var(--success);
+}
+
+.live-stat-pill.is-bad {
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    color: var(--danger);
+}
+
+.btn-side-submit {
+    width: 100%;
+    margin-top: 14px;
+    padding: 10px 14px;
+    text-align: center;
+}
+
+.btn-nav.btn-next.is-finish {
+    background: var(--success);
+    border-color: var(--success);
+    color: #ffffff;
+}
+
+.btn-nav.btn-next.is-finish:hover {
+    filter: brightness(0.95);
+}
+
+/* ==========================================================================
    8. RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 920px) {

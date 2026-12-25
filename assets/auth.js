@@ -1401,17 +1401,13 @@
                         <div class="account-form-title">Cập nhật thông tin hiển thị</div>
                         <div class="form-group">
                             <label for="prof-input-displayname">Họ và tên hiển thị</label>
-                            <input type="text" id="prof-input-displayname" placeholder="Nhập họ và tên của bạn...">
-                        </div>
-                        <div class="form-group">
-                            <label for="prof-input-username">Tên tài khoản đăng nhập (không thể thay đổi)</label>
-                            <input type="text" id="prof-input-username" disabled>
+                            <input type="text" id="prof-input-displayname" placeholder="Nhập họ và tên của bạn..." onkeydown="if(event.key==='Enter')QuizAuth.submitProfileUpdate()">
                         </div>
                         <div id="prof-msg-error" class="error-msg"></div>
                         <div id="prof-msg-success" class="success-msg"></div>
                         <div class="account-modal-actions">
                             <button type="button" class="btn-modal-primary" id="btn-save-profile" onclick="QuizAuth.submitProfileUpdate()">Lưu thay đổi</button>
-                            <button type="button" class="btn-modal-secondary" onclick="QuizAuth.switchToPasswordModal()">Chuyển sang Đổi mật khẩu</button>
+                            <button type="button" class="btn-modal-secondary" onclick="QuizAuth.switchToPasswordModal()">Đổi mật khẩu</button>
                         </div>
                     </div>
                 </div>
@@ -1775,7 +1771,6 @@
         setTxt('prof-stat-courses', `${stats.coursesPracticed} / ${getAllCourses().length} môn`);
 
         $('prof-input-displayname').value = user.displayName || '';
-        $('prof-input-username').value = user.username || '';
         $('prof-msg-error').style.display = 'none';
         $('prof-msg-success').style.display = 'none';
         $('account-profile-modal').style.display = 'flex';

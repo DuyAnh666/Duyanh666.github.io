@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cổng Ôn tập &amp; Thi thử Trực tuyến - HNUE</title>
-    <link rel="icon" type="image/png" href="Logo/favicon.png?v=50">
-    <link rel="apple-touch-icon" href="Logo/favicon.png?v=50">
-    <link rel="stylesheet" href="assets/quiz.css?v=50">
+    <link rel="icon" type="image/png" href="Logo/favicon.png?v=51">
+    <link rel="apple-touch-icon" href="Logo/favicon.png?v=51">
+    <link rel="stylesheet" href="assets/quiz.css?v=51">
 </head>
 <body>
 
@@ -37,9 +37,6 @@
 
         <div class="home-toolbar">
             <div class="home-category-tabs" id="home-category-tabs"></div>
-            <div class="home-search-box">
-                <input type="text" id="home-course-search" class="filter-search" placeholder="Tìm nhanh học phần..." oninput="renderCourseCatalog()">
-            </div>
         </div>
 
         <div id="course-catalog-sections"></div>
@@ -49,8 +46,8 @@
         <div>Hệ thống Ôn tập và Thi thử Trực tuyến — Trường Đại học Sư phạm Hà Nội</div>
     </footer>
 
-    <script src="assets/cloud-config.js?v=50"></script>
-    <script src="assets/auth.js?v=50"></script>
+    <script src="assets/cloud-config.js?v=51"></script>
+    <script src="assets/auth.js?v=51"></script>
     <script>
         const currentUser = QuizAuth.requireAuth();
         const esc = QuizAuth.escHtml;
@@ -84,37 +81,35 @@
         }
 
         function renderCourseCatalog() {
-            const query = (document.getElementById('home-course-search').value || '').trim().toLowerCase();
             const container = document.getElementById('course-catalog-sections');
 
             const sectionsHtml = QuizAuth.COURSE_CATALOG.map(group => {
                 if (activeCategory !== 'all' && group.categoryId !== activeCategory) return '';
 
-                const filteredCourses = group.courses.filter(c => {
-                    if (!query) return true;
-                    return c.title.toLowerCase().includes(query) || c.desc.toLowerCase().includes(query);
-                });
-
-                if (filteredCourses.length === 0) return '';
-
-                const cardsHtml = filteredCourses.map(c => `
+                const cardsHtml = group.courses.map(c => {
+                    const cStats = QuizAuth.getUserStats(c.id);
+                    const progressBadge = cStats.count > 0
+                        ? `<div class="card-progress-chip">Đã làm ${cStats.count} bài • Cao nhất ${esc(cStats.best)}/10</div>`
+                        : '';
+                    return `
                     <a href="${c.href}" class="course-card">
                         <div class="card-body">
                             <h2>${esc(c.title)}</h2>
                             <p>${esc(c.desc)}</p>
+                            ${progressBadge}
                         </div>
                         <div class="card-footer">
                             <span class="card-unit-count">${esc(c.meta)}</span>
                             <span class="btn-enter">Vào học phần</span>
                         </div>
-                    </a>
-                `).join('');
+                    </a>`;
+                }).join('');
 
                 return `
                     <section class="catalog-section">
                         <div class="catalog-section-header">
                             <h2 class="catalog-section-title">${esc(group.categoryName)}</h2>
-                            <span class="home-count-badge">${filteredCourses.length} học phần</span>
+                            <span class="home-count-badge">${group.courses.length} học phần</span>
                         </div>
                         <div class="home-container">
                             ${cardsHtml}
@@ -123,13 +118,15 @@
                 `;
             }).join('');
 
-            container.innerHTML = sectionsHtml || '<div class="empty-state">Không tìm thấy học phần nào phù hợp với từ khóa tìm kiếm.</div>';
+            container.innerHTML = sectionsHtml;
         }
 
         renderCategoryTabs();
         QuizAuth.refreshNavbarHistoryCount();
         renderCourseCatalog();
-        QuizAuth.syncHistoryFromCloud();
+        QuizAuth.syncHistoryFromCloud().then(() => {
+            renderCourseCatalog();
+        });
     </script>
 </body>
 </html>

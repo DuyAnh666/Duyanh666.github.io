@@ -34,15 +34,7 @@
     const GUEST_EXAM_TOTAL = 10;
     const GUEST_EXAM_MINUTES = 15;
 
-    const FILTERS = (C.filters || [
-        {
-            id: 'chapter',
-            label: UNIT_CAP,
-            target: 'topic',
-            field: 'id',
-            all: `Tất cả các ${UNIT}`
-        }
-    ]).map(f => {
+    const FILTERS = (Array.isArray(C.filters) ? C.filters : []).map(f => {
         if (f.options) return f;
         const seen = new Set();
         const options = [];
@@ -55,6 +47,9 @@
         });
         return { ...f, options };
     });
+
+    const activeFilterValues = {};
+    FILTERS.forEach(f => { activeFilterValues[f.id] = f.defaultValue || 'all'; });
 
     // ---------- Helpers ----------
     const $ = id => document.getElementById(id);
@@ -149,8 +144,21 @@
     // ---------- Filters ----------
     function filterValues() {
         const v = {};
-        FILTERS.forEach(f => { v[f.id] = $('filter-' + f.id).value; });
+        FILTERS.forEach(f => {
+            const sel = $('filter-' + f.id);
+            v[f.id] = sel ? sel.value : (activeFilterValues[f.id] || f.defaultValue || 'all');
+        });
         return v;
+    }
+
+    function setFilter(filterId, val) {
+        activeFilterValues[filterId] = val;
+        const sel = $('filter-' + filterId);
+        if (sel) sel.value = val;
+        document.querySelectorAll(`[data-filter-id="${filterId}"]`).forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-filter-val') === val);
+        });
+        renderTopics();
     }
 
     function getActiveQuestionSet(vals) {
@@ -178,21 +186,59 @@
         return FILTERS.some(f => f.target === 'question' && vals[f.id] !== 'all');
     }
 
+    function filterOptionLabel(f, o) {
+        let label = o.label;
+        if (f.showCount) {
+            const n = o.value === 'all' ? ALL.length : ALL.filter(q => matchQuestion(q, f, o.value)).length;
+            label += ` (${n} câu)`;
+        }
+        return label;
+    }
+
     function filterHtml(f) {
-        const defaultVal = f.defaultValue || 'all';
+        const currentVal = activeFilterValues[f.id] || f.defaultValue || 'all';
         const options = [{ value: 'all', label: f.all }, ...f.options].map(o => {
-            let label = o.label;
-            if (f.showCount) {
-                const n = o.value === 'all' ? ALL.length : ALL.filter(q => matchQuestion(q, f, o.value)).length;
-                label += ` (${n} câu)`;
-            }
-            const sel = o.value === defaultVal ? ' selected' : '';
-            return `<option value="${esc(o.value)}"${sel}>${esc(label)}</option>`;
+            const sel = o.value === currentVal ? ' selected' : '';
+            return `<option value="${esc(o.value)}"${sel}>${esc(filterOptionLabel(f, o))}</option>`;
         }).join('');
         return `
             <div class="filter-group">
                 <span class="filter-label">${f.label}:</span>
-                <select id="filter-${f.id}" class="filter-select" onchange="Quiz.applyFilters()">${options}</select>
+                <select id="filter-${f.id}" class="filter-select" onchange="Quiz.setFilter('${esc(f.id)}', this.value)">${options}</select>
+            </div>`;
+    }
+
+    function renderTopicsToolbarHtml() {
+        if (FILTERS.length === 0) {
+            return `
+            <div class="topics-section-bar">
+                <h2 class="topics-section-heading">Danh sách ${esc(UNIT)} ôn tập</h2>
+                <div class="filter-counter" id="filter-counter"></div>
+            </div>`;
+        }
+        if (FILTERS.length === 1 && FILTERS[0].options.length <= 5) {
+            const f = FILTERS[0];
+            const currentVal = activeFilterValues[f.id] || f.defaultValue || 'all';
+            const items = f.target === 'question' && f.defaultValue
+                ? [...f.options, { value: 'all', label: f.all }]
+                : [{ value: 'all', label: f.all }, ...f.options];
+            const pillsHtml = items.map(o => {
+                const shortLabel = filterOptionLabel(f, o).replace(/:\s+.*(\(\d+ đề\))$/, ' $1');
+                const active = o.value === currentVal ? ' active' : '';
+                return `<button type="button" class="cat-tab${active}" data-filter-id="${esc(f.id)}" data-filter-val="${esc(o.value)}" onclick="Quiz.setFilter('${esc(f.id)}', '${esc(o.value)}')">${esc(shortLabel)}</button>`;
+            }).join('');
+            return `
+            <div class="topics-section-bar topics-section-bar-tabs">
+                <div class="home-category-tabs">${pillsHtml}</div>
+                <div class="filter-counter" id="filter-counter"></div>
+            </div>`;
+        }
+        return `
+            <div class="filters-panel">
+                <div class="filters-row">
+                    ${FILTERS.map(filterHtml).join('')}
+                    <div class="filter-counter" id="filter-counter"></div>
+                </div>
             </div>`;
     }
 
@@ -243,16 +289,7 @@
                 </div>
             </div>
 
-            <div class="filters-panel">
-                <div class="filters-row">
-                    ${FILTERS.map(filterHtml).join('')}
-                    <div class="filter-group filter-group-search">
-                        <input type="text" id="search-input" class="filter-search" placeholder="Tìm kiếm nội dung chủ đề..." oninput="Quiz.applyFilters()">
-                    </div>
-                    <button type="button" class="btn-history" id="btn-course-history" onclick="Quiz.openHistory()">Lịch sử môn này (0)</button>
-                    <div class="filter-counter" id="filter-counter"></div>
-                </div>
-            </div>
+            ${renderTopicsToolbarHtml()}
 
             <div class="topics-grid" id="topics-grid"></div>
         </div>
@@ -265,7 +302,7 @@
                 </div>
                 <div class="topbar-right">
                     <span class="badge-timer" id="quiz-timer" style="display: none;">00:00</span>
-                    <button class="btn-exit-quiz" onclick="Quiz.exit()">Thoát bài làm</button>
+                    <button class="btn-exit-quiz" onclick="Quiz.exit()">Thoát</button>
                 </div>
             </div>
 
@@ -286,9 +323,8 @@
                         <div class="options-list" id="options-list"></div>
                         <div class="practice-feedback" id="practice-feedback"></div>
                         <div class="q-nav-actions">
-                            <button class="btn-nav btn-prev" id="btn-prev" onclick="Quiz.nav(-1)">Câu trước</button>
-                            <button class="btn-submit-quiz" id="btn-submit" onclick="Quiz.submit(false)">Nộp bài</button>
-                            <button class="btn-nav btn-next" id="btn-next" onclick="Quiz.nav(1)">Câu tiếp</button>
+                            <button class="btn-nav btn-prev" id="btn-prev" onclick="Quiz.nav(-1)">← Câu trước</button>
+                            <button class="btn-nav btn-next" id="btn-next" onclick="Quiz.nav(1)">Câu tiếp →</button>
                         </div>
                     </div>
                 </div>
@@ -298,6 +334,7 @@
                         <div class="side-title">Bảng câu hỏi</div>
                         <div class="side-progress" id="side-progress"></div>
                     </div>
+                    <div class="side-live-stats" id="side-live-stats" style="display: none;"></div>
                     <div class="review-filter-bar" id="review-filters" style="display: none;">
                         <button class="review-pill active" onclick="Quiz.setReviewFilter('all', this)">Tất cả</button>
                         <button class="review-pill" onclick="Quiz.setReviewFilter('correct', this)">Đúng</button>
@@ -305,11 +342,8 @@
                         <button class="review-pill" onclick="Quiz.setReviewFilter('flagged', this)">Có cờ</button>
                     </div>
                     <div class="palette-grid" id="palette-grid"></div>
-                    <div class="side-legend">
-                        <div class="legend-row"><div class="legend-dot" style="background: #eff6ff; border: 1px solid #93c5fd;"></div><span>Đã chọn đáp án</span></div>
-                        <div class="legend-row"><div class="legend-dot" style="background: #ffffff; border: 1px solid #cbd5e1;"></div><span>Chưa trả lời</span></div>
-                        <div class="legend-row"><div class="legend-dot" style="background: #f59e0b;"></div><span>Đã đặt cờ xem lại</span></div>
-                    </div>
+                    <div class="side-legend" id="side-legend"></div>
+                    <button type="button" class="btn-submit-quiz btn-side-submit" id="btn-submit" onclick="Quiz.submit(false)">Nộp bài &amp; Chấm điểm</button>
                 </div>
             </div>
         </div>
@@ -318,18 +352,6 @@
     <footer class="site-footer">
         <div>Hệ thống Ôn tập và Thi thử Trực tuyến — Trường Đại học Sư phạm Hà Nội</div>
     </footer>
-
-    <div class="modal-overlay" id="start-modal">
-        <div class="modal-content">
-            <h3 class="modal-title" id="start-modal-title"></h3>
-            <div id="start-modal-sets" class="modal-set-picker" style="display: none;"></div>
-            <p class="modal-desc" id="start-modal-desc"></p>
-            <div class="modal-actions">
-                <button class="btn-modal-primary" id="btn-start-action" onclick="Quiz.confirmStart()">Bắt đầu làm bài</button>
-                <button class="btn-modal-secondary" onclick="Quiz.closeModal('start-modal')">Hủy bỏ</button>
-            </div>
-        </div>
-    </div>
 
     <div class="modal-overlay" id="result-modal">
         <div class="modal-content">
@@ -376,13 +398,12 @@
 
     function renderTopics() {
         const vals = filterValues();
-        const search = $('search-input').value.trim().toLowerCase();
         const strictCount = hasActiveQuestionFilter(vals);
+        const courseHistory = (window.QuizAuth && QuizAuth.getHistory) ? QuizAuth.getHistory(COURSE_ID) : [];
         let visible = 0, total = 0;
 
         const html = TOPICS.map(topic => {
             if (!topicVisible(topic, vals)) return '';
-            if (search && !topic.title.toLowerCase().includes(search) && !topic.desc.toLowerCase().includes(search)) return '';
 
             const qs = applyQuestionFilters(ALL.filter(q => q.category === topic.id), vals);
             if (qs.length === 0 && strictCount) return '';
@@ -399,11 +420,20 @@
                     : (isAllCaseTopic ? `Mở thử ${qs.length} tình huống` : `Mở thử ${qs.length} câu hỏi`))
                 : (isAllCaseTopic ? `${qs.length} tình huống (${totalSubItems} ý Đ/S)` : `${qs.length} câu hỏi`);
 
+            const topicAttempts = courseHistory.filter(h => h.title && h.title.startsWith(topic.title));
+            const bestScore = topicAttempts.length > 0
+                ? Math.max(...topicAttempts.map(h => parseFloat(h.score) || 0)).toFixed(2)
+                : null;
+            const bestChip = bestScore !== null
+                ? `<div class="card-progress-chip">Đã làm ${topicAttempts.length} lượt • Cao nhất ${bestScore}/10</div>`
+                : '';
+
             return `
                 <div class="topic-card">
                     <div class="card-body">
                         <h3 class="topic-title">${topic.title}</h3>
                         <p class="topic-desc">${topic.desc}</p>
+                        ${bestChip}
                     </div>
                     <div class="topic-footer">
                         <span class="topic-count">${countLabel}</span>
@@ -417,62 +447,22 @@
 
         $('topics-grid').innerHTML = html ||
             '<div class="empty-state">Chưa có câu hỏi hoặc chủ đề phù hợp với điều kiện lọc hiện tại.</div>';
-        $('filter-counter').textContent = `Hiển thị ${visible} ${UNIT} (${total} câu hỏi)`;
+        $('filter-counter').textContent = `${visible} ${UNIT} • ${total} câu hỏi`;
         updateCourseHistoryBtn();
     }
 
-    // ---------- Start modal & Independent Question Set Picker ----------
-    function renderModalSetPicker() {
-        const box = $('start-modal-sets');
-        if (!box) return;
-        if (!QUESTION_SETS || QUESTION_SETS.length === 0 || !pendingContext) {
-            box.style.display = 'none';
-            box.innerHTML = '';
-            return;
-        }
-
-        const activeSet = pendingContext.activeSet;
-        const buttonsHtml = QUESTION_SETS.map(s => {
-            let count = 0;
-            if (pendingContext.type === 'topic') {
-                count = ALL.filter(q => q.category === pendingContext.topicId && q.set === s.value).length;
-            } else {
-                count = ALL.filter(q => q.set === s.value).length;
-            }
-            const label = s.label.replace(/\s*\(\d+\s*câu\)/i, '') + ` (${count} câu)`;
-            return `
-                <button type="button" class="modal-set-btn${s.value === activeSet ? ' active' : ''}" onclick="Quiz.selectQuestionSet('${esc(s.value)}')">
-                    ${esc(label)}
-                </button>`;
-        }).join('');
-
-        box.innerHTML = `
-            <div class="modal-set-label">Chọn bộ câu hỏi (tách biệt độc lập):</div>
-            <div class="modal-set-buttons">${buttonsHtml}</div>
-        `;
-        box.style.display = 'block';
-    }
-
-    function openStartModal(title, desc, btnText) {
-        $('start-modal-title').textContent = title;
-        $('start-modal-desc').textContent = desc;
-        $('btn-start-action').textContent = btnText;
-        renderModalSetPicker();
-        show('start-modal', 'flex');
-    }
-
+    // ---------- Direct 1-click session start ----------
     function selectQuestionSet(setVal) {
-        if (!pendingContext) return;
-        pendingContext.activeSet = setVal;
-        if ($('filter-set')) {
-            $('filter-set').value = setVal;
-            renderTopics();
+        setFilter('set', setVal);
+    }
+
+    async function launchPendingSession() {
+        if (!pending) return;
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            const ok = await QuizAuth.checkActiveSession({ force: true });
+            if (!ok) return;
         }
-        if (pendingContext.type === 'exam') {
-            prepareExamSession(setVal);
-        } else if (pendingContext.type === 'topic') {
-            prepareTopicSession(pendingContext.topicId, pendingContext.selectedMode, setVal);
-        }
+        startSession(pending);
     }
 
     function prepareTopicSession(topicId, selectedMode, forcedSet) {
@@ -486,7 +476,6 @@
         pendingContext = { type: 'topic', topicId, selectedMode, activeSet };
 
         let qs = applyQuestionFilters(ALL.filter(q => q.category === topicId), vals);
-        const fullTopicCount = qs.length;
         if (selectedMode === 'test' || IS_GUEST) {
             const graded = qs.filter(isGraded);
             if (graded.length > 0) qs = graded;
@@ -513,26 +502,7 @@
             mode: selectedMode,
             timeMinutes: minutes
         };
-
-        const subItemTotal = isAllCaseTopic ? qs.reduce((acc, q) => acc + q.statements.length, 0) : 0;
-        const unitPhrase = isAllCaseTopic
-            ? `${qs.length} bài tình huống (${subItemTotal} nhận định Đúng/Sai)`
-            : `${qs.length} câu hỏi`;
-        const guestNote = IS_GUEST && fullTopicCount > qs.length
-            ? ` (Bản trải nghiệm mở thử ${qs.length}/${fullTopicCount} ${isAllCaseTopic ? 'bài tình huống' : 'câu'}; đăng nhập tài khoản chính thức để mở khóa toàn bộ).`
-            : '';
-
-        if (selectedMode === 'practice') {
-            openStartModal(
-                topic.title,
-                `${UNIT_CAP} gồm ${unitPhrase}${setSuffix}. Chế độ luyện tập không giới hạn thời gian và hiển thị đáp án ngay sau mỗi lựa chọn.${guestNote}`,
-                'Bắt đầu luyện tập');
-        } else {
-            openStartModal(
-                topic.title,
-                `${UNIT_CAP} gồm ${unitPhrase}${setSuffix}. Thời gian làm bài ${minutes} phút, hệ thống chấm điểm theo thang điểm 10 sau khi nộp bài.${guestNote}`,
-                'Bắt đầu làm bài thi');
-        }
+        launchPendingSession();
     }
 
     function promptTopic(topicId, selectedMode) {
@@ -647,12 +617,7 @@
             mode: 'test',
             timeMinutes: targetExamMinutes
         };
-        openStartModal(
-            EXAM.title,
-            IS_GUEST
-                ? `Đề thi thử trải nghiệm gồm ${targetExamTotal} câu hỏi mẫu${setLabel ? ` từ ${setLabel}` : ''}, thời gian làm bài ${targetExamMinutes} phút. Đăng nhập tài khoản chính thức để làm đề chuẩn ${EXAM.total} câu / ${EXAM.minutes} phút.`
-                : `Đề thi gồm ${EXAM.total} câu hỏi ${EXAM.note}${setLabel ? ` trích xuất độc lập từ ${setLabel}` : ''}. Thời gian làm bài ${EXAM.minutes} phút, tự động nộp bài khi hết giờ và chấm theo thang điểm 10.`,
-            'Bắt đầu làm bài thi');
+        launchPendingSession();
     }
 
     function promptExam() {
@@ -662,13 +627,24 @@
     function closeModal(id) { show(id, 'none'); }
 
     async function confirmStart() {
-        closeModal('start-modal');
-        if (!pending) return;
-        if (window.QuizAuth && QuizAuth.checkActiveSession) {
-            const ok = await QuizAuth.checkActiveSession({ force: true });
-            if (!ok) return;
+        launchPendingSession();
+    }
+
+    function updateSideLegend() {
+        const el = $('side-legend');
+        if (!el) return;
+        if (reviewing || mode === 'practice') {
+            el.innerHTML = `
+                <div class="legend-row"><div class="legend-dot" style="background: var(--success-bg); border: 1px solid var(--success-border);"></div><span>Trả lời đúng</span></div>
+                <div class="legend-row"><div class="legend-dot" style="background: var(--danger-bg); border: 1px solid var(--danger-border);"></div><span>Trả lời sai</span></div>
+                <div class="legend-row"><div class="legend-dot" style="background: #ffffff; border: 1px solid #cbd5e1;"></div><span>Chưa làm</span></div>
+                <div class="legend-row"><div class="legend-dot" style="background: #f59e0b;"></div><span>Đã đặt cờ</span></div>`;
+        } else {
+            el.innerHTML = `
+                <div class="legend-row"><div class="legend-dot" style="background: #eff6ff; border: 1px solid #93c5fd;"></div><span>Đã chọn đáp án</span></div>
+                <div class="legend-row"><div class="legend-dot" style="background: #ffffff; border: 1px solid #cbd5e1;"></div><span>Chưa trả lời</span></div>
+                <div class="legend-row"><div class="legend-dot" style="background: #f59e0b;"></div><span>Đã đặt cờ</span></div>`;
         }
-        startSession(pending);
     }
 
     // ---------- Session ----------
@@ -684,10 +660,11 @@
         show('topics-view', 'none');
         show('quiz-section', 'block');
         show('review-filters', 'none');
-        show('btn-submit', 'inline-block');
-        $('btn-submit').textContent = 'Nộp bài';
+        show('btn-submit', 'block');
+        $('btn-submit').textContent = mode === 'test' ? 'Nộp bài & Chấm điểm' : 'Kết thúc & Xem thống kê';
         $('quiz-mode-badge').textContent = mode === 'test' ? 'Thi thử' : 'Luyện tập';
         $('quiz-topic-title').textContent = cfg.title;
+        updateSideLegend();
 
         const badge = $('quiz-timer');
         startedAt = Date.now();
@@ -943,7 +920,12 @@
         }
 
         $('btn-prev').disabled = (i === 0);
-        $('btn-next').textContent = i === quiz.length - 1 ? (reviewing ? 'Hoàn tất xem lại' : 'Nộp bài') : 'Câu tiếp';
+        const nextBtn = $('btn-next');
+        const isLast = i === quiz.length - 1;
+        nextBtn.classList.toggle('is-finish', isLast && !reviewing);
+        nextBtn.textContent = isLast
+            ? (reviewing ? 'Hoàn tất xem lại' : (mode === 'test' ? 'Nộp bài' : 'Xem kết quả'))
+            : 'Câu tiếp →';
         renderPalette();
     }
 
@@ -990,11 +972,42 @@
 
     function renderPalette() {
         const answeredCount = quiz.filter((q, i) => isQuestionAnswered(q, answers[i])).length;
+        const pct = quiz.length > 0 ? Math.round((answeredCount / quiz.length) * 100) : 0;
         const progEl = $('side-progress');
-        if (progEl) progEl.textContent = `Đã hoàn thành: ${answeredCount}/${quiz.length}`;
+        if (progEl) progEl.textContent = `${answeredCount}/${quiz.length} (${pct}%)`;
         const fillEl = $('q-progress-fill');
-        if (fillEl && quiz.length > 0) {
-            fillEl.style.width = `${Math.round((answeredCount / quiz.length) * 100)}%`;
+        if (fillEl) fillEl.style.width = `${pct}%`;
+
+        const liveStatsEl = $('side-live-stats');
+        if (liveStatsEl) {
+            if (reviewing || mode === 'practice') {
+                let okCnt = 0, badCnt = 0;
+                quiz.forEach((q, i) => {
+                    if (!isGraded(q)) return;
+                    if (isCaseTF(q)) {
+                        const ansArr = Array.isArray(answers[i]) ? answers[i] : [];
+                        q.statements.forEach((st, si) => {
+                            if (ansArr[si] === true || ansArr[si] === false) {
+                                if (ansArr[si] === Boolean(st.answer)) okCnt++;
+                                else badCnt++;
+                            } else if (reviewing) {
+                                badCnt++;
+                            }
+                        });
+                    } else if (answers[i] !== null) {
+                        if (answers[i] === q.correctIndex) okCnt++;
+                        else badCnt++;
+                    } else if (reviewing) {
+                        badCnt++;
+                    }
+                });
+                liveStatsEl.style.display = 'flex';
+                liveStatsEl.innerHTML = `
+                    <span class="live-stat-pill is-ok">Đúng: ${okCnt}</span>
+                    <span class="live-stat-pill is-bad">Sai: ${badCnt}</span>`;
+            } else {
+                liveStatsEl.style.display = 'none';
+            }
         }
 
         let html = '';
@@ -1119,6 +1132,7 @@
         show('review-filters', 'flex');
         $('quiz-mode-badge').textContent = 'Xem lại bài làm';
         $('btn-submit').textContent = 'Trở về danh sách';
+        updateSideLegend();
         loadQuestion(0);
     }
 
@@ -1135,9 +1149,10 @@
         flags = new Array(quiz.length).fill(false);
         reviewing = false;
         show('review-filters', 'none');
-        $('btn-submit').textContent = 'Nộp bài';
+        $('btn-submit').textContent = mode === 'test' ? 'Nộp bài & Chấm điểm' : 'Kết thúc & Xem thống kê';
         $('quiz-mode-badge').textContent = mode === 'test' ? 'Thi thử' : 'Luyện tập';
         startedAt = Date.now();
+        updateSideLegend();
         if (mode === 'test' && initial > 0) {
             show('quiz-timer', 'inline-block');
             remaining = initial;
@@ -1224,6 +1239,7 @@
         $('quiz-mode-badge').textContent = `Xem lại lịch sử (${att.score}/10)`;
         $('quiz-topic-title').textContent = att.title;
         $('btn-submit').textContent = 'Trở về danh sách';
+        updateSideLegend();
         loadQuestion(0);
     }
 
@@ -1257,26 +1273,38 @@
 
         if (!checkUrlParams() && window.QuizAuth) {
             QuizAuth.syncHistoryFromCloud().then(() => {
-                updateCourseHistoryBtn();
+                renderTopics();
                 checkUrlParams();
             });
         }
 
         document.addEventListener('keydown', e => {
             if ($('quiz-section').style.display !== 'block') return;
-            if ($('start-modal').style.display === 'flex' || $('result-modal').style.display === 'flex') return;
+            const resModal = $('result-modal');
+            if (resModal && resModal.style.display === 'flex') return;
+            const tag = (e.target && e.target.tagName || '').toLowerCase();
+            if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+
             if (e.key === 'ArrowLeft' && idx > 0) {
                 e.preventDefault();
                 nav(-1);
             } else if (e.key === 'ArrowRight' && idx < quiz.length - 1) {
                 e.preventDefault();
                 nav(1);
+            } else if (!reviewing && quiz[idx] && !isCaseTF(quiz[idx])) {
+                const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, 'a': 0, 'b': 1, 'c': 2, 'd': 3 };
+                const k = keyMap[String(e.key || '').toLowerCase()];
+                if (k !== undefined && k < (quiz[idx].options || []).length) {
+                    e.preventDefault();
+                    select(k);
+                }
             }
         });
     });
 
     window.Quiz = {
         applyFilters: renderTopics,
+        setFilter,
         promptTopic, promptExam, selectQuestionSet, confirmStart, closeModal,
         select, selectTF, toggleFlag, nav, go: loadQuestion,
         submit, enterReview, setReviewFilter, restart, toTopics, exit,

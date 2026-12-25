@@ -29,22 +29,9 @@ window.COURSE = {
                 { value: 'bo1', label: 'Bộ câu hỏi 1' },
                 { value: 'bo2', label: 'Bộ câu hỏi 2' }
             ]
-        },
-        {
-            id: 'chapter',
-            label: 'Chương',
-            target: 'topic',
-            field: 'id',
-            all: 'Tất cả các chương'
         }
     ],
-    feedbackInfo: (q, topic) => {
-        const header = `${q.setName ? `<strong>${q.setName}</strong> • ` : ''}Chương: ${topic ? topic.title : ''}`;
-        if (q.explanation) {
-            return `${header}<div style="margin-top: 6px; color: var(--text-main);"><strong>Giải thích:</strong> ${q.explanation}</div>`;
-        }
-        return header;
-    },
+    feedbackInfo: (q, topic) => `${q.setName ? `${q.setName} • ` : ''}Chương: ${topic ? topic.title : ''}`,
     topics: [
         {
             id: 'chuong1',
