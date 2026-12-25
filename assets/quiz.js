@@ -30,6 +30,7 @@
     const FEEDBACK_INFO = C.feedbackInfo || ((q, topic) => `${UNIT_CAP}: ${topic ? topic.title : ''}`);
     const IS_GUEST = Boolean(window.QuizAuth && QuizAuth.isGuest && QuizAuth.isGuest());
     const GUEST_TOPIC_LIMIT = 10;
+    const GUEST_CASE_TOPIC_LIMIT = 3;
     const GUEST_EXAM_TOTAL = 10;
     const GUEST_EXAM_MINUTES = 15;
 
@@ -63,7 +64,33 @@
     };
     const pad = n => String(n).padStart(2, '0');
     const fmtTime = s => `${pad(Math.floor(s / 60))}:${pad(s % 60)}`;
-    const isGraded = q => Number.isInteger(q.correctIndex);
+    const isCaseTF = q => Boolean(q && q.type === 'case_tf' && Array.isArray(q.statements) && q.statements.length > 0);
+    const isGraded = q => isCaseTF(q) || Number.isInteger(q.correctIndex);
+    const isQuestionAnswered = (q, ans) => {
+        if (isCaseTF(q)) {
+            return Array.isArray(ans) && ans.length === q.statements.length && ans.every(v => v === true || v === false);
+        }
+        return ans !== null && ans !== undefined;
+    };
+    const isQuestionPartial = (q, ans) => {
+        if (!isCaseTF(q) || !Array.isArray(ans)) return false;
+        const done = ans.filter(v => v === true || v === false).length;
+        return done > 0 && done < q.statements.length;
+    };
+    const countQuestionScore = (q, ans) => {
+        if (isCaseTF(q)) {
+            const total = q.statements.length;
+            let correct = 0;
+            if (Array.isArray(ans)) {
+                q.statements.forEach((st, si) => {
+                    if (ans[si] === Boolean(st.answer)) correct++;
+                });
+            }
+            return { correct, total };
+        }
+        if (!Number.isInteger(q.correctIndex)) return { correct: 0, total: 0 };
+        return { correct: ans === q.correctIndex ? 1 : 0, total: 1 };
+    };
     const esc = (window.QuizAuth && QuizAuth.escHtml)
         ? QuizAuth.escHtml
         : (s => String(s || '')
@@ -363,6 +390,15 @@
             visible++;
             total += qs.length;
 
+            const isAllCaseTopic = qs.length > 0 && qs.every(isCaseTF);
+            const guestCap = isAllCaseTopic ? GUEST_CASE_TOPIC_LIMIT : GUEST_TOPIC_LIMIT;
+            const totalSubItems = isAllCaseTopic ? qs.reduce((acc, q) => acc + q.statements.length, 0) : 0;
+            const countLabel = IS_GUEST
+                ? (qs.length > guestCap
+                    ? (isAllCaseTopic ? `Mở thử ${guestCap} / ${qs.length} tình huống` : `Mở thử ${guestCap} / ${qs.length} câu hỏi`)
+                    : (isAllCaseTopic ? `Mở thử ${qs.length} tình huống` : `Mở thử ${qs.length} câu hỏi`))
+                : (isAllCaseTopic ? `${qs.length} tình huống (${totalSubItems} ý Đ/S)` : `${qs.length} câu hỏi`);
+
             return `
                 <div class="topic-card">
                     <div class="card-body">
@@ -370,7 +406,7 @@
                         <p class="topic-desc">${topic.desc}</p>
                     </div>
                     <div class="topic-footer">
-                        <span class="topic-count">${IS_GUEST ? (qs.length > GUEST_TOPIC_LIMIT ? `Mở thử ${GUEST_TOPIC_LIMIT} / ${qs.length} câu hỏi` : `Mở thử ${qs.length} câu hỏi`) : `${qs.length} câu hỏi`}</span>
+                        <span class="topic-count">${countLabel}</span>
                         <div class="topic-actions">
                             <button class="btn-topic-practice" onclick="Quiz.promptTopic('${topic.id}', 'practice')">Luyện tập</button>
                             <button class="btn-topic-test" onclick="Quiz.promptTopic('${topic.id}', 'test')">Thi thử</button>
@@ -459,13 +495,17 @@
             alert('Chưa có câu hỏi trong mục này theo bộ lọc hiện tại.');
             return;
         }
-        if (IS_GUEST && qs.length > GUEST_TOPIC_LIMIT) {
-            qs = qs.slice(0, GUEST_TOPIC_LIMIT);
+        const isAllCaseTopic = qs.length > 0 && qs.every(isCaseTF);
+        const guestCap = isAllCaseTopic ? GUEST_CASE_TOPIC_LIMIT : GUEST_TOPIC_LIMIT;
+        if (IS_GUEST && qs.length > guestCap) {
+            qs = qs.slice(0, guestCap);
         }
 
         const setObj = QUESTION_SETS ? QUESTION_SETS.find(s => s.value === activeSet) : null;
         const setSuffix = setObj ? ` — ${setObj.label.replace(/\s*\(\d+\s*câu\)/i, '')}` : '';
-        const baseMinutes = selectedMode === 'test' ? TOPIC_MINUTES(qs.length) : 0;
+        const baseMinutes = selectedMode === 'test'
+            ? (isAllCaseTopic ? Math.max(15, Math.min(90, qs.length * 3)) : TOPIC_MINUTES(qs.length))
+            : 0;
         const minutes = IS_GUEST && selectedMode === 'test' ? Math.min(baseMinutes, GUEST_EXAM_MINUTES) : baseMinutes;
         pending = {
             title: topic.title + setSuffix + (IS_GUEST ? ' (Trải nghiệm)' : ''),
@@ -474,19 +514,23 @@
             timeMinutes: minutes
         };
 
+        const subItemTotal = isAllCaseTopic ? qs.reduce((acc, q) => acc + q.statements.length, 0) : 0;
+        const unitPhrase = isAllCaseTopic
+            ? `${qs.length} bài tình huống (${subItemTotal} nhận định Đúng/Sai)`
+            : `${qs.length} câu hỏi`;
         const guestNote = IS_GUEST && fullTopicCount > qs.length
-            ? ` (Bản trải nghiệm mở thử ${qs.length}/${fullTopicCount} câu; đăng nhập tài khoản chính thức để mở khóa toàn bộ).`
+            ? ` (Bản trải nghiệm mở thử ${qs.length}/${fullTopicCount} ${isAllCaseTopic ? 'bài tình huống' : 'câu'}; đăng nhập tài khoản chính thức để mở khóa toàn bộ).`
             : '';
 
         if (selectedMode === 'practice') {
             openStartModal(
                 topic.title,
-                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Chế độ luyện tập không giới hạn thời gian và hiển thị đáp án ngay sau mỗi câu trả lời.${guestNote}`,
+                `${UNIT_CAP} gồm ${unitPhrase}${setSuffix}. Chế độ luyện tập không giới hạn thời gian và hiển thị đáp án ngay sau mỗi lựa chọn.${guestNote}`,
                 'Bắt đầu luyện tập');
         } else {
             openStartModal(
                 topic.title,
-                `${UNIT_CAP} gồm ${qs.length} câu hỏi${setSuffix}. Thời gian làm bài ${minutes} phút, hệ thống chấm điểm theo thang điểm 10 sau khi nộp bài.${guestNote}`,
+                `${UNIT_CAP} gồm ${unitPhrase}${setSuffix}. Thời gian làm bài ${minutes} phút, hệ thống chấm điểm theo thang điểm 10 sau khi nộp bài.${guestNote}`,
                 'Bắt đầu làm bài thi');
         }
     }
@@ -497,7 +541,36 @@
 
     function buildExam(pool, targetTotal) {
         const limit = targetTotal || EXAM.total;
+        const appendMap = EXAM.appendMatrix || null;
+
         if (IS_GUEST) {
+            if (appendMap) {
+                const appendCats = new Set(Object.keys(appendMap));
+                const casePicked = [];
+                Object.entries(appendMap).forEach(([key, n]) => {
+                    const cPool = pool.filter(q => q[EXAM.by] === key).slice(0, GUEST_CASE_TOPIC_LIMIT);
+                    shuffle(cPool).slice(0, n).forEach(q => casePicked.push(q));
+                });
+                const caseSubPoints = casePicked.reduce((acc, q) => acc + (isCaseTF(q) ? q.statements.length : 1), 0);
+                const mcqNeed = Math.max(1, limit - caseSubPoints);
+                const mcqPool = pool.filter(q => !appendCats.has(q[EXAM.by]) && !isCaseTF(q));
+                const byKey = new Map();
+                mcqPool.forEach(q => {
+                    const k = q[EXAM.by] || q.category || 'default';
+                    if (!byKey.has(k)) byKey.set(k, []);
+                    if (byKey.get(k).length < GUEST_TOPIC_LIMIT) byKey.get(k).push(q);
+                });
+                const mcqPicked = [];
+                const buckets = Array.from(byKey.values());
+                let round = 0;
+                while (mcqPicked.length < mcqNeed && buckets.some(b => round < b.length)) {
+                    for (let bIdx = 0; bIdx < buckets.length && mcqPicked.length < mcqNeed; bIdx++) {
+                        if (round < buckets[bIdx].length) mcqPicked.push(buckets[bIdx][round]);
+                    }
+                    round++;
+                }
+                return [...shuffle(mcqPicked).slice(0, mcqNeed), ...casePicked];
+            }
             // Chon deu cac cau mau o dau moi chuong/nhom de khach trai nghiem tong quat ma van bao ve ngan hang cau hoi
             const byKey = new Map();
             pool.forEach(q => {
@@ -518,15 +591,32 @@
             }
             return shuffle(picked).slice(0, limit);
         }
+
+        const appendCats = appendMap ? new Set(Object.keys(appendMap)) : new Set();
         const picked = [];
         const used = new Set();
+        const matrixTarget = Object.values(EXAM.matrix || {}).reduce((a, b) => a + b, 0);
+        const mainLimit = appendMap ? matrixTarget : limit;
+
         Object.entries(EXAM.matrix).forEach(([key, n]) => {
-            shuffle(pool.filter(q => q[EXAM.by] === key)).slice(0, n).forEach(q => { picked.push(q); used.add(q); });
+            shuffle(pool.filter(q => q[EXAM.by] === key && !isCaseTF(q))).slice(0, n).forEach(q => { picked.push(q); used.add(q); });
         });
-        if (picked.length < limit) {
-            shuffle(pool.filter(q => !used.has(q))).slice(0, limit - picked.length).forEach(q => picked.push(q));
+        if (picked.length < mainLimit) {
+            shuffle(pool.filter(q => !used.has(q) && !appendCats.has(q[EXAM.by]) && !isCaseTF(q)))
+                .slice(0, mainLimit - picked.length)
+                .forEach(q => { picked.push(q); used.add(q); });
         }
-        return shuffle(picked).slice(0, limit);
+        const mainPart = shuffle(picked).slice(0, mainLimit);
+
+        const appendedPart = [];
+        if (appendMap) {
+            Object.entries(appendMap).forEach(([key, n]) => {
+                shuffle(pool.filter(q => q[EXAM.by] === key && !used.has(q)))
+                    .slice(0, n)
+                    .forEach(q => { appendedPart.push(q); used.add(q); });
+            });
+        }
+        return [...mainPart, ...appendedPart];
     }
 
     function prepareExamSession(forcedSet) {
@@ -723,45 +813,126 @@
         const imgHtml = safeImg
             ? `<div class="q-image-wrap"><img class="q-image" src="${safeImg}" alt="Hình minh họa câu hỏi"></div>`
             : '';
-        $('q-text').innerHTML = `<span class="q-num">Câu ${i + 1}.</span> ${esc(cleanText)}${imgHtml}`;
 
         const flagBtn = $('btn-flag');
         flagBtn.classList.toggle('active', flags[i]);
         flagBtn.textContent = flags[i] ? 'Bỏ cờ đánh dấu' : 'Đặt cờ xem lại';
 
-        const answered = answers[i] !== null;
-        const verified = isGraded(q);
-        const revealed = verified && (reviewing || (mode === 'practice' && answered));
-        const locked = revealed;
-
-        $('options-list').innerHTML = q.options.map((text, k) => {
-            const selected = answers[i] === k;
-            let cl = 'option-item' + (selected ? ' selected' : '');
-            if (locked) cl += ' locked';
-            if (revealed) {
-                if (k === q.correctIndex) cl += ' correct';
-                else if (selected) cl += ' incorrect';
-            }
-            const letter = 'ABCDEF'[k] || String(k + 1);
-            const body = stripOptionLabel(text);
-            return `
-                <div class="${cl}" onclick="Quiz.select(${k})">
-                    <span class="option-letter">${letter}</span>
-                    <span class="option-content">${esc(body)}</span>
-                </div>`;
-        }).join('');
-
         const fb = $('practice-feedback');
         fb.classList.remove('is-correct', 'is-incorrect');
-        if (!verified) {
-            fb.classList.add('show');
-            fb.innerHTML = `<div style="color: var(--text-muted); font-size: 0.88rem;">${C.unverifiedNote ? C.unverifiedNote(q) : 'Câu hỏi chưa có đáp án xác định.'}</div>`;
-        } else if (revealed) {
-            const ok = answers[i] === q.correctIndex;
-            fb.classList.add('show', ok ? 'is-correct' : 'is-incorrect');
-            fb.innerHTML = buildDynamicFeedbackHtml(q, answers[i], topic);
+
+        if (isCaseTF(q)) {
+            const titleText = q.title ? `${q.title}` : cleanText;
+            const paragraphs = String(q.passage || '')
+                .split(/\n+/)
+                .map(p => p.trim())
+                .filter(Boolean)
+                .map(p => `<p>${esc(p)}</p>`)
+                .join('');
+            $('q-text').innerHTML = `
+                <div class="case-heading"><span class="q-num">Câu ${i + 1}.</span> ${esc(titleText)}</div>
+                <div class="case-instruction">${esc(q.question || 'Đọc tình huống sau và chọn Đúng hoặc Sai cho từng nhận định bên dưới:')}</div>
+                <div class="case-passage-box">${paragraphs}</div>${imgHtml}`;
+
+            const curAns = Array.isArray(answers[i]) ? answers[i] : new Array(q.statements.length).fill(null);
+            const letters = 'abcdefghij';
+            let answeredSubCount = 0;
+            let correctSubCount = 0;
+
+            $('options-list').innerHTML = `<div class="tf-statements-list">` + q.statements.map((st, sIdx) => {
+                const userVal = curAns[sIdx];
+                const hasVal = userVal === true || userVal === false;
+                if (hasVal) answeredSubCount++;
+                const isCorrect = hasVal && userVal === Boolean(st.answer);
+                if (isCorrect) correctSubCount++;
+                const revealSub = reviewing || (mode === 'practice' && hasVal);
+                const lockSub = revealSub;
+
+                let rowCl = 'tf-statement-row';
+                if (revealSub) rowCl += isCorrect ? ' is-correct' : ' is-incorrect';
+
+                const trueBtnCl = ['tf-btn', 'tf-btn-true',
+                    userVal === true ? 'selected' : '',
+                    revealSub && st.answer === true ? 'correct' : '',
+                    revealSub && userVal === true && st.answer !== true ? 'incorrect' : '',
+                    lockSub ? 'locked' : ''
+                ].filter(Boolean).join(' ');
+
+                const falseBtnCl = ['tf-btn', 'tf-btn-false',
+                    userVal === false ? 'selected' : '',
+                    revealSub && st.answer === false ? 'correct' : '',
+                    revealSub && userVal === false && st.answer !== false ? 'incorrect' : '',
+                    lockSub ? 'locked' : ''
+                ].filter(Boolean).join(' ');
+
+                const explainBlock = revealSub ? `
+                    <div class="tf-statement-explain ${isCorrect ? 'is-ok' : 'is-bad'}">
+                        <strong>${isCorrect ? 'Chính xác' : (hasVal ? 'Chưa chính xác' : 'Chưa chọn')} — Đáp án đúng: ${st.answer ? 'Đúng' : 'Sai'}.</strong>
+                        ${st.explain ? ` ${esc(st.explain)}` : ''}
+                    </div>` : '';
+
+                return `
+                    <div class="${rowCl}">
+                        <div class="tf-statement-main">
+                            <div class="tf-statement-text">
+                                <span class="tf-statement-letter">${letters[sIdx] || (sIdx + 1)})</span>
+                                <span>${esc(st.text)}</span>
+                            </div>
+                            <div class="tf-btn-group">
+                                <button type="button" class="${trueBtnCl}" onclick="Quiz.selectTF(${sIdx}, true)">Đúng</button>
+                                <button type="button" class="${falseBtnCl}" onclick="Quiz.selectTF(${sIdx}, false)">Sai</button>
+                            </div>
+                        </div>
+                        ${explainBlock}
+                    </div>`;
+            }).join('') + `</div>`;
+
+            const allDone = answeredSubCount === q.statements.length;
+            if (reviewing || (mode === 'practice' && allDone)) {
+                const allOk = correctSubCount === q.statements.length;
+                fb.classList.add('show', allOk ? 'is-correct' : 'is-incorrect');
+                const sourceMeta = FEEDBACK_INFO(q, topic);
+                fb.innerHTML = `
+                    <div class="fb-title ${allOk ? 'is-ok' : 'is-bad'}">Kết quả bài tình huống: Đúng ${correctSubCount} / ${q.statements.length} nhận định</div>
+                    ${sourceMeta ? `<div class="fb-meta">${esc(sourceMeta)}</div>` : ''}`;
+            } else {
+                fb.classList.remove('show');
+            }
         } else {
-            fb.classList.remove('show');
+            $('q-text').innerHTML = `<span class="q-num">Câu ${i + 1}.</span> ${esc(cleanText)}${imgHtml}`;
+
+            const answered = answers[i] !== null;
+            const verified = isGraded(q);
+            const revealed = verified && (reviewing || (mode === 'practice' && answered));
+            const locked = revealed;
+
+            $('options-list').innerHTML = q.options.map((text, k) => {
+                const selected = answers[i] === k;
+                let cl = 'option-item' + (selected ? ' selected' : '');
+                if (locked) cl += ' locked';
+                if (revealed) {
+                    if (k === q.correctIndex) cl += ' correct';
+                    else if (selected) cl += ' incorrect';
+                }
+                const letter = 'ABCDEF'[k] || String(k + 1);
+                const body = stripOptionLabel(text);
+                return `
+                    <div class="${cl}" onclick="Quiz.select(${k})">
+                        <span class="option-letter">${letter}</span>
+                        <span class="option-content">${esc(body)}</span>
+                    </div>`;
+            }).join('');
+
+            if (!verified) {
+                fb.classList.add('show');
+                fb.innerHTML = `<div style="color: var(--text-muted); font-size: 0.88rem;">${C.unverifiedNote ? C.unverifiedNote(q) : 'Câu hỏi chưa có đáp án xác định.'}</div>`;
+            } else if (revealed) {
+                const ok = answers[i] === q.correctIndex;
+                fb.classList.add('show', ok ? 'is-correct' : 'is-incorrect');
+                fb.innerHTML = buildDynamicFeedbackHtml(q, answers[i], topic);
+            } else {
+                fb.classList.remove('show');
+            }
         }
 
         $('btn-prev').disabled = (i === 0);
@@ -772,8 +943,24 @@
     function select(k) {
         if (reviewing) return;
         const q = quiz[idx];
+        if (isCaseTF(q)) return;
         if (mode === 'practice' && answers[idx] !== null && isGraded(q)) return;
         answers[idx] = k;
+        loadQuestion(idx);
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+        }
+    }
+
+    function selectTF(sIdx, val) {
+        if (reviewing) return;
+        const q = quiz[idx];
+        if (!isCaseTF(q) || sIdx < 0 || sIdx >= q.statements.length) return;
+        if (!Array.isArray(answers[idx]) || answers[idx].length !== q.statements.length) {
+            answers[idx] = new Array(q.statements.length).fill(null);
+        }
+        if (mode === 'practice' && (answers[idx][sIdx] === true || answers[idx][sIdx] === false)) return;
+        answers[idx][sIdx] = Boolean(val);
         loadQuestion(idx);
         if (window.QuizAuth && QuizAuth.checkActiveSession) {
             QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
@@ -795,9 +982,9 @@
     }
 
     function renderPalette() {
-        const answeredCount = answers.filter(a => a !== null).length;
+        const answeredCount = quiz.filter((q, i) => isQuestionAnswered(q, answers[i])).length;
         const progEl = $('side-progress');
-        if (progEl) progEl.textContent = `Đã chọn: ${answeredCount}/${quiz.length}`;
+        if (progEl) progEl.textContent = `Đã hoàn thành: ${answeredCount}/${quiz.length}`;
         const fillEl = $('q-progress-fill');
         if (fillEl && quiz.length > 0) {
             fillEl.style.width = `${Math.round((answeredCount / quiz.length) * 100)}%`;
@@ -806,8 +993,12 @@
         let html = '';
         quiz.forEach((q, i) => {
             const verified = isGraded(q);
+            const fullyAnswered = isQuestionAnswered(q, answers[i]);
+            const partial = isQuestionPartial(q, answers[i]);
+            const sc = countQuestionScore(q, answers[i]);
+            const ok = sc.total > 0 && sc.correct === sc.total;
+
             if (reviewing) {
-                const ok = answers[i] === q.correctIndex;
                 if (reviewFilter === 'correct' && !ok) return;
                 if (reviewFilter === 'incorrect' && ok) return;
                 if (reviewFilter === 'flagged' && !flags[i]) return;
@@ -815,9 +1006,16 @@
             let cl = 'palette-btn';
             if (i === idx) cl += ' current';
             if (flags[i]) cl += ' flagged';
-            if (answers[i] !== null) {
+            if (fullyAnswered) {
                 cl += ' answered';
-                if ((reviewing || mode === 'practice') && verified) cl += answers[i] === q.correctIndex ? ' correct' : ' incorrect';
+                if ((reviewing || mode === 'practice') && verified) {
+                    if (ok) cl += ' correct';
+                    else if (isCaseTF(q) && sc.correct > 0) cl += ' partial-score';
+                    else cl += ' incorrect';
+                }
+            } else if (partial) {
+                cl += ' partial';
+                if (reviewing && verified) cl += sc.correct > 0 ? ' partial-score' : ' incorrect';
             } else if (reviewing && verified) {
                 cl += ' incorrect';
             }
@@ -832,8 +1030,8 @@
         if (reviewing) { toTopics(); return; }
         if (submitting) return;
 
-        const unanswered = answers.filter(a => a === null).length;
-        if (!force && unanswered > 0 && !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài?`)) return;
+        const unanswered = quiz.filter((q, i) => !isQuestionAnswered(q, answers[i])).length;
+        if (!force && unanswered > 0 && !confirm(`Bạn còn ${unanswered} câu chưa hoàn thành đầy đủ. Bạn có chắc chắn muốn nộp bài?`)) return;
 
         submitting = true;
         try {
@@ -846,16 +1044,17 @@
             }
             stopTimer();
 
+            const hasCaseTF = quiz.some(isCaseTF);
             let correct = 0, graded = 0;
             const levels = { NB: [0, 0], TH: [0, 0], VD: [0, 0] }; // [correct, total]
             quiz.forEach((q, i) => {
                 if (!isGraded(q)) return;
-                graded++;
-                const ok = answers[i] === q.correctIndex;
-                if (ok) correct++;
+                const sc = countQuestionScore(q, answers[i]);
+                graded += sc.total;
+                correct += sc.correct;
                 if (levels[q.level]) {
-                    levels[q.level][1]++;
-                    if (ok) levels[q.level][0]++;
+                    levels[q.level][1] += sc.total;
+                    levels[q.level][0] += sc.correct;
                 }
             });
 
@@ -868,7 +1067,12 @@
 
             // Luu lich su lam bai cua tai khoan
             if (window.QuizAuth) {
-                const records = quiz.map((q, i) => [ALL.indexOf(q), answers[i], flags[i] ? 1 : 0]);
+                const records = quiz.map((q, i) => {
+                    const serializedAns = isCaseTF(q)
+                        ? (Array.isArray(answers[i]) ? answers[i].map(v => (v === true ? 1 : v === false ? 0 : null)) : null)
+                        : answers[i];
+                    return [ALL.indexOf(q), serializedAns, flags[i] ? 1 : 0];
+                });
                 QuizAuth.saveAttempt({
                     courseId: COURSE_ID,
                     courseTitle: C.title,
@@ -876,7 +1080,7 @@
                     mode,
                     score,
                     correct,
-                    total: quiz.length,
+                    total: hasCaseTF ? total : quiz.length,
                     timeSpent: timeSpentStr,
                     records
                 }).then(() => {
@@ -884,10 +1088,11 @@
                 });
             }
 
+            const unitWord = hasCaseTF ? 'ý' : 'câu';
             $('res-score').textContent = `${score} / 10`;
-            $('res-correct').textContent = `${correct} câu`;
-            $('res-incorrect').textContent = `${total - correct} câu`;
-            $('res-total').textContent = `${quiz.length} câu`;
+            $('res-correct').textContent = `${correct} ${unitWord}`;
+            $('res-incorrect').textContent = `${total - correct} ${unitWord}`;
+            $('res-total').textContent = hasCaseTF ? `${total} ý (${quiz.length} câu/tình huống)` : `${quiz.length} câu`;
             $('res-time').textContent = timeSpentStr;
             if (C.levelStats) {
                 Object.entries(levels).forEach(([k, [c, t]]) => { $('res-' + k).textContent = `${c} / ${t}`; });
@@ -974,8 +1179,16 @@
         att.records.forEach(rec => {
             const [qIdx, ansIdx, flagBit] = rec;
             if (Number.isInteger(qIdx) && qIdx >= 0 && qIdx < ALL.length) {
-                loadedQuestions.push(ALL[qIdx]);
-                loadedAnswers.push(ansIdx === null || ansIdx === undefined ? null : ansIdx);
+                const qObj = ALL[qIdx];
+                loadedQuestions.push(qObj);
+                if (isCaseTF(qObj)) {
+                    const restored = Array.isArray(ansIdx)
+                        ? qObj.statements.map((_, si) => (ansIdx[si] === 1 || ansIdx[si] === true ? true : (ansIdx[si] === 0 || ansIdx[si] === false ? false : null)))
+                        : new Array(qObj.statements.length).fill(null);
+                    loadedAnswers.push(restored);
+                } else {
+                    loadedAnswers.push(ansIdx === null || ansIdx === undefined ? null : ansIdx);
+                }
                 loadedFlags.push(Boolean(flagBit));
             }
         });
@@ -1058,7 +1271,7 @@
     window.Quiz = {
         applyFilters: renderTopics,
         promptTopic, promptExam, selectQuestionSet, confirmStart, closeModal,
-        select, toggleFlag, nav, go: loadQuestion,
+        select, selectTF, toggleFlag, nav, go: loadQuestion,
         submit, enterReview, setReviewFilter, restart, toTopics, exit,
         openHistory, reviewAttempt
     };

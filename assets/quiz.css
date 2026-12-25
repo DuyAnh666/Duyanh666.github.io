@@ -2783,6 +2783,183 @@ body.login-page {
 }
 
 /* ==========================================================================
+   7B. CASE STUDY TRUE / FALSE QUESTION UI
+   ========================================================================== */
+.case-heading {
+    font-size: 1.04rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 6px;
+    line-height: 1.45;
+}
+
+.case-instruction {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.case-passage-box {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    font-size: 0.94rem;
+    font-weight: 400;
+    line-height: 1.72;
+    color: var(--text-main);
+    text-align: justify;
+}
+
+.case-passage-box p {
+    margin: 0 0 11px;
+}
+
+.case-passage-box p:last-child {
+    margin-bottom: 0;
+}
+
+.tf-statements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tf-statement-row {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-card);
+    padding: 13px 15px;
+    transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.tf-statement-row.is-correct {
+    border-color: var(--success-border);
+    background: #f6fdf9;
+}
+
+.tf-statement-row.is-incorrect {
+    border-color: var(--danger-border);
+    background: #fff9f9;
+}
+
+.tf-statement-main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.tf-statement-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-main);
+    flex: 1;
+}
+
+.tf-statement-letter {
+    font-weight: 700;
+    color: var(--primary);
+    min-width: 20px;
+    flex-shrink: 0;
+}
+
+.tf-btn-group {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.tf-btn {
+    min-width: 66px;
+    padding: 7px 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-hover);
+    background: var(--bg-subtle);
+    color: var(--text-secondary);
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.tf-btn:hover:not(.locked) {
+    background: var(--primary-soft);
+    border-color: var(--primary-border);
+    color: var(--primary);
+}
+
+.tf-btn.selected {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+}
+
+.tf-btn.correct {
+    background: var(--success);
+    border-color: var(--success);
+    color: #ffffff;
+}
+
+.tf-btn.incorrect {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: #ffffff;
+}
+
+.tf-btn.locked {
+    cursor: default;
+}
+
+.tf-statement-explain {
+    margin-top: 10px;
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 0.83rem;
+    line-height: 1.55;
+}
+
+.tf-statement-explain.is-ok {
+    background: var(--success-bg);
+    border: 1px solid var(--success-border);
+    color: #14532d;
+}
+
+.tf-statement-explain.is-bad {
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    color: #7f1d1d;
+}
+
+.palette-btn.partial {
+    background: #fefce8;
+    border-color: #facc15;
+    color: #854d0e;
+}
+
+.palette-btn.partial-score {
+    background: #fef3c7;
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+@media (max-width: 640px) {
+    .tf-statement-main {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .tf-btn-group {
+        width: 100%;
+    }
+    .tf-btn {
+        flex: 1;
+    }
+}
+
+/* ==========================================================================
    8. RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 920px) {

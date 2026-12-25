@@ -94,10 +94,10 @@
                 {
                     id: 'dggd',
                     href: 'dggd.html',
-                    meta: '5 chủ đề • Đề 40 câu',
-                    examSpec: '40 câu / 50 phút',
+                    meta: '5 chủ đề + 30 tình huống Đ/S • Đề 40 ý',
+                    examSpec: '35 câu + 1 tình huống / 50 phút',
                     title: 'Đánh giá trong giáo dục',
-                    desc: 'Nghiên cứu các nguyên tắc, phương pháp, công cụ kiểm tra đánh giá và cách vận dụng trong đo lường kết quả học tập, phát triển năng lực học sinh.'
+                    desc: 'Nghiên cứu nguyên tắc, phương pháp, công cụ kiểm tra đánh giá theo CT GDPT 2018, kèm 30 bài tình huống chọn Đúng/Sai thực tế.'
                 },
                 {
                     id: 'lldh',

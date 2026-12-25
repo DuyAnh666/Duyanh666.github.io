@@ -1,17 +1,18 @@
 window.COURSE = {
     title: 'Đánh giá trong giáo dục',
-    subtitle: 'Hệ thống trắc nghiệm ôn tập theo 5 chủ đề và đề thi thử kết thúc học phần',
+    subtitle: 'Hệ thống trắc nghiệm ôn tập theo 5 chủ đề, 30 bài tình huống Đúng/Sai và đề thi thử kết thúc học phần',
     unit: 'chủ đề',
     banner: {
-        desc: 'Mô phỏng kỳ thi kết thúc học phần Đánh giá trong giáo dục với 40 câu hỏi trắc nghiệm phân bổ theo ma trận 5 chủ đề, thời gian làm bài 50 phút, tự động chấm theo thang điểm 10.'
+        desc: 'Mô phỏng kỳ thi kết thúc học phần Đánh giá trong giáo dục với 35 câu trắc nghiệm 4 lựa chọn phân bổ theo 5 chủ đề kết hợp ngẫu nhiên 1 bài tình huống (5 nhận định Đúng/Sai), tổng 40 ý chấm điểm trong 50 phút, tự động chấm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Đánh giá trong giáo dục',
         total: 40,
         minutes: 50,
         by: 'category',
-        matrix: { chude1: 9, chude2: 4, chude3: 9, chude4: 15, chude5: 3 },
-        note: 'trắc nghiệm phân bổ toàn diện theo 5 chủ đề học phần'
+        matrix: { chude1: 8, chude2: 4, chude3: 8, chude4: 12, chude5: 3 },
+        appendMatrix: { tinh_huong: 1 },
+        note: 'gồm 35 câu trắc nghiệm theo 5 chủ đề và 1 bài tình huống ngẫu nhiên (5 ý Đúng/Sai) — tổng 40 ý chấm điểm'
     },
     topics: [
         {
@@ -38,6 +39,11 @@ window.COURSE = {
             id: 'chude5',
             title: 'Chủ đề 5: Xây dựng kế hoạch kiểm tra, đánh giá phát triển phẩm chất, năng lực',
             desc: 'Quy trình lập kế hoạch kiểm tra đánh giá gắn với yêu cầu cần đạt, phân bổ minh chứng và phản hồi cá nhân hóa.'
+        },
+        {
+            id: 'tinh_huong',
+            title: 'Chủ đề 6: 30 Bài tập Tình huống Đúng / Sai',
+            desc: '30 tình huống sư phạm thực tế (~2/3 trang A4/bài) về kiểm tra đánh giá theo CT GDPT 2018, Thông tư 22 và Thông tư 27; mỗi bài gồm 5 nhận định Đúng / Sai kèm giải thích chi tiết.'
         }
     ]
 };
