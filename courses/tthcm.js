@@ -1,14 +1,14 @@
 window.COURSE = {
     title: 'Tư tưởng Hồ Chí Minh',
     banner: {
-        desc: 'Mô phỏng kỳ thi kết thúc học phần với 40 câu hỏi trắc nghiệm ngẫu nhiên bao quát toàn bộ 6 chương, thời gian làm bài chuẩn 60 phút. Tự động chấm điểm theo thang điểm 10.'
+        desc: 'Hệ thống 400 câu hỏi trắc nghiệm chuẩn giáo trình bao quát toàn bộ 6 chương. Mô phỏng kỳ thi kết thúc học phần với 40 câu hỏi ngẫu nhiên trong 60 phút, tự động chấm điểm theo thang điểm 10.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Tư tưởng Hồ Chí Minh',
         total: 40,
         minutes: 60,
         by: 'category',
-        matrix: { chuong2: 10, chuong3: 10, chuong6: 10, chuong1: 3, chuong4: 3, chuong5: 4 },
+        matrix: { chuong1: 5, chuong2: 7, chuong3: 8, chuong4: 7, chuong5: 6, chuong6: 7 },
         note: 'trắc nghiệm ngẫu nhiên bao quát 6 chương'
     },
     topics: [
