@@ -856,15 +856,15 @@
                     </div>` : '';
 
                 return `
-                    <div class="${rowCl}">
+                    <div class="${rowCl}" data-tf-idx="${sIdx}">
                         <div class="tf-statement-main">
                             <div class="tf-statement-text">
                                 <span class="tf-statement-letter">${letters[sIdx] || (sIdx + 1)})</span>
                                 <span>${esc(st.text)}</span>
                             </div>
                             <div class="tf-btn-group">
-                                <button type="button" class="${trueBtnCl}" onclick="Quiz.selectTF(${sIdx}, true)">Đúng</button>
-                                <button type="button" class="${falseBtnCl}" onclick="Quiz.selectTF(${sIdx}, false)">Sai</button>
+                                <button type="button" class="${trueBtnCl}" data-tf-val="true" onclick="Quiz.selectTF(${sIdx}, true)">Đúng</button>
+                                <button type="button" class="${falseBtnCl}" data-tf-val="false" onclick="Quiz.selectTF(${sIdx}, false)">Sai</button>
                             </div>
                         </div>
                         ${explainBlock}
@@ -901,7 +901,7 @@
                 const letter = 'ABCDEF'[k] || String(k + 1);
                 const body = stripOptionLabel(text);
                 return `
-                    <div class="${cl}" onclick="Quiz.select(${k})">
+                    <div class="${cl}" data-opt-idx="${k}" onclick="Quiz.select(${k})">
                         <span class="option-letter">${letter}</span>
                         <span class="option-content">${esc(body)}</span>
                     </div>`;
@@ -929,16 +929,123 @@
         renderPalette();
     }
 
+    function paletteClassFor(q, i) {
+        const verified = isGraded(q);
+        const fullyAnswered = isQuestionAnswered(q, answers[i]);
+        const partial = isQuestionPartial(q, answers[i]);
+        const sc = countQuestionScore(q, answers[i]);
+        const ok = sc.total > 0 && sc.correct === sc.total;
+
+        let cl = 'palette-btn';
+        if (i === idx) cl += ' current';
+        if (flags[i]) cl += ' flagged';
+        if (fullyAnswered) {
+            cl += ' answered';
+            if ((reviewing || mode === 'practice') && verified) {
+                if (ok) cl += ' correct';
+                else if (isCaseTF(q) && sc.correct > 0) cl += ' partial-score';
+                else cl += ' incorrect';
+            }
+        } else if (partial) {
+            cl += ' partial';
+            if (reviewing && verified) cl += sc.correct > 0 ? ' partial-score' : ' incorrect';
+        } else if (reviewing && verified) {
+            cl += ' incorrect';
+        }
+        return cl;
+    }
+
+    function updateProgressAndLiveStats() {
+        const answeredCount = quiz.filter((q, i) => isQuestionAnswered(q, answers[i])).length;
+        const pct = quiz.length > 0 ? Math.round((answeredCount / quiz.length) * 100) : 0;
+        const progEl = $('side-progress');
+        if (progEl) progEl.textContent = `${answeredCount}/${quiz.length} (${pct}%)`;
+        const fillEl = $('q-progress-fill');
+        if (fillEl) fillEl.style.width = `${pct}%`;
+
+        const liveStatsEl = $('side-live-stats');
+        if (!liveStatsEl) return;
+        if (reviewing || mode === 'practice') {
+            let okCnt = 0, badCnt = 0;
+            quiz.forEach((q, i) => {
+                if (!isGraded(q)) return;
+                if (isCaseTF(q)) {
+                    const ansArr = Array.isArray(answers[i]) ? answers[i] : [];
+                    q.statements.forEach((st, si) => {
+                        if (ansArr[si] === true || ansArr[si] === false) {
+                            if (ansArr[si] === Boolean(st.answer)) okCnt++;
+                            else badCnt++;
+                        } else if (reviewing) {
+                            badCnt++;
+                        }
+                    });
+                } else if (answers[i] !== null) {
+                    if (answers[i] === q.correctIndex) okCnt++;
+                    else badCnt++;
+                } else if (reviewing) {
+                    badCnt++;
+                }
+            });
+            liveStatsEl.style.display = 'flex';
+            liveStatsEl.innerHTML = `
+                <span class="live-stat-pill is-ok">Đúng: ${okCnt}</span>
+                <span class="live-stat-pill is-bad">Sai: ${badCnt}</span>`;
+        } else {
+            liveStatsEl.style.display = 'none';
+        }
+    }
+
+    function updatePaletteItemInPlace(qIdx) {
+        updateProgressAndLiveStats();
+        const btn = document.querySelector(`.palette-btn[data-q-idx="${qIdx}"]`);
+        if (btn && quiz[qIdx]) {
+            btn.className = paletteClassFor(quiz[qIdx], qIdx);
+        }
+    }
+
+    function deferSessionCheck() {
+        if (window.QuizAuth && QuizAuth.checkActiveSession) {
+            setTimeout(() => {
+                QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+            }, 0);
+        }
+    }
+
     function select(k) {
         if (reviewing) return;
         const q = quiz[idx];
         if (isCaseTF(q)) return;
-        if (mode === 'practice' && answers[idx] !== null && isGraded(q)) return;
+        const verified = isGraded(q);
+        if (mode === 'practice' && answers[idx] !== null && verified) return;
         answers[idx] = k;
-        loadQuestion(idx);
-        if (window.QuizAuth && QuizAuth.checkActiveSession) {
-            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+
+        const revealed = verified && mode === 'practice';
+        const optNodes = document.querySelectorAll('#options-list .option-item[data-opt-idx]');
+        if (optNodes.length === q.options.length) {
+            optNodes.forEach(node => {
+                const optIdx = parseInt(node.getAttribute('data-opt-idx'), 10);
+                const isSel = optIdx === k;
+                let cl = 'option-item' + (isSel ? ' selected' : '');
+                if (revealed) {
+                    cl += ' locked';
+                    if (optIdx === q.correctIndex) cl += ' correct';
+                    else if (isSel) cl += ' incorrect';
+                }
+                node.className = cl;
+            });
+            const fb = $('practice-feedback');
+            if (fb && revealed) {
+                const topic = TOPICS.find(t => t.id === q.category);
+                const ok = k === q.correctIndex;
+                fb.classList.remove('is-correct', 'is-incorrect');
+                fb.classList.add('show', ok ? 'is-correct' : 'is-incorrect');
+                fb.innerHTML = buildDynamicFeedbackHtml(q, k, topic);
+            }
+            updatePaletteItemInPlace(idx);
+        } else {
+            loadQuestion(idx);
         }
+        deferSessionCheck();
     }
 
     function selectTF(sIdx, val) {
@@ -949,72 +1056,91 @@
             answers[idx] = new Array(q.statements.length).fill(null);
         }
         if (mode === 'practice' && (answers[idx][sIdx] === true || answers[idx][sIdx] === false)) return;
-        answers[idx][sIdx] = Boolean(val);
-        loadQuestion(idx);
-        if (window.QuizAuth && QuizAuth.checkActiveSession) {
-            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
+        const boolVal = Boolean(val);
+        answers[idx][sIdx] = boolVal;
+
+        // Surgical in-place DOM update (0ms latency, zero scroll jump, zero passage reflow)
+        const row = document.querySelector(`#options-list .tf-statement-row[data-tf-idx="${sIdx}"]`);
+        if (row) {
+            const st = q.statements[sIdx];
+            const revealSub = mode === 'practice';
+            const isCorrect = boolVal === Boolean(st.answer);
+            row.className = 'tf-statement-row' + (revealSub ? (isCorrect ? ' is-correct' : ' is-incorrect') : '');
+
+            const btnTrue = row.querySelector('.tf-btn[data-tf-val="true"]');
+            const btnFalse = row.querySelector('.tf-btn[data-tf-val="false"]');
+            if (btnTrue) {
+                btnTrue.className = ['tf-btn', 'tf-btn-true',
+                    boolVal === true ? 'selected' : '',
+                    revealSub && st.answer === true ? 'correct' : '',
+                    revealSub && boolVal === true && st.answer !== true ? 'incorrect' : '',
+                    revealSub ? 'locked' : ''
+                ].filter(Boolean).join(' ');
+            }
+            if (btnFalse) {
+                btnFalse.className = ['tf-btn', 'tf-btn-false',
+                    boolVal === false ? 'selected' : '',
+                    revealSub && st.answer === false ? 'correct' : '',
+                    revealSub && boolVal === false && st.answer !== false ? 'incorrect' : '',
+                    revealSub ? 'locked' : ''
+                ].filter(Boolean).join(' ');
+            }
+
+            if (revealSub) {
+                let expEl = row.querySelector('.tf-statement-explain');
+                if (!expEl) {
+                    expEl = document.createElement('div');
+                    row.appendChild(expEl);
+                }
+                expEl.className = `tf-statement-explain ${isCorrect ? 'is-ok' : 'is-bad'}`;
+                expEl.innerHTML = `<strong>${isCorrect ? 'Chính xác' : 'Chưa chính xác'} — Đáp án đúng: ${st.answer ? 'Đúng' : 'Sai'}.</strong>${st.explain ? ` ${esc(st.explain)}` : ''}`;
+
+                const curAns = answers[idx];
+                const allDone = curAns.every(v => v === true || v === false);
+                if (allDone) {
+                    const correctSubCount = q.statements.reduce((acc, s, i) => acc + (curAns[i] === Boolean(s.answer) ? 1 : 0), 0);
+                    const allOk = correctSubCount === q.statements.length;
+                    const fb = $('practice-feedback');
+                    if (fb) {
+                        const topic = TOPICS.find(t => t.id === q.category);
+                        const sourceMeta = FEEDBACK_INFO(q, topic);
+                        fb.classList.remove('is-correct', 'is-incorrect');
+                        fb.classList.add('show', allOk ? 'is-correct' : 'is-incorrect');
+                        fb.innerHTML = `
+                            <div class="fb-title ${allOk ? 'is-ok' : 'is-bad'}">Kết quả bài tình huống: Đúng ${correctSubCount} / ${q.statements.length} nhận định</div>
+                            ${sourceMeta ? `<div class="fb-meta">${esc(sourceMeta)}</div>` : ''}`;
+                    }
+                }
+            }
+            updatePaletteItemInPlace(idx);
+        } else {
+            loadQuestion(idx);
         }
+        deferSessionCheck();
     }
 
     function toggleFlag() {
         flags[idx] = !flags[idx];
-        loadQuestion(idx);
+        const flagBtn = $('btn-flag');
+        if (flagBtn) {
+            flagBtn.classList.toggle('active', flags[idx]);
+            flagBtn.textContent = flags[idx] ? 'Bỏ cờ đánh dấu' : 'Đặt cờ xem lại';
+        }
+        updatePaletteItemInPlace(idx);
     }
 
     function nav(delta) {
-        if (window.QuizAuth && QuizAuth.checkActiveSession) {
-            QuizAuth.checkActiveSession({ minIntervalMs: 10000 }).catch(() => {});
-        }
+        deferSessionCheck();
         const next = idx + delta;
         if (next >= 0 && next < quiz.length) loadQuestion(next);
         else if (next >= quiz.length) reviewing ? toTopics() : submit(false);
     }
 
     function renderPalette() {
-        const answeredCount = quiz.filter((q, i) => isQuestionAnswered(q, answers[i])).length;
-        const pct = quiz.length > 0 ? Math.round((answeredCount / quiz.length) * 100) : 0;
-        const progEl = $('side-progress');
-        if (progEl) progEl.textContent = `${answeredCount}/${quiz.length} (${pct}%)`;
-        const fillEl = $('q-progress-fill');
-        if (fillEl) fillEl.style.width = `${pct}%`;
-
-        const liveStatsEl = $('side-live-stats');
-        if (liveStatsEl) {
-            if (reviewing || mode === 'practice') {
-                let okCnt = 0, badCnt = 0;
-                quiz.forEach((q, i) => {
-                    if (!isGraded(q)) return;
-                    if (isCaseTF(q)) {
-                        const ansArr = Array.isArray(answers[i]) ? answers[i] : [];
-                        q.statements.forEach((st, si) => {
-                            if (ansArr[si] === true || ansArr[si] === false) {
-                                if (ansArr[si] === Boolean(st.answer)) okCnt++;
-                                else badCnt++;
-                            } else if (reviewing) {
-                                badCnt++;
-                            }
-                        });
-                    } else if (answers[i] !== null) {
-                        if (answers[i] === q.correctIndex) okCnt++;
-                        else badCnt++;
-                    } else if (reviewing) {
-                        badCnt++;
-                    }
-                });
-                liveStatsEl.style.display = 'flex';
-                liveStatsEl.innerHTML = `
-                    <span class="live-stat-pill is-ok">Đúng: ${okCnt}</span>
-                    <span class="live-stat-pill is-bad">Sai: ${badCnt}</span>`;
-            } else {
-                liveStatsEl.style.display = 'none';
-            }
-        }
+        updateProgressAndLiveStats();
 
         let html = '';
         quiz.forEach((q, i) => {
-            const verified = isGraded(q);
-            const fullyAnswered = isQuestionAnswered(q, answers[i]);
-            const partial = isQuestionPartial(q, answers[i]);
             const sc = countQuestionScore(q, answers[i]);
             const ok = sc.total > 0 && sc.correct === sc.total;
 
@@ -1023,23 +1149,7 @@
                 if (reviewFilter === 'incorrect' && ok) return;
                 if (reviewFilter === 'flagged' && !flags[i]) return;
             }
-            let cl = 'palette-btn';
-            if (i === idx) cl += ' current';
-            if (flags[i]) cl += ' flagged';
-            if (fullyAnswered) {
-                cl += ' answered';
-                if ((reviewing || mode === 'practice') && verified) {
-                    if (ok) cl += ' correct';
-                    else if (isCaseTF(q) && sc.correct > 0) cl += ' partial-score';
-                    else cl += ' incorrect';
-                }
-            } else if (partial) {
-                cl += ' partial';
-                if (reviewing && verified) cl += sc.correct > 0 ? ' partial-score' : ' incorrect';
-            } else if (reviewing && verified) {
-                cl += ' incorrect';
-            }
-            html += `<div class="${cl}" onclick="Quiz.go(${i})">${i + 1}</div>`;
+            html += `<div class="${paletteClassFor(q, i)}" data-q-idx="${i}" onclick="Quiz.go(${i})">${i + 1}</div>`;
         });
         $('palette-grid').innerHTML = html ||
             '<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); font-size: 0.8rem; padding: 12px 0;">Không có câu hỏi thỏa mãn bộ lọc.</div>';
