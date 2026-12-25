@@ -1205,24 +1205,6 @@
         const allCourses = getAllCourses();
         const isHome = !activePageId || activePageId === 'home';
 
-        const multilevelCoursesHtml = COURSE_CATALOG.map(group => {
-            const subItems = group.courses.map(c => `
-                <a href="${c.href}" class="nav-subdropdown-link${c.id === activePageId ? ' active' : ''}">
-                    <span class="nav-sublink-title">${escHtml(c.title)}</span>
-                </a>
-            `).join('');
-
-            return `
-                <div class="nav-dropdown-group">
-                    <div class="nav-dropdown-parent">
-                        <span class="nav-parent-title">${escHtml(group.categoryName)}</span>
-                        <span class="nav-pill-count">${group.courses.length}</span>
-                    </div>
-                    <div class="nav-subdropdown">${subItems}</div>
-                </div>
-            `;
-        }).join('');
-
         const quickExamHtml = allCourses.map(c => `
             <a href="${c.href}?autoExam=1" class="nav-quick-link">
                 <span class="nav-sublink-title">${escHtml(c.title)}</span>
@@ -1245,14 +1227,6 @@
 
                 <nav class="navbar-menu" aria-label="Điều hướng chính">
                     <a href="home.html" class="nav-item-link${isHome ? ' active' : ''}">Trang chủ</a>
-
-                    <div class="nav-item-dropdown">
-                        <button type="button" class="nav-item-link nav-dropdown-trigger${!isHome ? ' active' : ''}">
-                            <span>Học phần ôn tập</span>
-                            <span class="nav-pill-count">${allCourses.length} môn</span>
-                        </button>
-                        <div class="nav-dropdown-menu">${multilevelCoursesHtml}</div>
-                    </div>
 
                     <div class="nav-item-dropdown">
                         <button type="button" class="nav-item-link nav-dropdown-trigger">
