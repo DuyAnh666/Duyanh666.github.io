@@ -10,7 +10,7 @@ window.QUESTIONS = [
       "D. Không trung tâm, đặc trưng"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Trung tâm, đặc trưng\"."
+    "explain": "Hoạt động dạy và hoạt động học là hai thành tố trung tâm vì trực tiếp quyết định kết quả dạy học, đồng thời mang tính đặc trưng phân biệt quá trình dạy học với các quá trình xã hội khác."
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn chủ yếu"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mâu thuẫn cơ bản\"."
+    "explain": "Mâu thuẫn cơ bản (giữa yêu cầu, nhiệm vụ học tập ngày càng cao với trình độ nhận thức hiện có của học sinh) là dạng mâu thuẫn cốt lõi, xuyên suốt và trực tiếp chi phối sự vận động của quá trình dạy học."
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@ window.QUESTIONS = [
       "D. Định hướng và tích cực thực hiện hoạt động học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Tổ chức và định hướng hoạt động học\"."
+    "explain": "Giáo viên giữ vai trò chủ đạo bằng cách tổ chức, điều khiển và định hướng hoạt động nhận thức của học sinh, không làm thay hay trực tiếp thực hiện hoạt động học thay người học."
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@ window.QUESTIONS = [
       "D. quá trình tổ chức cho học sinh làm tự học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"quá trình tổ chức các hoạt động học tập cho học sinh\"."
+    "explain": "Bản chất của quá trình dạy học là quá trình tổ chức hoạt động nhận thức, học tập mang tính độc đáo cho học sinh dưới vai trò chủ đạo của giáo viên, chứ không chỉ truyền thụ kiến thức một chiều."
   },
   {
     "id": 5,
@@ -88,7 +88,7 @@ window.QUESTIONS = [
       "D. Định hướng"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Chủ động\"."
+    "explain": "Trong quá trình dạy học hiện đại, học sinh là chủ thể nhận thức nên giữ vai trò chủ động, tích cực tự giác chiếm lĩnh tri thức; còn các vai trò chủ đạo, điều khiển, định hướng thuộc về giáo viên."
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn chủ yếu"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mâu thuẫn cơ bản\"."
+    "explain": "Giải quyết mâu thuẫn cơ bản giữa yêu cầu, nhiệm vụ học tập mới với khả năng nhận thức hiện tại của học sinh tạo ra động lực chủ yếu thúc đẩy quá trình dạy học phát triển liên tục."
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@ window.QUESTIONS = [
       "D. mâu thuẫn giữa môi trường giáo dục nhà trường và môi trường lớp học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"mâu thuẫn giữa các thành tố của quá trình dạy học với nhau\"."
+    "explain": "Mâu thuẫn bên trong phát sinh giữa các thành tố cấu thành ngay trong bản thân quá trình dạy học (như mục tiêu, nội dung, phương pháp, dạy và học), khác với mâu thuẫn bên ngoài giữa dạy học và điều kiện xã hội."
   },
   {
     "id": 10,
@@ -127,7 +127,7 @@ window.QUESTIONS = [
       "D. trách nhiệm và trung thực"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"cảm xúc và kinh nghiệm sẵn có\"."
+    "explain": "Học tập qua trải nghiệm lấy vốn cảm xúc và kinh nghiệm sẵn có của người học làm điểm tựa để trực tiếp tham gia hoạt động thực tiễn, từ đó phản ánh và kiến tạo tri thức mới."
   },
   {
     "id": 11,
@@ -140,7 +140,7 @@ window.QUESTIONS = [
       "D. riêng biệt"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"độc đáo\"."
+    "explain": "Hoạt động học tập của học sinh mang tính độc đáo vì giúp người học tái tạo lại tri thức khoa học vốn đã có của nhân loại trong thời gian ngắn, dưới sự dẫn dắt tối ưu của giáo viên."
   },
   {
     "id": 12,
@@ -153,7 +153,7 @@ window.QUESTIONS = [
       "D. nêu vấn đề học tập"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"giải quyết mâu thuẫn vốn có\"."
+    "explain": "Mọi sự vận động và phát triển đều bắt nguồn từ mâu thuẫn; do đó động lực của quá trình dạy học chính là kết quả của việc phát hiện và giải quyết các mâu thuẫn vốn có bên trong quá trình ấy."
   },
   {
     "id": 13,
@@ -166,7 +166,7 @@ window.QUESTIONS = [
       "D. chưa có sẵn và mới với học sinh"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"đã có sẵn và mới với học sinh\"."
+    "explain": "Khác với nhà khoa học tìm ra chân lý chưa từng tồn tại, học sinh tiếp nhận hệ thống tri thức khoa học đã được nhân loại tích lũy sẵn nhưng còn mới mẻ đối với nhận thức của bản thân."
   },
   {
     "id": 14,
@@ -179,7 +179,7 @@ window.QUESTIONS = [
       "D. độc lập"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"độc đáo\"."
+    "explain": "Hoạt động nhận thức của học sinh có tính độc đáo bởi diễn ra trong điều kiện sư phạm thuận lợi, đi theo con đường ngắn nhất đã được gia công sư phạm mà không phải dò dẫm thử sai như nhà khoa học."
   },
   {
     "id": 15,
@@ -192,7 +192,7 @@ window.QUESTIONS = [
       "D. đồng đẳng"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"biện chứng\"."
+    "explain": "Người dạy và người học gắn bó trong mối quan hệ biện chứng, tác động qua lại và quy định lẫn nhau: hoạt động dạy định hướng hoạt động học, còn hoạt động học phản hồi để điều chỉnh hoạt động dạy."
   },
   {
     "id": 16,
@@ -205,7 +205,7 @@ window.QUESTIONS = [
       "D. Chủ động"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"Chủ động\"."
+    "explain": "Là chủ thể trực tiếp kiến tạo tri thức và rèn luyện năng lực, học sinh giữ vai trò chủ động đối với việc học của bản thân; trong khi đó vai trò chủ đạo thuộc về giáo viên."
   },
   {
     "id": 17,
@@ -218,7 +218,7 @@ window.QUESTIONS = [
       "D. Nắm vững tri thức và thao tác kĩ năng thành thạo"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Nắm vững tri thức và thao tác tư duy thành thạo\"."
+    "explain": "Phát triển trí tuệ trong dạy học được đặc trưng bởi hai dấu hiệu gắn kết: mức độ nắm vững hệ thống tri thức khoa học và sự thành thạo các thao tác tư duy (phân tích, tổng hợp, khái quát hóa...)."
   },
   {
     "id": 18,
@@ -231,7 +231,7 @@ window.QUESTIONS = [
       "D. khó hơn nhiều so với khả năng nhận thức của học sinh"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"khó hơn một chút so với khả năng nhận thức của học sinh\"."
+    "explain": "Yêu cầu, nhiệm vụ học tập phải cao hơn một chút so với trình độ hiện có (nằm trong vùng phát triển gần nhất) để học sinh đủ sức nỗ lực vượt qua; quá dễ không tạo động lực, còn quá khó gây bế tắc."
   },
   {
     "id": 19,
@@ -244,7 +244,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn không cơ bản"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mâu thuẫn cơ bản\"."
+    "explain": "Chỉ khi mâu thuẫn cơ bản được giải quyết đúng cách, trình độ nhận thức của học sinh mới được nâng lên tầm cao mới, tạo điều kiện nền tảng cho quá trình dạy học tiếp tục phát triển."
   },
   {
     "id": 20,
@@ -257,7 +257,7 @@ window.QUESTIONS = [
       "D. logic quá trình dạy học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"logic quá trình dạy học\"."
+    "explain": "Tích cực hóa hoạt động nhận thức (kích thích động cơ, hứng thú học tập) là một khâu quan trọng trong logic của quá trình dạy học, giúp khởi phát và duy trì sự tham gia tự giác của học sinh."
   },
   {
     "id": 21,
@@ -283,7 +283,7 @@ window.QUESTIONS = [
       "D. A và B"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"A và B\"."
+    "explain": "Quá trình dạy học thực hiện các nhiệm vụ cơ bản gồm giáo dưỡng (tổ chức lĩnh hội kiến thức, rèn luyện kĩ năng), phát triển trí tuệ và giáo dục phẩm chất; còn củng cố chỉ là một khâu trong logic dạy học."
   },
   {
     "id": 23,
@@ -309,7 +309,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính vừa sức"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"Nguyên tắc đảm bảo tính vừa sức\"."
+    "explain": "Nguyên tắc đảm bảo tính vừa sức đòi hỏi nội dung, phương pháp và yêu cầu dạy học phải phù hợp với đặc điểm tâm sinh lí, khả năng nhận thức chung của lớp và trình độ riêng của từng học sinh."
   },
   {
     "id": 25,
@@ -322,7 +322,7 @@ window.QUESTIONS = [
       "D. kết quả dự kiến về chất lượng dạy học môn học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"kết quả học tập mong đợi đối với học sinh\"."
+    "explain": "Mục tiêu dạy học xác định cụ thể kết quả học tập mong đợi về kiến thức, kĩ năng, phẩm chất và năng lực mà học sinh cần đạt được sau một bài học, môn học hay cấp học."
   },
   {
     "id": 26,
@@ -335,7 +335,7 @@ window.QUESTIONS = [
       "D. Đánh giá"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Chỉ đạo\"."
+    "explain": "Nguyên tắc dạy học là những luận điểm cơ bản có tính quy luật, giữ vai trò chỉ đạo toàn bộ hoạt động dạy và học của giáo viên, học sinh nhằm đảm bảo đạt được mục tiêu giáo dục."
   },
   {
     "id": 27,
@@ -348,7 +348,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo sự thống nhất giữa lý luận và thực tiễn"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Nguyên tắc đảm bảo sự thống nhất giữa vai trò chủ đạo của giáo viên và vai trò chủ động của học sinh\"."
+    "explain": "Việc giáo viên không làm thay, làm hộ nhằm tôn trọng tính tự giác, tích cực của người học, thể hiện rõ nguyên tắc thống nhất giữa vai trò chủ đạo của giáo viên và vai trò chủ động của học sinh."
   },
   {
     "id": 28,
@@ -361,7 +361,7 @@ window.QUESTIONS = [
       "D. nhiệm vụ dạy học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"nhiệm vụ dạy học\"."
+    "explain": "Hình thành và phát triển thế giới quan khoa học, phẩm chất đạo đức thuộc nhiệm vụ giáo dục — một trong ba nhiệm vụ cốt lõi của quá trình dạy học bên cạnh nhiệm vụ giáo dưỡng và phát triển trí tuệ."
   },
   {
     "id": 29,
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Mối quan hệ biện chứng giữa nội dung dạy học với người dạy và người học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mối quan hệ biện chứng giữa người dạy và người học\"."
+    "explain": "Quy luật cơ bản của quá trình dạy học phản ánh mối quan hệ biện chứng giữa hoạt động dạy của giáo viên và hoạt động học của học sinh, bởi đây là hai thành tố trung tâm quyết định mọi kết quả."
   },
   {
     "id": 30,
@@ -387,7 +387,7 @@ window.QUESTIONS = [
       "D. Đảm bảo sự thống nhất giữa vai trò chủ đạo của người dạy và vai trò chủ động của người học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Đảm bảo sự thống nhất giữa lý luận và thực tiễn\"."
+    "explain": "Nguyên tắc thống nhất giữa lý luận và thực tiễn yêu cầu dạy học gắn kiến thức lý thuyết với đời sống, giúp học sinh hiểu giá trị thực tế và biết vận dụng tri thức vào giải quyết vấn đề cuộc sống."
   },
   {
     "id": 31,
@@ -400,7 +400,7 @@ window.QUESTIONS = [
       "D. A và B"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"A và B\"."
+    "explain": "Nội dung dạy học bao gồm 4 thành phần hữu cơ: hệ thống tri thức khoa học, hệ thống kĩ năng kĩ xảo, hệ thống kinh nghiệm hoạt động sáng tạo và hệ thống chuẩn mực thái độ đối với thế giới."
   },
   {
     "id": 32,
@@ -413,7 +413,7 @@ window.QUESTIONS = [
       "D. nguyên lý.................chỉ đạo"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"qui luật.................chỉ đạo\"."
+    "explain": "Nguyên tắc dạy học là những luận điểm có tính quy luật được đúc kết từ bản chất quá trình dạy học, giữ vai trò chỉ đạo việc lựa chọn nội dung, phương pháp và hình thức tổ chức dạy học."
   },
   {
     "id": 33,
@@ -426,7 +426,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo chuyển từ quá trình dạy- học sang quá trình dạy- tự học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Nguyên tắc đảm bảo sự thống nhất biện chứng giữa lý luận và thực tiễn\"."
+    "explain": "Khi tổ chức cho học sinh vận dụng kiến thức đã học vào giải quyết các tình huống thực tiễn, giáo viên đang thực hiện nguyên tắc đảm bảo sự thống nhất biện chứng giữa lý luận và thực tiễn."
   },
   {
     "id": 34,
@@ -439,7 +439,7 @@ window.QUESTIONS = [
       "D. Đảm bảo sự thống nhất biện chứng giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Đảm bảo sự thống nhất biện chứng giữa vai trò chủ đạo của người dạy và vai trò chủ động của người học\"."
+    "explain": "Giáo viên chỉ dẫn dắt, tổ chức chứ không làm thay học sinh là biểu hiện trực tiếp của nguyên tắc thống nhất biện chứng giữa vai trò chủ đạo của người dạy và vai trò chủ động của người học."
   },
   {
     "id": 35,
@@ -452,7 +452,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo chuyển từ quá trình dạy- học sang quá trình dạy- tự học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Nguyên tắc đảm bảo sự cảm xúc tích cực trong dạy học\"."
+    "explain": "Nguyên tắc đảm bảo cảm xúc tích cực trong dạy học yêu cầu xây dựng môi trường học tập thân thiện, an toàn, tránh gây căng thẳng tâm lí để học sinh hứng thú và tự tin tham gia học tập."
   },
   {
     "id": 36,
@@ -465,7 +465,7 @@ window.QUESTIONS = [
       "D. Thuyết Đa trí tuệ"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án B: \"Thuyết Hành vi\"."
+    "explain": "Thuyết Hành vi quan niệm học tập là quá trình thay đổi hành vi có thể quan sát được thông qua việc củng cố các phản ứng đúng trước kích thích, ít đi sâu vào quá trình tư duy bên trong."
   },
   {
     "id": 37,
@@ -478,7 +478,7 @@ window.QUESTIONS = [
       "D. Thuyết Đa trí tuệ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết Hành vi\"."
+    "explain": "Thuyết Hành vi giải thích việc học dựa trên cơ chế kích thích - phản ứng (S - R), trong đó các hành vi học tập mong muốn được hình thành và củng cố thông qua thưởng, phạt và luyện tập lặp lại."
   },
   {
     "id": 38,
@@ -491,7 +491,7 @@ window.QUESTIONS = [
       "D. Thuyết đa trí tuệ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết nhận thức\"."
+    "explain": "Thuyết Nhận thức xem học tập là quá trình xử lí thông tin tích cực bên trong trí não nhằm tổ chức lại cấu trúc nhận thức và giải quyết vấn đề, thay vì chỉ phản ứng máy móc theo kích thích."
   },
   {
     "id": 39,
@@ -504,7 +504,7 @@ window.QUESTIONS = [
       "D. Thuyết hoạt động"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án B: \"Thuyết kiến tạo\"."
+    "explain": "Thuyết Kiến tạo khẳng định tri thức không thể truyền thụ nguyên xi từ ngoài vào mà do mỗi cá nhân tự kiến tạo, tự hình thành dựa trên kinh nghiệm sẵn có và sự tương tác tích cực với môi trường."
   },
   {
     "id": 40,
@@ -530,7 +530,7 @@ window.QUESTIONS = [
       "D. Thuyết đa trí tuệ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết kiến tạo\"."
+    "explain": "Trong Thuyết Kiến tạo, học tập gắn liền với hoạt động tự tìm kiếm, khám phá để người học chủ động xây dựng hiểu biết mới cho bản thân thay vì tiếp thu thụ động từ bài giảng."
   },
   {
     "id": 42,
@@ -543,7 +543,7 @@ window.QUESTIONS = [
       "D. Thuyết hoạt động"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết kiến tạo\"."
+    "explain": "Vì Thuyết Kiến tạo coi người học tự xây dựng tri thức qua trải nghiệm nên giáo viên có nhiệm vụ thiết kế môi trường học tập giàu tương tác, khuyến khích học sinh chủ động tìm tòi và khám phá."
   },
   {
     "id": 43,
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Thuyết nhận thức"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết kiến tạo\"."
+    "explain": "Thuyết Kiến tạo đặc biệt nhấn mạnh sự tương tác hai chiều giữa người học với môi trường học tập và cộng đồng xã hội, xem đây là điều kiện cốt yếu để cá nhân tự kiến tạo tri thức."
   },
   {
     "id": 44,
@@ -569,7 +569,7 @@ window.QUESTIONS = [
       "D. Thuyết đa trí tuệ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án C: \"Thuyết nhận thức\"."
+    "explain": "Thuyết Nhận thức tập trung nghiên cứu các quá trình tâm lí bên trong như tri giác, trí nhớ, tư duy; theo đó, kết quả học tập phụ thuộc trực tiếp vào chất lượng quá trình tư duy của học sinh."
   },
   {
     "id": 45,
@@ -582,7 +582,7 @@ window.QUESTIONS = [
       "D. Thuyết đa trí tuệ"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 3: Các lý thuyết học tập hiện đại), đáp án chính xác cho câu hỏi này là phương án B: \"Thuyết kiến tạo\"."
+    "explain": "Thuyết Kiến tạo cho rằng tri thức được hình thành qua tương tác chủ động của chủ thể với đối tượng và bối cảnh học tập, nên kết quả học phụ thuộc mạnh vào tính tích cực tương tác của cá nhân."
   },
   {
     "id": 46,
@@ -595,7 +595,7 @@ window.QUESTIONS = [
       "D. hình thức tổ chức dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"nội dung dạy học\"."
+    "explain": "Hệ thống kinh nghiệm hoạt động sáng tạo là một trong bốn thành phần cơ bản của nội dung dạy học, giúp học sinh biết vận dụng kiến thức linh hoạt để giải quyết các tình huống mới mẻ."
   },
   {
     "id": 47,
@@ -608,7 +608,7 @@ window.QUESTIONS = [
       "D. Phương pháp thuyết trình"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Phương pháp dạy học theo dự án\"."
+    "explain": "Dạy học theo dự án là phương pháp dạy học tích cực tiêu biểu vì đặt học sinh vào vai trò tự chủ lập kế hoạch, nghiên cứu, hợp tác và tạo ra sản phẩm gắn với thực tiễn."
   },
   {
     "id": 48,
@@ -621,7 +621,7 @@ window.QUESTIONS = [
       "D. Phương pháp dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Phương pháp dạy học Thuyết trình\"."
+    "explain": "Thuyết trình sử dụng lời nói của giáo viên làm phương tiện truyền đạt chính, nên yêu cầu cao về sự chuẩn xác, mạch lạc, truyền cảm của ngôn ngữ và phong cách trình bày thu hút người nghe."
   },
   {
     "id": 49,
@@ -647,7 +647,7 @@ window.QUESTIONS = [
       "D. phương pháp dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"nhiệm vụ dạy học\"."
+    "explain": "Phát triển trí tuệ (nâng cao năng lực tư duy, nhận thức độc lập, sáng tạo) là một trong ba nhiệm vụ cơ bản của quá trình dạy học, song hành cùng nhiệm vụ giáo dưỡng và nhiệm vụ giáo dục."
   },
   {
     "id": 51,
@@ -660,7 +660,7 @@ window.QUESTIONS = [
       "D. hình thức"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"cách thức\"."
+    "explain": "Phương pháp dạy học là tổ hợp các cách thức hoạt động thống nhất, phối hợp nhịp nhàng giữa giáo viên và học sinh nhằm thực hiện có hiệu quả các nhiệm vụ và mục tiêu dạy học đã đề ra."
   },
   {
     "id": 52,
@@ -673,7 +673,7 @@ window.QUESTIONS = [
       "D. hình thức tổ chức dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"nội dung dạy học\"."
+    "explain": "Hệ thống tri thức khoa học cùng hệ thống kỹ năng, kỹ xảo là hai thành phần nền tảng trong bốn thành phần cấu thành nội dung dạy học, đảm bảo trang bị học vấn phổ thông cho người học."
   },
   {
     "id": 53,
@@ -686,7 +686,7 @@ window.QUESTIONS = [
       "D. phương pháp dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"qui luật dạy học\"."
+    "explain": "Mối quan hệ biện chứng giữa hoạt động dạy và hoạt động học là mối liên hệ tất yếu, ổn định và lặp lại, cấu thành nội dung cốt lõi của quy luật cơ bản trong dạy học."
   },
   {
     "id": 54,
@@ -699,7 +699,7 @@ window.QUESTIONS = [
       "D. qui luật dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"nguyên tắc dạy học\"."
+    "explain": "Đảm bảo sự thống nhất biện chứng giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy là một trong những nguyên tắc dạy học cơ bản, giúp học sinh vừa nhớ chắc vừa vận dụng linh hoạt."
   },
   {
     "id": 55,
@@ -712,7 +712,7 @@ window.QUESTIONS = [
       "D. mục tiêu dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"nội dung dạy học\"."
+    "explain": "Chương trình dạy học cụ thể hóa nội dung dạy học thông qua hệ thống môn học, mục tiêu, mạch kiến thức và yêu cầu cần đạt ở từng lớp, từng cấp học theo quy định của nhà nước."
   },
   {
     "id": 56,
@@ -725,7 +725,7 @@ window.QUESTIONS = [
       "D. Phù hợp với phương pháp đánh giá"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Phù hợp với nội dung dạy học\"."
+    "explain": "Phương pháp dạy học chịu sự quy định trực tiếp của mục tiêu và nội dung bài học; vì vậy trước hết giáo viên phải lựa chọn phương pháp phù hợp với đặc trưng nội dung dạy học."
   },
   {
     "id": 57,
@@ -738,7 +738,7 @@ window.QUESTIONS = [
       "D. Phương pháp Thực hành"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Phương pháp Giải quyết vấn đề\"."
+    "explain": "Bản chất của phương pháp giải quyết vấn đề là giáo viên tạo ra tình huống có vấn đề để học sinh nhận biết mâu thuẫn nhận thức, đề xuất giả thuyết và tự lực tìm cách giải quyết."
   },
   {
     "id": 58,
@@ -751,7 +751,7 @@ window.QUESTIONS = [
       "D. hình thức tổ chức dạy học hiện đại"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"phương pháp dạy học hiện đại\"."
+    "explain": "Phương pháp dạy học hiện đại (dạy học tích cực) hướng tới lấy người học làm trung tâm: tối đa hóa sự chủ động tham gia của học sinh và giảm thiểu sự truyền đạt, áp đặt một chiều từ giáo viên."
   },
   {
     "id": 59,
@@ -764,7 +764,7 @@ window.QUESTIONS = [
       "D. Phương pháp Thực hành"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Phương pháp Trực quan\"."
+    "explain": "Phương pháp trực quan dựa trên việc sử dụng vật thật, mô hình, tranh ảnh, thí nghiệm nên yêu cầu cốt lõi là đảm bảo tính quan sát rõ ràng, chính xác để học sinh tri giác trực tiếp đối tượng."
   },
   {
     "id": 60,
@@ -777,7 +777,7 @@ window.QUESTIONS = [
       "D. phương tiện dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"các điều kiện xã hội\"."
+    "explain": "Mục tiêu dạy học không hình thành tự phát mà chịu sự quy định khách quan của các điều kiện kinh tế, chính trị, văn hóa và yêu cầu phát triển nguồn nhân lực của xã hội trong từng thời kì."
   },
   {
     "id": 61,
@@ -790,7 +790,7 @@ window.QUESTIONS = [
       "D. phương pháp dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"hình thức tổ chức dạy học\"."
+    "explain": "Kế hoạch giảng dạy môn học xác định cách phân bổ thời lượng, trình tự bài học và hình thức triển khai các tiết học trong năm, là biểu hiện cụ thể của hình thức tổ chức dạy học."
   },
   {
     "id": 62,
@@ -803,7 +803,7 @@ window.QUESTIONS = [
       "D. nội dung dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"hình thức tổ chức dạy học\"."
+    "explain": "B-Learning (Blended Learning — học tập kết hợp) là hình thức tổ chức dạy học hiện đại phối hợp giữa dạy học trực tiếp trên lớp với dạy học trực tuyến qua nền tảng công nghệ số."
   },
   {
     "id": 63,
@@ -816,7 +816,7 @@ window.QUESTIONS = [
       "D. Phương pháp Dạy học nhóm"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Phương pháp Vấn đáp\"."
+    "explain": "Khi sử dụng phương pháp vấn đáp, giáo viên cần chú ý khơi gợi tính tích cực của mọi cá nhân học sinh qua hệ thống câu hỏi vừa sức, tránh chỉ hỏi một vài em giỏi khiến số đông thụ động."
   },
   {
     "id": 64,
@@ -829,7 +829,7 @@ window.QUESTIONS = [
       "D. sử dụng các phương tiện dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"giải quyết mâu thuẫn cơ bản của quá trình dạy học\"."
+    "explain": "Để mâu thuẫn cơ bản trở thành động lực, nhiệm vụ học tập đặt ra phải xuất phát tự nhiên từ logic tiến trình dạy học, vừa sức và được học sinh ý thức như nhu cầu cần giải quyết."
   },
   {
     "id": 65,
@@ -842,7 +842,7 @@ window.QUESTIONS = [
       "D. Phương pháp Thực hành"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Phương pháp Thuyết trình\"."
+    "explain": "Trong phương pháp thuyết trình, lời nói là công cụ truyền tải thông tin chủ yếu nên giáo viên cần phát âm rõ ràng, chính xác, điều chỉnh tốc độ và âm lượng vừa phải để học sinh dễ tiếp thu."
   },
   {
     "id": 66,
@@ -855,7 +855,7 @@ window.QUESTIONS = [
       "D. sự khéo léo của người học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"thị giác của người học\"."
+    "explain": "Các phương tiện dạy học trực quan (tranh ảnh, mô hình, sơ đồ, vật thật, video) chủ yếu cung cấp hình ảnh cụ thể, tác động mạnh mẽ nhất đến thị giác để hỗ trợ học sinh hình thành biểu tượng."
   },
   {
     "id": 67,
@@ -868,7 +868,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn giữa phương tiện dạy học với nội dung dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mâu thuẫn giữa nội dung dạy học với điều kiện kinh tế- xã hội\"."
+    "explain": "Sự chênh lệch giữa yêu cầu của chương trình dạy học với khả năng đáp ứng của điều kiện kinh tế - xã hội địa phương thể hiện trực tiếp mâu thuẫn bên ngoài giữa nội dung dạy học và điều kiện xã hội."
   },
   {
     "id": 68,
@@ -881,7 +881,7 @@ window.QUESTIONS = [
       "D. Phát huy tính hiện đại của phương tiện dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Phát huy tính tích cực nhận thức cho người học\"."
+    "explain": "Đặc trưng cốt lõi phân biệt phương pháp dạy học tích cực với phương pháp truyền thống là tập trung phát huy tối đa tính tích cực, chủ động và sáng tạo nhận thức của người học."
   },
   {
     "id": 69,
@@ -894,7 +894,7 @@ window.QUESTIONS = [
       "D. B- Learning."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"B- Learning\"."
+    "explain": "B-Learning (dạy học kết hợp trực tiếp và trực tuyến) là hình thức tổ chức dạy học hiện đại gắn với công nghệ số; còn lên lớp, phụ đạo và tham quan là những hình thức tổ chức dạy học truyền thống."
   },
   {
     "id": 70,
@@ -907,7 +907,7 @@ window.QUESTIONS = [
       "D. Người dạy và người học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Qui luật dạy học\"."
+    "explain": "Nguyên tắc dạy học được xây dựng trên cơ sở nhận thức và vận dụng các quy luật khách quan của quá trình dạy học (cùng mục đích giáo dục và đặc điểm tâm sinh lí lứa tuổi)."
   },
   {
     "id": 71,
@@ -920,7 +920,7 @@ window.QUESTIONS = [
       "D. câu hỏi"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"câu hỏi\"."
+    "explain": "Bản chất của phương pháp vấn đáp là giáo viên xây dựng và sử dụng hệ thống câu hỏi dẫn dắt, gợi mở để đối thoại cùng học sinh, qua đó giúp các em tự rút ra tri thức mới."
   },
   {
     "id": 72,
@@ -933,7 +933,7 @@ window.QUESTIONS = [
       "D. Hình thức tổ chức dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Mục tiêu dạy học\"."
+    "explain": "Thành tố xác định trước kết quả học tập về kiến thức, kĩ năng, năng lực mà người học cần đạt được sau quá trình học tập chính là mục tiêu dạy học."
   },
   {
     "id": 73,
@@ -946,7 +946,7 @@ window.QUESTIONS = [
       "D. Qui luật về sự thống nhất biện chứng giữa các thành tố của quá trình dạy học với điều kiện xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Qui luật về sự thống nhất biện chứng giữa các thành tố của quá trình dạy học với nhau\"."
+    "explain": "Quá trình dạy học là một hệ thống toàn vẹn; việc đổi mới phương pháp đòi hỏi điều chỉnh đồng bộ mục tiêu, nội dung, phương tiện và đánh giá là tuân theo quy luật thống nhất biện chứng giữa các thành tố."
   },
   {
     "id": 74,
@@ -959,7 +959,7 @@ window.QUESTIONS = [
       "D. Phương pháp dạy học thực hành"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Phương pháp dạy học dựa vào dự án\"."
+    "explain": "Dạy học dựa vào dự án thuộc nhóm phương pháp dạy học tích cực vì đề cao tính tự lực, hợp tác và giải quyết nhiệm vụ thực tiễn; các phương pháp thuyết trình, vấn đáp, thực hành thuộc nhóm truyền thống."
   },
   {
     "id": 75,
@@ -972,7 +972,7 @@ window.QUESTIONS = [
       "D. mâu thuẫn giữa người dạy với người học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"mâu thuẫn giữa người dạy với người học\"."
+    "explain": "Xét ở bình diện hai chủ thể trung tâm, mâu thuẫn cơ bản của quá trình dạy học thể hiện ở mâu thuẫn giữa yêu cầu, nhiệm vụ do người dạy đặt ra với trình độ nhận thức hiện có của người học."
   },
   {
     "id": 76,
@@ -985,7 +985,7 @@ window.QUESTIONS = [
       "D. Phương pháp thuyết trình"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Phương pháp trực quan\"."
+    "explain": "Khi áp dụng phương pháp trực quan, các phương tiện minh họa không chỉ cần rõ ràng, chính xác về khoa học mà còn phải đảm bảo tính thẩm mỹ và tính giáo dục để tác động tích cực đến người học."
   },
   {
     "id": 77,
@@ -998,7 +998,7 @@ window.QUESTIONS = [
       "D. Phương pháp thực hành"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"Phương pháp thuyết trình\"."
+    "explain": "Trong phương pháp thuyết trình, việc kết hợp lời nói mạch lạc với ngôn ngữ cơ thể (ánh mắt, cử chỉ, nét mặt) giúp bài giảng sinh động, tăng sức thuyết phục và duy trì sự chú ý của học sinh."
   },
   {
     "id": 78,
@@ -1011,7 +1011,7 @@ window.QUESTIONS = [
       "D. Hoạt động học và kết quả dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Hoạt động dạy và hoạt động học\"."
+    "explain": "Quá trình dạy học mang tính chất hai mặt đặc trưng là hoạt động dạy của giáo viên và hoạt động học của học sinh; thiếu một trong hai mặt này thì quá trình dạy học không thể tồn tại."
   },
   {
     "id": 79,
@@ -1024,7 +1024,7 @@ window.QUESTIONS = [
       "D. không gian lớp học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án B: \"phương tiện trực quan\"."
+    "explain": "Hiệu quả của phương pháp trực quan phụ thuộc trực tiếp vào việc lựa chọn, chuẩn bị và khai thác đúng lúc, đúng chỗ các phương tiện trực quan để học sinh quan sát và rút ra bản chất tri thức."
   },
   {
     "id": 80,
@@ -1037,7 +1037,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn giữa mục tiêu dạy học với kết quả dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"Mâu thuẫn giữa hoạt động dạy với hoạt động học\"."
+    "explain": "Mâu thuẫn cơ bản của quá trình dạy học là mâu thuẫn giữa hoạt động dạy (với các yêu cầu, nhiệm vụ học tập mới) và hoạt động học (với khả năng nhận thức hiện tại của học sinh)."
   },
   {
     "id": 81,
@@ -1050,7 +1050,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn giữa nội dung dạy học với sự tiến bộ của khoa học- công nghệ"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án A: \"Mâu thuẫn giữa người dạy và người học\"."
+    "explain": "Giải quyết mâu thuẫn cơ bản giữa người dạy và người học (giữa yêu cầu sư phạm và năng lực nhận thức hiện có của học sinh) là nguồn gốc tạo nên động lực chủ yếu thúc đẩy quá trình dạy học."
   },
   {
     "id": 82,
@@ -1063,7 +1063,7 @@ window.QUESTIONS = [
       "D. không gian lớp học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án C: \"hệ thống câu hỏi\"."
+    "explain": "Trong phương pháp vấn đáp, chất lượng giờ học phụ thuộc chủ yếu vào việc thiết kế và sử dụng hệ thống câu hỏi logic, rõ ràng, vừa sức và giàu tính gợi mở cho tư duy học sinh."
   },
   {
     "id": 83,
@@ -1076,7 +1076,7 @@ window.QUESTIONS = [
       "D. thao tác hành động"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác cho câu hỏi này là phương án D: \"thao tác hành động\"."
+    "explain": "Kĩ thuật dạy học là những biện pháp, cách thức, thao tác hành động cụ thể của giáo viên và học sinh trong các tình huống nhỏ nhằm thực hiện và điều khiển hiệu quả một phương pháp dạy học."
   },
   {
     "id": 84,
@@ -1102,7 +1102,7 @@ window.QUESTIONS = [
       "D. hình thức tổ chức dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án A: \"quan điểm dạy học\"."
+    "explain": "Dạy học theo định hướng phát triển năng lực là một quan điểm dạy học tổng quát, định hướng việc thiết kế mục tiêu, nội dung, phương pháp và đánh giá chứ không phải một phương pháp hay kĩ thuật đơn lẻ."
   },
   {
     "id": 86,
@@ -1115,7 +1115,7 @@ window.QUESTIONS = [
       "D. Dạy học truyền thống"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án C: \"Dạy học trải nghiệm\"."
+    "explain": "Dạy học trải nghiệm có bản chất là đưa người học trực tiếp tham gia hoạt động thực tiễn trên cơ sở huy động hiểu biết và kinh nghiệm sẵn có, từ đó chiêm nghiệm để hình thành năng lực mới."
   },
   {
     "id": 87,
@@ -1128,7 +1128,7 @@ window.QUESTIONS = [
       "D. hình thức tổ chức dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án B: \"đánh giá kết quả học tập\"."
+    "explain": "Đánh giá kết quả học tập không chỉ xác nhận trình độ người học mà còn thực hiện chức năng phản hồi quan trọng: phát hiện ưu điểm, hạn chế để kịp thời điều chỉnh hoạt động dạy và học."
   },
   {
     "id": 88,
@@ -1141,7 +1141,7 @@ window.QUESTIONS = [
       "D. dạy học tiếp cận nội dung"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án C: \"dạy học tích hợp\"."
+    "explain": "Dạy học tích hợp kết nối kiến thức, kĩ năng giữa các phân môn hoặc môn học gần nhau quanh các chủ đề chung, giúp khắc phục tình trạng trùng lặp nội dung và hình thành cái nhìn tổng thể."
   },
   {
     "id": 89,
@@ -1154,7 +1154,7 @@ window.QUESTIONS = [
       "D. điều kiện cần và đủ"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án D: \"điều kiện cần và đủ\"."
+    "explain": "Kiến thức, kĩ năng và thái độ là ba thành tố nền tảng cấu thành năng lực, đóng vai trò điều kiện cần và đủ để cá nhân có thể thực hiện hiệu quả một hoạt động trong bối cảnh nhất định."
   },
   {
     "id": 90,
@@ -1167,7 +1167,7 @@ window.QUESTIONS = [
       "D. Phương pháp Quan sát"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án B: \"Phương pháp Dạy học dựa vào tình huống\"."
+    "explain": "Dạy học dựa vào tình huống đặt học sinh vào các bối cảnh gần với thực tế để phân tích, ra quyết định và xử lí vấn đề, qua đó trực tiếp hình thành và phát triển năng lực hành động."
   },
   {
     "id": 91,
@@ -1180,7 +1180,7 @@ window.QUESTIONS = [
       "D. dạy học lấy phương tiện trực quan làm trung tâm"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án A: \"dạy học lấy người học làm trung tâm\"."
+    "explain": "Dạy học lấy người học làm trung tâm tạo tối đa cơ hội cho học sinh trực tiếp tư duy, trao đổi và tham gia hoạt động học tập, chuyển vai trò của giáo viên từ truyền thụ sang tổ chức hướng dẫn."
   },
   {
     "id": 92,
@@ -1193,7 +1193,7 @@ window.QUESTIONS = [
       "D. dạy học tích cực"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án C: \"dạy học trải nghiệm\"."
+    "explain": "Theo chu trình học tập trải nghiệm của Kolb, quan sát - phản ánh (chiêm nghiệm lại trải nghiệm vừa diễn ra) là khâu thiết yếu giúp người học rút ra khái niệm và bài học kinh nghiệm."
   },
   {
     "id": 93,
@@ -1206,7 +1206,7 @@ window.QUESTIONS = [
       "D. Học tập đa phương tiện"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án A: \"Học tập trải nghiệm\"."
+    "explain": "Học tập trải nghiệm vận hành theo cơ chế người học huy động trực tiếp vốn hiểu biết, kinh nghiệm cá nhân vào hoạt động thực tiễn rồi phản ánh, khái quát hóa để kiến tạo tri thức mới."
   },
   {
     "id": 94,
@@ -1219,7 +1219,7 @@ window.QUESTIONS = [
       "D. Dạy học tiếp cận nội dung"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác cho câu hỏi này là phương án B: \"Dạy học tích hợp\"."
+    "explain": "Dạy học tích hợp vừa liên kết nội dung các môn học để tránh trùng lặp kiến thức, vừa rèn cho học sinh khả năng huy động tổng hợp kiến thức đa môn nhằm giải quyết vấn đề thực tiễn."
   },
   {
     "id": 95,
@@ -1232,7 +1232,7 @@ window.QUESTIONS = [
       "D. Cả A, B và C đều đúng"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+    "explain": "Đảm bảo thống nhất giữa cái cụ thể và cái trừu tượng đòi hỏi vận dụng linh hoạt cả hai chiều: đi từ trực quan cụ thể đến khái quát trừu tượng, từ trừu tượng về cụ thể và kết hợp hài hòa cả hai."
   },
   {
     "id": 96,
@@ -1245,7 +1245,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính vừa sức."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính thực tiễn\"."
+    "explain": "Nguyên tắc thống nhất giữa tính khoa học và tính thực tiễn đòi hỏi giáo viên vừa vững chuyên môn để đảm bảo chuẩn xác khoa học, vừa chắc nghiệp vụ để liên hệ, vận dụng sinh động vào thực tế."
   },
   {
     "id": 97,
@@ -1258,7 +1258,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo sự thống nhất giữa vai trò chỉ đạo của giáo viên và vai trò tự giác của học sinh."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo sự thống nhất giữa lý thuyết và thực hành\"."
+    "explain": "Tổ chức dạy học tại vườn trường, xưởng trường hay cơ sở sản xuất giúp học sinh trực tiếp đối chiếu bài học với lao động sản xuất, thể hiện rõ nguyên tắc thống nhất giữa lý thuyết và thực hành."
   },
   {
     "id": 98,
@@ -1271,7 +1271,7 @@ window.QUESTIONS = [
       "D. Chỉ tập trung vào việc truyền đạt kiến thức."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B\"."
+    "explain": "Để hài hòa vai trò chỉ đạo của giáo viên và tính tự giác của học sinh, giáo viên vừa không áp đặt ý kiến chủ quan, vừa không làm thay nhiệm vụ nhận thức mà học sinh có thể tự thực hiện."
   },
   {
     "id": 99,
@@ -1297,7 +1297,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính trực quan."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án A: \"Nguyên tắc đảm bảo tính vừa sức\"."
+    "explain": "Nguyên tắc đảm bảo tính vừa sức yêu cầu giáo viên lựa chọn nội dung, phương pháp đáp ứng trình độ chung của tập thể lớp đồng thời chú ý phân hóa phù hợp với đặc điểm riêng của từng cá nhân."
   },
   {
     "id": 101,
@@ -1310,7 +1310,7 @@ window.QUESTIONS = [
       "D. 5"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"4\"."
+    "explain": "Nội dung dạy học được cấu thành từ 4 thành phần chính: tri thức khoa học, kĩ năng kĩ xảo, kinh nghiệm hoạt động sáng tạo và hệ thống chuẩn mực thái độ đối với tự nhiên, xã hội, con người."
   },
   {
     "id": 102,
@@ -1323,7 +1323,7 @@ window.QUESTIONS = [
       "D. Tài liệu tham khảo."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Chương trình dạy học\"."
+    "explain": "Chương trình dạy học là văn bản pháp quy quy định danh mục các môn học, vị trí, mục đích, phạm vi nội dung và cấu trúc kiến thức của từng môn học ở mỗi cấp học trong nhà trường."
   },
   {
     "id": 103,
@@ -1336,7 +1336,7 @@ window.QUESTIONS = [
       "D. Các phương tiện trực quan được sử dụng trong dạy học."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Tổ hợp các cách thức hoạt động của thầy và trò để đạt được mục đích dạy học\"."
+    "explain": "Phương pháp dạy học không phải hoạt động đơn lẻ của riêng thầy hay trò, mà là tổ hợp các cách thức hoạt động phối hợp thống nhất giữa giáo viên và học sinh nhằm đạt mục đích dạy học."
   },
   {
     "id": 104,
@@ -1349,7 +1349,7 @@ window.QUESTIONS = [
       "D. Chứa đựng phép biện chứng giữa chủ thể và khách thể."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án C (\"Chỉ bao hàm mặt trí dục, không bao hàm mặt đức dục\") là đáp án chính xác."
+    "explain": "Phương pháp dạy học luôn mang tính thống nhất giữa trí dục và đức dục (vừa giúp chiếm lĩnh tri thức vừa giáo dục nhân cách), do đó nhận định chỉ bao hàm mặt trí dục là không đúng."
   },
   {
     "id": 105,
@@ -1362,7 +1362,7 @@ window.QUESTIONS = [
       "D. Phương pháp chỉ dành cho các môn khoa học xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Phương pháp mà phương tiện cơ bản là lời nói sinh động của giáo viên\"."
+    "explain": "Nhóm phương pháp dạy học dùng lời (thuyết trình, vấn đáp...) sử dụng lời nói sinh động, chuẩn xác của giáo viên làm phương tiện cơ bản để truyền đạt tri thức và dẫn dắt tư duy học sinh."
   },
   {
     "id": 106,
@@ -1375,7 +1375,7 @@ window.QUESTIONS = [
       "D. Đại học."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án A: \"Tiểu học\"."
+    "explain": "Giảng thuật (kể chuyện) sử dụng yếu tố trần thuật, mô tả giàu hình ảnh và cảm xúc, đặc biệt phù hợp với đặc điểm tư duy trực quan - hình tượng của học sinh bậc tiểu học."
   },
   {
     "id": 107,
@@ -1388,7 +1388,7 @@ window.QUESTIONS = [
       "D. Rèn luyện kĩ năng thực hành cho học sinh."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Chứa đựng yếu tố giải thích, minh họa và trả lời câu hỏi tại sao\"."
+    "explain": "Khác với giảng thuật thiên về kể và tả, giảng giải đặc trưng bởi việc phân tích, giải thích nguyên nhân, quy luật, minh họa bằng ví dụ cụ thể nhằm trả lời câu hỏi \"tại sao\" cho học sinh."
   },
   {
     "id": 108,
@@ -1401,7 +1401,7 @@ window.QUESTIONS = [
       "D. Vấn đáp kiểm tra đánh giá."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Vấn đáp gợi mở\"."
+    "explain": "Vấn đáp gợi mở (tìm tòi) được dùng khi giảng bài mới bằng hệ thống câu hỏi dẫn dắt logic để học sinh từng bước tự phát hiện và chiếm lĩnh kiến thức thay vì ôn tập hay kiểm tra lại bài cũ."
   },
   {
     "id": 109,
@@ -1414,7 +1414,7 @@ window.QUESTIONS = [
       "D. Đảm bảo sự phát triển toàn diện của học sinh."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án B: \"Đảm bảo dạy đúng, dạy đủ những tri thức khoa học đã được quy định\"."
+    "explain": "Nguyên tắc đảm bảo tính khoa học yêu cầu giáo viên truyền đạt chính xác, đầy đủ hệ thống tri thức khoa học chân chính đã được quy định, phản ánh đúng bản chất khách quan và tránh sai lệch."
   },
   {
     "id": 110,
@@ -1427,7 +1427,7 @@ window.QUESTIONS = [
       "D. Tập trung vào việc ghi nhớ các công thức và định lý."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Giúp học sinh hiểu rõ cơ sở khoa học của tri thức và mối liên hệ giữa chúng\"."
+    "explain": "Để học sinh nắm vững tri thức sâu sắc và bền vững, giáo viên cần giúp các em hiểu bản chất, cơ sở khoa học và mối liên hệ logic giữa các kiến thức thay vì học thuộc lòng máy móc."
   },
   {
     "id": 111,
@@ -1440,7 +1440,7 @@ window.QUESTIONS = [
       "D. Phương pháp trực quan."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Phương pháp nêu vấn đề và phương pháp thảo luận nhóm\"."
+    "explain": "Phương pháp nêu vấn đề và thảo luận nhóm buộc học sinh phải trực tiếp suy nghĩ, tranh luận và tự lực tìm lời giải, qua đó phát huy mạnh mẽ tính tự giác, tích cực và độc lập nhận thức."
   },
   {
     "id": 112,
@@ -1453,7 +1453,7 @@ window.QUESTIONS = [
       "D. Điều kiện cơ sở vật chất của nhà trường."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Mục đích và nội dung hoạt động\"."
+    "explain": "Phương pháp dạy học luôn bị quy định bởi mục đích và nội dung hoạt động: dạy cái gì và nhằm mục tiêu nào sẽ quyết định cách thức tổ chức hoạt động tương ứng của thầy và trò."
   },
   {
     "id": 113,
@@ -1466,7 +1466,7 @@ window.QUESTIONS = [
       "D. Trình bày nội dung một cách nhanh chóng."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án C: \"Đảm bảo tính giáo dục, tính thực tiễn và tính khoa học của nội dung thuyết trình\"."
+    "explain": "Để thuyết trình đạt hiệu quả cao, yêu cầu cốt lõi nhất nằm ở chất lượng bài giảng: nội dung trình bày phải đảm bảo tính khoa học chính xác, tính giáo dục sâu sắc và gắn kết với thực tiễn."
   },
   {
     "id": 114,
@@ -1479,7 +1479,7 @@ window.QUESTIONS = [
       "D. Khó đánh giá được khả năng của học sinh."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Học sinh dễ bị thụ động và mệt mỏi\"."
+    "explain": "Nhược điểm lớn nhất của phương pháp thuyết trình là thông tin chủ yếu đi một chiều từ giáo viên, học sinh ít được tham gia trao đổi, hoạt động nên dễ rơi vào trạng thái thụ động và mệt mỏi."
   },
   {
     "id": 115,
@@ -1492,7 +1492,7 @@ window.QUESTIONS = [
       "D. Hạn chế việc sử dụng các phương pháp dạy học trực quan."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Hình thành cho học sinh khả năng tư duy linh hoạt, năng động và sáng tạo\"."
+    "explain": "Tính mềm dẻo của tư duy thể hiện ở khả năng vận dụng kiến thức linh hoạt, năng động và sáng tạo vào những tình huống mới thay đổi, trái ngược với lối ghi nhớ rập khuôn hay học thuộc lòng."
   },
   {
     "id": 116,
@@ -1505,7 +1505,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính toàn diện."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo tính liên thông\"."
+    "explain": "Nguyên tắc đảm bảo tính liên thông yêu cầu sắp xếp và kết nối chặt chẽ hệ thống kiến thức giữa các lớp học, cấp học, giúp bài học sau kế thừa vững chắc và phát triển nền tảng của bài học trước."
   },
   {
     "id": 117,
@@ -1518,7 +1518,7 @@ window.QUESTIONS = [
       "D. Phương pháp thảo luận nhóm."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 4: Phương pháp, Kĩ thuật & Hình thức tổ chức dạy học), đáp án chính xác là phương án B: \"Phương pháp giảng giải\"."
+    "explain": "Trong nhóm phương pháp dùng lời, giảng giải tập trung phân tích lý lẽ, dùng ví dụ minh họa để làm sáng tỏ bản chất khái niệm, định lý, quy luật; còn giảng thuật thiên về kể chuyện mô tả."
   },
   {
     "id": 118,
@@ -1531,7 +1531,7 @@ window.QUESTIONS = [
       "D. Phương pháp dạy học (PP)"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mục đích dạy học\"."
+    "explain": "Mục đích dạy học đóng vai trò định hướng và khởi đầu toàn bộ quá trình dạy học, vì mọi quyết định về nội dung, phương pháp, phương tiện và đánh giá đều xuất phát từ mục đích cần đạt."
   },
   {
     "id": 119,
@@ -1544,7 +1544,7 @@ window.QUESTIONS = [
       "D. Cả A, B và C đều đúng"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+    "explain": "Trong quá trình dạy học, giáo viên không chỉ tác động đến học sinh bằng nội dung tri thức và phương pháp sư phạm mà còn bằng chính tấm gương nhân cách, thái độ và phong cách ứng xử của mình."
   },
   {
     "id": 120,
@@ -1557,7 +1557,7 @@ window.QUESTIONS = [
       "D. Cả A, B và C đều đúng"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Cả A, B và C đều đúng\"."
+    "explain": "Mục đích của quá trình dạy học hướng tới sự phát triển toàn diện người học trên cả ba phương diện thống nhất: chiếm lĩnh kiến thức, hình thành kỹ năng và bồi dưỡng thái độ, phẩm chất đúng đắn."
   },
   {
     "id": 121,
@@ -1570,7 +1570,7 @@ window.QUESTIONS = [
       "D. Tất cả tri thức khoa học mà loài người đã phát hiện."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án B: \"Tri thức khoa học phản ánh thành tựu khoa học mới nhất\"."
+    "explain": "Tính \"hiện đại\" trong tri thức khoa học phổ thông cơ bản đòi hỏi nội dung dạy học phải được cập nhật, phản ánh những thành tựu khoa học mới nhất, tiêu biểu và đã được kiểm chứng của nhân loại."
   },
   {
     "id": 122,
@@ -1583,7 +1583,7 @@ window.QUESTIONS = [
       "D. Càng mới càng tốt"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+    "explain": "Tri thức khoa học phổ thông khi đưa vào nhà trường phải được lựa chọn sư phạm sao cho vừa phù hợp đặc điểm tâm sinh lí học sinh Việt Nam, vừa gắn sát thực tiễn đất nước và địa phương."
   },
   {
     "id": 123,
@@ -1596,7 +1596,7 @@ window.QUESTIONS = [
       "D. Khả năng vận dụng tri thức để giải quyết vấn đề"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+    "explain": "Năng lực nhận thức bao gồm cả nhận thức cảm tính (sử dụng giác quan để tri giác tài liệu học tập) và nhận thức lí tính (vận dụng các thao tác tư duy để phân tích, khái quát, lĩnh hội khái niệm)."
   },
   {
     "id": 124,
@@ -1609,7 +1609,7 @@ window.QUESTIONS = [
       "D. Hình thành kỹ năng, kỹ xảo"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án C: \"Cả A và B đều đúng\"."
+    "explain": "Mục đích thái độ (nhiệm vụ giáo dục) trong dạy học hướng đến hình thành cho học sinh thế giới quan khoa học đúng đắn cùng các phẩm chất đạo đức, thái độ tích cực đối với cuộc sống."
   },
   {
     "id": 125,
@@ -1622,7 +1622,7 @@ window.QUESTIONS = [
       "D. Tất cả các đáp án trên"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án D: \"Tất cả các đáp án trên\"."
+    "explain": "Thế giới quan giai cấp là hệ thống quan điểm của một giai cấp về tự nhiên và xã hội; trong giáo dục xã hội chủ nghĩa, đó là hệ tư tưởng của giai cấp vô sản dựa trên nền tảng học thuyết Mác - Lênin."
   },
   {
     "id": 126,
@@ -1635,7 +1635,7 @@ window.QUESTIONS = [
       "D. Cảm tính"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), đáp án chính xác là phương án A: \"Thế giới quan giai cấp\"."
+    "explain": "Trong lý luận giáo dục Mác - Lênin, thế giới quan cá nhân khoa học không hình thành tự phát từ cảm tính hay trực giác mà được xây dựng có định hướng trên cơ sở thế giới quan giai cấp tiên tiến."
   },
   {
     "id": 127,
@@ -1648,7 +1648,7 @@ window.QUESTIONS = [
       "D. Tuần tự trước sau"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Biện chứng và tác động lẫn nhau\"."
+    "explain": "Ba nhiệm vụ giáo dưỡng, phát triển và giáo dục gắn bó biện chứng, tác động lẫn nhau: nắm vững tri thức giúp phát triển trí tuệ, tạo cơ sở hình thành thế giới quan và ngược lại thúc đẩy việc học."
   },
   {
     "id": 128,
@@ -1661,7 +1661,7 @@ window.QUESTIONS = [
       "D. Tính chất tương tác giữa giáo viên và học sinh"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án A: \"Tính chất hai mặt: hoạt động dạy và hoạt động học\"."
+    "explain": "Tính chất đặc trưng nhất của quá trình dạy học là tính chất hai mặt thống nhất giữa hoạt động dạy của giáo viên và hoạt động học của học sinh, cùng hướng tới mục tiêu giáo dục chung."
   },
   {
     "id": 129,
@@ -1674,7 +1674,7 @@ window.QUESTIONS = [
       "D. Tham gia, đóng góp"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Chỉ đạo, điều khiển\"."
+    "explain": "Trong cấu trúc hai mặt của quá trình dạy học, hoạt động dạy của giáo viên giữ vai trò chủ đạo: chỉ đạo, tổ chức và điều khiển hoạt động nhận thức tự giác, tích cực của học sinh."
   },
   {
     "id": 130,
@@ -1687,7 +1687,7 @@ window.QUESTIONS = [
       "D. Tất cả các đáp án trên"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Tất cả các đáp án trên\"."
+    "explain": "Quá trình dạy học là một hệ thống cấu trúc gồm đầy đủ các nhân tố liên kết chặt chẽ: mục đích, nhiệm vụ, nội dung, giáo viên và hoạt động dạy, học sinh và hoạt động học, phương pháp, phương tiện và kết quả."
   },
   {
     "id": 131,
@@ -1700,7 +1700,7 @@ window.QUESTIONS = [
       "D. Mục đích (M)"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án D: \"Mục đích (M)\"."
+    "explain": "Mục đích dạy học (M) là nhân tố xuyên suốt toàn bộ quá trình dạy học, vừa định hướng cho việc xây dựng nội dung, lựa chọn phương pháp ngay từ đầu vừa làm chuẩn mực kiểm tra đánh giá cuối cùng."
   },
   {
     "id": 132,
@@ -1713,7 +1713,7 @@ window.QUESTIONS = [
       "D. Kiểm tra và đánh giá"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Giáo viên và học sinh\"."
+    "explain": "Giáo viên và học sinh là hai nhân tố trung tâm mang tính chủ thể của quá trình dạy học, trực tiếp tiến hành hoạt động dạy và hoạt động học nhằm hiện thực hóa mục tiêu, nội dung giáo dục."
   },
   {
     "id": 133,
@@ -1726,7 +1726,7 @@ window.QUESTIONS = [
       "D. Song song, không liên quan"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Biện chứng, tác động qua lại\"."
+    "explain": "Các nhân tố cấu trúc của quá trình dạy học không tồn tại rời rạc hay tác động một chiều mà gắn bó biện chứng, quy định và tác động qua lại lẫn nhau trong một chỉnh thể thống nhất."
   },
   {
     "id": 134,
@@ -1739,7 +1739,7 @@ window.QUESTIONS = [
       "D. M → H"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án A: \"M → G → N → P → K\"."
+    "explain": "Mối quan hệ xuôi (M → G → N → P → K) phản ánh trình tự triển khai hợp quy luật: từ Mục đích định hướng Giáo viên lựa chọn Nội dung, Phương pháp để đạt Kết quả; các mũi tên từ K quay lại là mối quan hệ ngược."
   },
   {
     "id": 135,
@@ -1752,7 +1752,7 @@ window.QUESTIONS = [
       "D. Không xác định được"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Hoạt động nhận thức\"."
+    "explain": "Trong lịch sử xã hội loài người, hoạt động nhận thức xuất hiện trước gắn với quá trình lao động sinh tồn; hoạt động dạy học chỉ nảy sinh sau khi nhân loại cần truyền đạt kinh nghiệm cho thế hệ kế tiếp."
   },
   {
     "id": 136,
@@ -1765,7 +1765,7 @@ window.QUESTIONS = [
       "D. Thử và sai nhiều lần để đi đến chân lý"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án D (\"Thử và sai nhiều lần để đi đến chân lý\") là đáp án chính xác."
+    "explain": "Quá trình nhận thức của cả nhà khoa học và học sinh đều đi từ trực quan sinh động đến tư duy trừu tượng rồi trở về thực tiễn với tư duy tích cực, nhưng học sinh được giáo viên dẫn dắt nên không phải thử và sai kéo dài."
   },
   {
     "id": 137,
@@ -1778,7 +1778,7 @@ window.QUESTIONS = [
       "D. Nhu cầu"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Động lực\"."
+    "explain": "Động lực là yếu tố tạo ra sức mạnh thúc đẩy sự vận động, biến đổi và phát triển của mọi hoạt động con người (được sinh ra từ việc giải quyết mâu thuẫn bên trong hoạt động đó)."
   },
   {
     "id": 138,
@@ -1791,7 +1791,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn bên ngoài và việc giải quyết các mâu thuẫn bên ngoài quá trình dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mâu thuẫn bên trong và việc giải quyết các mâu thuẫn bên trong quá trình dạy học\"."
+    "explain": "Động lực của quá trình dạy học bắt nguồn từ các mâu thuẫn bên trong quá trình dạy học và việc giải quyết thành công những mâu thuẫn đó, còn mâu thuẫn bên ngoài chỉ tạo điều kiện thúc đẩy gián tiếp."
   },
   {
     "id": 139,
@@ -1804,7 +1804,7 @@ window.QUESTIONS = [
       "D. Nội dung và phương tiện"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án C: \"Mục đích và trò (Học sinh)\"."
+    "explain": "Xét trong hệ thống các nhân tố cấu trúc, mâu thuẫn cơ bản là mâu thuẫn giữa yêu cầu của Mục đích dạy học (nhiệm vụ nhận thức cần đạt) với trình độ hiện có của Trò (học sinh)."
   },
   {
     "id": 140,
@@ -1817,7 +1817,7 @@ window.QUESTIONS = [
       "D. Phương pháp kiểm tra đánh giá kết quả học tập"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1: Bản chất, Động lực, Quy luật & Logic quá trình dạy học), đáp án chính xác là phương án B: \"Trình tự vận động hợp quy luật tối ưu của quá trình dạy học\"."
+    "explain": "Logic của quá trình dạy học là trình tự vận động hợp quy luật và tối ưu giữa các khâu dạy học nhằm dẫn dắt học sinh đi từ trình độ tri thức, kĩ năng ban đầu đến trình độ mục tiêu mong muốn."
   },
   {
     "id": 141,
@@ -1830,6 +1830,6 @@ window.QUESTIONS = [
       "D. Kiểm tra và đánh giá"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 5: Dạy học phát triển năng lực, Tích hợp, Trải nghiệm & Đánh giá), đáp án chính xác là phương án D: \"Kiểm tra và đánh giá\"."
+    "explain": "Kiểm tra và đánh giá là khâu giúp giáo viên và học sinh phát hiện, xác định chính xác mức độ lĩnh hội tri thức, hình thành kĩ năng, kĩ xảo đạt được sau một giai đoạn dạy học để kịp thời điều chỉnh."
   }
 ];

@@ -10,7 +10,7 @@ window.QUESTIONS = [
       "D. 2800 TCN"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"2700 TCN\"."
+    "explain": "Các Đại Kim tự tháp tiêu biểu ở Ai Cập cổ đại bắt đầu được khởi dựng từ khoảng năm 2700 TCN, mở đầu thời kỳ Cổ Vương quốc với cao trào xây dựng lăng mộ hoàng gia bằng đá đồ sộ."
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@ window.QUESTIONS = [
       "D. Tây Bắc châu Phi"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Đông bắc châu Phi\"."
+    "explain": "Ai Cập cổ đại tọa lạc ở vùng Đông Bắc châu Phi, trải dọc hạ lưu sông Nin, phía bắc giáp Địa Trung Hải và phía đông giáp Biển Đỏ cùng bán đảo Sinai."
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@ window.QUESTIONS = [
       "D. Đền Karnak"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Tượng nhân sư Sphinx\"."
+    "explain": "Tượng nhân sư Sphinx ở cao nguyên Giza kết hợp thân sư tử dũng mãnh và khuôn mặt Pharaoh Khafre, trở thành biểu tượng kinh điển cho sức mạnh, trí tuệ và uy quyền tối thượng của nhà vua."
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@ window.QUESTIONS = [
       "D. Nông lịch"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Dương lịch\"."
+    "explain": "Dựa vào chu kỳ mọc của sao Thiên Lang gắn với mùa lũ sông Nin, người Ai Cập cổ đại đã sáng tạo ra Dương lịch gồm 365 ngày, chia thành 12 tháng và 5 ngày lễ cuối năm."
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@ window.QUESTIONS = [
       "D. Ramses I"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Narmer\"."
+    "explain": "Sử gia Hy Lạp cổ đại ghi nhận vua Narmer (còn gọi là Menes) là vị vua đầu tiên chinh phục Hạ Ai Cập, thống nhất Thượng và Hạ Ai Cập thành một nhà nước chung."
   },
   {
     "id": 6,
@@ -75,7 +75,7 @@ window.QUESTIONS = [
       "D. Cả 3 đều đúngg"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Nguồn gốc từ các thần linh\"."
+    "explain": "Trong tín ngưỡng vương quyền Ai Cập cổ đại, các Pharaoh được tôn sùng là hiện thân của thần Horus lúc sống và hợp nhất với thần Osiris khi qua đời, tức mang nguồn gốc từ các thần linh."
   },
   {
     "id": 7,
@@ -88,7 +88,7 @@ window.QUESTIONS = [
       "D. Giấy cói"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Giấy cói\"."
+    "explain": "Người Ai Cập cổ đại tận dụng thân cây cói mọc dày đặc ven sông Nin để ép thành giấy cói (papyrus), chất liệu nhẹ và bền dùng phổ biến để ghi chép chữ tượng hình."
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@ window.QUESTIONS = [
       "D. Người vĩ đại"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Pharaoh\"."
+    "explain": "Vua Ai Cập cổ đại mang tước hiệu Pharaoh (nghĩa gốc là \"Ngôi nhà lớn\"), đứng đầu nhà nước quân chủ chuyên chế, nắm trọn quyền hành chính, quân sự lẫn tôn giáo."
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@ window.QUESTIONS = [
       "D. Kheops"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Kheops\"."
+    "explain": "Đại Kim tự tháp lớn nhất Ai Cập cổ đại là kim tự tháp Kheops (Khufu) tại Giza, cao khoảng 147 m ban đầu và được dựng từ hơn 2,3 triệu khối đá vôi đồ sộ."
   },
   {
     "id": 10,
@@ -127,7 +127,7 @@ window.QUESTIONS = [
       "D. 15 ngày"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"10 ngày\"."
+    "explain": "Dương lịch Ai Cập cổ đại chia một năm thành 12 tháng, mỗi tháng gồm 30 ngày và được phân thành 3 tuần (decan), vì vậy mỗi tuần lịch có đúng 10 ngày."
   },
   {
     "id": 11,
@@ -140,7 +140,7 @@ window.QUESTIONS = [
       "D. muốn có một thứ vũ khí tinh thần mới để xoa dịu và khống chế nô lệ, dân nghèo."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"muốn phá bỏ quyền lực của tập đoàn tăng lữ thờ thần A-môn\"."
+    "explain": "Pharaoh Akhenaton phát động cải cách độc thần thờ thần Mặt trời Aton nhằm tước đoạt đặc quyền kinh tế và phá bỏ thế lực chính trị quá lớn của tập đoàn tăng lữ thờ thần Amon ở Thebes."
   },
   {
     "id": 12,
@@ -166,7 +166,7 @@ window.QUESTIONS = [
       "D. Ghi âm"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Tượng hình\"."
+    "explain": "Ra đời vào khoảng thiên niên kỷ IV TCN, chữ viết Ai Cập cổ đại ban đầu là chữ tượng hình, sử dụng hình vẽ trực quan các sự vật, hiện tượng quen thuộc để biểu đạt ý nghĩa."
   },
   {
     "id": 14,
@@ -179,7 +179,7 @@ window.QUESTIONS = [
       "D. Cả 3 đều đúngg"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Tưởng niệm sự vĩ đại của mình\"."
+    "explain": "Ngoài chức năng lăng mộ an táng, các Pharaoh xây dựng Kim tự tháp kỳ vĩ cốt để phô trương uy quyền bất tử và tưởng niệm sự vĩ đại của bản thân trước thần linh và hậu thế."
   },
   {
     "id": 15,
@@ -192,7 +192,7 @@ window.QUESTIONS = [
       "D. Các quan địa phương"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Thầy Tư tế\"."
+    "explain": "Tại Ai Cập cổ đại, tầng lớp thầy tư tế nắm giữ hệ thống đền đài giàu có và độc quyền truyền đạt ý chí thần linh, nhiều thời kỳ chi phối chính trị và có thực quyền vượt cả Pharaoh."
   },
   {
     "id": 16,
@@ -205,7 +205,7 @@ window.QUESTIONS = [
       "D. Thần Ghep"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Thần Osiris\"."
+    "explain": "Trong thần thoại Ai Cập cổ đại, thần Osiris là chúa tể âm phủ, người chủ trì nghi lễ cân trái tim người chết với lông vũ của nữ thần Maat để phán xét cuộc sống vĩnh hằng."
   },
   {
     "id": 17,
@@ -218,7 +218,7 @@ window.QUESTIONS = [
       "D. Sắt"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Đá\"."
+    "explain": "Để bảo đảm sự trường tồn vĩnh cửu cho lăng mộ và đền đài hoàng gia, người Ai Cập cổ đại chủ yếu sử dụng các khối đá vôi, đá granit khai thác dọc thung lũng sông Nin."
   },
   {
     "id": 18,
@@ -231,7 +231,7 @@ window.QUESTIONS = [
       "D. Cả 3 đều đúngg"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Các thầy tư tế và những người ghi chép thuê\"."
+    "explain": "Chữ tượng hình Ai Cập phức tạp nên việc học viết chỉ dành cho tầng lớp thầy tư tế và đội ngũ thư lại ghi chép thuê phục vụ hành chính, thuế khóa và nghi lễ đền thờ."
   },
   {
     "id": 19,
@@ -244,7 +244,7 @@ window.QUESTIONS = [
       "D. Sikh giáo"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Đa thần giáo\"."
+    "explain": "Người Ai Cập cổ đại theo đa thần giáo, tôn thờ hàng trăm vị thần gắn với tự nhiên, nông nghiệp và đời sống con người như thần Mặt trời Ra, thần Osiris, Isis và Anubis."
   },
   {
     "id": 20,
@@ -257,7 +257,7 @@ window.QUESTIONS = [
       "D. Cả 3 đều đúng"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Tiên đoán các trận lụt của sông Nile\"."
+    "explain": "Nền nông nghiệp Ai Cập phụ thuộc hoàn toàn vào mực nước sông Nin, do đó người Ai Cập sớm lập lịch để tiên đoán chính xác thời điểm lũ lên hằng năm và sắp xếp mùa vụ."
   },
   {
     "id": 21,
@@ -270,7 +270,7 @@ window.QUESTIONS = [
       "D. Sông Nin, sông Ti-gơ-rơ và sông Ơ-phơ-rát."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Sông Nin, sông Ti-gơ-rơ và sông Ơ-phơ-rát\"."
+    "explain": "Nền văn minh Ai Cập hình thành dọc lưu vực sông Nin ở Đông Bắc châu Phi, còn văn minh Lưỡng Hà phát triển giữa lưu vực hai con sông Ti-gơ-rơ và Ơ-phơ-rát ở Tây Á."
   },
   {
     "id": 22,
@@ -296,7 +296,7 @@ window.QUESTIONS = [
       "D. Pha-ra-ông."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Pha-ra-ông\"."
+    "explain": "Đứng đầu nhà nước quân chủ chuyên chế Ai Cập cổ đại là Pha-ra-ông, người nắm quyền lực tối cao về mọi mặt từ lập pháp, quân sự đến tư tế, khác với En-xi ở Lưỡng Hà."
   },
   {
     "id": 24,
@@ -309,7 +309,7 @@ window.QUESTIONS = [
       "D. Hoàng đế."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"En-xi\"."
+    "explain": "Ở các thành bang Lưỡng Hà cổ đại thời Sumer, người đứng đầu nhà nước vừa giữ vai trò thủ lĩnh chính trị vừa là tư tế tối cao được gọi là En-xi (hay Patesi)."
   },
   {
     "id": 25,
@@ -335,7 +335,7 @@ window.QUESTIONS = [
       "D. Giấy Pa-pi-rút."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Giấy Pa-pi-rút\"."
+    "explain": "Cư dân Ai Cập cổ đại dùng sậy vót nhọn chấm mực viết lên giấy Pa-pi-rút làm từ thân cây cói ven sông Nin, khác với bảng đất sét của Lưỡng Hà hay thẻ tre của Trung Quốc."
   },
   {
     "id": 27,
@@ -361,7 +361,7 @@ window.QUESTIONS = [
       "D. Có tục ướp xác, giải phẫu phát triển."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Có tục ướp xác, giải phẫu phát triển\"."
+    "explain": "Vì tin linh hồn sẽ trở lại thể xác sau khi chết, người Ai Cập cổ đại phát triển tục ướp xác tinh vi, qua đó tích lũy hiểu biết sâu rộng về giải phẫu và y học cổ đại."
   },
   {
     "id": 29,
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Vạn Lí Trường Thành."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Vườn treo Ba-bi-lon\"."
+    "explain": "Vườn treo Ba-bi-lon do vua Nebuchadnezzar II của Tân Babylon xây dựng là kiệt tác kiến trúc nổi tiếng của Lưỡng Hà, từng được xếp vào Bảy kỳ quan thế giới cổ đại."
   },
   {
     "id": 30,
@@ -387,7 +387,7 @@ window.QUESTIONS = [
       "D. Sông Dương Tử."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Sông Nin\"."
+    "explain": "Văn minh Ai Cập cổ đại nảy sinh và phát triển rực rỡ tại lưu vực sông Nin, dòng sông mang lại nguồn nước tưới và lớp phù sa màu mỡ giữa vùng sa mạc khô cằn."
   },
   {
     "id": 31,
@@ -400,7 +400,7 @@ window.QUESTIONS = [
       "D. Tây Phi."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Đông Bắc châu Phi\"."
+    "explain": "Về vị trí địa lý, Ai Cập nằm ở khu vực Đông Bắc châu Phi, giữ vai trò cầu nối tự nhiên quan trọng giữa lục địa châu Phi với vùng Tây Á và lưu vực Địa Trung Hải."
   },
   {
     "id": 32,
@@ -413,7 +413,7 @@ window.QUESTIONS = [
       "D. Vùng đất giữa hai con sông Nin và Ơ-phơ-rát."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Vùng đất giữa hai con sông Ơ-phơ-rát và Ti-gơ-rơ\"."
+    "explain": "Lưỡng Hà (Mesopotamia theo tiếng Hy Lạp) có nghĩa là \"vùng đất giữa hai con sông\", chỉ vùng đồng bằng châu thổ nằm giữa hai dòng sông lớn Ti-gơ-rơ và Ơ-phơ-rát ở Tây Á."
   },
   {
     "id": 33,
@@ -439,7 +439,7 @@ window.QUESTIONS = [
       "D. Năm 3 300 TCN."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Năm 3 200 TCN\"."
+    "explain": "Vào khoảng năm 3200 TCN, thủ lĩnh Mê-nét của Thượng Ai Cập đã chinh phục và hợp nhất các công xã (nôm) toàn vùng, lập nên nhà nước Ai Cập thống nhất đầu tiên."
   },
   {
     "id": 35,
@@ -452,7 +452,7 @@ window.QUESTIONS = [
       "D. 6."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"5\"."
+    "explain": "Lịch sử Ai Cập cổ đại từ khi lập quốc đến khi bị ngoại bang chinh phục được chia thành 5 thời kỳ chính: Tảo Vương quốc, Cổ Vương quốc, Trung Vương quốc, Tân Vương quốc và Hậu kỳ."
   },
   {
     "id": 36,
@@ -491,7 +491,7 @@ window.QUESTIONS = [
       "D. Nhà nước quân chủ chuyên chế."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Nhà nước quân chủ chuyên chế\"."
+    "explain": "Mô hình nhà nước mà nhà vua đứng đầu nắm trọn mọi quyền lực lập pháp, hành pháp, tư pháp và không bị giới hạn bởi hiến pháp được gọi là nhà nước quân chủ chuyên chế."
   },
   {
     "id": 39,
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Các Pha-ra-ông và En-xi đưa ra những chính sách phát triển kinh tế nông nghiệp."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Được các con sông lớn bồi đắp phù sa, tạo nên những đồng bằng màu mỡ\"."
+    "explain": "Nước lũ định kỳ của sông Nin, Ti-gơ-rơ và Ơ-phơ-rát mang theo lượng phù sa lớn bồi đắp nên những đồng bằng châu thổ phì nhiêu, giúp nông nghiệp Ai Cập và Lưỡng Hà sớm hưng thịnh."
   },
   {
     "id": 44,
@@ -569,7 +569,7 @@ window.QUESTIONS = [
       "D. Thủ công nghiệp."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Nông nghiệp\"."
+    "explain": "Nhờ đồng bằng phù sa màu mỡ, đất mềm dễ canh tác bằng công cụ đồng và nguồn nước sông dồi dào, nông nghiệp là ngành kinh tế ra đời và phát triển sớm nhất ở Ai Cập, Lưỡng Hà."
   },
   {
     "id": 45,
@@ -582,7 +582,7 @@ window.QUESTIONS = [
       "D. 80."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"60\"."
+    "explain": "Cư dân Lưỡng Hà cổ đại sáng tạo ra hệ đếm lục thập phân lấy số 60 làm cơ sở, thành tựu vẫn còn được nhân loại sử dụng ngày nay để chia giờ, phút và vòng tròn 360 độ."
   },
   {
     "id": 46,
@@ -595,7 +595,7 @@ window.QUESTIONS = [
       "D. Chữ triện."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Chữ tượng hình\"."
+    "explain": "Chữ tượng hình ra đời vào khoảng thiên niên kỷ IV TCN ở Ai Cập và Lưỡng Hà là dạng chữ viết đầu tiên của loài người, dùng hình vẽ giản lược để ghi nhận sự vật và ý niệm."
   },
   {
     "id": 47,
@@ -608,7 +608,7 @@ window.QUESTIONS = [
       "D. Do có điều kiện thuận lợi để phát triển hoạt động buôn bán."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Có điều kiện thuận lợi cho con người sinh sống và phát triển\"."
+    "explain": "Thung lũng sông Nin có khí hậu ấm áp, nguồn nước ngọt dồi dào và lớp phù sa màu mỡ hằng năm, tạo điều kiện tự nhiên đặc biệt thuận lợi để cư dân tụ cư và lập nhà nước sớm."
   },
   {
     "id": 48,
@@ -634,7 +634,7 @@ window.QUESTIONS = [
       "D. Có tục ướp xác."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Tôn thờ rất nhiều vị thần tự nhiên\"."
+    "explain": "Cả cư dân Ai Cập lẫn Lưỡng Hà cổ đại đều theo tín ngưỡng đa thần, sùng bái các lực lượng tự nhiên gắn với đời sống nông nghiệp như thần Mặt trời, thần Sông, thần Bão và thần Đất."
   },
   {
     "id": 50,
@@ -660,7 +660,7 @@ window.QUESTIONS = [
       "D. Người Ai Cập có công trình kiến trúc tiêu biểu nhất là kim tự tháp và tượng Nhân sư."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Kĩ thuật ướp xác của người Lưỡng Hà còn nhiều điều bí ẩn mà ngày nay các nhà khoa học đang tìm lời giải đáp\"."
+    "explain": "Tục ướp xác cùng kỹ thuật bảo quản thi hài tinh xảo là thành tựu y học – tôn giáo đặc trưng của người Ai Cập cổ đại, không phải của cư dân Lưỡng Hà."
   },
   {
     "id": 52,
@@ -673,7 +673,7 @@ window.QUESTIONS = [
       "D. Phát minh ra bảng chữ cái La-tinh."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Phát minh ra bảng chữ cái La-tinh\"."
+    "explain": "Bảng chữ cái La-tinh là thành tựu văn hóa của người La Mã cổ đại (tiếp thu từ chữ Hy Lạp và Phoenicia), không thuộc về nền văn minh Ai Cập cổ đại."
   },
   {
     "id": 53,
@@ -686,7 +686,7 @@ window.QUESTIONS = [
       "D. Thống nhất các ngày tế lễ trong cả nước."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Phục vụ sản xuất nông nghiệp\"."
+    "explain": "Do nền kinh tế nông nghiệp phụ thuộc chặt chẽ vào mùa lũ và thời tiết, cư dân Ai Cập và Lưỡng Hà cổ đại đã sớm quan sát thiên văn để làm lịch phục vụ gieo trồng, thu hoạch."
   },
   {
     "id": 54,
@@ -699,7 +699,7 @@ window.QUESTIONS = [
       "D. Phải xây dựng các công trình thủy lợi."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Phải đo lại ruộng đất và xây dựng các công trình đền tháp\"."
+    "explain": "Hằng năm nước lũ sông Nin xóa nhòa ranh giới ruộng đất nên người Ai Cập phải đo đạc phân chia lại, đồng thời cần tính toán chính xác để dựng kim tự tháp, nhờ đó hình học rất phát triển."
   },
   {
     "id": 55,
@@ -712,7 +712,7 @@ window.QUESTIONS = [
       "D. Tình đoàn kết dân tộc."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Sức mạnh và uy quyền của nhà vua\"."
+    "explain": "Những công trình đồ sộ như kim tự tháp Ai Cập hay tháp Ziggurat Lưỡng Hà được xây dựng bằng sức lao động khổng lồ nhằm khẳng định uy quyền tuyệt đối và sự vĩ đại của nhà vua."
   },
   {
     "id": 56,
@@ -738,7 +738,7 @@ window.QUESTIONS = [
       "D. Tình trạng lũ lụt vào mùa mưa hằng năm."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Tình trạng lũ lụt vào mùa mưa hằng năm\"."
+    "explain": "Mùa mưa hằng năm khiến mực nước sông Nin, Ti-gơ-rơ và Ơ-phơ-rát dâng cao gây lũ lụt lớn, buộc cư dân Ai Cập và Lưỡng Hà phải liên kết đắp đê, đào kênh trị thủy."
   },
   {
     "id": 58,
@@ -751,7 +751,7 @@ window.QUESTIONS = [
       "D. Nhà vua cai trị đất nước theo luật pháp tiến bộ."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Nhà vua cai trị đất nước theo luật pháp tiến bộ\"."
+    "explain": "Lời mở đầu Bộ luật Hammurabi nêu rõ mục tiêu bảo vệ kẻ yếu, trừng trị kẻ ác và giữ gìn công bằng xã hội, phản ánh tư tưởng cai trị đất nước bằng hệ thống pháp luật tiến bộ."
   },
   {
     "id": 59,
@@ -764,7 +764,7 @@ window.QUESTIONS = [
       "D. Dựa vào kinh nghiệm canh tác lúa nước."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Đáp ứng nhu cầu sản xuất nông nghiệp\"."
+    "explain": "Lịch của các quốc gia cổ đại phương Đông được gọi là nông lịch bởi mục đích ra đời và ứng dụng cốt lõi của nó là theo dõi mùa vụ, đáp ứng nhu cầu sản xuất nông nghiệp."
   },
   {
     "id": 60,
@@ -790,7 +790,7 @@ window.QUESTIONS = [
       "D. Xi-xê-rông."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Hê-rô-dốt\"."
+    "explain": "Sử gia Hy Lạp cổ đại Herodotus (Hê-rô-dốt) khi đến thăm Ai Cập đã đúc kết câu nói nổi tiếng \"Ai Cập là quà tặng của sông Nin\" để nhấn mạnh vai trò sống còn của dòng sông này."
   },
   {
     "id": 62,
@@ -816,7 +816,7 @@ window.QUESTIONS = [
       "D. Cả A, B, C đều đúngg."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Cả A, B, C đều đúngg\"."
+    "explain": "Dù chưa có công cụ sắt, đất phù sa mềm dễ cày cấy, năng suất nông nghiệp cao tạo của cải dư thừa cùng nhu cầu hợp tác trị thủy đã thúc đẩy văn minh Ai Cập và Lưỡng Hà sớm hình thành."
   },
   {
     "id": 64,
@@ -842,7 +842,7 @@ window.QUESTIONS = [
       "D. Hải đăng Alexandria."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Kim tự tháp Giza\"."
+    "explain": "Trong Bảy kỳ quan thế giới cổ đại, quần thể Kim tự tháp Giza ở Ai Cập là công trình cổ xưa nhất và cũng là kỳ quan duy nhất còn tồn tại tương đối nguyên vẹn đến ngày nay."
   },
   {
     "id": 66,
@@ -855,7 +855,7 @@ window.QUESTIONS = [
       "D. Ấn Độ - vì cư dân phải tính thuế ruộng đất hàng năm."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Lưỡng Hà - vì cư dân phải đi buôn bán\"."
+    "explain": "Nằm trên vùng đất mở ở Tây Á với hoạt động trao đổi, buôn bán sôi động, cư dân Lưỡng Hà cổ đại rất thành thạo số học để tính toán giá cả, đo lường, lãi suất và kế toán thương mại."
   },
   {
     "id": 67,
@@ -868,7 +868,7 @@ window.QUESTIONS = [
       "D. Memphis"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Alếchxăngđrơ\"."
+    "explain": "Dưới vương triều Ptôlêmê thời kỳ Hy Lạp hóa, thành phố cảng Alexandria (Alếchxăngđrơ) được chọn làm kinh đô Ai Cập, trở thành trung tâm học thuật và thương mại lừng danh Địa Trung Hải."
   },
   {
     "id": 68,
@@ -881,7 +881,7 @@ window.QUESTIONS = [
       "D. 100"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"100.000\"."
+    "explain": "Trong hệ đếm thập phân tượng hình của Ai Cập cổ đại, số 100 là cuộn dây, số 1.000 là hoa sen, số 10.000 là ngón tay và hình con nòng nọc biểu thị con số 100.000."
   },
   {
     "id": 69,
@@ -894,7 +894,7 @@ window.QUESTIONS = [
       "D. Sau khi họ chết, người con kế vị xây cho."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Khi họ lên ngôi\"."
+    "explain": "Do việc xây dựng kim tự tháp tốn hàng chục năm và nhân lực khổng lồ, các Pharaoh thường khởi công dựng lăng mộ cho mình ngay từ khi vừa lên ngôi để kịp hoàn thành trước lúc băng hà."
   },
   {
     "id": 70,
@@ -907,7 +907,7 @@ window.QUESTIONS = [
       "D. Thucyditus"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Herodotus\"."
+    "explain": "Câu nhận định nổi tiếng \"Ai Cập là tặng phẩm của dòng sông Nile\" thuộc về nhà sử học Hy Lạp Herodotus (thế kỷ V TCN), người được mệnh danh là \"Cha đẻ của sử học phương Tây\"."
   },
   {
     "id": 71,
@@ -920,7 +920,7 @@ window.QUESTIONS = [
       "D. Hành chính"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Tôn giáo\"."
+    "explain": "Phần lớn văn bản chữ tượng hình Ai Cập cổ đại còn lưu giữ được đến ngày nay đều khắc trên đền thờ, lăng mộ và cuộn giấy cói về nghi lễ, thần thoại, tức thuộc lĩnh vực tôn giáo."
   },
   {
     "id": 72,
@@ -933,7 +933,7 @@ window.QUESTIONS = [
       "D. Vương triều IV, V"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Vương triều III, IV\"."
+    "explain": "Vương triều III và IV thời Cổ Vương quốc chứng kiến sự ra đời của kim tự tháp bậc thang Djoser và quần thể Đại Kim tự tháp Giza, nên được mệnh danh là \"thời kỳ Kim tự tháp\"."
   },
   {
     "id": 73,
@@ -946,7 +946,7 @@ window.QUESTIONS = [
       "D. Nhibur, Đan Mạch"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án C: \"Champollion, Pháp\"."
+    "explain": "Năm 1822, nhà ngôn ngữ học người Pháp Jean-François Champollion đã dựa vào bia đá Rosetta để giải mã thành công chữ tượng hình Ai Cập cổ đại, khai sinh ngành Ai Cập học."
   },
   {
     "id": 74,
@@ -959,7 +959,7 @@ window.QUESTIONS = [
       "D. Tân Babilon"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án A: \"Lưỡng Hà\"."
+    "explain": "Bộ luật Hammurabi do vua Hammurabi của Cổ Babylon ban hành vào thế kỷ XVIII TCN là thành tựu pháp lý tiêu biểu bậc nhất của nền văn minh Lưỡng Hà cổ đại."
   },
   {
     "id": 75,
@@ -985,7 +985,7 @@ window.QUESTIONS = [
       "D. Kỹ sư xây dựng công trình này"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án B: \"Vua\"."
+    "explain": "Hải đăng Alexandria xây dựng trên đảo Pharos thuộc thành phố Alexandria — đô thị mang tên vị vua chinh phục lừng danh Alexander Đại đế xứ Macedonia."
   },
   {
     "id": 77,
@@ -1063,7 +1063,7 @@ window.QUESTIONS = [
       "D. Tất cả đều sai"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Siddharta Gotama\"."
+    "explain": "Phật giáo ra đời tại Ấn Độ vào thế kỷ VI TCN do thái tử Siddharta Gotama (Tất-đạt-đa Cồ-đàm), tức Đức Phật Thích Ca Mâu Ni, sáng lập sau quá trình tu hành giác ngộ."
   },
   {
     "id": 83,
@@ -1115,7 +1115,7 @@ window.QUESTIONS = [
       "D. Mahabharata"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Ramayana\"."
+    "explain": "Sử thi Ramayana kể về tình yêu thủy chung và hành trình vượt gian khổ giải cứu nàng Sita của hoàng tử Rama, được tôn vinh là \"Thiên tình sử\" bất hủ của văn học Ấn Độ cổ đại."
   },
   {
     "id": 87,
@@ -1128,7 +1128,7 @@ window.QUESTIONS = [
       "D. Người Aryan là chủ nhân của nền văn minh sông Ấn và sông Hằng"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Người Dravida là chủ nhân của nền văn minh sông Ấn\"."
+    "explain": "Các di chỉ Harappa và Mohenjo-Daro cho thấy cư dân bản địa Dravida là chủ nhân đầu tiên kiến tạo nền văn minh lưu vực sông Ấn trước khi người Aryan thiên di vào Ấn Độ."
   },
   {
     "id": 88,
@@ -1141,7 +1141,7 @@ window.QUESTIONS = [
       "D. phân biệt về dòng tộc, tôn giáo"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"phân biệt về đẳng cấp xã hội\"."
+    "explain": "Chế độ Varna hình thành ở Ấn Độ cổ đại phân chia xã hội thành bốn đẳng cấp cha truyền con nối gồm Brahman, Kshatriya, Vaishya và Shudra dựa trên nguồn gốc chủng tộc và địa vị xã hội."
   },
   {
     "id": 89,
@@ -1154,7 +1154,7 @@ window.QUESTIONS = [
       "D. Asoka"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Chandragupta\"."
+    "explain": "Vương triều Maurya (321–232 TCN) do Chandragupta sáng lập sau khi đánh đuổi quân xâm lược Macedonia và lật đổ nhà Nanda, mở ra đế quốc thống nhất rộng lớn đầu tiên ở Ấn Độ."
   },
   {
     "id": 90,
@@ -1167,7 +1167,7 @@ window.QUESTIONS = [
       "D. Muhammad"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Siddartha Gautama\"."
+    "explain": "Người sáng lập Phật giáo vào thế kỷ VI TCN là Siddartha Gautama (Thích Ca Mâu Ni), khác với Moses (Do Thái giáo), Jesus (Kitô giáo) và Muhammad (Hồi giáo)."
   },
   {
     "id": 91,
@@ -1180,7 +1180,7 @@ window.QUESTIONS = [
       "D. Sudra"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Brahman\"."
+    "explain": "Trong bốn đẳng cấp của chế độ Varna thời người Aryan, Brahman (tầng lớp tăng lữ, tu sĩ Bà La Môn) đứng ở địa vị cao nhất, nắm giữ quyền tế lễ và tri thức kinh điển."
   },
   {
     "id": 92,
@@ -1193,7 +1193,7 @@ window.QUESTIONS = [
       "D. Mahabharata"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án D: \"Mahabharata\"."
+    "explain": "Với khoảng 100.000 câu thơ đôi bao quát thần thoại, triết học, tôn giáo, chính trị và đời sống xã hội Ấn Độ cổ đại, sử thi Mahabharata được ví như bộ Đại Bách khoa toàn thư của Ấn Độ."
   },
   {
     "id": 93,
@@ -1206,7 +1206,7 @@ window.QUESTIONS = [
       "D. Những người thương nhân nói hệ ngôn ngữ Ấn – Âu"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Những người chăn thả súc vật nói hệ ngôn ngữ Ấn – Âu\"."
+    "explain": "Người Aryan nguyên gốc là các bộ tộc du mục chuyên chăn thả súc vật thuộc ngữ hệ Ấn – Âu, di cư từ vùng Trung Á vào lưu vực sông Ấn và sông Hằng khoảng giữa thiên niên kỷ II TCN."
   },
   {
     "id": 94,
@@ -1219,7 +1219,7 @@ window.QUESTIONS = [
       "D. Đạo đế (Marga)"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Tập đế (Samudaya)\"."
+    "explain": "Trong Tứ Diệu đế, Tập đế (Samudaya) lý giải nguyên nhân sinh ra khổ đau của con người là do lòng tham ái, dục vọng và vô minh trói buộc trong vòng luân hồi."
   },
   {
     "id": 95,
@@ -1232,7 +1232,7 @@ window.QUESTIONS = [
       "D. Đạo đế (Marga)"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án D: \"Đạo đế (Marga)\"."
+    "explain": "Đạo đế (Marga) là chân lý thứ tư trong Tứ Diệu đế, chỉ ra phương pháp tu tập đúng đắn là Bát Chính đạo nhằm đoạn trừ phiền não và đạt tới giải thoát."
   },
   {
     "id": 96,
@@ -1245,7 +1245,7 @@ window.QUESTIONS = [
       "D. Đạo đế (Marga)"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Diệt đế (Nirodha)\"."
+    "explain": "Diệt đế (Nirodha) là chân lý thứ ba trong Tứ Diệu đế, khẳng định khổ đau hoàn toàn có thể và cần thiết phải được chấm dứt để đạt trạng thái an lạc Niết bàn."
   },
   {
     "id": 97,
@@ -1258,7 +1258,7 @@ window.QUESTIONS = [
       "D. Từ - Hỷ - Ái - Xả"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Từ - Bi - Hỷ - Xả\"."
+    "explain": "Tứ vô lượng tâm trong giáo lý Phật giáo gồm bốn tâm hạnh rộng lớn hướng tới mọi chúng sinh: Từ (ban vui), Bi (cứu khổ), Hỷ (vui cùng điều thiện) và Xả (buông bỏ chấp trước)."
   },
   {
     "id": 98,
@@ -1271,7 +1271,7 @@ window.QUESTIONS = [
       "D. Hồi giáo"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Bà La Môn giáo\"."
+    "explain": "Bộ kinh Veda gồm bốn tập thánh ca và nghi thức tế lễ bằng tiếng Phạn là nền tảng giáo lý thiêng liêng của Bà La Môn giáo (về sau phát triển thành Hindu giáo)."
   },
   {
     "id": 99,
@@ -1284,7 +1284,7 @@ window.QUESTIONS = [
       "D. Bà La Môn giáo"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án D: \"Bà La Môn giáo\"."
+    "explain": "Tam vị nhất thể Trimurti gồm thần Sáng tạo Brahma, thần Bảo tồn Vishnu và thần Hủy diệt Shiva là ba vị thần tối cao trung tâm trong hệ thống thần linh của Bà La Môn giáo."
   },
   {
     "id": 100,
@@ -1297,7 +1297,7 @@ window.QUESTIONS = [
       "D. Jaina giáo"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Hindu giáo\"."
+    "explain": "Từ khoảng thế kỷ VIII–IX sau Công nguyên, Bà La Môn giáo tiếp thu thêm nhiều tín ngưỡng dân gian và yếu tố Phật giáo, biến chuyển thành Ấn Độ giáo (Hindu giáo) ngày nay."
   },
   {
     "id": 101,
@@ -1310,7 +1310,7 @@ window.QUESTIONS = [
       "D. Không có hệ quả nào."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Đã thúc đẩy sự giao lưu về kinh tế văn hóa giữa hai khu vực\"."
+    "explain": "Cuộc viễn chinh của Alexander xứ Macedonia đến Tây Bắc Ấn Độ cuối thế kỷ IV TCN tuy mang tính xâm lược nhưng khách quan đã mở thông tuyến giao thương và thúc đẩy giao lưu kinh tế, văn hóa Đông – Tây."
   },
   {
     "id": 102,
@@ -1323,7 +1323,7 @@ window.QUESTIONS = [
       "D. Văn minh Ấn Độ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Văn minh Ai Cập\"."
+    "explain": "Trên cuộn giấy cói toán học Rhind, người Ai Cập cổ đại đã tính gần đúng diện tích hình tròn tương đương với hằng số Pi = (16/9)² ≈ 3,16, đạt độ chính xác đáng kể thời cổ đại."
   },
   {
     "id": 103,
@@ -1336,7 +1336,7 @@ window.QUESTIONS = [
       "D. Chữ Brathmi."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Chữ Devanagary\"."
+    "explain": "Trong lịch sử văn minh Ấn Độ, bảng chữ cái Devanagari phát triển từ hệ chữ Brahmi cổ đã trở thành văn tự chuẩn mực phổ biến nhất dùng để ghi chép tiếng Phạn (Sanskrit)."
   },
   {
     "id": 104,
@@ -1349,7 +1349,7 @@ window.QUESTIONS = [
       "D. Jayavarman VII"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Jayavarman II\"."
+    "explain": "Năm 802, vua Jayavarman II xưng đế tại núi Kulen, tuyên bố độc lập khỏi Java và thiết lập tín ngưỡng Devaraja, chính thức mở đầu thời kỳ Angkor huy hoàng của Campuchia."
   },
   {
     "id": 105,
@@ -1362,7 +1362,7 @@ window.QUESTIONS = [
       "D. Indonesia"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Campuchia\"."
+    "explain": "Tại vương quốc Campuchia thời Angkor, các vị vua đề cao tín ngưỡng Thần – Vua (Devaraja) và xây dựng hàng loạt đền núi đá biểu trưng cho núi Meru như Bakong, Bayon và Angkor Wat."
   },
   {
     "id": 106,
@@ -1375,7 +1375,7 @@ window.QUESTIONS = [
       "D. Shiva"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Vishnu\"."
+    "explain": "Khác với nhiều ngôi đền Angkor trước đó thờ thần Shiva, đền Angkor Wat do vua Suryavarman II xây dựng vào thế kỷ XII ban đầu là đền thờ thần Bảo tồn Vishnu của Hindu giáo."
   },
   {
     "id": 107,
@@ -1388,7 +1388,7 @@ window.QUESTIONS = [
       "D. Nhật Bản, Lưỡng Hà, Đông Nam Á, Ấn Độ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"Trung Quốc, Lưỡng Hà, Ấn Độ, Ai Cập\"."
+    "explain": "Bốn trung tâm văn minh cổ đại lớn và rực rỡ nhất phương Đông là Ai Cập, Lưỡng Hà, Ấn Độ và Trung Quốc, đều nảy sinh dọc lưu vực các con sông lớn màu mỡ."
   },
   {
     "id": 108,
@@ -1401,7 +1401,7 @@ window.QUESTIONS = [
       "D. Trung Á"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Trung Đông\"."
+    "explain": "Nền văn minh Lưỡng Hà hình thành trên lưu vực sông Ti-gơ-rơ và Ơ-phơ-rát (chủ yếu thuộc Iraq ngày nay), nằm tại khu vực Tây Á hay còn gọi là Trung Đông."
   },
   {
     "id": 109,
@@ -1414,7 +1414,7 @@ window.QUESTIONS = [
       "D. Angkor"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án C: \"La Mã\"."
+    "explain": "Người La Mã cổ đại phát minh ra loại bê tông siêu bền trộn từ vôi, đá dăm và tro núi lửa pozzolana, cho phép họ dựng nên các mái vòm khổng lồ như đền Pantheon hay cầu dẫn nước."
   },
   {
     "id": 110,
@@ -1544,7 +1544,7 @@ window.QUESTIONS = [
       "D. Nhà Thanh."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án C: \"Nhà Minh\"."
+    "explain": "Tiểu thuyết lịch sử cổ điển nổi tiếng Tam quốc diễn nghĩa do nhà văn La Quán Trung biên soạn vào khoảng thế kỷ XIV, đầu triều đại nhà Minh ở Trung Quốc."
   },
   {
     "id": 120,
@@ -1557,7 +1557,7 @@ window.QUESTIONS = [
       "D. Trương Hành"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án C: \"Thái Luân\"."
+    "explain": "Năm 105 sau Công nguyên thời Đông Hán, hoạn quan Thái Luân đã cải tiến và hoàn thiện kỹ thuật chế tạo giấy từ vỏ cây, giẻ rách, gai và lưới đánh cá cũ, tạo bước ngoặt lớn cho văn hóa nhân loại."
   },
   {
     "id": 121,
@@ -1570,7 +1570,7 @@ window.QUESTIONS = [
       "D. Lý Tư"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án B: \"Thương Hiệt\"."
+    "explain": "Theo truyền thuyết lịch sử Trung Quốc cổ đại, Thương Hiệt (sử quan thời Hoàng Đế) là người đã quan sát dấu chân chim thú để sáng tạo ra hệ thống chữ viết sơ khai, gắn với nguồn gốc chữ Giáp cốt."
   },
   {
     "id": 122,
@@ -1596,7 +1596,7 @@ window.QUESTIONS = [
       "D. Hết thời gian nghĩa vụ"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án B: \"Hết đời người\"."
+    "explain": "Dưới chế độ phong kiến Trung Hoa, binh lính đồn trú tại các tháp canh biên ải trên Vạn Lý Trường Thành thường phải phục vụ kéo dài gần như suốt đời người để bảo vệ biên cương."
   },
   {
     "id": 124,
@@ -1609,7 +1609,7 @@ window.QUESTIONS = [
       "D. Thanh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án C: \"Tần\"."
+    "explain": "Sau khi thống nhất Trung Quốc năm 221 TCN, nhà Tần (vua Tần Thủy Hoàng) đã huy động nhân lực nối liền các đoạn tường thành rời rạc của các nước chư hầu thành Vạn Lý Trường Thành thống nhất."
   },
   {
     "id": 125,
@@ -1622,7 +1622,7 @@ window.QUESTIONS = [
       "D. Không quốc gia nào"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án B: \"Lưỡng Hà\"."
+    "explain": "Cư dân Lưỡng Hà cổ đại là những người đầu tiên phát minh ra hệ đếm lục thập phân (cơ số 60), tạo nền tảng cho cách đo thời gian và góc độ tròn phổ quát hiện nay."
   },
   {
     "id": 126,
@@ -1635,7 +1635,7 @@ window.QUESTIONS = [
       "D. Kinh Phật"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án A: \"Kinh Thi\"."
+    "explain": "Kinh Thi — tuyển tập thơ ca cổ nhất Trung Quốc gồm 305 bài thời Tây Chu và Xuân Thu — được phân thành ba phần lớn theo thể loại âm nhạc là Phong (dân ca), Nhã (nhạc triều đình) và Tụng (nhạc tế lễ)."
   },
   {
     "id": 127,
@@ -1687,7 +1687,7 @@ window.QUESTIONS = [
       "D. 1055"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"1054\"."
+    "explain": "Năm 1054 xảy ra cuộc Đại Ly giáo do bất đồng về giáo lý và quyền tối thượng của Giáo hoàng, chia tách Giáo hội Kitô thành Giáo hội Công giáo La Mã (Thiên Chúa giáo) và Giáo hội Chính thống phương Đông."
   },
   {
     "id": 131,
@@ -1700,7 +1700,7 @@ window.QUESTIONS = [
       "D. Vì nó được chuyển thành nhà thờ Công giáo"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"Vì nó được chuyển thành nhà thờ Công giáo\"."
+    "explain": "Đầu thế kỷ VII, đền Pantheon ở Roma được Hoàng đế Đông La Mã trao cho Giáo hoàng và chuyển đổi thành nhà thờ Công giáo Santa Maria ad Martyres, nhờ đó công trình được gìn giữ gần như nguyên vẹn."
   },
   {
     "id": 132,
@@ -1713,7 +1713,7 @@ window.QUESTIONS = [
       "D. Văn học thành thị và văn học Latin của nhà thờ."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Văn học thành thị và văn học kị sĩ\"."
+    "explain": "Cùng với sự lớn mạnh của tầng lớp quý tộc phong kiến và các thành thị trung đại Tây Âu từ thế kỷ XI đến XIV, hai dòng văn học thế tục mới là văn học kị sĩ và văn học thành thị đã phát triển mạnh."
   },
   {
     "id": 133,
@@ -1726,7 +1726,7 @@ window.QUESTIONS = [
       "D. Cuối thế kỉ IV TCN"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Thế kỉ VI TCN\"."
+    "explain": "Định lý về mối quan hệ giữa ba cạnh tam giác vuông mang tên nhà toán học Hy Lạp cổ đại Pythagoras được ông và môn phái phát triển vào thế kỷ VI TCN."
   },
   {
     "id": 134,
@@ -1739,7 +1739,7 @@ window.QUESTIONS = [
       "D. Tây Ban Nha, Anh"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án A: \"Tây Ban Nha, Bồ Đào Nha\"."
+    "explain": "Nằm trên bán đảo Iberia sát Đại Tây Dương và có nền hàng hải phát triển, Bồ Đào Nha cùng Tây Ban Nha là hai quốc gia đi tiên phong trong các cuộc phát kiến địa lý thế kỷ XV–XVI."
   },
   {
     "id": 135,
@@ -1752,7 +1752,7 @@ window.QUESTIONS = [
       "D. Trên đồng bằng Britium"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án A: \"Bên bờ sông Tibre\"."
+    "explain": "Thành Roma — cái nôi khai sinh nền văn minh La Mã cổ đại — được xây dựng vào thế kỷ VIII TCN trên bảy ngọn đồi bên bờ hạ lưu sông Tibre thuộc đồng bằng Latium ở bán đảo Italia."
   },
   {
     "id": 136,
@@ -1765,7 +1765,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 5 TCN."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Thế kỷ 6 TCN\"."
+    "explain": "Người La Mã tiếp thu bảng chữ cái Hy Lạp qua trung gian người Etruscan và định hình hệ thống chữ Latin sơ khai vào khoảng thế kỷ VI TCN, tạo nền tảng cho văn tự phương Tây."
   },
   {
     "id": 137,
@@ -1778,7 +1778,7 @@ window.QUESTIONS = [
       "D. Sappho"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"Hesiose\"."
+    "explain": "Nhà thơ Hy Lạp cổ đại Hesiod (Hesiose) sống vào khoảng thế kỷ VIII–VII TCN là tác giả trường ca Gia phả các thần (Theogonia), hệ thống hóa nguồn gốc thế giới và các vị thần đỉnh Olympus."
   },
   {
     "id": 138,
@@ -1791,7 +1791,7 @@ window.QUESTIONS = [
       "D. Peloponsese"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án A: \"Laconie\"."
+    "explain": "Thành bang Sparta — trung tâm quân sự nổi tiếng của Hy Lạp cổ đại — tọa lạc trên đồng bằng Laconie ở miền nam bán đảo Peloponnese, còn Athens nằm ở vùng Attique."
   },
   {
     "id": 139,
@@ -1804,7 +1804,7 @@ window.QUESTIONS = [
       "D. Tây Ban Nha."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án A: \"La Mã\"."
+    "explain": "Đền Pantheon tại Roma với mái vòm bê tông không cốt thép lớn nhất thế giới cổ đại là kiệt tác kiến trúc tiêu biểu của nền văn minh La Mã, được trùng tu hoàn chỉnh dưới thời Hoàng đế Hadrian."
   },
   {
     "id": 140,
@@ -1817,7 +1817,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 4 TCN."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Thế kỷ 5 TCN\"."
+    "explain": "Thế kỷ V TCN, đặc biệt là thời kỳ cầm quyền của Pericles ở Athens, đánh dấu đỉnh cao rực rỡ về dân chủ, triết học, kịch nghệ và kiến trúc nên được gọi là \"Thế kỷ vàng\" của Hy Lạp cổ đại."
   },
   {
     "id": 141,
@@ -1830,7 +1830,7 @@ window.QUESTIONS = [
       "D. Pythagore."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Archimede\"."
+    "explain": "Nhà bác học Hy Lạp cổ đại Archimedes (thế kỷ III TCN) đã phát hiện nguyên lý đòn bẩy, lực đẩy chất lỏng và nhiều máy móc cơ khí, đặt nền móng khoa học cho ngành cơ học."
   },
   {
     "id": 142,
@@ -1843,7 +1843,7 @@ window.QUESTIONS = [
       "D. Cả 3 câu đều đúngg"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án A: \"Đế quốc Đông La Mã\"."
+    "explain": "Sau khi Đế quốc La Mã chia đôi năm 395, phần phía Đông đóng đô tại Constantinople tồn tại thêm hơn một thiên niên kỷ dưới tên gọi Đế quốc Đông La Mã hay Đế chế Byzantium."
   },
   {
     "id": 143,
@@ -1856,7 +1856,7 @@ window.QUESTIONS = [
       "D. Nô lệ"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"Chủ nô, giới quý tộc\"."
+    "explain": "Dù ra đời do đấu tranh của bình dân năm 450 TCN, Bộ luật Mười hai bảng vẫn khẳng định chế độ tư hữu, quyền chủ nô và bảo vệ địa vị thống trị của tầng lớp quý tộc, chủ nô La Mã."
   },
   {
     "id": 144,
@@ -1869,7 +1869,7 @@ window.QUESTIONS = [
       "D. Cicero"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"Seneque\"."
+    "explain": "Ph. Ăngghen từng gọi triết gia khắc kỷ La Mã Seneca (Seneque) là \"cha đỡ đầu của đạo Thiên Chúa\" vì những tư tưởng đạo đức về bình đẳng tinh thần và lòng vị tha của ông ảnh hưởng sâu đến Kitô giáo sơ khai."
   },
   {
     "id": 145,
@@ -1882,7 +1882,7 @@ window.QUESTIONS = [
       "D. Luật Salic"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án C: \"Luật Dracon\"."
+    "explain": "Năm 621 TCN, nhà lập pháp Draco ở Athens ban hành bộ luật thành văn đầu tiên cực kỳ khắc nghiệt — xử tử hình cho cả nhiều tội nhẹ — nên Luật Dracon nổi tiếng là đạo luật hà khắc nhất Hy Lạp cổ đại."
   },
   {
     "id": 146,
@@ -2051,7 +2051,7 @@ window.QUESTIONS = [
       "D. Trung Quốc và Ấn Độ"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ (Maya, Inca)), đáp án chính xác là phương án A: \"Ấn Độ, Trung Quốc và Tây Âu\"."
+    "explain": "Nằm trên tuyến giao thương Á – Âu – Phi, thế giới Ả Rập trung đại tiếp thu thành tựu khoa học của Ấn Độ, Trung Quốc rồi truyền bá sang phương Tây, trở thành cầu nối văn minh giữa Ấn Độ, Trung Quốc và Tây Âu."
   },
   {
     "id": 159,
@@ -2064,7 +2064,7 @@ window.QUESTIONS = [
       "D. Tất cả sai."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ (Maya, Inca)), đáp án chính xác là phương án B: \"Inca\"."
+    "explain": "Không dùng văn tự chữ viết thông thường, đế chế Inca ở Nam Mỹ sáng tạo hệ thống dây thắt nút Quipu nhiều màu sắc để ghi chép số liệu dân số, thuế khóa, kho tàng và lịch sử."
   },
   {
     "id": 160,
@@ -2077,7 +2077,7 @@ window.QUESTIONS = [
       "D. Hiện đại"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ (Maya, Inca)), đáp án chính xác là phương án B: \"Trung đại\"."
+    "explain": "Gắn liền với sự ra đời của đạo Hồi do nhà tiên tri Muhammad sáng lập vào thế kỷ VII, nền văn minh Ả Rập hình thành và phát triển rực rỡ trong thời kỳ Trung đại."
   },
   {
     "id": 161,
@@ -2090,7 +2090,7 @@ window.QUESTIONS = [
       "D. Inca"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ (Maya, Inca)), đáp án chính xác là phương án B: \"Maya\"."
+    "explain": "Nhờ quan sát thiên văn tinh vi, cư dân Maya ở Trung Mỹ cổ đại đã xây dựng hệ thống dương lịch đạt độ chính xác rất cao, tính một năm gần bằng 365,24 ngày (365 ngày và 1/4 ngày)."
   },
   {
     "id": 162,
@@ -2103,7 +2103,7 @@ window.QUESTIONS = [
       "D. Đi theo"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ (Maya, Inca)), đáp án chính xác là phương án B: \"Tuân theo\"."
+    "explain": "Trong tiếng Ả Rập, từ \"Islam\" mang nghĩa là \"tuân theo\" hay \"quy phục\" hoàn toàn trước ý chí của đấng tối cao duy nhất Allah."
   },
   {
     "id": 163,
@@ -2168,7 +2168,7 @@ window.QUESTIONS = [
       "D. Bỉ, Pháp, Đức"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Pháp, Đức, Ý\"."
+    "explain": "Hòa ước Verdun (Véc-đoong) năm 843 phân chia Đế quốc Charlemagne cho ba người cháu thành Tây Frank, Đông Frank và Trung Frank, đặt nền móng hình thành ba nước Pháp, Đức và Ý ngày nay."
   },
   {
     "id": 168,
@@ -2207,7 +2207,7 @@ window.QUESTIONS = [
       "D. Vương quốc Phrăng"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Vương quốc Phrăng\"."
+    "explain": "Trong các vương quốc của người Giecman lập trên tàn tích Tây La Mã, Vương quốc Frank (Phrăng) phát triển lớn mạnh nhất, định hình chế độ phong kiến và ảnh hưởng sâu rộng đến lịch sử Tây Âu."
   },
   {
     "id": 171,
@@ -2220,7 +2220,7 @@ window.QUESTIONS = [
       "D. Thiên văn học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Thần học\"."
+    "explain": "Thời sơ kỳ trung đại ở Tây Âu, hệ thống giáo dục nằm dưới sự kiểm soát chặt chẽ của Giáo hội nên nội dung giảng dạy chủ yếu trong các trường dòng và trường nhà thờ là Thần học."
   },
   {
     "id": 172,
@@ -2233,7 +2233,7 @@ window.QUESTIONS = [
       "D. Con người"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Trái đất\"."
+    "explain": "Thuyết địa tâm của nhà thiên văn cổ đại Ptolemy khẳng định Trái Đất đứng yên làm trung tâm của vũ trụ, được Giáo hội trung đại chấp nhận và giảng dạy rộng rãi suốt nhiều thế kỷ."
   },
   {
     "id": 173,
@@ -2246,7 +2246,7 @@ window.QUESTIONS = [
       "D. Cả 3 đáp án trên đều đúngg"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Cả 3 đáp án trên đều đúngg\"."
+    "explain": "Các trường đại học trung đại Tây Âu ra đời từ thế kỷ XII do nhu cầu học thuật thực tiễn của thị dân tăng cao, họ coi trọng tri thức văn hóa trong khi trường nhà thờ quá bảo thủ không đáp ứng nổi."
   },
   {
     "id": 174,
@@ -2259,7 +2259,7 @@ window.QUESTIONS = [
       "D. Thương nhân."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Giai cấp thống trị\"."
+    "explain": "Triết học kinh viện (Scholasticism) kết hợp lý trí với giáo điều Kitô giáo nhằm biện hộ cho đức tin và trật tự đẳng cấp phong kiến, trở thành hệ tư tưởng chính thức của giai cấp thống trị và Giáo hội trung đại."
   },
   {
     "id": 175,
@@ -2272,7 +2272,7 @@ window.QUESTIONS = [
       "D. Mặt tiền công trình được trang trí bằng những bức phù điêu sinh động."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Kiến trúc được xây dựng bằng đá, cột thấp, tường dày\"."
+    "explain": "Đặc trưng cột thấp, tường dày và vòm tròn nặng nề thuộc phong cách kiến trúc Roman trước đó; còn kiến trúc Gôtích nổi bật bởi vòm nhọn, cột cao thanh mảnh, tường mỏng và cửa sổ kính màu lớn."
   },
   {
     "id": 176,
@@ -2285,7 +2285,7 @@ window.QUESTIONS = [
       "D. Tây Ban Nha"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Ý\"."
+    "explain": "Nhờ sự phát triển sớm của kinh tế công thương nghiệp tư bản chủ nghĩa và di sản văn hóa La Mã cổ đại phong phú, phong trào Văn hóa Phục hưng khởi phát đầu tiên tại Ý vào thế kỷ XIV."
   },
   {
     "id": 177,
@@ -2298,7 +2298,7 @@ window.QUESTIONS = [
       "D. Cuộc đời không giá trị của Gargantua và Pantagruel"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Thần khúc\"."
+    "explain": "Trường ca Thần khúc (Divina Commedia) của đại thi hào người Ý Dante Alighieri miêu tả hành trình qua Địa ngục, Luyện ngục và Thiên đường, mở đường cho văn học Phục hưng châu Âu."
   },
   {
     "id": 178,
@@ -2311,7 +2311,7 @@ window.QUESTIONS = [
       "D. Don Quixote"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Don Quixote\"."
+    "explain": "Don Quixote là kiệt tác tiểu thuyết hiện thực châm biếm của nhà văn Tây Ban Nha Miguel de Cervantes, không phải vở kịch của đại văn hào Anh William Shakespeare."
   },
   {
     "id": 179,
@@ -2324,7 +2324,7 @@ window.QUESTIONS = [
       "D. Kepler"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Nikolai kopernik\"."
+    "explain": "Nhà thiên văn học người Ba Lan Nicolaus Copernicus (Nikolai Kopernik) đã công bố thuyết Nhật tâm năm 1543, khẳng định Mặt Trời là trung tâm hệ hành tinh và Trái Đất quay quanh Mặt Trời."
   },
   {
     "id": 180,
@@ -2337,7 +2337,7 @@ window.QUESTIONS = [
       "D. Phong trào văn hóa Phục hưng là tấm gương phản chiếu sức sống mãnh liệt của xã hội phương Đông lúc đó và đã đạt được nhiều thành tựu rực rỡ."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Phong trào văn hóa Phục hưng là tấm gương phản chiếu sức sống mãnh liệt của xã hội phương Đông lúc đó và đã đạt được nhiều thành tựu rực rỡ\"."
+    "explain": "Phong trào Văn hóa Phục hưng là cuộc cách mạng tư tưởng – văn hóa của giai cấp tư sản mới nổi ở Tây Âu nhằm chống lại phong kiến và Giáo hội, chứ không phản ánh xã hội phương Đông."
   },
   {
     "id": 181,
@@ -2350,7 +2350,7 @@ window.QUESTIONS = [
       "D. Thay thế dần sức người và sức súc vật trong cơ sở sản xuất."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Thay thế dần sức người và sức súc vật trong cơ sở sản xuất\"."
+    "explain": "Việc cải tiến bánh xe nước với năng suất và truyền động hiệu quả hơn giúp cơ khí hóa nhiều công đoạn nặng nhọc, từng bước thay thế sức người và sức súc vật trong sản xuất thủ công trung đại."
   },
   {
     "id": 182,
@@ -2363,7 +2363,7 @@ window.QUESTIONS = [
       "D. Không thể thay thế sức người trong sản xuất"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Các cơ sở sản xuất buộc phải đặt gần bờ sông\"."
+    "explain": "Nhờ cải tiến hệ thống dẫn nước qua máng cao và cơ chế truyền lực, guồng nước kiểu mới khắc phục được hạn chế trước kia là các xưởng sản xuất bắt buộc phải đặt ngay sát bờ sông."
   },
   {
     "id": 183,
@@ -2376,7 +2376,7 @@ window.QUESTIONS = [
       "D. Kiến trúc, điêu khắc"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Kiến trúc, điêu khắc\"."
+    "explain": "Cải tiến guồng nước, khai mỏ luyện kim và kỹ thuật quân sự là các tiến bộ kỹ thuật – công nghệ sản xuất, còn kiến trúc và điêu khắc thuộc lĩnh vực văn hóa nghệ thuật."
   },
   {
     "id": 184,
@@ -2389,7 +2389,7 @@ window.QUESTIONS = [
       "D. Làm thay đổi phương thức của chiến tranh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Tạo ra thêm một mặt hàng mới trao đổi với Châu Á\"."
+    "explain": "Kỹ thuật quân sự với thuốc súng và đại bác làm thay đổi phương thức chiến tranh, giúp tư sản thắng phong kiến và thúc đẩy xâm lược thuộc địa, chứ không tạo ra mặt hàng mới để trao đổi thương mại với châu Á."
   },
   {
     "id": 185,
@@ -2415,7 +2415,7 @@ window.QUESTIONS = [
       "D. Giáo hội là chỗ dựa vững chắc cho chủ nghĩa tư bản, hạn chế sự phát triển của phong kiến."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Giáo hội có thế lực kinh tế hùng hậu, là một thế lực lũng đoạn về chính trị, tư tưởng\"."
+    "explain": "Trước thế kỷ XVI, Giáo hội Thiên Chúa sở hữu ruộng đất mênh mông, thu thuế thập phân, bán giấy miễn tội và thao túng chính trị – tư tưởng, trở thành lực cản lớn của xã hội Tây Âu."
   },
   {
     "id": 187,
@@ -2428,7 +2428,7 @@ window.QUESTIONS = [
       "D. Áo, Tiệp Khắc, Ba Lan"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Đức, Thụy Sĩ, Anh\"."
+    "explain": "Phong trào Cải cách tôn giáo thế kỷ XVI bùng nổ mạnh mẽ và diễn ra chính thức tại ba trung tâm lớn ở Tây Âu là Đức (Martin Luther), Thụy Sĩ (Jean Calvin) và Anh (vua Henry VIII)."
   },
   {
     "id": 188,
@@ -2441,7 +2441,7 @@ window.QUESTIONS = [
       "D. Giôn Uých-clíp (John Wycliffe)"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Martin Luther\"."
+    "explain": "Năm 1517, giáo sư thần học Martin Luther công bố 95 luận đề tại Wittenberg phản đối việc Giáo hội bán giấy miễn tội, chính thức khởi xướng phong trào Cải cách tôn giáo ở Đức."
   },
   {
     "id": 189,
@@ -2454,7 +2454,7 @@ window.QUESTIONS = [
       "D. Khuyên các tín đồ phải phục tùng chính quyền giai cấp phong kiến."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Chủ trương xây dựng thánh đường đồ sộ, nguy nga\"."
+    "explain": "Cải cách tôn giáo của Martin Luther chủ trương đơn giản hóa nghi lễ, bãi bỏ sự xa hoa lãng phí của Giáo hội, nên hoàn toàn không cổ vũ xây dựng những thánh đường đồ sộ, nguy nga."
   },
   {
     "id": 190,
@@ -2467,7 +2467,7 @@ window.QUESTIONS = [
       "D. Vua Anh là Henri VIII rất tán thành cải cách tôn giáo của Luther."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Giáo hội Thiên Chúa trở thành lực cản sự phát triển của chủ nghĩa tư bản\"."
+    "explain": "Sang thế kỷ XVI, đặc quyền kinh tế và sự chi phối của Giáo hội Thiên Chúa La Mã kìm hãm mạnh mẽ sự phát triển của kinh tế tư bản chủ nghĩa và vương quyền, thúc đẩy cuộc cải cách tôn giáo ở Anh."
   },
   {
     "id": 191,
@@ -2480,7 +2480,7 @@ window.QUESTIONS = [
       "D. Toán học và thiên văn học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Toán học và thiên văn học\"."
+    "explain": "Qua giao lưu với thế giới Ả Rập và châu Á thời trung đại, phương Tây đã tiếp thu nhiều tri thức quan trọng về toán học (chữ số Ả Rập – Ấn Độ, đại số) và thiên văn học của phương Đông."
   },
   {
     "id": 192,
@@ -2493,7 +2493,7 @@ window.QUESTIONS = [
       "D. Hoàng tử Henri"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Côlômbô\"."
+    "explain": "Tháng 10 năm 1492, nhà hàng hải Christopher Columbus (Cô-lôm-bô) dưới sự bảo trợ của hoàng gia Tây Ban Nha đã vượt Đại Tây Dương tìm ra châu Mỹ."
   },
   {
     "id": 193,
@@ -2506,7 +2506,7 @@ window.QUESTIONS = [
       "D. Thúc đẩy quá trình khủng hoảng, tan rã của quan hệ sản xuất phong kiến và sự ra đời của chủ nghĩa tư bản ở Châu Âu."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Thúc đẩy quá trình khủng hoảng, tan rã của quan hệ sản xuất phong kiến và sự ra đời của chủ nghĩa tư bản ở Châu Âu\"."
+    "explain": "Các cuộc phát kiến địa lý thúc đẩy tích lũy nguyên thủy tư bản và mở rộng thị trường thế giới, dẫn tới hệ quả sâu xa nhất là làm tan rã quan hệ sản xuất phong kiến và khai sinh chủ nghĩa tư bản châu Âu."
   },
   {
     "id": 194,
@@ -2519,7 +2519,7 @@ window.QUESTIONS = [
       "D. Tính chất của phát kiến địa lí."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Điều kiện của phát kiến địa lí\"."
+    "explain": "Sự tiến bộ về tri thức địa lý, khoa học hàng hải, kỹ thuật đóng tàu và việc sử dụng la bàn chính là những điều kiện kỹ thuật – khoa học trực tiếp cho phép thực hiện các cuộc phát kiến địa lý."
   },
   {
     "id": 195,
@@ -2532,7 +2532,7 @@ window.QUESTIONS = [
       "D. Vaxco Đơ Giama"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"Ph. Magienlan\"."
+    "explain": "Từ năm 1519 đến 1522, đoàn thám hiểm do nhà hàng hải Bồ Đào Nha Ferdinand Magellan (Ph. Ma-gien-lan) chỉ huy đã thực hiện thành công chuyến đi biển đầu tiên vòng quanh thế giới, chứng minh Trái Đất hình cầu."
   },
   {
     "id": 196,
@@ -2545,7 +2545,7 @@ window.QUESTIONS = [
       "D. thế kỷ 17"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"thế kỷ 16\"."
+    "explain": "Thế kỷ XVI (thời kỳ Phục hưng đỉnh cao) chứng kiến sự nở rộ của những danh họa kiệt xuất như Leonardo da Vinci, Michelangelo và Raphael, đưa hội họa Phục hưng Tây Âu đạt tới đỉnh cao rực rỡ."
   },
   {
     "id": 197,
@@ -2558,7 +2558,7 @@ window.QUESTIONS = [
       "D. hiện đại"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án A: \"tiến bộ\"."
+    "explain": "Khác với văn hóa mang sắc thái bản sắc dân tộc, văn minh nhấn mạnh trình độ phát triển về vật chất, kỹ thuật và tổ chức xã hội, nên thuộc tính cơ bản nhất của nó là tính tiến bộ."
   },
   {
     "id": 198,
@@ -2571,7 +2571,7 @@ window.QUESTIONS = [
       "D. Nhà hàng hải người Anh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Nhà hàng hải người Ý\"."
+    "explain": "Amerigo Vespucci là nhà hàng hải và địa lý học người Ý (quê ở Florence); nhờ các chuyến thám hiểm khẳng định vùng đất Columbus tìm thấy là một tân lục địa, tên ông được đặt cho châu Mỹ (America)."
   },
   {
     "id": 199,
@@ -2584,7 +2584,7 @@ window.QUESTIONS = [
       "D. Đức"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Pháp\"."
+    "explain": "Kiến trúc Gôtích xuất hiện lần đầu tiên tại vùng Île-de-France của nước Pháp vào giữa thế kỷ XII (tiêu biểu là vương cung thánh đường Saint-Denis), rồi nhanh chóng lan rộng khắp Tây Âu."
   },
   {
     "id": 200,
@@ -2597,7 +2597,7 @@ window.QUESTIONS = [
       "D. Văn minh chỉ sự thụ hưởng giá trị tinh thần ở trình độ cao"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Văn minh chỉ giá trị vật chất và tinh thần ở trình độ cao\"."
+    "explain": "Trong khi văn hóa bao gồm toàn bộ giá trị vật chất và tinh thần con người sáng tạo từ thuở sơ khai, văn minh chỉ những giá trị vật chất và tinh thần đạt đến trình độ phát triển cao."
   },
   {
     "id": 201,
@@ -2610,7 +2610,7 @@ window.QUESTIONS = [
       "D. Hai câu đều sai"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Khai hóa, làm thoát khỏi tình trạng nguyên thủy\"."
+    "explain": "Xuất phát từ gốc tiếng Latin \"civitas\" (đô thị, công dân), thuật ngữ \"civilisation\" (văn minh) ban đầu mang nghĩa khai hóa, đưa xã hội thoát khỏi tình trạng mông muội, nguyên thủy."
   },
   {
     "id": 202,
@@ -2623,7 +2623,7 @@ window.QUESTIONS = [
       "D. Cả ba đều đúngg"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Cả ba đều đúngg\"."
+    "explain": "Nô lệ ở các quốc gia cổ đại phương Đông chủ yếu có nguồn gốc từ tù binh chiến tranh, cùng một bộ phận nông dân, thợ thủ công và thương nhân bị phá sản phải bán mình trả nợ."
   },
   {
     "id": 203,
@@ -2636,7 +2636,7 @@ window.QUESTIONS = [
       "D. Không từ nào"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án D: \"Không từ nào\"."
+    "explain": "Văn minh không đồng nghĩa hoàn toàn với văn hóa, văn hiến hay văn vật; các khái niệm này có phạm vi và tiêu chí nhấn mạnh khác nhau về truyền thống, giá trị tinh thần và trình độ phát triển."
   },
   {
     "id": 204,
@@ -2701,7 +2701,7 @@ window.QUESTIONS = [
       "D. Khái niệm văn minh và văn hóa không có sự khác biệt"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Văn minh chỉ xuất hiện ở giai đoạn phát triển cao của văn hóa\"."
+    "explain": "Văn hóa ra đời cùng sự xuất hiện của loài người, còn văn minh chỉ hình thành ở giai đoạn phát triển cao của văn hóa khi xã hội xuất hiện đô thị, chữ viết và nhà nước."
   },
   {
     "id": 209,
@@ -2714,7 +2714,7 @@ window.QUESTIONS = [
       "D. Làm nơi tiến hành các nghi lễ tế thần"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), đáp án chính xác là phương án D: \"Làm nơi tiến hành các nghi lễ tế thần\"."
+    "explain": "Khác với Ai Cập dùng kim tự tháp làm lăng mộ là chính, người Maya ở Trung Mỹ xây kim tự tháp bậc thang có đền thờ trên đỉnh để tiến hành các nghi lễ tế thần và quan sát thiên văn."
   },
   {
     "id": 210,
@@ -2727,7 +2727,7 @@ window.QUESTIONS = [
       "D. Hiện đại"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), đáp án chính xác là phương án B: \"Trung đại\"."
+    "explain": "Ra đời cùng bước ngoặt thành lập nhà nước Hồi giáo trên bán đảo Ả Rập vào thế kỷ VII, văn minh Ả Rập xuất hiện và hưng thịnh trong thời kỳ Trung đại."
   },
   {
     "id": 211,
@@ -2740,7 +2740,7 @@ window.QUESTIONS = [
       "D. Dân tộc nào cũng có văn minh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Văn minh là lát cắt đồng đại của lịch sử\"."
+    "explain": "Trong khi văn hóa có bề dày lịch sử theo chiều dọc (lịch đại), văn minh phản ánh trình độ phát triển vật chất – kỹ thuật ở từng giai đoạn xác định, mang tính chất là lát cắt đồng đại của lịch sử."
   },
   {
     "id": 212,
@@ -2753,7 +2753,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn xã hội, nỗi khổ của người lao động"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Mâu thuẫn xã hội, nỗi khổ của người lao động\"."
+    "explain": "Từ thời Trung và Tân Vương quốc, khi phân hóa giai cấp ngày càng sâu sắc, văn học Ai Cập chuyển mạnh sang phản ánh hiện thực đời sống, mâu thuẫn xã hội và nỗi cực khổ của người lao động."
   },
   {
     "id": 213,
@@ -2766,7 +2766,7 @@ window.QUESTIONS = [
       "D. Các vị thần"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Các vị thần\"."
+    "explain": "Ở giai đoạn sơ khai thời Cổ Vương quốc, văn học Ai Cập cổ đại chủ yếu gắn với nghi lễ đền đài và lăng mộ, tập trung ca ngợi quyền năng của các vị thần trong thế giới tự nhiên và tâm linh."
   },
   {
     "id": 214,
@@ -2779,7 +2779,7 @@ window.QUESTIONS = [
       "D. Văn minh là nét riêng thuộc về một giai cấp"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án B: \"Văn minh có tính siêu dân tộc\"."
+    "explain": "Vì gắn với những thành tựu khoa học, kỹ thuật và tổ chức xã hội có khả năng lan tỏa rộng rãi vượt qua biên giới quốc gia, văn minh mang tính quốc tế hay tính siêu dân tộc."
   },
   {
     "id": 215,
@@ -2792,7 +2792,7 @@ window.QUESTIONS = [
       "D. Thứ III và IV"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 1: Văn minh Ai Cập & Lưỡng Hà cổ đại), đáp án chính xác là phương án D: \"Thứ III và IV\"."
+    "explain": "Các Kim tự tháp tiêu biểu và quy mô nhất của Ai Cập cổ đại (như Djoser, Kheops, Khephren, Menkaure) được xây dựng tập trung vào thời kỳ Vương triều thứ III và IV thuộc Cổ Vương quốc."
   },
   {
     "id": 216,
@@ -2805,7 +2805,7 @@ window.QUESTIONS = [
       "D. La Mã"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Ấn Độ\"."
+    "explain": "Các nhà toán học Ấn Độ cổ đại là những người sáng tạo ra hệ thống 10 chữ số thập phân, đặc biệt là phát minh ra chữ số 0 (shunya), về sau được người Ả Rập truyền bá sang phương Tây."
   },
   {
     "id": 217,
@@ -2818,7 +2818,7 @@ window.QUESTIONS = [
       "D. Nông dân và binh lính"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án B: \"Tù nhân và binh lính\"."
+    "explain": "Để xây dựng và tu bổ tuyến phòng thủ khổng lồ Vạn Lý Trường Thành trong điều kiện khắc nghiệt, các triều đại phong kiến Trung Hoa đã huy động lực lượng chủ yếu gồm binh lính và tù nhân khổ sai."
   },
   {
     "id": 218,
@@ -2831,7 +2831,7 @@ window.QUESTIONS = [
       "D. Duy tâm chủ quan"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Vô thần\"."
+    "explain": "Trong buổi đầu ra đời, Phật giáo nguyên thủy phủ nhận sự tồn tại của một đấng sáng thế tối cao ban phát số phận mà nhấn mạnh luật Nhân quả – Duyên khởi, do đó mang tính chất vô thần."
   },
   {
     "id": 219,
@@ -2844,7 +2844,7 @@ window.QUESTIONS = [
       "D. Hình trụ đứng"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Hình bát úp\"."
+    "explain": "Đại bảo tháp Stupa Sanchi ở Ấn Độ do vua Asoka khởi dựng có hình khối bán cầu như chiếc bát úp tượng trưng cho vòm trời và vũ trụ Phật giáo, xung quanh có lan can và bốn cổng đá chạm khắc."
   },
   {
     "id": 220,
@@ -2857,7 +2857,7 @@ window.QUESTIONS = [
       "D. Trong sử thi Ramayana"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án B: \"Thế giới nhà Phật\"."
+    "explain": "Đền tháp Phật giáo khổng lồ Borobudur trên đảo Java (Indonesia) được trang trí bằng hàng nghìn bức phù điêu đá khắc họa sinh động cuộc đời Đức Phật, kinh bản và thế giới nhà Phật."
   },
   {
     "id": 221,
@@ -2870,7 +2870,7 @@ window.QUESTIONS = [
       "D. Điểm phát hiệu lệnh có kẻ địch"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án D: \"Điểm phát hiệu lệnh có kẻ địch\"."
+    "explain": "Dọc theo Vạn Lý Trường Thành, các phong hỏa đài được bố trí liên hoàn để đốt khói ban ngày và đốt lửa ban đêm, đảm nhiệm chức năng truyền tin báo động khẩn cấp khi phát hiện kẻ địch xâm nhập."
   },
   {
     "id": 222,
@@ -2883,7 +2883,7 @@ window.QUESTIONS = [
       "D. Đặt thánh tích của đức Phật"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án D: \"Đặt thánh tích của đức Phật\"."
+    "explain": "Trong kiến trúc Phật giáo Ấn Độ cổ đại, Stupa (bảo tháp) ban đầu được xây dựng làm nơi lưu giữ và tôn thờ xá lợi, thánh tích của Đức Phật Thích Ca Mâu Ni cùng các bậc cao tăng."
   },
   {
     "id": 223,
@@ -2896,7 +2896,7 @@ window.QUESTIONS = [
       "D. Thần Vishnu"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Thần Siva\"."
+    "explain": "Trong tín ngưỡng Hindu giáo (Ấn Độ giáo), trụ đá Linga tượng trưng cho năng lực sáng tạo và sinh sôi bất diệt của thần Shiva, thường được thờ cúng cùng bệ đá Yoni."
   },
   {
     "id": 224,
@@ -2909,7 +2909,7 @@ window.QUESTIONS = [
       "D. Hồi giáo"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Hindu giáo\"."
+    "explain": "Quần thể đền Loro Jonggrang (Prambanan) ở miền Trung đảo Java, Indonesia được xây dựng vào thế kỷ IX là công trình kiến trúc Hindu giáo đồ sộ nhất Đông Nam Á, thờ ba vị thần tối cao Trimurti."
   },
   {
     "id": 225,
@@ -2922,7 +2922,7 @@ window.QUESTIONS = [
       "D. Ai Cập"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"La Mã\"."
+    "explain": "Khải hoàn môn là công trình cổng vòm đá lớn do người La Mã cổ đại sáng tạo và dựng lên nhằm tôn vinh chiến công quân sự của các hoàng đế và tướng lĩnh khi thắng trận trở về."
   },
   {
     "id": 226,
@@ -2935,7 +2935,7 @@ window.QUESTIONS = [
       "D. Nơi đây từng được Giáo hội Công giáo dùng làm nơi phong thánh"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), câu hỏi yêu cầu chọn nhận định không đúng / ngoại trừ. Phương án B (\"Được xây dựng trên mặt bằng hình tròn\") là đáp án chính xác."
+    "explain": "Đấu trường Colosseum ở Roma thực chất được thiết kế trên mặt bằng hình bầu dục (elip) chứ không phải hình tròn, giúp tối ưu tầm nhìn cho khoảng 50.000 khán giả theo dõi các trận đấu giác đấu."
   },
   {
     "id": 227,
@@ -2948,7 +2948,7 @@ window.QUESTIONS = [
       "D. Công năng sử dụng của công trình"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"Công năng sử dụng của công trình\"."
+    "explain": "Nhà tắm công cộng Caracalla ở Roma lừng danh nhờ công năng sử dụng đa dạng và hiện đại thời cổ đại, tích hợp hệ thống sưởi nước nóng – lạnh, phòng tập thể dục, thư viện và không gian sinh hoạt cộng đồng."
   },
   {
     "id": 228,
@@ -2961,7 +2961,7 @@ window.QUESTIONS = [
       "D. Lăng mộ"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 2: Văn minh Ấn Độ & Đông Nam Á cổ - trung đại), đáp án chính xác là phương án A: \"Đền thờ thần\"."
+    "explain": "Angkor Wat được vua Suryavarman II xây dựng đầu thế kỷ XII làm ngôi đền thờ thần Vishnu theo mô hình núi vũ trụ Meru của Ấn Độ giáo, là biểu tượng kiến trúc đền đài của Campuchia."
   },
   {
     "id": 229,
@@ -2974,7 +2974,7 @@ window.QUESTIONS = [
       "D. Người Di"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), đáp án chính xác là phương án D: \"Người Di\"."
+    "explain": "Thời cổ đại, người Hoa Hạ ở vùng Trung Nguyên gọi các tộc người sống xung quanh theo bốn phương là Đông Di, Tây Nhung, Nam Man và Bắc Địch; do đó cư dân phía Đông được gọi là người Di."
   },
   {
     "id": 230,
@@ -2987,7 +2987,7 @@ window.QUESTIONS = [
       "D. Cả b và c đều đúng"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), đáp án chính xác là phương án C: \"Nhà nước\"."
+    "explain": "Trong sử học về văn minh, sự ra đời của Nhà nước (gắn với phân hóa xã hội và tổ chức quản lý công cộng) được xem là tiêu chí hàng đầu đánh dấu bước chuyển từ thời nguyên thủy sang thời đại văn minh."
   },
   {
     "id": 231,
@@ -3000,7 +3000,7 @@ window.QUESTIONS = [
       "D. TK V TCN"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"TK V TCN\"."
+    "explain": "Vào cuối thế kỷ V TCN (năm 403 TCN dưới quyền chấp chính Euclides), nhà nước thành bang Athens chính thức áp dụng bảng chữ cái Ionia làm chuẩn mực, thống nhất hệ thống chữ viết chung."
   },
   {
     "id": 232,
@@ -3013,7 +3013,7 @@ window.QUESTIONS = [
       "D. TK 12 TCN"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"TK 12 TCN\"."
+    "explain": "Vào khoảng thế kỷ XII TCN, các cuộc thiên di và xâm nhập của người Dorian từ phương Bắc đã đánh sập các trung tâm quyền lực Mycenae, khiến nền văn minh Crete – Mycenae bị hủy diệt."
   },
   {
     "id": 233,
@@ -3026,7 +3026,7 @@ window.QUESTIONS = [
       "D. Avicenne"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án B: \"Hippocrates\"."
+    "explain": "Hippocrates (thế kỷ V–IV TCN) là danh y lỗi lạc của Hy Lạp cổ đại, người tách y học khỏi mê tín dị đoan, đặt nền móng cho y học khoa học và để lại lời thề y đức mang tên ông."
   },
   {
     "id": 234,
@@ -3065,7 +3065,7 @@ window.QUESTIONS = [
       "D. Khắp mọi miền Địa Trung Hải."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), đáp án chính xác là phương án D: \"Khắp mọi miền Địa Trung Hải\"."
+    "explain": "Nhờ địa hình nhiều vũng vịnh và kỹ thuật đóng tàu phát triển, cư dân Hy Lạp và La Mã cổ đại đã đẩy mạnh thương mại hàng hải, đưa hàng thủ công như đồ gốm, rượu vang, dầu ô-liu bán khắp mọi miền Địa Trung Hải."
   },
   {
     "id": 237,

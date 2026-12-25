@@ -10,7 +10,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Chủ nghĩa XHKH là một trong 3 bộ phận cấu thành của\", đáp án chính xác là phương án A: \"Chủ nghĩa Mác - Lênin\"."
+    "explain": "Chủ nghĩa Mác - Lênin là một chỉnh thể thống nhất gồm ba bộ phận cấu thành: Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin và Chủ nghĩa xã hội khoa học."
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@ window.QUESTIONS = [
       "D. Kinh tế chính trị Mác- Lênin"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Chủ nghĩa xã hội hiện thực\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Ba bộ phận hợp thành của Chủ nghĩa Mác - Lênin gồm Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin và Chủ nghĩa xã hội khoa học; còn chủ nghĩa xã hội hiện thực là chế độ xã hội trong thực tiễn, không phải bộ phận lý luận cấu thành."
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@ window.QUESTIONS = [
       "D. Học thuyết về sứ mệnh lịch sử của giai cấp công nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Chủ nghĩa duy vật biện chứng\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Ba phát kiến vĩ đại của chủ nghĩa Mác gồm chủ nghĩa duy vật lịch sử, học thuyết giá trị thặng dư và học thuyết sứ mệnh lịch sử của giai cấp công nhân; chủ nghĩa duy vật biện chứng là thế giới quan nền tảng nhưng không xếp trong ba phát kiến này."
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy vật lịch sử"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Thành phần nào dưới đây là phát triển vĩ đại của C.Mác và Ph.Ăngghen trong Triết học Mác-Lênin\", đáp án chính xác là phương án D: \"Chủ nghĩa duy vật lịch sử\"."
+    "explain": "Trong lĩnh vực Triết học, phát kiến vĩ đại của C.Mác và Ph.Ăngghen là chủ nghĩa duy vật lịch sử, giúp giải thích khoa học sự vận động của xã hội loài người thông qua các hình thái kinh tế - xã hội."
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy vật biện chứng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Thành phần nào dưới đây là phát kiến vĩ đại của C.Mác và Ph.Ăngghen trong Kinh tế chính trị Mác-Lênin\", đáp án chính xác là phương án B: \"Học thuyết giá trị thặng dư\"."
+    "explain": "Học thuyết giá trị thặng dư là phát kiến vĩ đại của C.Mác và Ph.Ăngghen trong Kinh tế chính trị Mác - Lênin, vạch trần bản chất bóc lột của phương thức sản xuất tư bản chủ nghĩa."
   },
   {
     "id": 6,
@@ -75,7 +75,7 @@ window.QUESTIONS = [
       "D. Học thuyết về sứ mệnh lịch sử của giai cấp công nhân"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Thành phần nào dưới đây là phát kiến vĩ đại của C.Mác và Ph.Ăngghen trong Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án D: \"Học thuyết về sứ mệnh lịch sử của giai cấp công nhân\"."
+    "explain": "Học thuyết về sứ mệnh lịch sử của giai cấp công nhân là phát kiến vĩ đại trong Chủ nghĩa xã hội khoa học, chỉ ra lực lượng xã hội đủ khả năng xóa bỏ chủ nghĩa tư bản và xây dựng chủ nghĩa xã hội."
   },
   {
     "id": 7,
@@ -88,7 +88,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng Pháp thế kỉ XIX"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Chủ nghĩa xã hội không tưởng Pháp thế kỉ XIX\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Điều kiện kinh tế - xã hội cho sự ra đời của CNXHKH gồm sự phát triển đại công nghiệp, mâu thuẫn kinh tế tư bản và phong trào đấu tranh của công nhân; còn CNXH không tưởng Pháp thế kỷ XIX thuộc tiền đề tư tưởng lý luận."
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@ window.QUESTIONS = [
       "D. Phong trào công nhân New York, Mỹ"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Phong trào công nhân New York, Mỹ\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Ba phong trào công nhân tiêu biểu đầu thế kỷ XIX tạo bối cảnh ra đời CNXHKH là phong trào Hiến chương (Anh), khởi nghĩa công nhân dệt Li-ông (Pháp) và Xê-lê-di (Đức); phong trào công nhân New York (Mỹ) không thuộc nhóm này."
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@ window.QUESTIONS = [
       "D. Triết học cổ điển Đức"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề khoa học tự nhiên cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án C: \"Học thuyết tiến hóa của Đác-Uyn\"."
+    "explain": "Học thuyết tiến hóa của Đác-uyn là một trong ba phát minh lớn của khoa học tự nhiên thế kỷ XIX làm tiền đề khoa học cho chủ nghĩa Mác, còn các phương án kia đều là tiền đề tư tưởng lý luận."
   },
   {
     "id": 10,
@@ -127,7 +127,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng Pháp"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề khoa học tự nhiên cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án B: \"Định luật bảo toàn và chuyển hóa năng lượng\"."
+    "explain": "Định luật bảo toàn và chuyển hóa năng lượng là một trong ba tiền đề khoa học tự nhiên (cùng học thuyết tế bào và học thuyết tiến hóa), chứng minh tính thống nhất và vận động không ngừng của thế giới vật chất."
   },
   {
     "id": 11,
@@ -140,7 +140,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng Pháp"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề khoa học tự nhiên cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án C: \"Học thuyết tế bào\"."
+    "explain": "Học thuyết tế bào là tiền đề khoa học tự nhiên quan trọng chứng minh sự thống nhất về cấu tạo của giới sinh vật, còn Triết học cổ điển Đức, Kinh tế chính trị cổ điển Anh và CNXH không tưởng Pháp là tiền đề tư tưởng lý luận."
   },
   {
     "id": 12,
@@ -153,7 +153,7 @@ window.QUESTIONS = [
       "D. Học thuyết tế bào"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Triết học cổ điển Đức\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Triết học cổ điển Đức là tiền đề tư tưởng lý luận (không phải tiền đề khoa học tự nhiên) cho sự ra đời của Chủ nghĩa xã hội khoa học; ba phương án còn lại đều là ba phát minh lớn của khoa học tự nhiên thế kỷ XIX."
   },
   {
     "id": 13,
@@ -166,7 +166,7 @@ window.QUESTIONS = [
       "D. Học thuyết tế bào"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Chủ nghĩa xã hội không tưởng Pháp\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Chủ nghĩa xã hội không tưởng Pháp là tiền đề tư tưởng lý luận trực tiếp của Chủ nghĩa xã hội khoa học, không thuộc nhóm ba tiền đề khoa học tự nhiên (định luật bảo toàn năng lượng, học thuyết tế bào, học thuyết tiến hóa)."
   },
   {
     "id": 14,
@@ -179,7 +179,7 @@ window.QUESTIONS = [
       "D. Kinh tế chính trị cổ điển Anh"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Kinh tế chính trị cổ điển Anh\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Kinh tế chính trị cổ điển Anh thuộc nhóm tiền đề tư tưởng lý luận của chủ nghĩa Mác, khác với ba phát minh khoa học tự nhiên là học thuyết tiến hóa, học thuyết tế bào và định luật bảo toàn năng lượng."
   },
   {
     "id": 15,
@@ -192,7 +192,7 @@ window.QUESTIONS = [
       "D. Định luật bảo toàn và chuyển hóa năng lượng"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề tư tưởng lí luận cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án C: \"Kinh tế chính trị cổ điển Anh\"."
+    "explain": "Kinh tế chính trị cổ điển Anh (với đại biểu A.Smith, D.Ricardo) là một trong ba tiền đề tư tưởng lý luận cho sự ra đời của chủ nghĩa Mác, trong khi ba phương án còn lại đều thuộc tiền đề khoa học tự nhiên."
   },
   {
     "id": 16,
@@ -205,7 +205,7 @@ window.QUESTIONS = [
       "D. Học thuyết tế bào"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề tư tưởng lí luận cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án C: \"Triết học cổ điển Đức\"."
+    "explain": "Triết học cổ điển Đức (với phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoi-ơ-bắc) là tiền đề tư tưởng lý luận quan trọng của Chủ nghĩa xã hội khoa học, không phải tiền đề khoa học tự nhiên."
   },
   {
     "id": 17,
@@ -218,7 +218,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng Pháp thế kỉ XIX"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây là tiền đề tư tưởng lí luận cho sự ra đời của Chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án D: \"Chủ nghĩa xã hội không tưởng Pháp thế kỉ XIX\"."
+    "explain": "Chủ nghĩa xã hội không tưởng Pháp thế kỷ XIX (Xanh Ximông, S.Phuriê, R.Ô-oen) là tiền đề tư tưởng lý luận trực tiếp cho sự ra đời của Chủ nghĩa xã hội khoa học; ba phương án còn lại là tiền đề khoa học tự nhiên."
   },
   {
     "id": 18,
@@ -231,7 +231,7 @@ window.QUESTIONS = [
       "D. Từ thế giới quan duy vật sang thế giới quan duy tâm, từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Từ 1843 dến 1848 là khoảng thòi gian C.Mác và Ph.Ăngghen đã cho ra đời nhiều tác phẩm lớn, đánh dấu cho sự chuyển biến\", đáp án chính xác là phương án C: \"Từ thế giới quan duy tâm sang thế giới quan duy vật, từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa\"."
+    "explain": "Giai đoạn 1843–1848 đánh dấu bước ngoặt quyết định của C.Mác và Ph.Ăngghen: chuyển từ thế giới quan duy tâm sang thế giới quan duy vật và từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa."
   },
   {
     "id": 19,
@@ -244,7 +244,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy vật lịch sử"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Học thuyết nào dưới đây của C.Mác và Ph.Ăngghen có nội dung cơ bản là lý luận về hình thái kinh tế- xã hội, là cơ sở về mặt triết học để nghiên cứu xã hội tư bản chủ nghĩa và khẳng định sự sụp đổ của chủ nghĩa tư bản và thắng lợi của chỉ nghĩa xã hội, chủ nghĩa cộng sản là tất yếu như nhau\", đáp án chính xác là phương án D: \"Chủ nghĩa duy vật lịch sử\"."
+    "explain": "Chủ nghĩa duy vật lịch sử xây dựng học thuyết hình thái kinh tế - xã hội, cung cấp cơ sở triết học khẳng định sự thay thế chủ nghĩa tư bản bằng chủ nghĩa xã hội và chủ nghĩa cộng sản là quy luật lịch sử tất yếu."
   },
   {
     "id": 20,
@@ -257,7 +257,7 @@ window.QUESTIONS = [
       "D. Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Học thuyết nào dưới đây của C.Mác và Ph.Ăngghen chỉ rõ bản chất của chế độ làm thuê trong chế độ tư bản, đã chứng minh một cách khoa học về loại “hàng hóa đặc biệt”, hàng hóa sức lao động của công nhân mà nhà tư bản đã mua và có những thủ đoạn tinh vi để chiếm đoạt giá trị mới do nó sinh ra\", đáp án chính xác là phương án B: \"Học thuyết giá trị thặng dư\"."
+    "explain": "Học thuyết giá trị thặng dư phân tích hàng hóa đặc biệt là sức lao động của công nhân, làm rõ cách nhà tư bản chiếm đoạt phần giá trị mới dôi ra ngoài giá trị sức lao động để bóc lột người làm thuê."
   },
   {
     "id": 21,
@@ -270,7 +270,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy vật biện chứng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Học thuyết nào dưới đây của C.Mác và Ph.Ăngghen đã khắc phục được một cách triệt để những hạn chế của chủ nghĩa xã hội không tưởng; luận chứng sâu sắc về bản chất trên phương diện chính trị- xã hội của sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội\", đáp án chính xác là phương án B: \"Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân\"."
+    "explain": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân khắc phục hạn chế của CNXH không tưởng khi chỉ ra lực lượng xã hội hiện thực thủ tiêu chủ nghĩa tư bản và xây dựng xã hội mới."
   },
   {
     "id": 22,
@@ -283,7 +283,7 @@ window.QUESTIONS = [
       "D. Tuyên ngôn của Đảng Cộng sản"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Tác phẩm nào dưới đây dánh dấu sự ra đời của Chủ nghĩa Mác với tư cách là chủ nghĩa xã hội khoa học theo nghĩa rộng\", đáp án chính xác là phương án D: \"Tuyên ngôn của Đảng Cộng sản\"."
+    "explain": "Tuyên ngôn của Đảng Cộng sản (tháng 2/1848) do C.Mác và Ph.Ăngghen soạn thảo đánh dấu sự ra đời chính thức của chủ nghĩa Mác với tư cách là Chủ nghĩa xã hội khoa học theo nghĩa rộng."
   },
   {
     "id": 23,
@@ -296,7 +296,7 @@ window.QUESTIONS = [
       "D. Điều lệ của Đồng minh những người cộng sản"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Tác phẩm nào dưới đây là cương lĩnh chính trị, là kim chỉ nam hành động của toàn bộ phong trào cộng sản và công nhân quốc tế trong cuộc đấu tranh chống chủ nghĩa tư bản, giải phóng loài người vĩnh viễn thoát khỏi mọi áp bức, bóc lột giai cấp, đảm bảo cho loài người có cuộc sống ấm no, tự do, hạnh phúc, được phát triển toàn diện\", đáp án chính xác là phương án C: \"Tuyên ngôn của Đảng Cộng sản\"."
+    "explain": "Tuyên ngôn của Đảng Cộng sản là cương lĩnh chính trị đầu tiên và là kim chỉ nam hành động của phong trào cộng sản và công nhân quốc tế trong cuộc đấu tranh xóa bỏ chủ nghĩa tư bản, giải phóng nhân loại."
   },
   {
     "id": 24,
@@ -309,7 +309,7 @@ window.QUESTIONS = [
       "D. Tuyên ngôn của Đảng Cộng sản"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Tác phẩm nào dưới đây đã phân tích một cách có hệ thống lịch sử và logic hoàn chỉnh về những vấn đề cơ bản nhất, đầy đủ, xúc tích và chặt chẽ nhất, thâu tóm gần như toàn bộ những luận điểm của chủ nghĩa xã hội\", đáp án chính xác là phương án D: \"Tuyên ngôn của Đảng Cộng sản\"."
+    "explain": "Tuyên ngôn của Đảng Cộng sản trình bày một cách có hệ thống, súc tích và chặt chẽ nhất các nguyên lý nền tảng về đấu tranh giai cấp, sứ mệnh lịch sử của giai cấp vô sản và xã hội cộng sản tương lai."
   },
   {
     "id": 25,
@@ -322,7 +322,7 @@ window.QUESTIONS = [
       "D. Triết học Mác-Lênin"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Những quy luật, tính quy luật chính trị-xã hội của quá trình phát sinh, hình thành và phát triển của hình thái kinh tế xã hội cộng sản chủ nghĩa mà giai đoạn thấp là chủ nghĩa xã hội; những nguyên tắc cơ bản, những điều kiện, những con đường và hình thức, phương pháp đấu tranh cách mạng của giai cấp công nhân và nhân dân lao động nhằm hiện thực hóa sự chuyển biến từ chủ nghĩa tư bản lên chủ nghĩa xã hội và chủ nghĩa cộng sản là đối tượng của\", đáp án chính xác là phương án B: \"Chủ nghĩa xã hội khoa học\"."
+    "explain": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học là những quy luật, tính quy luật chính trị - xã hội của quá trình hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa cùng con đường, phương pháp đấu tranh cách mạng của giai cấp công nhân."
   },
   {
     "id": 26,
@@ -335,7 +335,7 @@ window.QUESTIONS = [
       "D. Phương pháp trừu tượng hóa khoa học"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Nội dung nào dưới đây được coi là phương pháp luận chung nhất cho việc nghiên cứu chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án B: \"Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của Triết học Mác-Lênin\"."
+    "explain": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của Triết học Mác - Lênin giữ vai trò phương pháp luận chung nhất định hướng mọi nghiên cứu của Chủ nghĩa xã hội khoa học."
   },
   {
     "id": 27,
@@ -348,7 +348,7 @@ window.QUESTIONS = [
       "D. Phương pháp trừu tượng hóa khoa học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Phương pháp trừu tượng hóa khoa học\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Phương pháp trừu tượng hóa khoa học là phương pháp nghiên cứu đặc thù của Kinh tế chính trị Mác - Lênin; còn Chủ nghĩa xã hội khoa học sử dụng các phương pháp cụ thể như logic và lịch sử, khảo sát phân tích chính trị - xã hội và liên ngành."
   },
   {
     "id": 28,
@@ -361,7 +361,7 @@ window.QUESTIONS = [
       "D. Kinh tế chính trị cổ điển Anh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Định luật bảo toàn và chuyển hóa năng lượng\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Định luật bảo toàn và chuyển hóa năng lượng là tiền đề khoa học tự nhiên, không phải tiền đề tư tưởng lý luận; ba tiền đề tư tưởng lý luận gồm Triết học cổ điển Đức, Kinh tế chính trị cổ điển Anh và CNXH không tưởng Pháp."
   },
   {
     "id": 29,
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Triết học cổ điển Đức"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Chủ nghĩa Mác - Lênin bao gồm ba bộ phận hợp thành là Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin và\", đáp án chính xác là phương án A: \"Chủ nghĩa xã hội khoa học\"."
+    "explain": "Chủ nghĩa Mác - Lênin cấu thành từ ba bộ phận cơ bản: Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin và Chủ nghĩa xã hội khoa học."
   },
   {
     "id": 30,
@@ -387,7 +387,7 @@ window.QUESTIONS = [
       "D. Tháng 2/1848"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 1: Nhập môn Chủ nghĩa xã hội khoa học), đối với câu hỏi \"Tác phẩm “Tuyên ngôn của Đảng Cộng sản” do C.Mác và Ph.Ăngghen soạn thảo ra đời vào thời gian nào\", đáp án chính xác là phương án D: \"Tháng 2/1848\"."
+    "explain": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” được C.Mác và Ph.Ăngghen công bố lần đầu tiên tại Luân Đôn vào tháng 2 năm 1848, đánh dấu sự ra đời của Chủ nghĩa xã hội khoa học."
   },
   {
     "id": 31,
@@ -400,7 +400,7 @@ window.QUESTIONS = [
       "D. Học thuyết về nhà nước và cách mạng"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nội dung nào dưới đây là phạm trù trung tâm, là nguyên lý xuất phát của chủ nghĩa xã hội khoa học\", đáp án chính xác là phương án C: \"Sứ mệnh lịch sử thế giới của giai cấp công nhân\"."
+    "explain": "Sứ mệnh lịch sử thế giới của giai cấp công nhân là phạm trù trung tâm và nguyên lý xuất phát của Chủ nghĩa xã hội khoa học, xuyên suốt mọi nội dung lý luận và thực tiễn của bộ môn."
   },
   {
     "id": 32,
@@ -413,7 +413,7 @@ window.QUESTIONS = [
       "D. Những người lao động nông nghiệp sản xuất tự cung tự cấp trên quy mô hộ gia đình"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Về phương thức lao động trong nền sản xuất tư bản chủ nghĩa, công nhân là\", đáp án chính xác là phương án B: \"Những người lao động trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao\"."
+    "explain": "Xét về phương thức lao động, giai cấp công nhân là những người trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và có trình độ xã hội hóa cao."
   },
   {
     "id": 33,
@@ -426,7 +426,7 @@ window.QUESTIONS = [
       "D. Không sở hữu tư liệu sản xuất chủ yếu của xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Về vị trí trong quan hệ sản xuất tư bản chủ nghĩa, công nhân là những người lao động\", đáp án chính xác là phương án D: \"Không sở hữu tư liệu sản xuất chủ yếu của xã hội\"."
+    "explain": "Xét về vị trí trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân không sở hữu tư liệu sản xuất chủ yếu của xã hội nên buộc phải bán sức lao động cho nhà tư bản để kiếm sống."
   },
   {
     "id": 34,
@@ -439,7 +439,7 @@ window.QUESTIONS = [
       "D. Xanh Ximông và S.Phuriê"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"“Tất cả các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản là sản phẩm của bản thân nền đại công nghiệp”, luận điểm trên là của\", đáp án chính xác là phương án A: \"C.Mác và Ph.Ăngghen\"."
+    "explain": "Luận điểm khẳng định giai cấp vô sản là sản phẩm của bản thân nền đại công nghiệp được C.Mác và Ph.Ăngghen nêu trong tác phẩm “Tuyên ngôn của Đảng Cộng sản” (1848)."
   },
   {
     "id": 35,
@@ -452,7 +452,7 @@ window.QUESTIONS = [
       "D. Người công nhân không tham gia vào quá trình tạo ra giá trị thặng dư cho xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Đặc điểm của quá trình lao động của người công nhân trong xã hội tư bản chủ nghĩa là\", đáp án chính xác là phương án C: \"Người công nhân phải bán sức lao động cho nhà tư bản và sản phẩm làm ra thuộc về nhà tư bản\"."
+    "explain": "Vì không có tư liệu sản xuất, người công nhân trong chủ nghĩa tư bản buộc phải bán sức lao động cho nhà tư bản, còn toàn bộ sản phẩm lao động và giá trị thặng dư tạo ra thuộc quyền sở hữu của nhà tư bản."
   },
   {
     "id": 36,
@@ -465,7 +465,7 @@ window.QUESTIONS = [
       "D. Lao động gia đình khép kín"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Công cụ lao động của người công nhân là lao động chủ yếu dựa vào\", đáp án chính xác là phương án B: \"Máy móc\"."
+    "explain": "Đặc trưng lao động của giai cấp công nhân gắn với nền đại công nghiệp, trong đó công cụ sản xuất chủ yếu là máy móc thay thế cho công cụ thủ công nhỏ lẻ trước kia."
   },
   {
     "id": 37,
@@ -478,7 +478,7 @@ window.QUESTIONS = [
       "D. Tư bản chủ nghĩa"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Mâu thuẫn giữa lực lượng sản xuất mang tính xã hội hóa ngày càng cao với quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất là mâu thuẫn cơ bản về kinh tế của phương thức sản xuất nào dưới đây\", đáp án chính xác là phương án D: \"Tư bản chủ nghĩa\"."
+    "explain": "Mâu thuẫn cơ bản về kinh tế của phương thức sản xuất tư bản chủ nghĩa là mâu thuẫn giữa lực lượng sản xuất mang tính xã hội hóa ngày càng cao với quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa."
   },
   {
     "id": 38,
@@ -491,7 +491,7 @@ window.QUESTIONS = [
       "D. Tầng lớp tiểu tư sản với tầng lớp trí thức"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Biểu hiện về mặt xã hội của mâu thuẫn cơ bản trong phương thức sản xuất tư bản chủ nghĩa là mâu thuẫn giữa\", đáp án chính xác là phương án B: \"Giai cấp công nhân với giai cấp tư sản\"."
+    "explain": "Mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản biểu hiện ra về mặt xã hội thành mâu thuẫn đối kháng trực tiếp giữa giai cấp công nhân (đại diện cho lực lượng sản xuất xã hội hóa) và giai cấp tư sản (nắm giữ tư liệu sản xuất)."
   },
   {
     "id": 39,
@@ -504,7 +504,7 @@ window.QUESTIONS = [
       "D. Thứ yếu, phụ thuộc vào mâu thuẫn giữa tư sản và địa chủ"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản là mâu thuẫn\", đáp án chính xác là phương án C: \"Đối kháng trực tiếp về lợi ích\"."
+    "explain": "Giai cấp tư sản chiếm đoạt giá trị thặng dư do giai cấp công nhân tạo ra, vì vậy mâu thuẫn giữa hai giai cấp là mâu thuẫn đối kháng trực tiếp về lợi ích kinh tế và chính trị, không thể điều hòa triệt để trong khuôn khổ tư bản chủ nghĩa."
   },
   {
     "id": 40,
@@ -517,7 +517,7 @@ window.QUESTIONS = [
       "D. Nhiều lợi ích cơ bản thống nhất với nhau"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Giữa giai cấp công nhân và giai cấp nông dân có\", đáp án chính xác là phương án D: \"Nhiều lợi ích cơ bản thống nhất với nhau\"."
+    "explain": "Giai cấp công nhân và giai cấp nông dân đều là những người lao động bị áp bức, bóc lột và có nguyện vọng xây dựng xã hội công bằng, nên họ có nhiều lợi ích cơ bản thống nhất, tạo nền tảng cho liên minh công - nông."
   },
   {
     "id": 41,
@@ -530,7 +530,7 @@ window.QUESTIONS = [
       "D. Xây dựng xã hội mới - xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Xóa bỏ tận gốc chế độ người bóc lột người, chỉ giải phóng cho giai cấp công nhân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Sứ mệnh lịch sử của giai cấp công nhân không chỉ giải phóng riêng mình mà phải giải phóng đồng thời nhân dân lao động và toàn thể nhân loại; giai cấp công nhân chỉ có thể tự giải phóng khi giải phóng toàn xã hội khỏi áp bức, bóc lột."
   },
   {
     "id": 42,
@@ -543,7 +543,7 @@ window.QUESTIONS = [
       "D. Chỉ thay thế hình thức bóc lột này bằng một hình thức bóc lột khác"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Mục tiêu xóa bỏ lớn nhất mà giai cấp công nhân thực hiện là mục tiêu nào dưới đây\", đáp án chính xác là phương án A: \"Xóa bỏ tận gốc chế độ người bóc lột người\"."
+    "explain": "Mục tiêu xóa bỏ lớn nhất và triệt để nhất của giai cấp công nhân là xóa bỏ tận gốc chế độ người bóc lột người, chứ không phải thay hình thức bóc lột này bằng hình thức khác hay phá bỏ thành tựu kỹ thuật."
   },
   {
     "id": 43,
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Chỉ cải cách từng phần về phúc lợi xã hội trong khuôn khổ chế độ tư bản chủ nghĩa"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Quan điểm nào sau đây là đúng về việc xóa bỏ hình thái kinh tế - xã hội tư bản chủ nghĩa\", đáp án chính xác là phương án A: \"Chỉ xóa bỏ quan hệ sản xuất bóc lột và kế thừa thành tựu tiến bộ về lực lượng sản xuất trong chủ nghĩa tư bản\"."
+    "explain": "Xóa bỏ hình thái kinh tế - xã hội tư bản chủ nghĩa là phủ định biện chứng: xóa bỏ quan hệ sản xuất chiếm hữu tư nhân bóc lột, đồng thời kế thừa có chọn lọc lực lượng sản xuất hiện đại và thành tựu khoa học kỹ thuật của nhân loại."
   },
   {
     "id": 44,
@@ -569,7 +569,7 @@ window.QUESTIONS = [
       "D. Sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Trong chủ nghĩa tư bản, mục tiêu của người công nhân là xóa bỏ quan hệ sản xuất dựa trên chế độ\", đáp án chính xác là phương án D: \"Sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất\"."
+    "explain": "Nguồn gốc của áp bức, bóc lột trong chủ nghĩa tư bản là chế độ sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất, do đó giai cấp công nhân hướng tới xóa bỏ quan hệ sản xuất dựa trên chế độ sở hữu này."
   },
   {
     "id": 45,
@@ -582,7 +582,7 @@ window.QUESTIONS = [
       "D. Thỏa hiệp với giai cấp tư sản để cùng chia sẻ quyền lực nhà nước"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Để thực hiện sứ mệnh lịch sử của mình, bước đầu tiên giai cấp công nhân phải làm là\", đáp án chính xác là phương án C: \"Giành chính quyền về tay giai cấp công nhân và nhân dân lao động\"."
+    "explain": "Bước đầu tiên để giai cấp công nhân thực hiện sứ mệnh lịch sử là tiến hành cách mạng chính trị nhằm lật đổ ách thống trị của giai cấp tư sản, giành chính quyền về tay giai cấp công nhân và nhân dân lao động."
   },
   {
     "id": 46,
@@ -595,7 +595,7 @@ window.QUESTIONS = [
       "D. Trao lại toàn bộ quyền quản lý kinh tế cho giai cấp tư sản"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Sau khi giành được chính quyền, bước tiếp theo giai cấp công nhân phải làm gì dưới đây để thực hiện sứ mệnh lịch sử của mình\", đáp án chính xác là phương án A: \"Cải tạo xã hội cũ, xây dựng thành công xã hội mới - xã hội cộng sản chủ nghĩa\"."
+    "explain": "Sau khi giành được chính quyền, giai cấp công nhân sử dụng nhà nước của mình làm công cụ cải tạo xã hội cũ và xây dựng thành công xã hội mới — xã hội xã hội chủ nghĩa và tiến lên chủ nghĩa cộng sản."
   },
   {
     "id": 47,
@@ -608,7 +608,7 @@ window.QUESTIONS = [
       "D. Giai cấp địa chủ phong kiến"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Giai cấp nào dưới đây không có hệ tư tưởng riêng\", đáp án chính xác là phương án C: \"Giai cấp nông dân\"."
+    "explain": "Giai cấp nông dân gắn với sản xuất nhỏ phân tán nên không có hệ tư tưởng độc lập; họ thường chịu ảnh hưởng của hệ tư tưởng của giai cấp thống trị hoặc tiếp thu hệ tư tưởng tiến bộ của giai cấp công nhân."
   },
   {
     "id": 48,
@@ -621,7 +621,7 @@ window.QUESTIONS = [
       "D. Xây dựng và củng cố ý thức hệ tiên tiến của giai cấp công nhân là chủ nghĩa Mác - Lênin"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án A (\"Phát triển mọi khả năng, năng lực sáng tạo và sự phát triển tự do không giới hạn cho công dân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Trên lĩnh vực văn hóa - tư tưởng, giai cấp công nhân xây dựng hệ giá trị mới và ý thức hệ Mác - Lênin, bảo đảm tự do phát triển gắn với kỷ luật và lợi ích chung chứ không chủ trương “tự do không giới hạn”."
   },
   {
     "id": 49,
@@ -634,7 +634,7 @@ window.QUESTIONS = [
       "D. Sự liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nội dung nào dưới đây là điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân\", đáp án chính xác là phương án C: \"Địa vị kinh tế - xã hội của giai cấp công nhân trong xã hội tư bản chủ nghĩa\"."
+    "explain": "Điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân xuất phát từ địa vị kinh tế - xã hội của họ trong nền đại công nghiệp tư bản chủ nghĩa; còn Đảng Cộng sản, ý thức tự giác và liên minh là nhân tố chủ quan."
   },
   {
     "id": 50,
@@ -647,7 +647,7 @@ window.QUESTIONS = [
       "D. Quan hệ sản xuất tư bản chủ nghĩa"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Giai cấp công nhân đại diện cho lực lượng sản xuất hiện đại, là lực lượng quyết định phá vỡ\", đáp án chính xác là phương án D: \"Quan hệ sản xuất tư bản chủ nghĩa\"."
+    "explain": "Là giai cấp đại diện cho lực lượng sản xuất xã hội hóa hiện đại, giai cấp công nhân có vai trò quyết định phá vỡ quan hệ sản xuất tư bản chủ nghĩa đã trở nên lỗi thời để mở đường cho lực lượng sản xuất phát triển."
   },
   {
     "id": 51,
@@ -660,7 +660,7 @@ window.QUESTIONS = [
       "D. Sự chủ động liên minh với các giai cấp, tầng lớp lao động khác"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nội dung nào dưới đây là điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân\", đáp án chính xác là phương án A: \"Giai cấp gắn liền với lực lượng sản xuất tiên tiến\"."
+    "explain": "Việc giai cấp công nhân gắn liền với lực lượng sản xuất tiên tiến của nền đại công nghiệp là điều kiện khách quan quy định sứ mệnh lịch sử của họ; sự phát triển bản thân giai cấp, Đảng Cộng sản và liên minh thuộc điều kiện chủ quan."
   },
   {
     "id": 52,
@@ -673,7 +673,7 @@ window.QUESTIONS = [
       "D. Không có tinh thần yêu nước và truyền thống đấu tranh cách mạng"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nguyên nhân chủ yếu dẫn tới giai cấp nông dân không thể là giai cấp có sứ mệnh lịch sử là do\", đáp án chính xác là phương án C: \"Không đại diện cho phương thức sản xuất tiên tiến\"."
+    "explain": "Giai cấp nông dân gắn với phương thức sản xuất nhỏ, phân tán, lạc hậu chứ không đại diện cho phương thức sản xuất tiên tiến của xã hội hiện đại, nên họ không thể đảm nhận vai trò lãnh đạo và sứ mệnh lịch sử như giai cấp công nhân."
   },
   {
     "id": 53,
@@ -686,7 +686,7 @@ window.QUESTIONS = [
       "D. Có bản chất quốc tế"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Trực tiếp sử dụng tư liệu sản xuất tạo ra giá trị thặng dư\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Trực tiếp sử dụng tư liệu sản xuất tạo ra giá trị thặng dư thuộc địa vị kinh tế của giai cấp công nhân; còn đặc điểm chính trị - xã hội gồm tính tiên phong cách mạng triệt để, tổ chức kỷ luật cao và bản chất quốc tế."
   },
   {
     "id": 54,
@@ -699,7 +699,7 @@ window.QUESTIONS = [
       "D. Quá trình tập trung đông đảo và rèn luyện trong đấu tranh cách mạng"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Bản chất sẵn có, bẩm sinh của công nhân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Tính tổ chức kỷ luật cao của giai cấp công nhân được tôi luyện từ môi trường đại công nghiệp hiện đại, dây chuyền sản xuất hiệp tác chặt chẽ và quá trình đấu tranh cách mạng, chứ không phải bản chất bẩm sinh sẵn có."
   },
   {
     "id": 55,
@@ -712,7 +712,7 @@ window.QUESTIONS = [
       "D. Sự trưởng thành của giai cấp công nhân, đặc biệt là khi có Đảng tiên phong lãnh đạo"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Điều kiện chủ quan có vai trò quyết định nhất trong việc thực hiện sứ mệnh lịch sử của giai cấp công nhân là\", đáp án chính xác là phương án D: \"Sự trưởng thành của giai cấp công nhân, đặc biệt là khi có Đảng tiên phong lãnh đạo\"."
+    "explain": "Trong các điều kiện chủ quan thực hiện sứ mệnh lịch sử của giai cấp công nhân, sự trưởng thành của giai cấp — đặc biệt là sự ra đời và lãnh đạo của Đảng Cộng sản — giữ vai trò quyết định nhất."
   },
   {
     "id": 56,
@@ -725,7 +725,7 @@ window.QUESTIONS = [
       "D. Các hiệp hội doanh nghiệp"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Giai cấp công nhân lãnh đạo cách mạng thông qua\", đáp án chính xác là phương án C: \"Đảng Cộng sản\"."
+    "explain": "Giai cấp công nhân không lãnh đạo cách mạng một cách tự phát hay qua công đoàn đơn thuần mà thông qua đội tiên phong chính trị của mình là Đảng Cộng sản."
   },
   {
     "id": 57,
@@ -738,7 +738,7 @@ window.QUESTIONS = [
       "D. Tổ chức chính trị cao nhất của giai cấp công nhân"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Đảng Cộng sản là\", đáp án chính xác là phương án D: \"Tổ chức chính trị cao nhất của giai cấp công nhân\"."
+    "explain": "Đảng Cộng sản là tổ chức chính trị cao nhất, đội tiên phong chiến đấu và bộ tham mưu chính trị của giai cấp công nhân, đại biểu trung thành cho lợi ích của giai cấp công nhân và nhân dân lao động."
   },
   {
     "id": 58,
@@ -751,7 +751,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng với phong trào công nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Theo chủ nghĩa Mác - Lênin, Đảng Cộng sản là sự kết hợp giữa\", đáp án chính xác là phương án A: \"Chủ nghĩa Mác với phong trào công nhân\"."
+    "explain": "Theo quy luật chung của chủ nghĩa Mác - Lênin, Đảng Cộng sản ra đời là sản phẩm của sự kết hợp giữa chủ nghĩa Mác (lý luận khoa học, cách mạng) với phong trào công nhân."
   },
   {
     "id": 59,
@@ -764,7 +764,7 @@ window.QUESTIONS = [
       "D. Tư tưởng dân chủ tư sản với phong trào yêu nước và phong trào công nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Đảng Cộng sản Việt Nam ra đời là sự kết hợp của\", đáp án chính xác là phương án B: \"Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước\"."
+    "explain": "Trong hoàn cảnh một nước thuộc địa nửa phong kiến như Việt Nam, Hồ Chí Minh chỉ rõ Đảng Cộng sản Việt Nam ra đời từ sự kết hợp của ba yếu tố: chủ nghĩa Mác - Lênin, phong trào công nhân và phong trào yêu nước."
   },
   {
     "id": 60,
@@ -777,7 +777,7 @@ window.QUESTIONS = [
       "D. Là đội tiên phong, bộ tham mưu chiến đấu và lãnh tụ chính trị của giai cấp công nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Lãnh đạo phong trào đấu tranh của riêng giai cấp nông dân tách rời giai cấp công nhân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Đảng Cộng sản là đội tiên phong của giai cấp công nhân, lãnh đạo khối liên minh công - nông và toàn thể nhân dân lao động chứ không tách rời giai cấp công nhân để chỉ lãnh đạo riêng giai cấp nông dân."
   },
   {
     "id": 61,
@@ -790,7 +790,7 @@ window.QUESTIONS = [
       "D. Cơ sở xã hội và là nguồn bổ sung lực lượng cho Đảng"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nội dung nào dưới đây là vai trò của giai cấp công nhân đối với Đảng Cộng sản\", đáp án chính xác là phương án D: \"Cơ sở xã hội và là nguồn bổ sung lực lượng cho Đảng\"."
+    "explain": "Giai cấp công nhân là cơ sở xã hội chủ yếu và là nguồn bổ sung những phần tử ưu tú, tiên tiến vào hàng ngũ của Đảng Cộng sản, bảo đảm bản chất giai cấp công nhân của Đảng."
   },
   {
     "id": 62,
@@ -803,7 +803,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân chỉ còn tồn tại ở các nước đang phát triển"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Quan điểm nào dưới đây là đúng khi nói về số lượng của giai cấp công nhân hiện nay\", đáp án chính xác là phương án A: \"Số lượng lao động trực tiếp giảm, lao động gián tiếp tăng\"."
+    "explain": "Dưới tác động của tự động hóa và kinh tế tri thức, cơ cấu giai cấp công nhân hiện nay biến đổi theo xu hướng lao động trực tiếp chân tay giảm dần, trong khi lao động gián tiếp, vận hành công nghệ và trí tuệ hóa tăng lên."
   },
   {
     "id": 63,
@@ -816,7 +816,7 @@ window.QUESTIONS = [
       "D. Sai, vì công nhân ở các nước tư bản phát triển hiện nay không được sở hữu bất kỳ tài sản cá nhân nào"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Có người cho rằng: ở các nước tư bản phát triển hiện nay, đời sống của một bộ phận công nhân đã được nâng cao (có ô tô, nhà cửa, phương tiện sinh hoạt hiện đại, có cổ phần…), như vậy giai cấp công nhân ở các nước này không còn bị bóc lột nữa. Bạn đồng ý với quan điểm nào sau đây\", đáp án chính xác là phương án C: \"Sai, vì họ vẫn phải bán sức lao động cho nhà tư bản để kiếm sống và bị bóc lột tinh vi hơn\"."
+    "explain": "Dù một bộ phận công nhân ở nước tư bản phát triển có mức sống cao hơn hoặc giữ cổ phần nhỏ, họ vẫn không chi phối tư liệu sản xuất, vẫn bán sức lao động và bị bóc lột giá trị thặng dư tinh vi hơn."
   },
   {
     "id": 64,
@@ -829,7 +829,7 @@ window.QUESTIONS = [
       "D. Ở các nước tư bản, giai cấp công nhân hiện nay đã được trung lưu hóa nên họ không còn sứ mệnh lịch sử thế giới nữa"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Ở các nước tư bản, giai cấp công nhân hiện nay đã được trung lưu hóa nên họ không còn sứ mệnh lịch sử thế giới nữa\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Quan điểm cho rằng công nhân ở các nước tư bản đã “trung lưu hóa” và mất sứ mệnh lịch sử là sai lầm, vì địa vị làm thuê và bản chất bị bóc lột giá trị thặng dư của họ về căn bản không thay đổi."
   },
   {
     "id": 65,
@@ -842,7 +842,7 @@ window.QUESTIONS = [
       "D. Không còn bị bóc lột giá trị thặng dư dưới bất kỳ hình thức nào"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Công nhân hiện đại bị bóc lột về\", đáp án chính xác là phương án B: \"Cả lao động trí óc và lao động chân tay\"."
+    "explain": "Trong nền kinh tế tri thức và sản xuất tự động hóa hiện đại, nhà tư bản không chỉ bóc lột lao động chân tay mà còn bóc lột ngày càng sâu sắc cả lao động trí óc, chất xám của người công nhân."
   },
   {
     "id": 66,
@@ -855,7 +855,7 @@ window.QUESTIONS = [
       "D. Tạo ra lượng giá trị thặng dư ngày càng lớn cho nhà tư bản"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Bị bóc lột ít hơn công nhân truyền thống\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Công nhân tri thức có trình độ cao và tạo ra lượng giá trị thặng dư lớn hơn rất nhiều cho nhà tư bản, do đó tỷ suất và mức độ bị bóc lột giá trị thặng dư không hề ít hơn mà thậm chí còn lớn và tinh vi hơn công nhân truyền thống."
   },
   {
     "id": 67,
@@ -868,7 +868,7 @@ window.QUESTIONS = [
       "D. Cải thiện điều kiện làm việc và điều chỉnh tiền lương tối thiểu"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án A (\"Dừng bóc lột giá trị thặng dư của người công nhân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Giai cấp tư sản có thể áp dụng phúc lợi xã hội, bán cổ phần nhỏ hay tăng lương tối thiểu để xoa dịu xung đột, nhưng không bao giờ tự nguyện dừng bóc lột giá trị thặng dư vì đó là mục đích sống còn của chủ nghĩa tư bản."
   },
   {
     "id": 68,
@@ -881,7 +881,7 @@ window.QUESTIONS = [
       "D. Cuộc cách mạng công nghiệp lần thứ ba trên thế giới"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Giai cấp công nhân Việt Nam ra đời gắn liền với\", đáp án chính xác là phương án C: \"Chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam\"."
+    "explain": "Giai cấp công nhân Việt Nam ra đời vào cuối thế kỷ XIX – đầu thế kỷ XX như sản phẩm trực tiếp của các cuộc khai thác thuộc địa do thực dân Pháp tiến hành ở Việt Nam."
   },
   {
     "id": 69,
@@ -894,7 +894,7 @@ window.QUESTIONS = [
       "D. Giai cấp tư sản dân tộc Việt Nam"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Cuối thế kỷ XIX - đầu thế kỷ XX, giai cấp công nhân Việt Nam có lợi ích đối kháng trực tiếp với\", đáp án chính xác là phương án A: \"Tư bản thực dân Pháp\"."
+    "explain": "Ra đời trong các đồn điền, hầm mỏ, nhà máy do thực dân Pháp lập nên, giai cấp công nhân Việt Nam mang lợi ích đối kháng trực tiếp với tư bản thực dân Pháp cùng tay sai phong kiến."
   },
   {
     "id": 70,
@@ -907,7 +907,7 @@ window.QUESTIONS = [
       "D. Được chính quyền thực dân Pháp cho phép tự do thành lập các nghiệp đoàn chính trị"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 2: Sứ mệnh lịch sử của giai cấp công nhân), đối với câu hỏi \"Nội dung nào dưới đây là lý do quyết định giai cấp công nhân Việt Nam sớm trở thành lực lượng chính trị độc lập và giữ vai trò lãnh đạo cách mạng\", đáp án chính xác là phương án C: \"Hình thành được chính đảng thực sự cách mạng\"."
+    "explain": "Tuy số lượng ban đầu còn ít, giai cấp công nhân Việt Nam sớm trở thành lực lượng chính trị độc lập và nắm quyền lãnh đạo cách mạng nhờ sớm tiếp thu chủ nghĩa Mác - Lênin và thành lập chính đảng cách mạng chân chính là Đảng Cộng sản Việt Nam."
   },
   {
     "id": 71,
@@ -920,7 +920,7 @@ window.QUESTIONS = [
       "D. Là một phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống các giai cấp thống trị"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Là một khoa học nghiên cứu về những quy luật chung nhất của tự nhiên, xã hội và tư duy\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Chủ nghĩa xã hội gồm bốn nghĩa: phong trào thực tiễn, trào lưu tư tưởng, chế độ xã hội hiện thực và khoa học về sứ mệnh lịch sử giai cấp công nhân; còn khoa học về quy luật chung nhất của tự nhiên, xã hội và tư duy là Triết học Mác - Lênin."
   },
   {
     "id": 72,
@@ -933,7 +933,7 @@ window.QUESTIONS = [
       "D. C.Mác và Ph.Ăngghen"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Câu: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là thời kỳ cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn nền chuyên chính cách mạng của giai cấp vô sản” là của tác giả nào dưới đây\", đáp án chính xác là phương án A: \"C.Mác\"."
+    "explain": "Luận điểm về thời kỳ cải biến cách mạng và nền chuyên chính cách mạng của giai cấp vô sản được C.Mác viết trong tác phẩm “Phê phán Cương lĩnh Gôta” (1875)."
   },
   {
     "id": 73,
@@ -946,7 +946,7 @@ window.QUESTIONS = [
       "D. Thời kỳ cải biến"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Điền từ còn thiếu vào chỗ trống: Lênin cho rằng: “Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một…nhất định”\", đáp án chính xác là phương án A: \"Thời kỳ quá độ\"."
+    "explain": "V.I.Lênin khẳng định giữa chủ nghĩa tư bản và chủ nghĩa cộng sản tất yếu tồn tại một “thời kỳ quá độ” nhất định để cải biến toàn diện các mặt của đời sống xã hội."
   },
   {
     "id": 74,
@@ -957,7 +957,7 @@ window.QUESTIONS = [
       "B. Sai"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), nhận định \"Theo quan điểm của Chủ nghĩa Mác- Lênin, có 2 hình thức quá độ lên chủ nghĩa xã hội\" là ĐÚNG (phương án A)."
+    "explain": "Chủ nghĩa Mác - Lênin chỉ ra hai hình thức quá độ lên chủ nghĩa xã hội: quá độ trực tiếp (từ các nước tư bản chủ nghĩa đã phát triển cao) và quá độ gián tiếp (từ các nước chưa trải qua chủ nghĩa tư bản phát triển)."
   },
   {
     "id": 75,
@@ -970,7 +970,7 @@ window.QUESTIONS = [
       "D. Bảy"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Theo quan điểm của chủ nghĩa Mác- Lênin, chủ nghĩa xã hội có mấy đặc trưng cơ bản\", đáp án chính xác là phương án C: \"Sáu\"."
+    "explain": "Theo quan điểm của chủ nghĩa Mác - Lênin, xã hội xã hội chủ nghĩa có 6 đặc trưng cơ bản trên các phương diện: giải phóng con người, kinh tế, chính trị (nhà nước kiểu mới), văn hóa, dân tộc và quan hệ quốc tế."
   },
   {
     "id": 76,
@@ -981,7 +981,7 @@ window.QUESTIONS = [
       "B. Sai"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), nhận định \"Khi phân tích về thời kỳ quá độ lên Chủ nghĩa xã hội, Lênin là người đầu tiên đặt vấn đề phải học tập các kinh nghiệm tổ chức, quản lý kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu\" là ĐÚNG (phương án A)."
+    "explain": "Khi lãnh đạo công cuộc xây dựng chủ nghĩa xã hội ở nước Nga Xô viết, V.I.Lênin là người đầu tiên đề xuất học tập kỹ thuật và kinh nghiệm tổ chức quản lý của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu."
   },
   {
     "id": 77,
@@ -994,7 +994,7 @@ window.QUESTIONS = [
       "D. Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Ý nào dưới đây là đặc trưng về phương diện kinh tế của chủ nghĩa xã hội\", đáp án chính xác là phương án C: \"Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu\"."
+    "explain": "Đặc trưng kinh tế của chủ nghĩa xã hội theo chủ nghĩa Mác - Lênin là có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu (chứ không phải toàn bộ tư liệu sản xuất)."
   },
   {
     "id": 78,
@@ -1007,7 +1007,7 @@ window.QUESTIONS = [
       "D. Có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Đặc trưng nào dưới đây thể hiện sự khác biệt về chất giữa chủ nghĩa xã hội so với các chế độ xã hội khác\", đáp án chính xác là phương án C: \"Là chế độ giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người\"."
+    "explain": "Đặc trưng giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người và tạo điều kiện cho con người phát triển toàn diện thể hiện sự khác biệt về chất, nhân văn sâu sắc của CNXH so với mọi chế độ có áp bức trước đó."
   },
   {
     "id": 79,
@@ -1020,7 +1020,7 @@ window.QUESTIONS = [
       "D. V.I.Lênin"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"“Trong một nước tiểu nông, trước hết các đồng chí phải bắc những chiếc cầu nhỏ vững chắc, đi xuyên qua chủ nghĩa tư bản nhà nước, tiến lên chủ nghĩa xã hội”, tác giả nào dưới đây là người đưa quan điểm này\", đáp án chính xác là phương án D: \"V.I.Lênin\"."
+    "explain": "V.I.Lênin đưa ra luận điểm về việc dùng “những chiếc cầu nhỏ vững chắc đi xuyên qua chủ nghĩa tư bản nhà nước” trong Chính sách kinh tế mới (NEP) nhằm đưa nước Nga tiểu nông tiến dần lên chủ nghĩa xã hội."
   },
   {
     "id": 80,
@@ -1031,7 +1031,7 @@ window.QUESTIONS = [
       "B. Sai"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), nhận định \"“Dùng cả hai tay mà lấy những cái tốt của nước ngoài: Chính quyền xô viết+ trật tự ở đường sắt Phổ+ kỹ thuật và cách tổ chức các tơ- rớt ở Mỹ+ ngành giáo dục quốc dân Mỹ etc.etc.++=(tổng số)=chủ nghĩa xã hội”. Là câu nói của Hồ Chí Minh, đúng hay sai\" là SAI (phương án B)."
+    "explain": "Nhận định này sai vì câu nói nổi tiếng về việc kết hợp chính quyền Xô viết với trật tự đường sắt Phổ, kỹ thuật tơ-rớt và giáo dục Mỹ là của V.I.Lênin, không phải của Hồ Chí Minh."
   },
   {
     "id": 81,
@@ -1044,7 +1044,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Trong chế độ chủ nghĩa xã hội, nhà nước mang bản chất của giai cấp, tầng lớp nào dưới đây\", đáp án chính xác là phương án D: \"Giai cấp công nhân\"."
+    "explain": "Trong chủ nghĩa xã hội, nhà nước là nhà nước kiểu mới mang bản chất giai cấp công nhân, đại biểu cho lợi ích, quyền lực và ý chí của nhân dân lao động."
   },
   {
     "id": 82,
@@ -1057,7 +1057,7 @@ window.QUESTIONS = [
       "D. Nền văn hóa phát triển cao, kế thừa và phát huy những giá trị văn hóa dân tộc và tinh hoa văn hóa nhân loại"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Ý nào dưới đây là đặc trưng về văn hóa của chủ nghĩa xã hội\", đáp án chính xác là phương án D: \"Nền văn hóa phát triển cao, kế thừa và phát huy những giá trị văn hóa dân tộc và tinh hoa văn hóa nhân loại\"."
+    "explain": "Theo chủ nghĩa Mác - Lênin, đặc trưng về văn hóa của chủ nghĩa xã hội là có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại."
   },
   {
     "id": 83,
@@ -1070,7 +1070,7 @@ window.QUESTIONS = [
       "D. Ph.Ăngghen"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Người đầu tiên đưa CNXH từ lý thuyết thành thực tiễn sinh động là ai dưới đây\", đáp án chính xác là phương án B: \"V.I.Lênin\"."
+    "explain": "V.I.Lênin là người lãnh đạo Cách mạng Tháng Mười Nga năm 1917 thắng lợi và xây dựng Nhà nước Xô viết đầu tiên, lần đầu tiên đưa chủ nghĩa xã hội từ học thuyết khoa học thành hiện thực sinh động."
   },
   {
     "id": 84,
@@ -1083,7 +1083,7 @@ window.QUESTIONS = [
       "D. Phạm Văn Đồng"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Tác giả nào dưới đây là người đưa ra ý tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội\", đáp án chính xác là phương án C: \"Hồ Chí Minh\"."
+    "explain": "Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo chủ nghĩa Mác - Lênin vào thực tiễn cách mạng Việt Nam, đề ra tư tưởng cốt lõi là độc lập dân tộc gắn liền với chủ nghĩa xã hội."
   },
   {
     "id": 85,
@@ -1094,7 +1094,7 @@ window.QUESTIONS = [
       "B. Sai"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), nhận định \"Phiđen Castrô là tác giả của câu nói “Chủ nghĩa xã hội hay là chết”\" là ĐÚNG (phương án A)."
+    "explain": "Khẳng định này đúng; lãnh tụ cách mạng Cuba Fidel Castro đã nêu khẩu hiệu nổi tiếng “Chủ nghĩa xã hội hay là chết” để thể hiện ý chí kiên định bảo vệ thành quả cách mạng XHCN của nhân dân Cuba."
   },
   {
     "id": 86,
@@ -1107,7 +1107,7 @@ window.QUESTIONS = [
       "D. Quá độ"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Hãy điền vào chỗ trống để biết V.I.Lênin viết về vấn đề gì trong đoạn trính sau: “Vậy thì danh từ… có nghĩa là gì? Vận dụng vào kinh tế, có phải nó có nghĩa trong chế độ hiện nay có những thành phần, những bộ phận, những mảnh của cả chủ nghĩa tư bản lẫn chủ nghĩa xã hội? Bất cứ ai cũng đều thừa nhận là có”\", đáp án chính xác là phương án D: \"Quá độ\"."
+    "explain": "Trong tác phẩm “Bàn về thuế lương thực”, V.I.Lênin giải thích danh từ “quá độ” trong kinh tế có nghĩa là sự đan xen tồn tại đồng thời những thành phần, những mảnh của cả chủ nghĩa tư bản lẫn chủ nghĩa xã hội."
   },
   {
     "id": 87,
@@ -1120,7 +1120,7 @@ window.QUESTIONS = [
       "D. Sự xác lập vai trò thống trị của giai cấp công nhân thông qua đội tiền phong là Đảng Cộng Sản"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nội dung nào dưới đây là đặc điểm nổi bật của thời kỳ quá độ lên chủ nghĩa xã hội\", đáp án chính xác là phương án C: \"Sự đan xen vừa thống nhất và đấu tranh giữa những yếu tố của xã hội cũ và những nhân tố mới của CNXH\"."
+    "explain": "Đặc điểm nổi bật bao trùm của thời kỳ quá độ lên chủ nghĩa xã hội là sự tồn tại đan xen, vừa thống nhất vừa đấu tranh gay gắt giữa những tàn dư của xã hội cũ và những nhân tố mới của chủ nghĩa xã hội trên mọi lĩnh vực."
   },
   {
     "id": 88,
@@ -1133,7 +1133,7 @@ window.QUESTIONS = [
       "D. Thời kỳ cải biến cách mạng toàn diện trong các lĩnh vực của đời sống xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nội dung nào dưới đây là thực chất của thời kỳ quá độ\", đáp án chính xác là phương án D: \"Thời kỳ cải biến cách mạng toàn diện trong các lĩnh vực của đời sống xã hội\"."
+    "explain": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải biến cách mạng sâu sắc, toàn diện từ xã hội cũ sang xã hội mới trên tất cả các lĩnh vực kinh tế, chính trị, văn hóa và xã hội."
   },
   {
     "id": 89,
@@ -1146,7 +1146,7 @@ window.QUESTIONS = [
       "D. Tồn tại nền kinh tế nhiều thành phần"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Ý nào dưới đây là đặc điểm kinh tế của thời kỳ quá độ lên chủ nghĩa xã hội\", đáp án chính xác là phương án D: \"Tồn tại nền kinh tế nhiều thành phần\"."
+    "explain": "Đặc điểm nổi bật về kinh tế của thời kỳ quá độ lên chủ nghĩa xã hội là tất yếu tồn tại nền kinh tế nhiều thành phần với nhiều hình thức sở hữu đan xen, thậm chí có cả thành phần kinh tế đối lập."
   },
   {
     "id": 90,
@@ -1159,7 +1159,7 @@ window.QUESTIONS = [
       "D. Tồn tại nhiều tư tưởng khác nhau"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Tồn tại nhiều tư tưởng khác nhau\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Trên lĩnh vực chính trị, thời kỳ quá độ đặc trưng bởi việc thiết lập chuyên chính vô sản, trấn áp thế lực thù địch và tổ chức xây dựng chế độ mới; còn “tồn tại nhiều tư tưởng khác nhau” thuộc lĩnh vực văn hóa - tư tưởng."
   },
   {
     "id": 91,
@@ -1172,7 +1172,7 @@ window.QUESTIONS = [
       "D. Tồn tại nhiều thành phần kinh tế đối lập"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Ý nào dưới đây là đặc điểm trên lĩnh vực văn hóa tư tưởng của thời kỳ quá độ lên chủ nghĩa xã hội\", đáp án chính xác là phương án A: \"Tồn tại nhiều tư tưởng khác nhau\"."
+    "explain": "Đặc điểm trên lĩnh vực văn hóa - tư tưởng của thời kỳ quá độ là sự tồn tại đan xen nhiều hệ tư tưởng khác nhau, chủ yếu là đấu tranh giữa tư tưởng vô sản tiến bộ với tư tưởng tư sản và tàn dư phong kiến."
   },
   {
     "id": 92,
@@ -1185,7 +1185,7 @@ window.QUESTIONS = [
       "D. Chính cương của Đảng Lao động 2/1951"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Con đường quá độ bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam, được đề cập tới lần đầu tiên ở văn kiện nào dưới đây của Đảng\", đáp án chính xác là phương án C: \"Cương lĩnh chính trị đầu tiên của Đảng 2/1930\"."
+    "explain": "Ngay từ Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) do Nguyễn Ái Quốc soạn thảo, Đảng đã xác định con đường làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản, bỏ qua chế độ tư bản chủ nghĩa."
   },
   {
     "id": 93,
@@ -1198,7 +1198,7 @@ window.QUESTIONS = [
       "D. Sự phát triển của lực lượng sản xuất"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Con đường cách mạng Việt Nam là quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là một tất yếu vì\", đáp án chính xác là phương án B: \"Phù hợp với đặc điểm của đất nước và xu thế phát triển của thời đại\"."
+    "explain": "Con đường quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là tất yếu khách quan vì phù hợp với điều kiện lịch sử cụ thể của đất nước (một nước thuộc địa nửa phong kiến) và xu thế phát triển của thời đại mới."
   },
   {
     "id": 94,
@@ -1211,7 +1211,7 @@ window.QUESTIONS = [
       "D. Đại hội VI (1986)"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Tại Đại hội Đảng nào dưới đây, Đảng ta đã làm rõ về con đường quá độ bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam\", đáp án chính xác là phương án A: \"Đại hội IX (2001)\"."
+    "explain": "Tại Đại hội đại biểu toàn quốc lần thứ IX (năm 2001), Đảng Cộng sản Việt Nam lần đầu tiên làm rõ nội hàm khoa học của việc “quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa”."
   },
   {
     "id": 95,
@@ -1224,7 +1224,7 @@ window.QUESTIONS = [
       "D. Đại hội VII"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội đã xác định mô hình chủ nghĩa xã hội ở nước ta có 6 đặc trưng, được thông qua tại Đại hội Đại biểu toàn quốc Đảng Cộng sản Việt Nam nào dưới đây\", đáp án chính xác là phương án D: \"Đại hội VII\"."
+    "explain": "Tại Đại hội VII (tháng 6/1991), Đảng thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội, lần đầu tiên xác định mô hình chủ nghĩa xã hội ở Việt Nam với 6 đặc trưng cơ bản."
   },
   {
     "id": 96,
@@ -1237,7 +1237,7 @@ window.QUESTIONS = [
       "D. 8 đặc trưng"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được Đại hội VII thông qua năm 1991 đã nêu lên bao nhiêu đặc trưng cơ bản của xã hội xã hôi chủ nghĩa ở nước ta\", đáp án chính xác là phương án A: \"6 đặc trưng\"."
+    "explain": "Cương lĩnh năm 1991 do Đại hội VII thông qua xác định 6 đặc trưng cơ bản của xã hội XHCN ở Việt Nam; đến Đại hội X (2006) và Cương lĩnh bổ sung, phát triển năm 2011 (Đại hội XI) mới phát triển thành 8 đặc trưng."
   },
   {
     "id": 97,
@@ -1250,7 +1250,7 @@ window.QUESTIONS = [
       "D. Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư tưởng tư bản chủ nghĩa"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua yếu tố nào dưới đây của chủ nghĩa tư bản\", đáp án chính xác là phương án D: \"Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư tưởng tư bản chủ nghĩa\"."
+    "explain": "Đại hội IX khẳng định quá độ bỏ qua chế độ tư bản chủ nghĩa là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, chứ không xóa bỏ sạch trơn mọi yếu tố kinh tế hay thành tựu nhân loại."
   },
   {
     "id": 98,
@@ -1263,7 +1263,7 @@ window.QUESTIONS = [
       "D. Tiếp thu mô hình quản lý kinh tế xã hội và thành tựu khoa học công nghệ"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Trong văn kiện Đại hội IX, Đảng ta các định phải tiếp thu và kế thừa nội dung nào dưới đây của chủ nghĩa tư bản trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam\", đáp án chính xác là phương án A: \"Tiếp thu, kế thừa những thàn tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất, xây dựng nền kinh tế hiện đại\"."
+    "explain": "Văn kiện Đại hội IX nêu rõ phải tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất và xây dựng nền kinh tế hiện đại."
   },
   {
     "id": 99,
@@ -1276,7 +1276,7 @@ window.QUESTIONS = [
       "D. Văn kiện Đại hội Đảng toàn quốc lần thứ IX (4/2001)"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Tám đặc trưng của xã hội xã hội chủ nghĩa mà nhân dân ta đang xây dựng được thể hiện trong văn kiện nào dưới đây của Đảng Cộng sản Việt Nam\", đáp án chính xác là phương án A: \"Văn kiện Đại hội Đảng toàn quốc lần thứ XI (2011)\"."
+    "explain": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) thông qua tại Đại hội XI đã hoàn thiện và khẳng định 8 đặc trưng cơ bản của xã hội XHCN ở Việt Nam."
   },
   {
     "id": 100,
@@ -1289,7 +1289,7 @@ window.QUESTIONS = [
       "D. Tự do"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Hãy điền vào chố trống: Xã hội xã hội chủ nghĩa là xã hội “dân giàu, nước mạnh,… công bằng, văn minh” (Đại hội XI)\", đáp án chính xác là phương án B: \"Dân chủ\"."
+    "explain": "Trong Cương lĩnh năm 2011 (Đại hội XI), đặc trưng tổng quát đầu tiên của xã hội XHCN ở Việt Nam được diễn đạt là: “Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, bổ sung và đưa tiêu chí “dân chủ” lên trước."
   },
   {
     "id": 101,
@@ -1302,7 +1302,7 @@ window.QUESTIONS = [
       "D. Trong thời kỳ quá độ còn tồn tại nhiều hình thức sở hữu, song sở hữu tư nhân tư bản chủ nghĩa không chiếm vai trò chủ đạo"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Trong thời kỳ quá độ không còn quan hệ bóc lột và bị bóc lột\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Trong thời kỳ quá độ lên CNXH ở Việt Nam vẫn tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế, nên vẫn còn tồn tại quan hệ bóc lột và bị bóc lột ở mức độ nhất định, chỉ là nó không giữ vai trò thống trị."
   },
   {
     "id": 102,
@@ -1315,7 +1315,7 @@ window.QUESTIONS = [
       "D. Theo nhu cầu"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nguyên tắc phân phối cơ bản của thời kỳ quá độ lên CNXH là\", đáp án chính xác là phương án C: \"Theo lao động\"."
+    "explain": "Trong thời kỳ quá độ và giai đoạn đầu của chủ nghĩa xã hội, nguyên tắc phân phối cơ bản, giữ vai trò chủ đạo là phân phối theo lao động (làm nhiều hưởng nhiều, làm ít hưởng ít), bên cạnh các hình thức phân phối theo vốn và phúc lợi xã hội."
   },
   {
     "id": 103,
@@ -1328,7 +1328,7 @@ window.QUESTIONS = [
       "D. Đại hội VI"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Đại hội Đại biểu toàn quốc nào dưới đây của Đảng Cộng sản Việt Nam được gọi là Đại hội Đổi mới đất nước\", đáp án chính xác là phương án D: \"Đại hội VI\"."
+    "explain": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (tháng 12/1986) đã khởi xướng đường lối đổi mới toàn diện đất nước, chuyển từ cơ chế kế hoạch hóa tập trung bao cấp sang kinh tế hàng hóa nhiều thành phần."
   },
   {
     "id": 104,
@@ -1341,7 +1341,7 @@ window.QUESTIONS = [
       "D. Thời đại ngày nay vẫn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Giao thoa, tiếp biến văn hóa đang diễn ra mạnh mẽ\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Ba đặc điểm của thời kỳ quá độ ở Việt Nam gồm: xuất phát từ nước thuộc địa nửa phong kiến lực lượng sản xuất thấp, cách mạng khoa học - công nghệ phát triển mạnh và bối cảnh thời đại quá độ lên CNXH; giao thoa văn hóa không thuộc nhóm này."
   },
   {
     "id": 105,
@@ -1354,7 +1354,7 @@ window.QUESTIONS = [
       "D. Bảy"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung và phát triển năm 2011) đã xác định mấy phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay\", đáp án chính xác là phương án A: \"Tám\"."
+    "explain": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) xác định 8 phương hướng cơ bản nhằm xây dựng thành công chủ nghĩa xã hội ở Việt Nam."
   },
   {
     "id": 106,
@@ -1367,7 +1367,7 @@ window.QUESTIONS = [
       "D. Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Đặc trưng nào dưới đây là đặc trưng thể hiện mục tiêu của xã hội xã hội chủ nghĩa mà nhân dân ta đang xây dựng\", đáp án chính xác là phương án D: \"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"."
+    "explain": "Đặc trưng “Dân giàu, nước mạnh, dân chủ, công bằng, văn minh” khái quát mục tiêu tổng quát cao nhất của xã hội xã hội chủ nghĩa mà nhân dân Việt Nam đang phấn đấu xây dựng."
   },
   {
     "id": 107,
@@ -1380,7 +1380,7 @@ window.QUESTIONS = [
       "D. Xây dựng Đảng trong sạch, vững mạnh"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Đổi mới căn bản, toàn diện nền giáo dục\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Tám phương hướng trong Cương lĩnh 2011 tập trung vào công nghiệp hóa - hiện đại hóa, kinh tế thị trường định hướng XHCN, văn hóa, quốc phòng - an ninh, đối ngoại, dân chủ, nhà nước pháp quyền và xây dựng Đảng; đổi mới giáo dục không phải một trong tám phương hướng gốc."
   },
   {
     "id": 108,
@@ -1393,7 +1393,7 @@ window.QUESTIONS = [
       "D. Giữa đổi mới kinh tế và đổi mới chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án A (\"Giữa kế thừa, phát huy những giá trị văn hóa truyền thống và tiếp thu tinh hoa văn hóa nhân loại\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Trong 9 mối quan hệ lớn Đại hội XII xác định (như đổi mới - ổn định - phát triển; đổi mới kinh tế - chính trị; Đảng lãnh đạo - Nhà nước quản lý - nhân dân làm chủ), không có mối quan hệ giữa văn hóa truyền thống và tinh hoa nhân loại."
   },
   {
     "id": 109,
@@ -1432,7 +1432,7 @@ window.QUESTIONS = [
       "D. Hồ Chí Minh"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"“Dân chủ là dân là chủ và dân làm chủ” là quan điểm của\", đáp án chính xác là phương án D: \"Hồ Chí Minh\"."
+    "explain": "Hồ Chí Minh khái quát bản chất của dân chủ bằng công thức ngắn gọn, sâu sắc: “Dân chủ là dân là chủ và dân làm chủ”, vừa khẳng định địa vị tối cao vừa nhấn mạnh quyền năng, trách nhiệm thực hành quyền làm chủ của nhân dân."
   },
   {
     "id": 112,
@@ -1445,7 +1445,7 @@ window.QUESTIONS = [
       "D. Đảng của trí thức lãnh đạo"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Dân chủ xã hội chủ nghĩa là nền dân chủ do\", đáp án chính xác là phương án C: \"Đảng của giai cấp công nhân lãnh đạo\"."
+    "explain": "Dân chủ xã hội chủ nghĩa mang bản chất giai cấp công nhân, nên nhất thiết phải do chính đảng của giai cấp công nhân (Đảng Cộng sản) lãnh đạo để bảo đảm định hướng chính trị và quyền lực thực sự thuộc về nhân dân lao động."
   },
   {
     "id": 113,
@@ -1458,7 +1458,7 @@ window.QUESTIONS = [
       "D. Phong kiến và phân chia giai cấp"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nguyên nhân dẫn đến sự xuất hiện của nhà nước đầu tiên là do sự xuất hiện của chế độ\", đáp án chính xác là phương án A: \"Tư hữu và phân chia giai cấp\"."
+    "explain": "Theo học thuyết Mác - Lênin, nhà nước không tồn tại vĩnh viễn mà chỉ xuất hiện khi chế độ tư hữu ra đời, làm phân hóa xã hội thành các giai cấp có lợi ích đối kháng không thể điều hòa."
   },
   {
     "id": 114,
@@ -1471,7 +1471,7 @@ window.QUESTIONS = [
       "D. Dân chủ nguyên thủy, dân chủ phong kiến và dân chủ tư sản"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Với tư cách là một hình thái nhà nước, một chế độ chính trị thì trong lịch sử nhân loại có 3 nền dân chủ là\", đáp án chính xác là phương án B: \"Dân chủ chủ nô, dân chủ tư sản và dân chủ XHCN\"."
+    "explain": "Với tư cách chế độ chính trị gắn với nhà nước, lịch sử nhân loại trải qua 3 nền dân chủ: dân chủ chủ nô, dân chủ tư sản và dân chủ XHCN (cộng sản nguyên thủy chưa có nhà nước, còn chế độ phong kiến mang tính chuyên chế)."
   },
   {
     "id": 115,
@@ -1484,7 +1484,7 @@ window.QUESTIONS = [
       "D. Xã hội của mọi công nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Theo quan niệm từ thời cổ đại, dân chủ là\", đáp án chính xác là phương án C: \"Quyền lực thuộc về nhân dân\"."
+    "explain": "Thuật ngữ dân chủ bắt nguồn từ tiếng Hy Lạp cổ đại “demos” (nhân dân) và “kratos” (quyền lực), hàm nghĩa quyền lực thuộc về nhân dân."
   },
   {
     "id": 116,
@@ -1497,7 +1497,7 @@ window.QUESTIONS = [
       "D. Chức năng đối nội và chức năng đối ngoại"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Căn cứ vào tính chất quyền lực nhà nước, chức năng của nhà nước gồm\", đáp án chính xác là phương án C: \"Chức năng giai cấp và chức năng xã hội\"."
+    "explain": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước được chia thành chức năng giai cấp (trấn áp) và chức năng xã hội (tổ chức, xây dựng); còn đối nội - đối ngoại là phân loại theo phạm vi tác động."
   },
   {
     "id": 117,
@@ -1510,7 +1510,7 @@ window.QUESTIONS = [
       "D. Đảng Lao động Việt Nam"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nhà nước pháp quyền XHCN Việt Nam do ai lãnh đạo\", đáp án chính xác là phương án B: \"Đảng Cộng sản Việt Nam\"."
+    "explain": "Theo Hiến pháp và Cương lĩnh, Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam do Đảng Cộng sản Việt Nam — đội tiên phong của giai cấp công nhân, nhân dân lao động và dân tộc Việt Nam — duy nhất lãnh đạo."
   },
   {
     "id": 118,
@@ -1523,7 +1523,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân và giai cấp nông dân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Dân chủ xã hội chủ nghĩa là nền dân chủ mang bản chất của\", đáp án chính xác là phương án B: \"Giai cấp công nhân\"."
+    "explain": "Xét về bản chất chính trị, nền dân chủ xã hội chủ nghĩa mang bản chất của giai cấp công nhân — giai cấp đại biểu cho lợi ích chung của đông đảo nhân dân lao động và tiến bộ xã hội."
   },
   {
     "id": 119,
@@ -1536,7 +1536,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nền dân chủ xã hội chủ nghĩa dựa trên hệ tư tưởng của giai cấp, tầng lớp nào dưới đây\", đáp án chính xác là phương án D: \"Giai cấp công nhân\"."
+    "explain": "Trên lĩnh vực tư tưởng - văn hóa, nền dân chủ xã hội chủ nghĩa lấy hệ tư tưởng của giai cấp công nhân (chủ nghĩa Mác - Lênin) làm chủ đạo đối với mọi hình thái ý thức xã hội khác."
   },
   {
     "id": 120,
@@ -1549,7 +1549,7 @@ window.QUESTIONS = [
       "D. Kinh tế tư nhân giữ vai trò chủ đạo, cùng với các thành phần kinh tế khác"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Cơ cấu kinh tế của nhà nước XHCN là\", đáp án chính xác là phương án C: \"Kinh tế nhà nước giữ vai trò chủ đạo, dựa trên chế độ công hữu về tư liệu sản xuất\"."
+    "explain": "Bản chất kinh tế của nhà nước xã hội chủ nghĩa dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, trong đó thành phần kinh tế nhà nước giữ vai trò chủ đạo điều tiết và định hướng phát triển."
   },
   {
     "id": 121,
@@ -1562,7 +1562,7 @@ window.QUESTIONS = [
       "D. Phát huy vai trò của các tổ chức chính trị-xã hội bằng cách tách các tổ chức này ra ngoài hệ thống chính trị nhằm tăng tính độc lập của các tổ chức"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Phát huy vai trò của các tổ chức chính trị-xã hội bằng cách tách các tổ chức này ra ngoài hệ thống chính trị nhằm tăng tính độc lập của các tổ chức\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Các tổ chức chính trị - xã hội là bộ phận cấu thành quan trọng trong hệ thống chính trị dưới sự lãnh đạo của Đảng; tách các tổ chức này ra ngoài hệ thống chính trị là trái với định hướng phát huy dân chủ XHCN ở Việt Nam."
   },
   {
     "id": 122,
@@ -1575,7 +1575,7 @@ window.QUESTIONS = [
       "D. Giai cấp nông dân và đội ngũ trí thức"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam mang bản chất của giai cấp nào dưới đây\", đáp án chính xác là phương án C: \"Giai cấp công nhân\"."
+    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam mang bản chất giai cấp công nhân, đồng thời gắn bó chặt chẽ với tính nhân dân rộng rãi và tính dân tộc sâu sắc."
   },
   {
     "id": 123,
@@ -1588,7 +1588,7 @@ window.QUESTIONS = [
       "D. Phong kiến"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Hình thái kinh tế-xã hội nào dưới đây không có nền dân chủ\", đáp án chính xác là phương án D: \"Phong kiến\"."
+    "explain": "Hình thái kinh tế - xã hội phong kiến tổ chức quyền lực theo chế độ quân chủ chuyên chế tập quyền, quyền lực tập trung trong tay vua và giai cấp địa chủ nên không hình thành nền dân chủ."
   },
   {
     "id": 124,
@@ -1601,7 +1601,7 @@ window.QUESTIONS = [
       "D. Đảng Cộng sản Việt Nam"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Tổ chức nào dưới đây đóng vai trò trụ cột trong hệ thống chính trị ở nước ta hiện nay\", đáp án chính xác là phương án C: \"Nhà nước cộng hòa xã hội chủ nghĩa Việt Nam\"."
+    "explain": "Trong hệ thống chính trị Việt Nam hiện nay, Đảng Cộng sản giữ vai trò hạt nhân lãnh đạo, còn Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam đóng vai trò trụ cột, là công cụ chủ yếu tổ chức thực hiện quyền làm chủ của nhân dân."
   },
   {
     "id": 125,
@@ -1614,7 +1614,7 @@ window.QUESTIONS = [
       "D. Có lợi ích thống nhất giữa cá nhân, tập thể và lợi ích của toàn xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là nhà nước\", đáp án chính xác là phương án C: \"Của dân, do dân, vì dân, do Đảng Cộng sản Việt Nam lãnh đạo\"."
+    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là nhà nước của nhân dân, do nhân dân, vì nhân dân và đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
   },
   {
     "id": 126,
@@ -1627,7 +1627,7 @@ window.QUESTIONS = [
       "D. Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Xây dựng Nhà nước pháp quyền XHCN đặt dưới sự lãnh đạo của nhân dân\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam (còn nhân dân là chủ thể thực hiện quyền làm chủ), do đó nêu “đặt dưới sự lãnh đạo của nhân dân” là không chính xác về cơ chế vận hành."
   },
   {
     "id": 127,
@@ -1640,7 +1640,7 @@ window.QUESTIONS = [
       "D. Dân chủ tư sản"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nhà nước mà ở đó sự thống trị chính trị thuộc về giai cấp công nhân, do cách mạng XHCN sản sinh ra và có sứ mệnh xây dựng thành công XHCN, đưa nhân dân lao động lên địa vị làm chủ trên tất cả các mặt của đời sống xã hội trong một xã hội phát triển cao là nhà nước\", đáp án chính xác là phương án B: \"Xã hội chủ nghĩa\"."
+    "explain": "Nhà nước xã hội chủ nghĩa là kiểu nhà nước mới do cách mạng XHCN sản sinh ra, trong đó giai cấp công nhân giữ địa vị thống trị chính trị và đưa nhân dân lao động lên làm chủ toàn diện xã hội."
   },
   {
     "id": 128,
@@ -1653,7 +1653,7 @@ window.QUESTIONS = [
       "D. Không thống nhất nhưng có sự phân công và phối hợp giữa 3 cơ quan: lập pháp, hành pháp và tư pháp"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Quyền lực nhà nước Việt Nam là\", đáp án chính xác là phương án C: \"Thống nhất, có sự phân công và phối hợp giữa 3 cơ quan: lập pháp, hành pháp và tư pháp\"."
+    "explain": "Khác với nguyên tắc “tam quyền phân lập” tách rời của nhà nước tư sản, quyền lực nhà nước Việt Nam là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp."
   },
   {
     "id": 129,
@@ -1666,7 +1666,7 @@ window.QUESTIONS = [
       "D. Nền dân chủ chủ nô"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nền dân chủ là nền dân chủ rộng rãi nhất trong lịch sử\", đáp án chính xác là phương án C: \"Nền dân chủ xã hội chủ nghĩa\"."
+    "explain": "Nền dân chủ xã hội chủ nghĩa bảo đảm quyền lực thực sự thuộc về đa số nhân dân lao động thay vì thiểu số giai cấp bóc lột như dân chủ chủ nô hay dân chủ tư sản, nên là nền dân chủ rộng rãi nhất trong lịch sử."
   },
   {
     "id": 130,
@@ -1679,7 +1679,7 @@ window.QUESTIONS = [
       "D. Dân chủ"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Theo quan điểm của chủ nghĩa Mác-Lênin:… là quyền lực thuộc về nhân dân, nhân dân tự tổ chức và thực hiện trước hết và chủ yếu là thông qua nhà nước của mình\", đáp án chính xác là phương án D: \"Dân chủ\"."
+    "explain": "Theo chủ nghĩa Mác - Lênin, dân chủ là quyền lực thuộc về nhân dân; trong xã hội có giai cấp, nhân dân tổ chức và thực thi quyền lực ấy trước hết và chủ yếu thông qua nhà nước của mình."
   },
   {
     "id": 131,
@@ -1692,7 +1692,7 @@ window.QUESTIONS = [
       "D. Là nền dân chủ thuần túy"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"So với các nền dân chủ trước đây, dân chủ xã hội chủ nghĩa có điểm khác biệt cơ bản nào dưới đây\", đáp án chính xác là phương án C: \"Là nền dân chủ rộng rãi cho giai cấp công nhân và nhân dân lao động\"."
+    "explain": "Mọi nền dân chủ đều mang tính giai cấp và tính lịch sử; điểm khác biệt căn bản của dân chủ XHCN so với các nền dân chủ trước đó là quyền làm chủ được mở rộng cho đại đa số giai cấp công nhân và nhân dân lao động."
   },
   {
     "id": 132,
@@ -1705,7 +1705,7 @@ window.QUESTIONS = [
       "D. Hội nghị đại biểu toàn quốc giữa nhiệm kỳ khóa VII (1994)"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Ở Việt Nam thuật ngữ Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam lần đầu tiên được nêu ra trong hội nghị nào\", đáp án chính xác là phương án D: \"Hội nghị đại biểu toàn quốc giữa nhiệm kỳ khóa VII (1994)\"."
+    "explain": "Thuật ngữ “Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam” lần đầu tiên được Đảng ta chính thức nêu ra tại Hội nghị đại biểu toàn quốc giữa nhiệm kỳ khóa VII (tháng 1/1994)."
   },
   {
     "id": 133,
@@ -1718,7 +1718,7 @@ window.QUESTIONS = [
       "D. Nhân đạo"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Điền từ còn thiếu vào chố trống: Nhà nước xã hội chủ nghĩa vừa có bản chất giai cấp công nhân, vừa có tính nhân nhân rộng rãi và tính…sâu sắc\", đáp án chính xác là phương án B: \"Dân tộc\"."
+    "explain": "Do lợi ích của giai cấp công nhân thống nhất với lợi ích của nhân dân lao động và toàn dân tộc, nhà nước XHCN vừa mang bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính dân tộc sâu sắc."
   },
   {
     "id": 134,
@@ -1731,7 +1731,7 @@ window.QUESTIONS = [
       "D. Dân chủ là một giá tị chung của nhân loại"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Dân chủ là quyền tự do tuyệt đối của con ngừoi\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Không tồn tại thứ dân chủ là “quyền tự do tuyệt đối” tách rời kỷ cương; trong xã hội, dân chủ luôn đi đôi với pháp luật, kỷ luật và chịu sự quy định của điều kiện kinh tế - lịch sử cụ thể."
   },
   {
     "id": 135,
@@ -1744,7 +1744,7 @@ window.QUESTIONS = [
       "D. Chính trị"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Điền vào ô trống từ còn thiếu: “Quyền không bao giờ có thể ở mức độ cao hơn chế độ… và sự phát triển văn hóa của xã hội do chế độ… đó quyết định”- Trích tác phẩm Phê phán Cương lĩnh Gôta\", đáp án chính xác là phương án C: \"Kinh tế\"."
+    "explain": "Trong tác phẩm “Phê phán Cương lĩnh Gôta”, C.Mác khẳng định quyền (pháp quyền, dân chủ) không bao giờ vượt cao hơn chế độ kinh tế và trình độ phát triển văn hóa do chế độ kinh tế đó quy định."
   },
   {
     "id": 136,
@@ -1757,7 +1757,7 @@ window.QUESTIONS = [
       "D. Xuất hiện công cụ lao động"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nền dân chủ xuất hiện khi\", đáp án chính xác là phương án B: \"Có nhà nước\"."
+    "explain": "Với tư cách một chế độ chính trị - hình thái nhà nước, nền dân chủ chỉ ra đời khi xã hội phân chia giai cấp và xuất hiện nhà nước (trước đó chỉ có hình thức “dân chủ nguyên thủy” mang tính tự quản)."
   },
   {
     "id": 137,
@@ -1770,7 +1770,7 @@ window.QUESTIONS = [
       "D. Xã hội xã hội chủ nghĩa"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Điền từ còn thiếu vào chỗ trống: Nền dân chủ xã hội chủ nghĩa và… về cơ bản thống nhất\", đáp án chính xác là phương án A: \"Chuyên chính vô sản\"."
+    "explain": "Nền dân chủ xã hội chủ nghĩa và chuyên chính vô sản về cơ bản thống nhất với nhau: dân chủ rộng rãi đối với đại đa số nhân dân lao động và chỉ chuyên chính với thiểu số thế lực bóc lột, phản cách mạng."
   },
   {
     "id": 138,
@@ -1783,7 +1783,7 @@ window.QUESTIONS = [
       "D. Cách mạng Tháng Tám ở Việt Nam 1945"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Nền dân chủ xã hội chủ nghĩa trên thế giới chính thức được xác lập khi nào\", đáp án chính xác là phương án A: \"Cách mạng tháng Mười Nga 1917\"."
+    "explain": "Nền dân chủ xã hội chủ nghĩa được phôi thai từ Công xã Pari (1871), nhưng chỉ chính thức được xác lập trên thực tế sau thắng lợi của Cách mạng Tháng Mười Nga năm 1917 với sự ra đời của Nhà nước Xô viết."
   },
   {
     "id": 139,
@@ -1796,7 +1796,7 @@ window.QUESTIONS = [
       "D. Quyền sở hữu tuyệt đối của các tập đoàn độc quyền tư nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Xét về bản chất kinh tế, Nhà nước xã hội chủ nghĩa chịu sự quy định của cơ sở kinh tế nào dưới đây\", đáp án chính xác là phương án A: \"Chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu\"."
+    "explain": "Bản chất kinh tế của Nhà nước xã hội chủ nghĩa chịu sự quy định trực tiếp bởi cơ sở kinh tế của xã hội XHCN là chế độ sở hữu xã hội (công hữu) về tư liệu sản xuất chủ yếu."
   },
   {
     "id": 140,
@@ -1809,7 +1809,7 @@ window.QUESTIONS = [
       "D. Tách rời pháp luật — ý chí tự phát của cá nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa), đối với câu hỏi \"Dân chủ xã hội chủ nghĩa là nền dân chủ ... so với nền dân chủ tư sản, ở đó mọi quyền lực thuộc về nhân dân, được thực hiện bằng ... và đặt dưới sự lãnh đạo của Đảng Cộng sản\", đáp án chính xác là phương án C: \"Cao hơn về chất — quyền lực nhà nước\"."
+    "explain": "Dân chủ xã hội chủ nghĩa là nền dân chủ cao hơn về chất so với nền dân chủ tư sản, ở đó mọi quyền lực thuộc về nhân dân, được thể chế hóa và thực hiện bằng quyền lực nhà nước dưới sự lãnh đạo của Đảng Cộng sản."
   },
   {
     "id": 141,
@@ -1822,7 +1822,7 @@ window.QUESTIONS = [
       "D. Giai cấp nông dân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong cơ cấu xã hội- giai cấp của thời kỳ quá độ lên chủ nghĩa xã hội, giai cấp giữ vai trò chủ đạo là\", đáp án chính xác là phương án B: \"Giai cấp công nhân\"."
+    "explain": "Trong cơ cấu xã hội - giai cấp thời kỳ quá độ lên chủ nghĩa xã hội, giai cấp công nhân giữ vai trò chủ đạo, lãnh đạo khối liên minh và định hướng sự biến đổi của các giai cấp, tầng lớp khác."
   },
   {
     "id": 142,
@@ -1835,7 +1835,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội giai cấp trong mối quan hệ vừa đấu tranh, vừa liên minh"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Cơ cấu xã hội giai cấp biến đổi gắn liền và bị quy định bởi sự biến đổi của văn hóa\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Cơ cấu xã hội - giai cấp biến đổi theo ba quy luật: do cơ cấu kinh tế quy định; biến đổi phức tạp, đa dạng xuất hiện tầng lớp mới; và vận động vừa đấu tranh vừa liên minh. Nó không do biến đổi văn hóa trực tiếp quy định."
   },
   {
     "id": 143,
@@ -1848,7 +1848,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội-giai cấp biến đổi và chịu sự tác động của sự biến đổi dân số và tôn giáo"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Cơ cấu xã hội-giai cấp biến đổi và chịu sự tác động của sự biến đổi dân số và tôn giáo\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Cơ cấu xã hội - giai cấp biến đổi dưới sự quy định của cơ cấu kinh tế, diễn ra phức tạp, đa dạng và theo hướng vừa đấu tranh vừa liên minh; sự biến đổi dân số và tôn giáo không phải quy luật chi phối cơ bản của cơ cấu này."
   },
   {
     "id": 144,
@@ -1861,7 +1861,7 @@ window.QUESTIONS = [
       "D. Tăng cường các hình thức giao lưu hợp tác liên kết giữa công nghiệp-nông nghiệp-khoa học công nghệ"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án D (\"Tăng cường các hình thức giao lưu hợp tác liên kết giữa công nghiệp-nông nghiệp-khoa học công nghệ\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Tăng cường hợp tác liên kết giữa công nghiệp, nông nghiệp và khoa học - công nghệ thuộc nội dung kinh tế của khối liên minh; còn giữ vững vai trò lãnh đạo của Đảng, bảo vệ chế độ và hoàn thiện nền dân chủ XHCN thuộc nội dung chính trị."
   },
   {
     "id": 145,
@@ -1874,7 +1874,7 @@ window.QUESTIONS = [
       "D. Nôi dung kinh tế, nội dung văn hóa xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Liên minh giai cấp. tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội gồm những nội dung nào\", đáp án chính xác là phương án B: \"Nội dung kinh tế, nội dung chính trị, nội dung văn hóa xã hội\"."
+    "explain": "Liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam được triển khai đồng bộ trên ba nội dung cơ bản: nội dung kinh tế, nội dung chính trị và nội dung văn hóa - xã hội."
   },
   {
     "id": 146,
@@ -1887,7 +1887,7 @@ window.QUESTIONS = [
       "D. Đội ngũ doanh nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong thời kỳ quá độ lên CNXH ở Việt Nam, giai cấp, tầng lớp nào được coi là lực lượng lao động sáng tạo đặc biệt quan trọng\", đáp án chính xác là phương án C: \"Tầng lớp trí thức\"."
+    "explain": "Trong thời kỳ quá độ lên CNXH gắn với công nghiệp hóa, hiện đại hóa và kinh tế tri thức ở Việt Nam, đội ngũ trí thức được xác định là lực lượng lao động sáng tạo đặc biệt quan trọng."
   },
   {
     "id": 147,
@@ -1900,7 +1900,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội-nghề nghiệp"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Để xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của xã hội trong từng giai đạon lịch sử cụ thể cần căn cứ vào\", đáp án chính xác là phương án A: \"Cơ cấu xã hội-giai cấp\"."
+    "explain": "Cơ cấu xã hội - giai cấp phản ánh vị trí kinh tế, chính trị cốt lõi của các cộng đồng người, nên là căn cứ cơ bản để Đảng và Nhà nước hoạch định chính sách phát triển kinh tế, văn hóa, xã hội phù hợp từng giai đoạn."
   },
   {
     "id": 148,
@@ -1913,7 +1913,7 @@ window.QUESTIONS = [
       "D. Là lực lượng nòng cốt trong khối liên minh giai cấp"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án A (\"Là lực lượng lao động sáng tạo đặc biệt\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "“Lực lượng lao động sáng tạo đặc biệt” là vai trò của đội ngũ trí thức; còn giai cấp công nhân giữ vai trò lãnh đạo, đại diện cho phương thức sản xuất tiên tiến và là lực lượng nòng cốt trong khối liên minh giai cấp."
   },
   {
     "id": 149,
@@ -1926,7 +1926,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội-nghề nghiệp"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Cơ cấu xã hội nào dưới đây đề cập tới mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý, về địa vị chính trị-xã hội\", đáp án chính xác là phương án B: \"Cơ cấu xã hội-giai cấp\"."
+    "explain": "Cơ cấu xã hội - giai cấp là hệ thống các giai cấp, tầng lớp xã hội và mối quan hệ giữa chúng về sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất, phân phối thu nhập và địa vị chính trị - xã hội."
   },
   {
     "id": 150,
@@ -1939,7 +1939,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Cơ cấu xã hội-giai cấp ở Việt Nam hiện nay không có giai cấp, tầng lớp nào\", đáp án chính xác là phương án A: \"Giai cấp địa chủ\"."
+    "explain": "Giai cấp địa chủ phong kiến đã bị xóa bỏ từ sau cuộc cải cách ruộng đất và cách mạng dân tộc dân chủ; cơ cấu xã hội - giai cấp Việt Nam hiện nay gồm công nhân, nông dân, trí thức, doanh nhân và các tầng lớp lao động khác."
   },
   {
     "id": 151,
@@ -1952,7 +1952,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội-lao động"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Tập hợp những cộng đồng người hình thành và phát triển theo các nghề nghiệp khác nhau và là kết quả của sự phát triển sản xuất, phân công lao động là\", đáp án chính xác là phương án B: \"Cơ cấu xã hội-nghề nghiệp\"."
+    "explain": "Cơ cấu xã hội - nghề nghiệp là tập hợp những cộng đồng người phân hóa theo nghề nghiệp khác nhau, hình thành từ sự phát triển của sản xuất và trình độ phân công lao động xã hội."
   },
   {
     "id": 152,
@@ -1965,7 +1965,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Liên minh giữa các giai cấp, tầng lớp trong thời kỳ quá độ lên XHCN phải dựa trên lập trường tư tưởng-chính trị của\", đáp án chính xác là phương án D: \"Giai cấp công nhân\"."
+    "explain": "Để bảo đảm mục tiêu xây dựng thành công chủ nghĩa xã hội, liên minh giữa các giai cấp, tầng lớp trong thời kỳ quá độ phải đặt trên lập trường tư tưởng - chính trị của giai cấp công nhân."
   },
   {
     "id": 153,
@@ -1978,7 +1978,7 @@ window.QUESTIONS = [
       "D. Tầng lớp doanh nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Giai cấp, tầng lớp nào dưới đây là “người bạn đồng minh tự nhiên” của giai cấp công nhân\", đáp án chính xác là phương án B: \"Giai cấp nông dân\"."
+    "explain": "Giai cấp nông dân là lực lượng lao động đông đảo có lợi ích cơ bản gắn bó mật thiết với giai cấp công nhân trong cả đấu tranh giành chính quyền lẫn xây dựng CNXH, nên được coi là “người bạn đồng minh tự nhiên” của giai cấp công nhân."
   },
   {
     "id": 154,
@@ -1991,7 +1991,7 @@ window.QUESTIONS = [
       "D. Nhu cầu lợi ích kinh tế của giai cấp, tầng lớp"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Do yêu cầu khách quan của đấu tranh giành chính quyền\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Yêu cầu khách quan của đấu tranh giành chính quyền thuộc nguyên nhân chính trị của liên minh giai cấp; còn yêu cầu công nghiệp hóa - hiện đại hóa, chuyển dịch cơ cấu kinh tế và lợi ích kinh tế của các giai tầng thuộc góc độ kinh tế."
   },
   {
     "id": 155,
@@ -2004,7 +2004,7 @@ window.QUESTIONS = [
       "D. Cơ cấu xã hội-giai cấp"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong xã hội có giai cấp, cơ cấu nào dưới đay có vị trí quyết định nhất, chi phối các loại hình cơ cấu xã hội khác\", đáp án chính xác là phương án D: \"Cơ cấu xã hội-giai cấp\"."
+    "explain": "Trong xã hội có giai cấp, cơ cấu xã hội - giai cấp giữ vị trí trung tâm, quyết định nhất và chi phối các loại hình cơ cấu xã hội khác vì nó liên quan trực tiếp đến quan hệ sở hữu tư liệu sản xuất và quyền lực nhà nước."
   },
   {
     "id": 156,
@@ -2017,7 +2017,7 @@ window.QUESTIONS = [
       "D. V.I Lênin"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Câu “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại” là của ai\", đáp án chính xác là phương án D: \"V.I Lênin\"."
+    "explain": "Phát triển khẩu hiệu của C.Mác và Ph.Ăngghen trong thời đại đế quốc chủ nghĩa, V.I.Lênin đã nêu lời kêu gọi nổi tiếng: “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại!”."
   },
   {
     "id": 157,
@@ -2030,7 +2030,7 @@ window.QUESTIONS = [
       "D. Cơ ấu dân tộc"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Sự biến đổi của cơ cấu xã hội-giai cấp gắn liền và được quy định bởi sự biến động của cơ cấu nào dưới đây\", đáp án chính xác là phương án C: \"Cơ cấu kinh tế\"."
+    "explain": "Cơ cấu xã hội - giai cấp thuộc lĩnh vực quan hệ xã hội gắn trực tiếp với phương thức sản xuất, nên sự biến đổi của nó luôn gắn liền và bị quy định bởi sự biến động của cơ cấu kinh tế."
   },
   {
     "id": 158,
@@ -2043,7 +2043,7 @@ window.QUESTIONS = [
       "D. Sự đa dạng về tộc người"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Sự biến đổi đa dạng, phức tạp của cơ cấu xã hội giai cấp ở Việt Nam trong thời kỳ quá độ lên xã hội chủ nghĩa là do\", đáp án chính xác là phương án C: \"Chuyển đổi cơ chế kinh tế sang kinh tế thị trường\"."
+    "explain": "Quá trình chuyển đổi từ cơ chế kế hoạch hóa tập trung sang kinh tế thị trường nhiều thành phần đã làm xuất hiện thêm nhiều chủ thể kinh tế và tầng lớp mới, khiến cơ cấu xã hội - giai cấp ở Việt Nam biến đổi đa dạng, phức tạp."
   },
   {
     "id": 159,
@@ -2056,7 +2056,7 @@ window.QUESTIONS = [
       "D. Tồn tại nhiều dân tộc khác nhau"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Nội dung nào dưới đây là nguyên nhân dẫn đến việc thời kỳ quá độ lên chủ nghĩa xã hội có cơ cấu xã hội giai cấp với nhiều giai cấp tầng lớp khác nhau\", đáp án chính xác là phương án B: \"Tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế\"."
+    "explain": "Do trong thời kỳ quá độ lên chủ nghĩa xã hội còn tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế khác nhau, tương ứng với đó tất yếu hình thành cơ cấu xã hội - giai cấp gồm nhiều giai cấp, tầng lớp đan xen."
   },
   {
     "id": 160,
@@ -2069,7 +2069,7 @@ window.QUESTIONS = [
       "D. Tư tưởng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong quá trình xây dựng chỉ nghĩa xã hội, liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức trong lĩnh vực nào giữ vai trò quyết định\", đáp án chính xác là phương án B: \"Kinh tế\"."
+    "explain": "Khi bước vào thời kỳ xây dựng chủ nghĩa xã hội, nội dung kinh tế giữ vai trò cơ bản và quyết định nhất trong khối liên minh công - nông - trí thức, vì nó trực tiếp đáp ứng lợi ích vật chất và tạo nền tảng vững chắc cho chế độ mới."
   },
   {
     "id": 161,
@@ -2082,7 +2082,7 @@ window.QUESTIONS = [
       "D. Đại hội Đại biểu toàn quốc lần thứ 4 (1976)"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Vấn đề liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức, lần đầu tiên được Đảng ta khẳng định tjai\", đáp án chính xác là phương án C: \"Đại hội Đại biểu toàn quốc lần thứ 2 (1951)\"."
+    "explain": "Vấn đề mở rộng khối liên minh từ công - nông sang liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức lần đầu tiên được Đảng ta khẳng định tại Đại hội đại biểu toàn quốc lần thứ II (năm 1951)."
   },
   {
     "id": 162,
@@ -2095,7 +2095,7 @@ window.QUESTIONS = [
       "D. Tầng lớp trí thức"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong luận điểm: “Trước sự liên minh của các đại biểu khoa học, giai cấp vô sản và giới kỹ thuật, không một thế lực đen tối nào đứng vững được”, Lênin đã nhấn mạnh tới vai trò của giai cấp, tầng lớp nào trong khối liên minh giai cấp\", đáp án chính xác là phương án D: \"Tầng lớp trí thức\"."
+    "explain": "Khi nhấn mạnh liên minh giữa “các đại biểu khoa học”, “giai cấp vô sản” và “giới kỹ thuật”, V.I.Lênin đặc biệt đề cao vai trò không thể thiếu của tầng lớp trí thức trong công cuộc xây dựng xã hội mới."
   },
   {
     "id": 163,
@@ -2108,7 +2108,7 @@ window.QUESTIONS = [
       "D. Do giai cấp công nhân mong muốn"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Yếu tố nào quyết định sự liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức\", đáp án chính xác là phương án A: \"Do có những lợi ích cơ bản thống nhất với nhau\"."
+    "explain": "Yếu tố khách quan quyết định sự liên minh bền vững giữa giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức là họ có những lợi ích kinh tế - xã hội cơ bản thống nhất với nhau."
   },
   {
     "id": 164,
@@ -2121,7 +2121,7 @@ window.QUESTIONS = [
       "D. Giai cấp công nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Trong thời kỳ quá độ lên XHCN, giai cấp, tầng lớp nào có xu hướng giảm dần về số lượng và tỉ lệ trong cơ cấu xã hội---giai cấp\", đáp án chính xác là phương án B: \"Giai cấp nông dân\"."
+    "explain": "Trong quá trình công nghiệp hóa, hiện đại hóa và đô thị hóa thời kỳ quá độ lên CNXH, lao động nông nghiệp chuyển dần sang công nghiệp và dịch vụ nên giai cấp nông dân có xu hướng giảm dần về số lượng và tỷ lệ."
   },
   {
     "id": 165,
@@ -2134,7 +2134,7 @@ window.QUESTIONS = [
       "D. Đội ngũ doanh nhân"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Giai cấp, tầng lớp nào trong cơ cấu xã hội giai cấp trong thời kỳ quá độ lên XHCN ở nước ra được coi là rường cột của nước nhà, chủ nhân tương lai của đất nước\", đáp án chính xác là phương án B: \"Đội ngũ thanh niên\"."
+    "explain": "Trong cơ cấu xã hội Việt Nam thời kỳ quá độ lên CNXH, đội ngũ thanh niên được Đảng, Nhà nước và xã hội xác định là rường cột của nước nhà, chủ nhân tương lai của đất nước, lực lượng xung kích xây dựng và bảo vệ Tổ quốc."
   },
   {
     "id": 166,
@@ -2147,7 +2147,7 @@ window.QUESTIONS = [
       "D. Chuyển dịch cơ cấu kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “... là sự liên kết, hợp tác, hỗ trợ nhau giữa các giai cấp, tầng lớp chủ yếu có lợi ích cơ bản thống nhất và cũng có thể có lợi ích cơ bản đối kháng (trong những điều kiện cụ thể).”\", đáp án chính xác là phương án B: \"Liên minh giai cấp, tầng lớp\"."
+    "explain": "Liên minh giai cấp, tầng lớp là sự liên kết, hợp tác, hỗ trợ nhau giữa các giai cấp, tầng lớp có lợi ích cơ bản thống nhất và thậm chí có thể liên kết tạm thời với các lực lượng có lợi ích khác biệt trong những điều kiện cụ thể."
   },
   {
     "id": 167,
@@ -2160,7 +2160,7 @@ window.QUESTIONS = [
       "D. Hệ thống chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “... là những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.”\", đáp án chính xác là phương án A: \"Cơ cấu xã hội\"."
+    "explain": "Cơ cấu xã hội là tổng thể những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau giữa các cộng đồng ấy tạo nên (như cơ cấu giai cấp, dân tộc, nghề nghiệp, tôn giáo...)."
   },
   {
     "id": 168,
@@ -2173,7 +2173,7 @@ window.QUESTIONS = [
       "D. Đội ngũ doanh nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Điền cụm từ còn thiếu vào chỗ trống: “Nếu giai cấp công nhân không thực hiện bài đồng ca cách mạng với ... thì bài đơn ca của giai cấp công nhân sẽ trở thành bài ai điếu” (C.Mác)\", đáp án chính xác là phương án A: \"Giai cấp nông dân\"."
+    "explain": "C.Mác ví sự liên minh giữa giai cấp công nhân với giai cấp nông dân như “bài đồng ca cách mạng”; nếu thiếu sự đồng hành của giai cấp nông dân thì cuộc đấu tranh đơn độc của giai cấp công nhân sẽ thất bại như “bài ai điếu”."
   },
   {
     "id": 169,
@@ -2186,7 +2186,7 @@ window.QUESTIONS = [
       "D. Nhà nước phúc lợi tư sản"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án A (\"Chuyên chính vô sản\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "V.I.Lênin chỉ rõ chuyên chính vô sản không chỉ là bạo lực trấn áp kẻ thù mà bản chất là một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản với đông đảo quần chúng lao động không phải vô sản."
   },
   {
     "id": 170,
@@ -2199,7 +2199,7 @@ window.QUESTIONS = [
       "D. Đội ngũ trí thức"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “Xây dựng ... vững mạnh là trực tiếp nâng tầm trí tuệ của dân tộc, sức mạnh của đất nước, nâng cao năng lực lãnh đạo của Đảng và chất lượng hoạt động của hệ thống chính trị.”\", đáp án chính xác là phương án D: \"Đội ngũ trí thức\"."
+    "explain": "Nghị quyết của Đảng khẳng định xây dựng đội ngũ trí thức vững mạnh là trực tiếp nâng tầm trí tuệ dân tộc, sức mạnh đất nước, đồng thời nâng cao năng lực lãnh đạo của Đảng và hiệu quả hoạt động của hệ thống chính trị."
   },
   {
     "id": 171,
@@ -2212,7 +2212,7 @@ window.QUESTIONS = [
       "D. Lĩnh vực chính trị"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Giải quyết tốt vấn đề đoàn kết dân tộc và quan hệ dân tộc trong mối liên hệ tộc người, giữa các tộc người và liên quốc gia trong xu thế toàn cầu hóa là mục tiêu của chính sách dân tộc trong lĩnh vực nào sau đây\", đáp án chính xác là phương án B: \"Lĩnh vực quốc phòng, an ninh\"."
+    "explain": "Giải quyết tốt đoàn kết dân tộc và quan hệ tộc người cả trong nước lẫn liên quốc gia nhằm giữ vững chủ quyền, biên giới và ổn định an ninh là mục tiêu của chính sách dân tộc trên lĩnh vực quốc phòng, an ninh."
   },
   {
     "id": 172,
@@ -2225,7 +2225,7 @@ window.QUESTIONS = [
       "D. Tính quần chúng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nội dung nào dưới đây không là tính chất của tôn giáo\", đáp án chính xác là phương án B: \"Tính logic\"."
+    "explain": "Tôn giáo có ba tính chất cơ bản là tính lịch sử, tính quần chúng và tính chính trị; “tính logic” không phải là một tính chất của tôn giáo."
   },
   {
     "id": 173,
@@ -2238,7 +2238,7 @@ window.QUESTIONS = [
       "D. Một khái niệm rộng hơn, bao trùm cả tín ngưỡng"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Trong mối quan hệ với tín ngưỡng, tôn giáo là\", đáp án chính xác là phương án A: \"Khái niệm nhỏ hơn, là một loại hình(dạng) tín ngưỡng\"."
+    "explain": "Tín ngưỡng là khái niệm rộng hơn, bao gồm mọi niềm tin thiêng liêng của con người (như thờ cúng tổ tiên, thờ anh hùng dân tộc); còn tôn giáo là một dạng tín ngưỡng có hệ thống giáo lý, giáo luật, lễ nghi và tổ chức chặt chẽ."
   },
   {
     "id": 174,
@@ -2251,7 +2251,7 @@ window.QUESTIONS = [
       "D. Tin một cách mê muội, mù quáng vào những điều thiếu cơ sở khoa học"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Mê tín là\", đáp án chính xác là phương án D: \"Tin một cách mê muội, mù quáng vào những điều thiếu cơ sở khoa học\"."
+    "explain": "Mê tín là sự tin tưởng một cách mê muội, mù quáng vào những điều hư ảo, thiếu cơ sở khoa học, thường gây nhận thức lệch lạc trong đời sống con người."
   },
   {
     "id": 175,
@@ -2264,7 +2264,7 @@ window.QUESTIONS = [
       "D. V.I.Lênin"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nhận định “Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo- vào trong đầu óc của con người-những lực lượng ở bên ngoài chi phối cuộc sống hàng ngày của họ, chỉ là sự phản ánh trong đó những lực lượng ở trần thế đang mang hình thức những lực lượng siêu trần thế” là của ai\", đáp án chính xác là phương án C: \"Ph.Ăngghen\"."
+    "explain": "Trong tác phẩm “Chống Đuy-rinh”, Ph.Ăngghen đã đưa ra định nghĩa kinh điển về bản chất tôn giáo là sự phản ánh hư ảo vào đầu óc con người những lực lượng trần thế dưới hình thức siêu trần thế."
   },
   {
     "id": 176,
@@ -2277,7 +2277,7 @@ window.QUESTIONS = [
       "D. Nguồn gốc nhận thực"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Nguồn gốc văn hóa, giáo dục\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Theo chủ nghĩa Mác - Lênin, tôn giáo bắt nguồn từ ba nguồn gốc cơ bản: tự nhiên và kinh tế - xã hội, nhận thức, và tâm lý; không có cái gọi là “nguồn gốc văn hóa, giáo dục”."
   },
   {
     "id": 177,
@@ -2290,7 +2290,7 @@ window.QUESTIONS = [
       "D. Các dân tộc có quyền tự quyết"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nguyên tắc đầu tiên trong Cương lĩnh dân tộc của Chủ nghĩa Mác-Lênin là\", đáp án chính xác là phương án B: \"Các dân tộc hoàn toàn bình đẳng\"."
+    "explain": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin gồm ba nguyên tắc cơ bản, trong đó nguyên tắc đầu tiên và thiêng liêng nhất là “các dân tộc hoàn toàn bình đẳng”, làm cơ sở để thực hiện quyền tự quyết và liên hiệp công nhân."
   },
   {
     "id": 178,
@@ -2303,7 +2303,7 @@ window.QUESTIONS = [
       "D. Các dân tộc có truyền thống yêu nước và tự hào dân tộc"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nội dung nào sau đây không phản ánh đúng đặc điểm của các dân tộc ở nước ta\", đáp án chính xác là phương án B: \"Mỗi dân tộc đều có tiếng nói và chữ viết riêng\"."
+    "explain": "Ở Việt Nam, mọi dân tộc đều có bản sắc văn hóa, tinh thần đoàn kết và truyền thống yêu nước, nhưng không phải dân tộc nào trong 54 dân tộc cũng đều có chữ viết riêng (nhiều dân tộc thiểu số chỉ có tiếng nói riêng mà chưa có chữ viết riêng)."
   },
   {
     "id": 179,
@@ -2316,7 +2316,7 @@ window.QUESTIONS = [
       "D. Ý thức tự giác tộc người E. Có ngôn ngữ chung F. Có nét văn hóa chung"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Dân tộc-tộc người có những đặc điểm nào dưới đây\", đáp án chính xác là phương án D: \"Ý thức tự giác tộc người E. Có ngôn ngữ chung F. Có nét văn hóa chung\"."
+    "explain": "Dân tộc theo nghĩa tộc người gồm ba đặc điểm: ý thức tự giác tộc người, ngôn ngữ chung và nét văn hóa chung; còn nhà nước chung, lãnh thổ ổn định không bị chia cắt và phương thức sinh hoạt kinh tế chung là đặc trưng của dân tộc - quốc gia."
   },
   {
     "id": 180,
@@ -2327,7 +2327,7 @@ window.QUESTIONS = [
       "B. Dân tộc-quốc gia"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Khi nói dân tộc Thái, Kinh, Tày,Nùng… là muốn nói đến dân tộc theo nghĩa dân tộc-tộc người hay dân tộc-quốc gia\", đáp án chính xác là phương án A: \"Dân tộc-tộc người\"."
+    "explain": "Kinh, Thái, Tày, Nùng... là các cộng đồng tộc người cùng sinh sống trong quốc gia Việt Nam thống nhất, nên cách gọi này chỉ dân tộc theo nghĩa hẹp là dân tộc - tộc người."
   },
   {
     "id": 181,
@@ -2340,7 +2340,7 @@ window.QUESTIONS = [
       "D. Các tôn giáo ở Việt Nam nói chung luôn đồng hành cùng dân tộc, có nhiều đóng góp quan trọng trong quá trình xây dựng và bảo vệ đất nước"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án B (\"Việt Nam là quốc gia hoạt động tôn giáo phát triển vô cùng mạnh mẽ\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Việt Nam là nước đa tôn giáo, các tôn giáo chung sống hòa bình và đồng hành cùng dân tộc; nhận định “hoạt động tôn giáo phát triển vô cùng mạnh mẽ” là thiếu chuẩn xác, không phải đặc điểm cơ bản của tôn giáo Việt Nam."
   },
   {
     "id": 182,
@@ -2353,7 +2353,7 @@ window.QUESTIONS = [
       "D. Có chung một vùng lãnh thổ ổn định"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Chủ nghĩa xã hội khoa học (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), câu hỏi yêu cầu tìm nội dung không đúng / không thuộc đối tượng đề cập. Phương án C (\"Có ý thức tự giác tộc người\") là nội dung không phù hợp, trong khi các phương án còn lại đều là kiến thức chuẩn xác."
+    "explain": "Dân tộc theo nghĩa rộng (quốc gia) có năm đặc trưng: chung lãnh thổ, kinh tế, ngôn ngữ, văn hóa - tâm lý và nhà nước; còn “ý thức tự giác tộc người” là đặc trưng của dân tộc theo nghĩa hẹp (tộc người)."
   },
   {
     "id": 183,
@@ -2366,7 +2366,7 @@ window.QUESTIONS = [
       "D. Chung nền văn hóa và tâm lý"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Yếu tố nào sau đây là cơ sở phân biệt dân tộc-quốc gia và dân tộc-tộc người\", đáp án chính xác là phương án B: \"Chung một nhà nước\"."
+    "explain": "Khác với dân tộc - tộc người có thể phân bố ở nhiều nước và không có chính quyền riêng, dân tộc - quốc gia nhất thiết có chung một nhà nước quản lý toàn bộ lãnh thổ và cộng đồng dân cư."
   },
   {
     "id": 184,
@@ -2379,7 +2379,7 @@ window.QUESTIONS = [
       "D. Có chung một ngôn ngữ để giao tiếp với nhau"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Tiêu chí quan trọng nhất để phân định một tộc người là\", đáp án chính xác là phương án C: \"Có chung ý thức về nguồn gốc, tên gọi của dân tộc mình\"."
+    "explain": "Trong ba tiêu chí xác định một tộc người (ngôn ngữ, văn hóa, ý thức tự giác), ý thức tự giác tộc người (ý thức về nguồn gốc, tên gọi chung của dân tộc mình) là tiêu chí quan trọng nhất, bền vững nhất."
   },
   {
     "id": 185,
@@ -2392,7 +2392,7 @@ window.QUESTIONS = [
       "D. Nguồn gốc tự nhiên, kinh tế-xã hội của tôn giáo"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Sự bất lực của con người trong cuộc đấu tranh với tự nhiên, xã hội để giải quyết các yêu cầu, các mục đích kinh tế-xã hội, cũng như cuộc sống của bản thân họ là nội dung phản ánh\", đáp án chính xác là phương án D: \"Nguồn gốc tự nhiên, kinh tế-xã hội của tôn giáo\"."
+    "explain": "Khi trình độ lực lượng sản xuất còn thấp kém và bị áp bức giai cấp, con người cảm thấy bất lực trước thiên nhiên và bất công xã hội nên tìm đến sự che chở của thần linh — đó là nguồn gốc tự nhiên, kinh tế - xã hội của tôn giáo."
   },
   {
     "id": 186,
@@ -2405,7 +2405,7 @@ window.QUESTIONS = [
       "D. Lĩnh vực văn hóa-xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nâng cao nhận thức của đồng bào các dân tộc thiểu số về tầm quan trọng của vấn đề dân tộc, đoàn kết các dân tộc là nội dung thực hiệm chính sách dân tộc của Đảng ta trong lĩnh vực nào sau đây\", đáp án chính xác là phương án A: \"Lĩnh vực chính trị\"."
+    "explain": "Nâng cao nhận thức cho đồng bào các dân tộc thiểu số về vấn đề dân tộc, đại đoàn kết và bản chất chế độ thuộc nội dung chính sách dân tộc của Đảng trên lĩnh vực chính trị."
   },
   {
     "id": 187,
@@ -2418,7 +2418,7 @@ window.QUESTIONS = [
       "D. Sự đa dạng về bản sắc văn hóa bao hàm cả các yếu tố phản văn hóa"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Đặc điểm nào dưới đây của dân tộc Việt Nam thường bị các thế lực thù địch lợi dụng để chống phá sự nghiệp các mạng của nước ta\", đáp án chính xác là phương án B: \"Các dân tộc thiểu số chủ yếu cư trú ở miền núi, hải đảo, biên giới\"."
+    "explain": "Đồng bào dân tộc thiểu số ở Việt Nam chủ yếu cư trú tại vùng miền núi, biên giới, hải đảo có vị trí chiến lược về quốc phòng - an ninh và kinh tế còn khó khăn, nên thường bị thế lực thù địch lợi dụng kích động chia rẽ."
   },
   {
     "id": 188,
@@ -2431,7 +2431,7 @@ window.QUESTIONS = [
       "D. Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới, phát huy những mặt tích cực của tôn giáo."
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Nội dung nào dưới đây không là nguyên tắc cơ bản trong việc giải quyết vấn đề để tôn giáo trong thời kì quá độ lên chủ nghĩa xã hội\", đáp án chính xác là phương án B: \"Kiên quyết đấu tranh với những phần tử, những hoạt động lợi dụng tôn giáo chống phá cách mạng\"."
+    "explain": "Bốn nguyên tắc giải quyết vấn đề tôn giáo gồm: tôn trọng tự do tín ngưỡng/không tín ngưỡng; khắc phục tiêu cực gắn với xây dựng xã hội mới; phân biệt mặt chính trị và tư tưởng; quan điểm lịch sử cụ thể. Đấu tranh chống lợi dụng tôn giáo là biện pháp cụ thể."
   },
   {
     "id": 189,
@@ -2444,7 +2444,7 @@ window.QUESTIONS = [
       "D. Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Việc theo đạo, đổi đạo, hay không theo đạo là thuộc quyền tự do lựa chọn của mỗi người dân, không một cá nhân, tổ chức nào được quyền can thiệp vào sự lựa chọn này là nội dung của nguyên tắc\", đáp án chính xác là phương án B: \"Tôn trọng, bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo của quần chúng nhân dân\"."
+    "explain": "Việc mỗi công dân tự do lựa chọn theo đạo, đổi đạo hoặc không theo đạo mà không ai được quyền ép buộc hay cản trở thể hiện trực tiếp nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo."
   },
   {
     "id": 190,
@@ -2457,7 +2457,7 @@ window.QUESTIONS = [
       "D. Xâm phạm các giá trị văn hóa"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Mọi hành vi cấm đoán, ngăn cản tự do theo đạo, đổi đạo, bỏ đạo hay đe dọa, bắt buộc người dân theo đảo đều là\", đáp án chính xác là phương án B: \"Xâm phạm quyền tự do tín ngưỡng, không tín ngưỡng của nhân dân\"."
+    "explain": "Quyền tự do tín ngưỡng và không tín ngưỡng là quyền cơ bản của công dân được pháp luật bảo hộ, nên mọi hành vi cấm đoán, cản trở hoặc cưỡng ép theo đạo, bỏ đạo đều là hành vi xâm phạm quyền này."
   },
   {
     "id": 191,
@@ -2470,7 +2470,7 @@ window.QUESTIONS = [
       "D. Nguồn gốc tự nhiên dẫn tới sự ra đời của tôn giáo"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Không chỉ sự sợ hãi, lo lắng mà ngay cả tình yêu, lòng biết ơn, sự kính trọng… trong mối quan hệ giữa con người với tự nhiên và con người với con người nhiều khi cũng thể hiện qua tín ngưỡng, tôn giáo là nội dung thể hiện\", đáp án chính xác là phương án B: \"Nguồn gốc tâm lí dẫn tới sự ra đời của tôn giáo\"."
+    "explain": "Tôn giáo không chỉ nảy sinh từ nỗi sợ hãi trước thiên tai, bệnh tật mà còn xuất phát từ tình cảm tích cực như lòng biết ơn, sự kính trọng đối với tổ tiên và tự nhiên — đây chính là nguồn gốc tâm lý của tôn giáo."
   },
   {
     "id": 192,
@@ -2522,7 +2522,7 @@ window.QUESTIONS = [
       "D. Quần chúng"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “Tính ... của tôn giáo thể hiện ở số lượng tín đồ tôn giáo đông đảo, các tôn giáo là nơi sinh hoạt văn hóa, tinh thần của một bộ phận khá đông đảo quần chúng nhân dân.”\", đáp án chính xác là phương án D: \"Quần chúng\"."
+    "explain": "Tính quần chúng của tôn giáo thể hiện ở việc tôn giáo thu hút số lượng tín đồ đông đảo trên toàn thế giới và là nơi sinh hoạt văn hóa, tinh thần quen thuộc của một bộ phận lớn nhân dân."
   },
   {
     "id": 196,
@@ -2535,7 +2535,7 @@ window.QUESTIONS = [
       "D. Đạo đức"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “Theo quan điểm của Chủ nghĩa Mác - Lênin, ... là một hình thái ý thức xã hội phản ánh một cách hoang đường, hư ảo hiện thực khách quan; thông qua sự phản ánh đó các lực lượng tự nhiên và xã hội đều trở thành siêu tự nhiên, thần bí.”\", đáp án chính xác là phương án B: \"Tôn giáo\"."
+    "explain": "Theo quan điểm của chủ nghĩa Mác - Lênin, tôn giáo là một hình thái ý thức xã hội phản ánh hiện thực khách quan một cách hư ảo, biến các lực lượng tự nhiên và xã hội thành thế lực siêu nhiên, thần bí."
   },
   {
     "id": 197,
@@ -2548,7 +2548,7 @@ window.QUESTIONS = [
       "D. Phong tục"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “... là sự suy đoán, hành động một cách tùy tiện với những hành vi sai lệch quá mức, trái với các giá trị văn hóa, đạo đức, pháp luật, gây tổn hại cho cá nhân và cộng đồng.”\", đáp án chính xác là phương án C: \"Dị đoan\"."
+    "explain": "Dị đoan là sự suy đoán, hành xử tùy tiện, sai lệch quá mức trái với chuẩn mực văn hóa, đạo đức và pháp luật, gây tổn hại đến sức khỏe, tài sản và đời sống của cá nhân lẫn cộng đồng."
   },
   {
     "id": 198,
@@ -2561,7 +2561,7 @@ window.QUESTIONS = [
       "D. Tâm lý"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “Xét ở nguồn gốc ..., tôn giáo xuất hiện gắn với sự bần cùng về kinh tế, nạn áp bức về chính trị, sự hiện diện của những bất công xã hội cùng với những thất vọng, bất hạnh trong cuộc đấu tranh của giai cấp bị trị.”\", đáp án chính xác là phương án C: \"Kinh tế - xã hội\"."
+    "explain": "Nguồn gốc kinh tế - xã hội của tôn giáo gắn liền với tình trạng bần cùng về kinh tế, áp bức chính trị, bất công giai cấp và sự bất lực, thất vọng của quần chúng bị trị trong xã hội có giai cấp."
   },
   {
     "id": 199,
@@ -2574,7 +2574,7 @@ window.QUESTIONS = [
       "D. Sáp nhập — phân hóa"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ), đối với câu hỏi \"Theo V.I.Lênin, hai xu hướng khách quan trong sự phát triển quan hệ dân tộc là cộng đồng dân cư muốn ... để hình thành cộng đồng dân tộc độc lập và các dân tộc muốn ... với nhau\", đáp án chính xác là phương án C: \"Tách ra — liên hiệp lại\"."
+    "explain": "V.I.Lênin chỉ ra hai xu hướng khách quan trong sự phát triển quan hệ dân tộc: cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập, đồng thời các dân tộc trong từng quốc gia và giữa các quốc gia muốn liên hiệp lại với nhau."
   },
   {
     "id": 200,
@@ -2587,7 +2587,7 @@ window.QUESTIONS = [
       "D. Quan hệ huyết thống và quan hệ xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Gia đình được hình thành bởi hai mối quan hệ cơ bản là\", đáp án chính xác là phương án C: \"Quan hệ hôn nhân và quan hệ huyết thống\"."
+    "explain": "Gia đình là một hình thức cộng đồng xã hội đặc biệt được hình thành, duy trì và củng cố chủ yếu dựa trên hai mối quan hệ nền tảng là quan hệ hôn nhân và quan hệ huyết thống."
   },
   {
     "id": 201,
@@ -2600,7 +2600,7 @@ window.QUESTIONS = [
       "D. Quan hệ xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Quan hệ nào dưới đây là quan hệ nền tảng hình thành nên các mối quan hệ khác trong gia đình, là cơ sở pháp lý cho sự tồn tại của mỗi gia đình\", đáp án chính xác là phương án A: \"Quan hệ hôn nhân\"."
+    "explain": "Quan hệ hôn nhân (vợ chồng) là mối quan hệ nền tảng khởi đầu hình thành nên các quan hệ khác trong gia đình, đồng thời là cơ sở pháp lý bảo đảm cho sự tồn tại hợp pháp của mỗi gia đình."
   },
   {
     "id": 202,
@@ -2613,7 +2613,7 @@ window.QUESTIONS = [
       "D. Quan hệ hôn nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Quan hệ nào dưới đây là mối quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau\", đáp án chính xác là phương án C: \"Quan hệ huyết thống\"."
+    "explain": "Quan hệ huyết thống (giữa cha mẹ và con cái, ông bà và cháu...) là mối quan hệ tự nhiên, thiêng liêng và là sợi dây gắn kết bền chặt, mạnh mẽ nhất giữa các thành viên trong gia đình."
   },
   {
     "id": 203,
@@ -2626,7 +2626,7 @@ window.QUESTIONS = [
       "D. Quan hệ giữa những người cùng chung sống trong một gia đình"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Quan hệ hôn nhân còn gọi là\", đáp án chính xác là phương án C: \"Quan hệ giữa vợ và chồng\"."
+    "explain": "Quan hệ hôn nhân là quan hệ giữa nam và nữ sau khi kết hôn hợp pháp, hay còn gọi trực tiếp là quan hệ giữa vợ và chồng."
   },
   {
     "id": 204,
@@ -2639,7 +2639,7 @@ window.QUESTIONS = [
       "D. Gia đình"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Cộng đồng xã hội đầu tiên đáp ứng nhu cầu quan hệ xã hội của mỗi cá nhân là\", đáp án chính xác là phương án D: \"Gia đình\"."
+    "explain": "Gia đình là tế bào của xã hội và là cộng đồng xã hội đầu tiên mà mỗi cá nhân sinh ra, lớn lên và được đáp ứng các nhu cầu giao tiếp, quan hệ xã hội ban đầu."
   },
   {
     "id": 205,
@@ -2652,7 +2652,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nội dung nào dưới đây không là chức năng cơ bản của gia đình\", đáp án chính xác là phương án B: \"Chức năng xây dựng các chuẩn mực xã hội\"."
+    "explain": "Bốn chức năng cơ bản của gia đình gồm: tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý và duy trì tình cảm gia đình. Xây dựng chuẩn mực xã hội không phải chức năng cơ bản của gia đình."
   },
   {
     "id": 206,
@@ -2665,7 +2665,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Chức năng nào dưới đây của gia đình có ý nghĩa rất quan trọng tới việc hình thành nhân cách, đạo đức, lối sống của con người\", đáp án chính xác là phương án C: \"Chức năng nuôi dưỡng, giáo dục\"."
+    "explain": "Thông qua chức năng nuôi dưỡng và giáo dục, cha mẹ truyền đạt tri thức, đạo đức và lối sống ngay từ nhỏ, đóng vai trò nền tảng quyết định quá trình hình thành nhân cách của mỗi con người."
   },
   {
     "id": 207,
@@ -2678,7 +2678,7 @@ window.QUESTIONS = [
       "D. Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Gia đình thực hiện chức năng nào dưới đây để góp phần to lớn vào việc đào tạo thế hệ trẻ, nâng cao chất lượng nguồn lao động\", đáp án chính xác là phương án A: \"Chức năng nuôi dưỡng, giáo dục\"."
+    "explain": "Thực hiện tốt chức năng nuôi dưỡng, giáo dục giúp gia đình bồi dưỡng thể chất, trí tuệ và phẩm chất đạo đức cho thế hệ trẻ, góp phần trực tiếp nâng cao chất lượng nguồn nhân lực cho xã hội."
   },
   {
     "id": 208,
@@ -2691,7 +2691,7 @@ window.QUESTIONS = [
       "D. Hôn nhân được tổ chức với sự chứng kiến của con người"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Hôn nhân được đảm bảo về mặt pháp lý là\", đáp án chính xác là phương án C: \"Hôn nhân được pháp luật thừa nhận thông qua việc đăng kí kết hôn\"."
+    "explain": "Hôn nhân được bảo đảm về mặt pháp lý khi nam nữ đủ điều kiện kết hôn thực hiện thủ tục đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền để được pháp luật thừa nhận và bảo vệ."
   },
   {
     "id": 209,
@@ -2704,7 +2704,7 @@ window.QUESTIONS = [
       "D. Tứ đại đồng đường"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Loại hình nào dưới đây là loại hình gia đình phổ biến nhất ở Việt Nam hiện nay\", đáp án chính xác là phương án C: \"Gia đình hạt nhân\"."
+    "explain": "Trong quá trình công nghiệp hóa, hiện đại hóa ở Việt Nam hiện nay, quy mô gia đình có xu hướng thu nhỏ dần, khiến gia đình hạt nhân (gồm hai thế hệ: cha mẹ và con cái) trở thành loại hình phổ biến nhất."
   },
   {
     "id": 210,
@@ -2717,7 +2717,7 @@ window.QUESTIONS = [
       "D. Cơ chế quản lí còn nhiều bất cập"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nguyên nhân dưới đây nào là nguyên nhân cơ bản nhất dẫn đén kinh tế gia đình gặp rất nhiều khó khắn, trở ngại trong việc chuyển hướng sản xuất kinh doanh hàng hóa theo hướng chuyên sâu trong kinh tế thị trường hiện đại\", đáp án chính xác là phương án C: \"Kinh tế gia đình phần lớn có quy mô nhỏ, lao động ít và tự sản xuất là chính\"."
+    "explain": "Kinh tế gia đình ở Việt Nam phần lớn vẫn có quy mô nhỏ lẻ, ít lao động và nặng tính tự sản xuất là nguyên nhân cơ bản khiến hộ gia đình gặp nhiều khó khăn khi chuyển sang sản xuất hàng hóa chuyên sâu trong kinh tế thị trường hiện đại."
   },
   {
     "id": 211,
@@ -2730,7 +2730,7 @@ window.QUESTIONS = [
       "D. Chức năng chính trị-xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Từ một đơn vị kinh tế khép kín sản xuất để đáp ứng nhu cầu của gia đình thành đơn vị mà sản xuất chủ yếu để đáp ứng nhu cầu của người khác hay của xã hội là biểu hiện của sự biến đổi trong gia đình về\", đáp án chính xác là phương án B: \"Chức năng kinh tế và tổ chức tiêu dùng\"."
+    "explain": "Việc chuyển từ đơn vị sản xuất tự cấp tự túc khép kín sang đơn vị sản xuất hàng hóa đáp ứng nhu cầu thị trường và xã hội thể hiện rõ sự biến đổi của chức năng kinh tế và tổ chức tiêu dùng của gia đình."
   },
   {
     "id": 212,
@@ -2743,7 +2743,7 @@ window.QUESTIONS = [
       "D. Tổ chức đời sống tinh thần"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Giảm mức sinh của phụ nữ, giảm số con mong muốn, giảm như cầu nhất thiết phải có con trai thể hiện sự tiến bộ trong việc thực hiện chức năng nào dưới đây của gia đình Việt Nam hiện nay\", đáp án chính xác là phương án B: \"Tái sản xuất ra con người\"."
+    "explain": "Xu hướng giảm mức sinh, giảm số con mong muốn và xóa bỏ dần tâm lý nhất thiết phải có con trai phản ánh sự tiến bộ trong việc thực hiện chức năng tái sản xuất ra con người của gia đình Việt Nam hiện nay."
   },
   {
     "id": 213,
@@ -2756,7 +2756,7 @@ window.QUESTIONS = [
       "D. Chức năng nuôi dưỡng, giáo dục"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Chức năng nào dưới đây của gia đình có nhiệm vụ thỏa mãn nhu cầu tình cảm, văn hóa, tinh thần cho các thành viên, dảm bảo sự cân bằng tâm lý, bảo vệ chăm sóc sức khỏe người ốm, người già, trẻ em\", đáp án chính xác là phương án B: \"Chức năng thỏa mãn nhau cầu tâm lý, duy trì tình cảm gia đình\"."
+    "explain": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình giúp đáp ứng đời sống tinh thần, tạo sự cân bằng tâm lý và chăm sóc sức khỏe cho các thành viên, nhất là người già, người ốm và trẻ em."
   },
   {
     "id": 214,
@@ -2769,7 +2769,7 @@ window.QUESTIONS = [
       "D. Việc thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Việc xây dựng gia đình trong thời kì quá độ lên chủ nghĩa xã hội dựa trên cơ sở chính trị nào dưới đây\", đáp án chính xác là phương án D: \"Việc thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động\"."
+    "explain": "Cơ sở chính trị - xã hội để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là việc thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động — nhà nước xã hội chủ nghĩa."
   },
   {
     "id": 215,
@@ -2782,7 +2782,7 @@ window.QUESTIONS = [
       "D. Đảng Cộng sản"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Tổ chức nào dưới đây là công cụ hữu hiệu nhất xóa bỏ những luật lệ cũ kỹ, những hủ tục lạc hậu đè nặng lên vai người phụ nữ, đồng thời giải phóng người phụ nữ và bảo vệ hạnh phúc gia đình\", đáp án chính xác là phương án C: \"Nhà nước\"."
+    "explain": "Với quyền lực công cộng và hệ thống pháp luật, Nhà nước xã hội chủ nghĩa là công cụ hữu hiệu nhất để xóa bỏ các luật lệ cũ kỹ, hủ tục lạc hậu đè nặng lên phụ nữ, giải phóng phụ nữ và bảo vệ hạnh phúc gia đình."
   },
   {
     "id": 216,
@@ -2795,7 +2795,7 @@ window.QUESTIONS = [
       "D. Việc phát triển kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Vai trò rõ nhất của nhà nước xã hội chủ nghĩa trong việc đảm bảo lợi ích công dân, lợi ích của các thành viên trong gia đình, đảm bảo sự bình đẳng giới, chính sách dân số…thể hiện ở\", đáp án chính xác là phương án B: \"Việc xây dựng hệ thống pháp luật và hệ thống chính sách xã hội\"."
+    "explain": "Nhà nước xã hội chủ nghĩa bảo đảm lợi ích các thành viên gia đình, bình đẳng giới và chính sách dân số rõ nét nhất thông qua việc ban hành, thực thi hệ thống pháp luật (như Luật Hôn nhân và Gia đình) và hệ thống chính sách xã hội."
   },
   {
     "id": 217,
@@ -2808,7 +2808,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Chức năng nào dưới đây là chức năng dặc thù của gia đình, không một cộng đồng nào có thể thay thế\", đáp án chính xác là phương án B: \"Chức năng tái sản xuất ra con người\"."
+    "explain": "Chức năng tái sản xuất ra con người (duy trì nòi giống và bổ sung sức lao động cho xã hội) là chức năng đặc thù riêng có của gia đình mà không một cộng đồng hay thiết chế xã hội nào có thể thay thế được."
   },
   {
     "id": 218,
@@ -2821,7 +2821,7 @@ window.QUESTIONS = [
       "D. Chức năng tái sản xuất ra con người"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nhận định “Không chỉ đáp ứng nhu cầu tâm, sinh lý tự nhiên của con người, đáp ứng nhu cầ nòi giống gia đình, dòng họ mà còn đáp ứng nhu cầu về sức lao động và duy trì sự trường tồn của xã hội” nói về chức năng nào của gia đình\", đáp án chính xác là phương án D: \"Chức năng tái sản xuất ra con người\"."
+    "explain": "Chức năng tái sản xuất ra con người vừa đáp ứng nhu cầu tâm sinh lý tự nhiên và duy trì nòi giống của gia đình, dòng họ, vừa cung cấp lực lượng lao động để bảo đảm sự tồn tại và phát triển liên tục của xã hội."
   },
   {
     "id": 219,
@@ -2834,7 +2834,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nhận định “Chức năng này thể hện tình cảm thiêng liêng, trách nhiệm của cha mẹ với con cái, đồng thời thể hiện trách nhiệm của gia đình với xã hội” nói về chức năng nào dưới đây của gia đình\", đáp án chính xác là phương án B: \"Chức năng nuôi dưỡng, giáo dục\"."
+    "explain": "Chức năng nuôi dưỡng, giáo dục vừa biểu hiện tình cảm thiêng liêng và bổn phận của cha mẹ đối với con cái, vừa thể hiện trách nhiệm của mỗi gia đình trong việc đào tạo công dân có ích cho xã hội."
   },
   {
     "id": 220,
@@ -2847,7 +2847,7 @@ window.QUESTIONS = [
       "D. Đạo đức xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nghĩa vụ, quyền lợi và trách nhiệm của mỗi thành viên trong gia đình được quy định bởi\", đáp án chính xác là phương án C: \"Pháp lý hoặc đạo lý\"."
+    "explain": "Nghĩa vụ, quyền lợi và trách nhiệm giữa các thành viên trong gia đình (như vợ chồng, cha mẹ, con cái) được điều chỉnh đồng thời bởi cả quy định pháp lý (pháp luật) lẫn chuẩn mực đạo lý (đạo đức, truyền thống gia đình)."
   },
   {
     "id": 221,
@@ -2860,7 +2860,7 @@ window.QUESTIONS = [
       "D. Chức năng đảm bảo đời sống vật chất và tinh thần"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Nhận định: “Thực hiện chức năng này, gia đình đảm bảo nguồn sống, đáp ứng nhu cầu vật chất, tinh thần của các thành viên trong gia đình” nói về chức năng nào của gia đình\", đáp án chính xác là phương án A: \"Chức năng kinh tế và tổ chức tiêu dùng\"."
+    "explain": "Thông qua chức năng kinh tế và tổ chức tiêu dùng, gia đình tạo ra thu nhập, quản lý nguồn sống và chi tiêu hợp lý nhằm đáp ứng các nhu cầu vật chất lẫn tinh thần cho các thành viên."
   },
   {
     "id": 222,
@@ -2873,7 +2873,7 @@ window.QUESTIONS = [
       "D. Tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Xét ở chức năng kinh tế và tổ chức tiêu dùng, gia dình có đặc thù nào mà cá đơn vị kinh tế khác không có được\", đáp án chính xác là phương án D: \"Tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động\"."
+    "explain": "Khác với các doanh nghiệp hay đơn vị kinh tế khác chỉ sản xuất hàng hóa, dịch vụ, gia đình có đặc thù riêng là trực tiếp tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động cho xã hội."
   },
   {
     "id": 223,
@@ -2886,7 +2886,7 @@ window.QUESTIONS = [
       "D. Người thừa kế"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Theo quan điểm của C.Mác - Ph.Ăngghen: Gia đình một vợ một chồng dựa trên quyền thống trị của người chồng, nhằm chủ đích là làm cho con cái sinh ra cái phải có cha đẻ rõ ràng không ai tranh cãi được, và sự rõ ràng ấy là cần thiết, vì những đó con đó sau này sẽ dược hưởng tải sản của cha với tư cách là\", đáp án chính xác là phương án B: \"Người thừa kế trực tiếp\"."
+    "explain": "Trong tác phẩm “Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước”, Ph.Ăngghen chỉ ra gia đình một vợ một chồng ban đầu ra đời cùng chế độ tư hữu nhằm xác định rõ cha đẻ để con cái hưởng tài sản với tư cách “người thừa kế trực tiếp”."
   },
   {
     "id": 224,
@@ -2899,7 +2899,7 @@ window.QUESTIONS = [
       "D. Các mối quan hệ xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Gia đình không chỉ sản xuất ra tư liệu sinh hoạt (thực phẩm, quần áo, nhà ở và những công cụ cần thiết) mà còn sản xuất ra\", đáp án chính xác là phương án B: \"Bản thân con người\"."
+    "explain": "Theo quan điểm duy vật lịch sử của C.Mác và Ph.Ăngghen, sản xuất xã hội gồm hai mặt: sản xuất ra tư liệu sinh hoạt và sản xuất ra chính bản thân con người (tái sản xuất nòi giống) thông qua gia đình."
   },
   {
     "id": 225,
@@ -2912,7 +2912,7 @@ window.QUESTIONS = [
       "D. Quan hệ đồng hương"
     ],
     "correctIndex": 0,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “... là quan hệ giữa những người có cùng một dòng máu, nảy sinh từ quan hệ hôn nhân.”\", đáp án chính xác là phương án A: \"Quan hệ huyết thống\"."
+    "explain": "Quan hệ huyết thống là mối quan hệ giữa những người có cùng dòng máu (cha mẹ, con cái, anh chị em...), nảy sinh trực tiếp từ quan hệ hôn nhân."
   },
   {
     "id": 226,
@@ -2925,7 +2925,7 @@ window.QUESTIONS = [
       "D. Quan hệ giữa các thành viên trong cộng đồng dân cư"
     ],
     "correctIndex": 1,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Quan hệ huyết thống trong gia đình chính là\", đáp án chính xác là phương án B: \"Quan hệ giữa cha mẹ và con cái\"."
+    "explain": "Trong cấu trúc gia đình hạt nhân, quan hệ huyết thống tiêu biểu chính là quan hệ giữa cha mẹ và con cái (cùng dòng máu), khác với quan hệ hôn nhân giữa vợ và chồng."
   },
   {
     "id": 227,
@@ -2938,7 +2938,7 @@ window.QUESTIONS = [
       "D. Pháp lý"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Điền cụm từ thích hợp vào chỗ trống: “Chế độ hôn nhân tiến bộ là hôn nhân tự nguyện, một vợ một chồng, vợ chồng bình đẳng, được bảo đảm về ...”\", đáp án chính xác là phương án D: \"Pháp lý\"."
+    "explain": "Chế độ hôn nhân tiến bộ trong chủ nghĩa xã hội bao gồm các nguyên tắc: hôn nhân tự nguyện, một vợ một chồng, vợ chồng bình đẳng và được bảo đảm về mặt pháp lý thông qua việc đăng ký kết hôn."
   },
   {
     "id": 228,
@@ -2951,7 +2951,7 @@ window.QUESTIONS = [
       "D. Văn hóa — thể chất — đạo đức"
     ],
     "correctIndex": 2,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Hoàn thành câu sau: “Hiệu quả hoạt động ... của gia đình quyết định hiệu quả đời sống ... và ... của mỗi thành viên trong gia đình”\", đáp án chính xác là phương án C: \"Kinh tế — vật chất — tinh thần\"."
+    "explain": "Hoạt động kinh tế của gia đình là nền tảng vật chất bảo đảm nguồn sống, do đó hiệu quả hoạt động kinh tế quyết định trực tiếp đến chất lượng đời sống vật chất và tinh thần của mỗi thành viên."
   },
   {
     "id": 229,
@@ -2964,6 +2964,6 @@ window.QUESTIONS = [
       "D. Cầu nối"
     ],
     "correctIndex": 3,
-    "explain": "Theo kiến thức chuẩn của học phần (Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội), đối với câu hỏi \"Lựa chọn cụm từ đúng nhất để hoàn thiện nhận định sau: “Gia đình là ... giữa cá nhân với xã hội”\", đáp án chính xác là phương án D: \"Cầu nối\"."
+    "explain": "Gia đình đóng vai trò là cầu nối giữa cá nhân với xã hội: xã hội tác động đến cá nhân thông qua gia đình, đồng thời mỗi cá nhân hòa nhập và cống hiến cho xã hội bắt đầu từ môi trường gia đình."
   }
 ];

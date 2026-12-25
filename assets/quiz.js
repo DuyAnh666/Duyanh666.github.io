@@ -730,34 +730,41 @@
 
     function analyzeWrongChoice(q, chosenIdx, chosenText, correctLetter, correctText) {
         const stem = stripSourcePrefix(q.question || '');
-        const stemLower = stem.toLowerCase();
         const chosenLetter = 'ABCDEF'[chosenIdx] || '';
-        const chosenClean = chosenText.replace(/\.$/, '');
-        const correctClean = correctText.replace(/\.$/, '');
+        const chosenClean = chosenText.replace(/\.$/, '').trim();
+        const correctClean = correctText.replace(/\.$/, '').trim();
 
-        const negMatch = stem.match(/(không đúng|không phải|không thuộc|không phản ánh|ngoại trừ|sai khi nói về)/i);
+        const negMatch = stem.match(/(không đúng|không phải|không thuộc|không phản ánh|không bao gồm|không phải là|ngoại trừ|sai khi nói về|nhận định nào sau đây là sai)/i);
         if (negMatch) {
-            return `Câu hỏi chứa từ khóa phủ định ("${negMatch[1]}"). Phương án ${chosenLetter} ("${chosenClean}") thực chất là một nội dung đúng nên không phải đáp án cần tìm. Phương án không phù hợp / ngoại trừ cần chọn là ${correctLetter} ("${correctClean}").`;
+            return `Câu hỏi dạng phủ định ("${negMatch[1]}"). Lựa chọn ${chosenLetter} ("${chosenClean}") thực tế là nội dung đúng với kiến thức bài học nên không phải phương án cần tìm; phương án ngoại trừ / không đúng cần chọn là ${correctLetter} ("${correctClean}").`;
         }
 
-        if (/tất cả các đáp án|tất cả các phương án|cả ba phương án|cả a, b, c|cả a và b|cả b và c|a, b, c đều đúng/i.test(correctClean)) {
-            return `Phương án ${chosenLetter} ("${chosenClean}") là một ý đúng nhưng chưa bao quát hết toàn bộ yêu cầu đề bài, vì các phương án còn lại cũng chính xác. Do đó cần chọn ${correctLetter} ("${correctClean}").`;
+        if (/^(tất cả|cả a|cả ba|cả 3|cả hai|bao gồm cả|a, b, c đều đúng|a và b đều đúng|b và c đều đúng)/i.test(correctClean)) {
+            return `Lựa chọn ${chosenLetter} ("${chosenClean}") mới chỉ nêu một khía cạnh đúng nhưng chưa đầy đủ, vì các nội dung còn lại cũng chính xác. Do đó cần chọn phương án tổng hợp ${correctLetter} ("${correctClean}").`;
         }
 
-        if (/tất cả|cả a|cả ba|a và b|b và c/i.test(chosenClean)) {
-            return `Phương án ${chosenLetter} ("${chosenClean}") gộp cả nội dung chưa chính xác. Chỉ có duy nhất phương án ${correctLetter} ("${correctClean}") đáp ứng đúng yêu cầu câu hỏi.`;
+        if (/^(tất cả|cả a|cả ba|cả 3|cả hai|bao gồm cả)/i.test(chosenClean)) {
+            return `Lựa chọn ${chosenLetter} ("${chosenClean}") gộp cả những phương án gây nhiễu chưa chính xác. Đáp án đúng duy nhất phù hợp yêu cầu đề bài là ${correctLetter} ("${correctClean}").`;
         }
 
-        const supMatch = stem.match(/(quan trọng nhất|cơ bản nhất|quyết định nhất|chủ yếu nhất|hàng đầu|then chốt|trung tâm|đầu tiên|sâu xa nhất)/i);
+        if (/(\.{3,}|…|___)/.test(stem)) {
+            return `Khi điền lựa chọn ${chosenLetter} ("${chosenClean}") vào chỗ trống thì mệnh đề không khớp với nội dung chuẩn của giáo trình/văn kiện. Cụm từ chính xác cần điền là ${correctLetter} ("${correctClean}").`;
+        }
+
+        const supMatch = stem.match(/(quan trọng nhất|cơ bản nhất|quyết định nhất|chủ yếu nhất|cao nhất|lớn nhất|hàng đầu|then chốt|trung tâm|đầu tiên|sâu xa nhất|cốt lõi nhất|trực tiếp nhất)/i);
         if (supMatch) {
-            return `Đề bài hỏi yếu tố "${supMatch[1]}". Phương án ${chosenLetter} ("${chosenClean}") có thể liên quan đến bài học nhưng chưa phản ánh đúng vai trò cốt lõi nhất bằng phương án ${correctLetter} ("${correctClean}").`;
+            return `Đề bài hỏi yếu tố "${supMatch[1]}". Lựa chọn ${chosenLetter} ("${chosenClean}") có thể liên quan đến chủ đề nhưng chưa đúng vai trò/mức độ đề bài nhấn mạnh; phương án chính xác là ${correctLetter} ("${correctClean}").`;
         }
 
-        if (/\d/.test(chosenClean) && /\d/.test(correctClean)) {
-            return `Phương án ${chosenLetter} ("${chosenClean}") là mốc thời gian hoặc số liệu gây nhiễu. Dữ kiện chính xác tương ứng với nội dung câu hỏi là ${correctLetter} ("${correctClean}").`;
+        if (/\b(năm|thế kỷ|thế kỉ|giai đoạn|thời gian|khi nào|bao nhiêu|mấy)\b/i.test(stem) && /\d/.test(chosenClean) && /\d/.test(correctClean)) {
+            return `Lựa chọn ${chosenLetter} ("${chosenClean}") là mốc thời gian hoặc con số gây nhiễu dễ nhầm lẫn. Mốc/số liệu chính xác tương ứng với câu hỏi là ${correctLetter} ("${correctClean}").`;
         }
 
-        return `Phương án ${chosenLetter} ("${chosenClean}") chưa chính xác vì không phản ánh đúng bản chất hoặc đối tượng câu hỏi đề cập. Đáp án đúng là ${correctLetter} ("${correctClean}").`;
+        if (/\b(ai là|tác giả|nhà tư tưởng|tác phẩm nào|văn kiện nào|hội nghị nào|đại hội nào)\b/i.test(stem)) {
+            return `Lựa chọn ${chosenLetter} ("${chosenClean}") bị nhầm lẫn sang nhân vật, tác phẩm hoặc sự kiện khác. Đối tượng chính xác gắn với nội dung câu hỏi là ${correctLetter} ("${correctClean}").`;
+        }
+
+        return `Lựa chọn ${chosenLetter} ("${chosenClean}") chưa khớp với bản chất khái niệm hoặc yêu cầu câu hỏi đặt ra; đáp án chính xác là ${correctLetter} ("${correctClean}").`;
     }
 
     function buildDynamicFeedbackHtml(q, chosenIdx, topic) {

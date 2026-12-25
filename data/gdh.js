@@ -10,7 +10,7 @@ window.QUESTIONS = [
       "D. bắt buộc"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"trách nhiệm\"."
+    "explain": "Giáo dục là sự nghiệp chung của toàn xã hội, đòi hỏi sự chung tay và trách nhiệm của mọi cá nhân, gia đình và tổ chức. Điều này phản ánh tư tưởng xã hội hóa giáo dục, không chỉ là nghĩa vụ riêng lẻ hay sự bắt buộc hành chính."
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@ window.QUESTIONS = [
       "D. B và C"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"Hoạt động học tập\"."
+    "explain": "Hoạt động học tập hướng trực tiếp vào việc lĩnh hội hệ thống tri thức khoa học, kỹ năng và phát triển tư duy một cách có mục đích, kế hoạch. Vui chơi hay giao lưu chỉ đóng vai trò bổ trợ chứ không phải con đường cơ bản nhất."
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@ window.QUESTIONS = [
       "D. Chính trị - văn hóa"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Kinh tế - sản xuất\"."
+    "explain": "Chức năng kinh tế - sản xuất của giáo dục thể hiện ở việc đào tạo, bồi dưỡng sức lao động mới có trình độ, tay nghề nhằm tái sản xuất sức lao động xã hội và gián tiếp thúc đẩy năng suất, tăng trưởng kinh tế."
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@ window.QUESTIONS = [
       "D. Tính phổ biến"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Tính lịch sử\"."
+    "explain": "Tính lịch sử của giáo dục thể hiện ở sự biến đổi về mục đích, nội dung, phương pháp và tổ chức giáo dục qua từng giai đoạn phát triển xã hội. Khác với tính vĩnh hằng hay phổ biến, mỗi thời kỳ lịch sử đều có nền giáo dục mang dấu ấn riêng."
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@ window.QUESTIONS = [
       "D. J.A.Comenxki"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"J.A.Comenxki\"."
+    "explain": "Nhà giáo dục người Séc J.A. Comenxki được coi là cha đẻ của Giáo dục học hiện đại khi hệ thống hóa lý luận dạy học trong tác phẩm 'Phép giảng dạy vĩ đại' (1632), đưa Giáo dục học tách khỏi triết học thành khoa học độc lập."
   },
   {
     "id": 6,
@@ -75,7 +75,7 @@ window.QUESTIONS = [
       "D. mối quan hệ qua lại với"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"mối quan hệ qua lại với\"."
+    "explain": "Là một hiện tượng xã hội, giáo dục không tồn tại biệt lập mà có mối quan hệ tác động qua lại với kinh tế, chính trị, văn hóa và khoa học. Xã hội quy định sự phát triển giáo dục, đồng thời giáo dục tác động trở lại các lĩnh vực đó."
   },
   {
     "id": 7,
@@ -88,7 +88,7 @@ window.QUESTIONS = [
       "D. không góp phần"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"gián tiếp\"."
+    "explain": "Giáo dục không trực tiếp tạo ra của cải vật chất mà tác động gián tiếp đến kinh tế - sản xuất thông qua việc đào tạo con người có tri thức, kỹ năng và năng lực sáng tạo để tham gia quá trình lao động."
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@ window.QUESTIONS = [
       "D. khẳng định"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"tuyên truyền\"."
+    "explain": "Trong xã hội có giai cấp, giáo dục mang tính giai cấp rõ rệt và thường được giai cấp cầm quyền sử dụng làm công cụ tuyên truyền hệ tư tưởng, đường lối chính trị nhằm củng cố địa vị và định hướng nhận thức xã hội."
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@ window.QUESTIONS = [
       "D. thế giới tự nhiên"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"xã hội\"."
+    "explain": "Giáo dục là một bộ phận hữu cơ của đời sống xã hội nên luôn gắn bó mật thiết và tương tác hai chiều với xã hội. Sự phát triển của xã hội quy định yêu cầu giáo dục, ngược lại giáo dục tạo ra nguồn lực thúc đẩy xã hội tiến lên."
   },
   {
     "id": 10,
@@ -127,7 +127,7 @@ window.QUESTIONS = [
       "D. Thế kỷ XVII"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Thế kỷ XVII\"."
+    "explain": "Vào thế kỷ XVII, cùng với sự phát triển của khoa học thực nghiệm và các công trình đặt nền móng của J.A. Comenxki như 'Phép giảng dạy vĩ đại', Giáo dục học chính thức tách khỏi triết học để trở thành một khoa học độc lập."
   },
   {
     "id": 11,
@@ -140,7 +140,7 @@ window.QUESTIONS = [
       "D. thông báo và tiếp nhận"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"truyền thụ\"."
+    "explain": "Xét từ phía thế hệ đi trước, giáo dục là hoạt động có mục đích nhằm truyền thụ hệ thống kinh nghiệm lịch sử - xã hội đã tích lũy cho thế hệ sau, bảo đảm sự kế thừa và phát triển liên tục của nền văn minh nhân loại."
   },
   {
     "id": 12,
@@ -153,7 +153,7 @@ window.QUESTIONS = [
       "D. thúc đẩy"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"quy định\"."
+    "explain": "Trình độ phát triển kinh tế, chính trị và văn hóa của xã hội quy định mục đích, nội dung, quy mô, cơ cấu và điều kiện vật chất của giáo dục. Vì vậy, nền giáo dục luôn vận động theo những yêu cầu khách quan do xã hội đặt ra."
   },
   {
     "id": 13,
@@ -166,7 +166,7 @@ window.QUESTIONS = [
       "D. bắt kịp với"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"phù hợp với\"."
+    "explain": "Giáo dục luôn gắn liền với hoàn cảnh lịch sử cụ thể nên mỗi giai đoạn phát triển đều hình thành một nền giáo dục tương ứng, phù hợp với trình độ kinh tế - xã hội, đáp ứng yêu cầu đào tạo nhân lực của thời đại đó."
   },
   {
     "id": 14,
@@ -179,7 +179,7 @@ window.QUESTIONS = [
       "D. Tính khách quan của giáo dục"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Tính vĩnh hằng của giáo dục\"."
+    "explain": "Tính vĩnh hằng khẳng định giáo dục xuất hiện cùng xã hội loài người và chỉ mất đi khi xã hội loài người không còn tồn tại. Sở dĩ như vậy vì xã hội luôn cần truyền đạt kinh nghiệm giữa các thế hệ để duy trì và phát triển."
   },
   {
     "id": 15,
@@ -192,7 +192,7 @@ window.QUESTIONS = [
       "D. hình thành"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"thúc đẩy\"."
+    "explain": "Thông qua việc đào tạo con người phát triển cả tri thức, kỹ năng và phẩm chất, giáo dục giữ vai trò động lực thúc đẩy sự tồn tại và phát triển bền vững của xã hội loài người, chứ không phải yếu tố duy nhất quyết định."
   },
   {
     "id": 16,
@@ -205,7 +205,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế - văn hóa"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Chức năng kinh tế - sản xuất\"."
+    "explain": "Giáo dục có ba chức năng xã hội cơ bản gồm: kinh tế - sản xuất, chính trị - xã hội và tư tưởng - văn hóa. Các cụm từ như kinh tế - xã hội hay kinh tế - chính trị không phải tên gọi chuẩn của ba chức năng này."
   },
   {
     "id": 17,
@@ -218,7 +218,7 @@ window.QUESTIONS = [
       "D. Xây dựng lối sống văn hóa cho toàn xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Xây dựng một hệ tư tưởng chi phối toàn xã hội\"."
+    "explain": "Chức năng tư tưởng - văn hóa của giáo dục hướng tới việc xây dựng, phổ biến hệ tư tưởng chủ đạo chi phối đời sống tinh thần xã hội, đồng thời nâng cao dân trí, giữ gìn và phát huy các giá trị văn hóa."
   },
   {
     "id": 18,
@@ -231,7 +231,7 @@ window.QUESTIONS = [
       "D. Tái cấu trúc nền kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Tái sản xuất sức lao động xã hội\"."
+    "explain": "Nhiệm vụ cốt lõi của chức năng kinh tế - sản xuất là tái sản xuất sức lao động xã hội ở trình độ ngày càng cao, tạo ra đội ngũ nhân lực đáp ứng yêu cầu phát triển khoa học công nghệ và sản xuất."
   },
   {
     "id": 19,
@@ -244,7 +244,7 @@ window.QUESTIONS = [
       "D. Tác động đến thể chế chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"Tác động đến cấu trúc xã hội\"."
+    "explain": "Chức năng chính trị - xã hội thể hiện qua việc giáo dục tác động vào cấu trúc xã hội, làm thay đổi cơ cấu giai tầng, nâng cao trình độ các tầng lớp nhân dân và tạo ra sự dịch chuyển, ổn định trong các quan hệ xã hội."
   },
   {
     "id": 20,
@@ -258,7 +258,7 @@ window.QUESTIONS = [
       "E. Do cả 4 yếu tố trên."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án E: \"Do cả 4 yếu tố trên\"."
+    "explain": "Giáo dục chỉ nảy sinh trong xã hội loài người khi con người có lao động sản xuất, tư duy, ý thức và ngôn ngữ. Bốn yếu tố này kết hợp giúp con người tích lũy, khái quát và truyền đạt kinh nghiệm xã hội qua các thế hệ."
   },
   {
     "id": 21,
@@ -271,7 +271,7 @@ window.QUESTIONS = [
       "D. Tất cả các hoạt động trên."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Hoạt động của thế hệ đi trước truyền lại cho thế hệ đi sau những kinh nghiệm về lao động sản xuất và sinh hoạt cộng đồng và sự tiếp thu của những người trẻ tuổi về những kinh nghiệm đó\"."
+    "explain": "Với tư cách hiện tượng xã hội, giáo dục luôn bao gồm hai mặt thống nhất: sự truyền đạt kinh nghiệm lao động, sinh hoạt cộng đồng của thế hệ đi trước và quá trình tiếp thu tích cực của thế hệ trẻ, chứ không chỉ một chiều."
   },
   {
     "id": 22,
@@ -284,7 +284,7 @@ window.QUESTIONS = [
       "D. Truyền đạt và lĩnh hội những kinh nghiệm đã tích luỹ trong quá trình lịch sử phát triển của xã hội loài người."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Truyền đạt và lĩnh hội những kinh nghiệm đã tích luỹ trong quá trình lịch sử phát triển của xã hội loài người\"."
+    "explain": "Bản chất đặc trưng của hiện tượng giáo dục là quá trình hai chiều gồm truyền đạt và lĩnh hội toàn bộ kinh nghiệm lịch sử - xã hội mà loài người tích lũy được, giúp thế hệ sau tiếp nối và phát triển thành quả của nhân loại."
   },
   {
     "id": 23,
@@ -297,7 +297,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"GD là nhân tố tái sản xuất xã hội\"."
+    "explain": "Sở dĩ giáo dục tồn tại tất yếu và vĩnh hằng là vì nó đóng vai trò tái sản xuất xã hội thông qua việc chuyển giao kinh nghiệm, chuẩn mực và sức lao động giữa các thế hệ; thiếu giáo dục, xã hội loài người không thể duy trì."
   },
   {
     "id": 24,
@@ -309,7 +309,7 @@ window.QUESTIONS = [
       "C. Bắt chước."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"Bản năng\"."
+    "explain": "Ở động vật, hành vi mèo mẹ hướng dẫn con bắt chuột diễn ra dựa trên bản năng sinh học di truyền nhằm thích nghi và sinh tồn, hoàn toàn không có mục đích tự giác hay ý thức xã hội nên không phải là giáo dục."
   },
   {
     "id": 25,
@@ -320,7 +320,7 @@ window.QUESTIONS = [
       "B. Không."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Không\"."
+    "explain": "Giáo dục là hiện tượng xã hội đặc thù chỉ có ở con người nhờ ý thức, ngôn ngữ và hoạt động có mục đích. Trong thế giới động vật chỉ tồn tại sự truyền đạt bản năng sinh tồn và cơ chế bắt chước tự nhiên."
   },
   {
     "id": 26,
@@ -333,7 +333,7 @@ window.QUESTIONS = [
       "D. Tự nhiên – xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Xã hội đặc biệt\"."
+    "explain": "Giáo dục là một hiện tượng xã hội đặc biệt vì nó chỉ tồn tại trong xã hội loài người và thực hiện sứ mệnh riêng biệt là truyền đạt, lĩnh hội kinh nghiệm lịch sử - xã hội nhằm hình thành, phát triển nhân cách con người."
   },
   {
     "id": 27,
@@ -344,7 +344,7 @@ window.QUESTIONS = [
       "B. Không."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"Có\"."
+    "explain": "Quá trình sư phạm là một dạng hiện tượng giáo dục có mục đích, kế hoạch và tổ chức chặt chẽ diễn ra trong các cơ sở giáo dục. Vì vậy, nó nằm trong phạm vi của hiện tượng giáo dục nói chung."
   },
   {
     "id": 28,
@@ -355,7 +355,7 @@ window.QUESTIONS = [
       "B. Sai."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Sai\"."
+    "explain": "Hiện tượng giáo dục trong đời sống rất rộng, bao gồm cả các tác động tự phát và ngẫu nhiên. Giáo dục học không nghiên cứu mọi hiện tượng ấy mà chỉ tập trung vào quá trình giáo dục có mục đích, có tổ chức và kế hoạch."
   },
   {
     "id": 29,
@@ -368,7 +368,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Đối tượng nghiên cứu của Giáo dục học là quá trình giáo dục có tổ chức, có mục đích, không chỉ diễn ra ở nhà trường mà còn tại các thiết chế giáo dục ngoài nhà trường như cung thiếu nhi và câu lạc bộ văn hóa."
   },
   {
     "id": 30,
@@ -380,7 +380,7 @@ window.QUESTIONS = [
       "C. Hình thành những kỹ năng, kỹ xảo nhận thức hoạt động."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"Trau dồi học vấn\"."
+    "explain": "Dù dạy học góp phần hình thành kỹ năng và phát triển nhân cách, chức năng trội đặc trưng của quá trình dạy học là trau dồi học vấn, tức trang bị có hệ thống nền tảng tri thức văn hóa, khoa học cho người học."
   },
   {
     "id": 31,
@@ -392,7 +392,7 @@ window.QUESTIONS = [
       "C. Vừa là chủ thể, vừa là khách thể của quá trình dạy học."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án C: \"Vừa là chủ thể, vừa là khách thể của quá trình dạy học\"."
+    "explain": "Trong dạy học, người học là khách thể tiếp nhận sự tổ chức, định hướng sư phạm của giáo viên, đồng thời là chủ thể tự giác, tích cực nhận thức và chiếm lĩnh tri thức để phát triển năng lực của chính mình."
   },
   {
     "id": 32,
@@ -406,7 +406,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án E: \"Cả a, b, c, d\"."
+    "explain": "Giáo dục học đảm nhiệm nghiên cứu toàn diện từ bản chất, cấu trúc, quy luật đến đặc điểm của quá trình giáo dục trên nhiều đối tượng, thể chế khác nhau, qua đó xác lập mục tiêu, nội dung, phương pháp và hình thức tổ chức tối ưu."
   },
   {
     "id": 33,
@@ -431,7 +431,7 @@ window.QUESTIONS = [
       "D. Góp phần hình thành ở sinh viên những phẩm chất và năng lực trí tuệ cơ bản ở giai đoạn đại cương."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Góp phần hình thành ở sinh viên những phẩm chất và năng lực trí tuệ cơ bản ở giai đoạn đại cương\"."
+    "explain": "Ở bậc đại học, môn Giáo dục học đại cương trang bị nền tảng lý luận khoa học về giáo dục và phát triển con người, từ đó góp phần hình thành phẩm chất nghề nghiệp và năng lực trí tuệ cơ bản cho sinh viên."
   },
   {
     "id": 35,
@@ -444,7 +444,7 @@ window.QUESTIONS = [
       "D. GD là phương thức tái sản xuất sức lao động xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án B: \"GD có các chức năng cơ bản, đó là: kinh tế - sản xuất, chính trị - xã hội, tư tưởng – văn hoá\"."
+    "explain": "Các quốc gia phát triển đề cao vai trò của giáo dục vì giáo dục thực hiện đồng thời ba chức năng xã hội nền tảng: kinh tế - sản xuất, chính trị - xã hội và tư tưởng - văn hóa, tác động toàn diện đến mọi mặt đời sống."
   },
   {
     "id": 36,
@@ -457,7 +457,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Để giáo dục phát triển mạnh mẽ trong bối cảnh hiện đại, cần kết hợp đồng bộ ba điều kiện: tăng cường nguồn lực đầu tư, thực hiện xã hội hóa nhằm huy động toàn xã hội tham gia và dân chủ hóa cơ hội học tập."
   },
   {
     "id": 37,
@@ -470,7 +470,7 @@ window.QUESTIONS = [
       "D. Lâu dài và phát triển dần theo sự phát triển của xã hội."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Lâu dài và phát triển dần theo sự phát triển của xã hội\"."
+    "explain": "Hình thành con người phát triển toàn diện không thể hoàn tất tức thời trong một giai đoạn cố định mà là quá trình lịch sử lâu dài, không ngừng nâng cao yêu cầu và hoàn thiện dần tương ứng với trình độ phát triển xã hội."
   },
   {
     "id": 38,
@@ -483,7 +483,7 @@ window.QUESTIONS = [
       "D. Sản phẩm GD."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án A: \"Con người\"."
+    "explain": "Khác với đối tượng nghiên cứu của khoa học Giáo dục học là quá trình giáo dục, đối tượng tác động trực tiếp của hoạt động giáo dục chính là con người nhằm hình thành và phát triển nhân cách."
   },
   {
     "id": 39,
@@ -522,7 +522,7 @@ window.QUESTIONS = [
       "D. Thể chất, xã hội của cá nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án A: \"Thể chất, tâm lý, xã hội của cá nhân\"."
+    "explain": "Sự phát triển nhân cách bao hàm sự biến đổi toàn diện và thống nhất trên ba phương diện: thể chất (cơ thể, sức khỏe), tâm lý (nhận thức, tình cảm, ý chí) và xã hội (vai trò, quan hệ, thái độ trong cộng đồng)."
   },
   {
     "id": 42,
@@ -535,7 +535,7 @@ window.QUESTIONS = [
       "D. Yếu tố quyết định"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án A: \"Yếu tố tiền đề\"."
+    "explain": "Theo quan điểm Mác - Lênin, bẩm sinh di truyền chỉ là tiền đề vật chất tạo cơ sở sinh học cho sự phát triển nhân cách, không giữ vai trò quyết định hay chủ đạo như giáo dục và hoạt động cá nhân."
   },
   {
     "id": 43,
@@ -548,7 +548,7 @@ window.QUESTIONS = [
       "D. Ý thức"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Nhân cách\"."
+    "explain": "Khái niệm nhân cách dùng để chỉ con người với tư cách là thành viên xã hội, chủ thể có ý thức của các hoạt động và mối quan hệ xã hội, mang tổ hợp những phẩm chất và năng lực có giá trị xã hội."
   },
   {
     "id": 44,
@@ -561,7 +561,7 @@ window.QUESTIONS = [
       "D. Chủ đạo"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án B: \"Điều kiện, phương tiện\"."
+    "explain": "Môi trường tự nhiên và xã hội đóng vai trò là điều kiện, phương tiện cung cấp hoàn cảnh, chất liệu và cơ hội cho cá nhân hoạt động, giao lưu để hình thành nhân cách, chứ không trực tiếp quyết định máy móc."
   },
   {
     "id": 45,
@@ -574,7 +574,7 @@ window.QUESTIONS = [
       "D. Quá trình toàn vẹn hình thành nhân cách con người."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Quá trình toàn vẹn hình thành nhân cách con người\"."
+    "explain": "Hiểu theo nghĩa rộng, giáo dục là quá trình toàn vẹn hình thành và phát triển nhân cách con người dưới tác động có mục đích của xã hội, bao gồm cả quá trình dạy học và quá trình giáo dục theo nghĩa hẹp."
   },
   {
     "id": 46,
@@ -587,7 +587,7 @@ window.QUESTIONS = [
       "D. từng nhân cách"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"cấu trúc xã hội\"."
+    "explain": "Thông qua việc mở rộng cơ hội học tập và nâng cao trình độ cho các tầng lớp dân cư, giáo dục làm thay đổi cơ cấu giai cấp, nghề nghiệp và mối quan hệ giữa các nhóm người, tức tác động trực tiếp đến cấu trúc xã hội."
   },
   {
     "id": 47,
@@ -600,7 +600,7 @@ window.QUESTIONS = [
       "D. Người lớn tuổi."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Nhân cách\"."
+    "explain": "Khi mới sinh ra, con người mới là một cá thể sinh vật mang tiềm năng người; nhờ quá trình giáo dục và hòa nhập vào các quan hệ xã hội, cá thể mới lĩnh hội văn hóa loài người để trở thành một nhân cách."
   },
   {
     "id": 48,
@@ -613,7 +613,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Giáo dục tác động toàn diện đến con người: vừa làm phong phú nhu cầu và năng lực, vừa nâng cao sức mạnh thể chất lẫn tinh thần, từ đó giúp nhân cách phát triển ngày càng đầy đủ và hoàn thiện."
   },
   {
     "id": 49,
@@ -626,7 +626,7 @@ window.QUESTIONS = [
       "D. Giáo dục tái sản xuất các hoạt động sống khác của xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Giáo dục tái sản xuất những nhân cách, sức lao động cần thiết phù hợp với yêu cầu xã hội\"."
+    "explain": "Xã hội chỉ có thể tồn tại và phát triển khi liên tục có các thế hệ mới kế cận. Giáo dục đảm bảo điều đó bằng cách tái sản xuất những nhân cách và sức lao động có phẩm chất, năng lực phù hợp với đòi hỏi của xã hội."
   },
   {
     "id": 50,
@@ -639,7 +639,7 @@ window.QUESTIONS = [
       "D. GD là phương thức để tái sản xuất những hoạt động sống của xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"GD là chức năng đặc trưng của xã hội loài người\"."
+    "explain": "Tính phổ biến của giáo dục bắt nguồn từ việc nó là chức năng đặc trưng gắn liền với bản chất xã hội loài người: ở bất cứ cộng đồng hay thời kỳ nào có con người sinh sống, ở đó đều diễn ra hoạt động giáo dục."
   },
   {
     "id": 51,
@@ -652,7 +652,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Đào tạo đại học thống nhất cả dạy học và giáo dục nhằm hình thành nhân cách toàn diện cho sinh viên. Điều này đồng thời đáp ứng yêu cầu tất yếu của xã hội về người lao động có đủ cả đức và tài."
   },
   {
     "id": 52,
@@ -665,7 +665,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Tri thức và phẩm chất không thể được áp đặt thụ động từ bên ngoài mà phải qua hoạt động tự giác của chủ thể. Do đó, tính tích cực, năng động của người học quyết định trực tiếp đến lĩnh hội kiến thức, phát triển trí tuệ và hoàn thiện nhân cách."
   },
   {
     "id": 53,
@@ -678,7 +678,7 @@ window.QUESTIONS = [
       "D. Xác định quy luật của việc giảng dạy và học tập từng môn học để từ đó xây dựng nội dung, phương pháp, phương tiện, hình thức tổ chức dạy và học bộ môn cho phù hợp."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án B: \"Các vấn đề lý luận chung, về phương pháp luận, về phương pháp của GDH\"."
+    "explain": "Giáo dục học đại cương là phân ngành nền tảng nghiên cứu những vấn đề lý luận chung, nguyên tắc phương pháp luận và phương pháp nghiên cứu của khoa học giáo dục, làm cơ sở cho lý luận dạy học, lý luận giáo dục hay quản lý nhà trường."
   },
   {
     "id": 54,
@@ -690,7 +690,7 @@ window.QUESTIONS = [
       "C. Sự hoàn thiện các giác quan, sự biến đổi cơ bản của các quá trình tình cảm, ý chí, nhu cầu, nếp sống, thói quen, sự thay đổi trong việc ứng xử với mọi người xung quanh."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án B: \"Sự phát triển về mặt thể chất, sự phát triển về mặt tâm lý và xã hội\"."
+    "explain": "Trong Giáo dục học, sự phát triển cá nhân được khái quát đầy đủ trên ba mặt thống nhất là phát triển thể chất, phát triển tâm lý và xã hội; các nội dung còn lại chỉ liệt kê một vài biểu hiện cụ thể chưa bao quát hết."
   },
   {
     "id": 55,
@@ -702,7 +702,7 @@ window.QUESTIONS = [
       "C. Quá trình biến đổi về lượng dẫn đến quá trình thay đổi về chất."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Quá trình biến đổi về lượng dẫn đến quá trình thay đổi về chất\"."
+    "explain": "Vận dụng quy luật lượng - chất của phép biện chứng duy vật, sự phát triển cá nhân là quá trình tích lũy dần những biến đổi về lượng (chiều cao, tri thức, kỹ năng) để tạo nên những bước nhảy biến đổi về chất trong nhân cách."
   },
   {
     "id": 56,
@@ -715,7 +715,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Vì hoạt động cá nhân giữ vai trò quyết định trực tiếp đến sự phát triển nhân cách, sinh viên cần làm chủ có ý thức mọi hoạt động ở nhà trường, tích cực học tập, lao động, giao lưu và không ngừng tự tu dưỡng bản thân."
   },
   {
     "id": 57,
@@ -729,7 +729,7 @@ window.QUESTIONS = [
       "E. Cả 4 yếu tố trên."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án E: \"Cả 4 yếu tố trên\"."
+    "explain": "Sự hình thành và phát triển nhân cách là kết quả tác động tổng hợp của bốn yếu tố cơ bản: bẩm sinh - di truyền (tiền đề), môi trường (điều kiện), giáo dục (chủ đạo) và hoạt động cá nhân (quyết định trực tiếp)."
   },
   {
     "id": 58,
@@ -742,7 +742,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án A: \"Những đặc điểm về giải phẫu sinh lý và đặc điểm hoạt động của hệ thần kinh\"."
+    "explain": "Di truyền chỉ truyền lại qua mã gen các đặc điểm sinh học như cấu tạo giải phẫu sinh lý, giác quan và đặc trưng hệ thần kinh; còn trí tuệ và phẩm chất nhân cách chỉ được hình thành trong quá trình sống và giáo dục."
   },
   {
     "id": 59,
@@ -755,7 +755,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Tài năng không tự nhiên sinh ra chỉ từ di truyền mà là sự hội tụ của tư chất bẩm sinh thuận lợi, môi trường xã hội và giáo dục tạo điều kiện, cùng quá trình hoạt động, rèn luyện bền bỉ, tích cực của cá nhân."
   },
   {
     "id": 60,
@@ -768,7 +768,7 @@ window.QUESTIONS = [
       "D. Có sự hoạt động tích cực, tự giác của cá nhân."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Có những tư chất, năng khiếu thuận lợi\"."
+    "explain": "Xét về mặt sinh học - tâm lý, tư chất và năng khiếu thuận lợi là tiền đề, điều kiện cần thiết ban đầu giúp cá nhân có khả năng phát triển vượt trội để trở thành tài năng khi được bồi dưỡng và rèn luyện phù hợp."
   },
   {
     "id": 61,
@@ -781,7 +781,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Môi trường xã hội tạo nên không gian sống của nhân cách, bao gồm toàn bộ hệ thống các quan hệ xã hội, nền văn hóa vật chất và tinh thần đã tích lũy cùng các thiết chế xã hội như gia đình, nhà trường và tổ chức đoàn thể."
   },
   {
     "id": 62,
@@ -794,7 +794,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Vai trò chủ đạo của giáo dục thể hiện ở ba khía cạnh: định hướng mục đích phát triển nhân cách, trực tiếp tổ chức quá trình hình thành nhân cách theo định hướng đó, đồng thời điều chỉnh, phát huy hoặc hạn chế tác động của các yếu tố khác."
   },
   {
     "id": 63,
@@ -806,7 +806,7 @@ window.QUESTIONS = [
       "C. Cả a và b."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án A: \"GD phát hiện và bồi dưỡng năng khiếu sẵn có ở con người\"."
+    "explain": "Giáo dục không tự tạo ra tư chất bẩm sinh nhưng có thể phát hiện sớm, tạo môi trường và phương pháp bồi dưỡng kịp thời để những năng khiếu sẵn có ở người học phát triển thành năng lực và tài năng thực sự."
   },
   {
     "id": 64,
@@ -821,7 +821,7 @@ window.QUESTIONS = [
       "F. Năng khiếu."
     ],
     "correctIndex": 5,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án F: \"Năng khiếu\"."
+    "explain": "Năng khiếu là tổ hợp tiền đề tâm lý bên trong hình thành trên cơ sở tư chất bẩm sinh được phát triển qua hoạt động sống, giúp cá nhân dễ dàng tiếp thu và giải quyết xuất sắc một lĩnh vực hoạt động nhất định."
   },
   {
     "id": 65,
@@ -834,7 +834,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Cuộc cách mạng khoa học - công nghệ hiện đại làm biến đổi sâu sắc phương thức sản xuất và kinh tế - xã hội, đặt ra chuẩn mực mới cho chất lượng giáo dục đào tạo, đồng thời tác động mạnh mẽ đến sự hình thành nhân cách thế hệ trẻ."
   },
   {
     "id": 66,
@@ -848,7 +848,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án E: \"Cả a, b, c, d\"."
+    "explain": "Cơ chế thị trường khuyến khích cạnh tranh lành mạnh nên khơi dậy tính năng động, sáng tạo, thúc đẩy ứng dụng nhanh tiến bộ khoa học kỹ thuật và đặt ra những tiêu chuẩn khách quan giúp thế hệ trẻ, sinh viên rèn luyện nhân cách phù hợp."
   },
   {
     "id": 67,
@@ -860,7 +860,7 @@ window.QUESTIONS = [
       "C. Cả a, b."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án C: \"Cả a, b\"."
+    "explain": "Mục đích giáo dục là mô hình lý tưởng về kiểu mẫu nhân cách con người thời đại mà xã hội cần đào tạo, kết tinh hệ thống phẩm chất và năng lực phản ánh yêu cầu khách quan của xã hội trong từng giai đoạn lịch sử."
   },
   {
     "id": 68,
@@ -873,7 +873,7 @@ window.QUESTIONS = [
       "D. Phương pháp GD."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án A: \"Mục đích GD\"."
+    "explain": "Mục đích giáo dục là phạm trù khái quát nhất, phác họa tập trung mô hình nhân cách con người mà mỗi thời đại hướng tới; từ đó mới cụ thể hóa thành mục tiêu từng cấp học, nội dung và phương pháp giáo dục."
   },
   {
     "id": 69,
@@ -887,7 +887,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án E: \"Cả a, b, c, d\"."
+    "explain": "Con người phát triển toàn diện hội tụ sự hài hòa giữa thể chất và tâm hồn, phát triển đầy đủ phẩm chất xã hội, có nhu cầu và năng lực phong phú trong hoạt động, đồng thời phát huy tối đa cá tính và tiềm năng bản thân."
   },
   {
     "id": 70,
@@ -900,7 +900,7 @@ window.QUESTIONS = [
       "D. Yêu cầu khách quan của xã hội và yêu cầu phát triển cá nhân của người GD quy định."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Yêu cầu khách quan của xã hội và yêu cầu phát triển cá nhân của người GD quy định\"."
+    "explain": "Mục đích giáo dục không xuất phát từ ý muốn chủ quan của nhà trường hay nhà giáo dục mà do yêu cầu khách quan của sự phát triển kinh tế - xã hội kết hợp với nhu cầu phát triển toàn diện của cá nhân người học quy định."
   },
   {
     "id": 71,
@@ -913,7 +913,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án B: \"Xác định mục đích, nội dung GD phù hợp với từng độ tuổi\"."
+    "explain": "Mỗi lứa tuổi có đặc điểm tâm sinh lý và khả năng tiếp thu riêng, nên việc phân chia giai đoạn phát triển nhằm giúp nhà giáo dục thiết kế mục đích, nội dung và phương pháp giáo dục vừa sức, phù hợp với từng độ tuổi."
   },
   {
     "id": 72,
@@ -926,7 +926,7 @@ window.QUESTIONS = [
       "D. Đây là lứa tuổi đặt nền móng cho sự phát triển nhân cách sau này."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Đây là lứa tuổi đặt nền móng cho sự phát triển nhân cách sau này\"."
+    "explain": "Giai đoạn từ lọt lòng đến tuổi trưởng thành có tốc độ phát triển thể chất và tâm lý mạnh mẽ nhất, giữ vai trò đặt nền móng căn bản cho toàn bộ cấu trúc tính cách, trí tuệ và nhân cách của con người về sau."
   },
   {
     "id": 73,
@@ -939,7 +939,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Chăm sóc, nuôi dạy thế hệ trẻ đòi hỏi sự toàn diện và bình đẳng: vừa đảm bảo mọi trẻ em hoàn thành phổ thông và chuẩn bị nghề nghiệp, vừa quan tâm đặc thù tới học sinh năng khiếu cũng như học sinh khuyết tật, chậm phát triển."
   },
   {
     "id": 74,
@@ -952,7 +952,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Hoạt động giáo dục trong nhà trường đạt hiệu quả cao nhờ tính có tổ chức, kế hoạch, chương trình và phương pháp khoa học, diễn ra xuyên suốt mọi lĩnh vực sinh hoạt học đường và tạo nên môi trường giao lưu sư phạm đặc biệt."
   },
   {
     "id": 75,
@@ -1004,7 +1004,7 @@ window.QUESTIONS = [
       "D. Tri thức đóng vai trò tiền đề cho sự phát triển kinh tế - xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Tri thức có vai trò then chốt đối với sự phát triển kinh tế - xã hội\"."
+    "explain": "Khác với kinh tế công nghiệp hay nông nghiệp dựa vào tài nguyên và lao động giản đơn, nền kinh tế tri thức có đặc trưng cốt lõi là sự sản sinh, phổ cập và sử dụng tri thức giữ vai trò quyết định, then chốt đối với tăng trưởng kinh tế - xã hội."
   },
   {
     "id": 79,
@@ -1017,7 +1017,7 @@ window.QUESTIONS = [
       "D. Xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Vĩ mô\"."
+    "explain": "Nâng cao dân trí, phát triển nguồn nhân lực và bồi dưỡng nhân tài là định hướng chiến lược chung của toàn bộ hệ thống giáo dục quốc gia, thuộc cấp độ vĩ mô (khác với cấp độ trung gian theo bậc học hay vi mô theo bài học)."
   },
   {
     "id": 80,
@@ -1030,7 +1030,7 @@ window.QUESTIONS = [
       "D. Tính trừu tượng"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Tính thực tiễn, lý tưởng\"."
+    "explain": "Mục đích giáo dục vừa mang tính lý tưởng vì dự báo kiểu mẫu nhân cách tương lai cần vươn tới, vừa mang tính thực tiễn vì phải xuất phát từ điều kiện kinh tế - xã hội cụ thể và có khả năng hiện thực hóa."
   },
   {
     "id": 81,
@@ -1043,7 +1043,7 @@ window.QUESTIONS = [
       "D. Tất cả các ý trên"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Tất cả các ý trên\"."
+    "explain": "Để đáp ứng nền kinh tế tri thức, giáo dục phải đổi mới đồng bộ từ mục tiêu, nội dung, phương pháp ở mọi bậc học đến việc tổ chức lại hệ thống giáo dục theo hướng mở, liên thông, gắn chặt với sản xuất và đời sống hiện đại."
   },
   {
     "id": 82,
@@ -1056,7 +1056,7 @@ window.QUESTIONS = [
       "D. Khóa IX"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Khóa VII\"."
+    "explain": "Quan điểm chiến lược 'Giáo dục là quốc sách hàng đầu' lần đầu được khẳng định trong Cương lĩnh và văn kiện Đại hội đại biểu toàn quốc lần thứ VII của Đảng Cộng sản Việt Nam (1991), sau đó cụ thể hóa tại Nghị quyết Trung ương 4 khóa VII."
   },
   {
     "id": 83,
@@ -1069,7 +1069,7 @@ window.QUESTIONS = [
       "D. Giáo dục truyền thống gắn liền với giáo dục hiện đại"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Giáo dục truyền thống gắn liền với giáo dục hiện đại\"."
+    "explain": "Khoản 2, Điều 3 Luật Giáo dục 2019 quy định nguyên lý giáo dục gồm học đi đôi với hành, lý luận gắn với thực tiễn và kết hợp nhà trường, gia đình, xã hội; không có nội dung 'giáo dục truyền thống gắn với hiện đại'."
   },
   {
     "id": 84,
@@ -1082,7 +1082,7 @@ window.QUESTIONS = [
       "D. Năng lực ngôn ngữ"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Năng lực tự chủ và tự học\"."
+    "explain": "Chương trình GDPT 2018 quy định ba năng lực chung gồm: tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo. Còn ngôn ngữ, tin học và thẩm mỹ thuộc nhóm năng lực đặc thù."
   },
   {
     "id": 85,
@@ -1108,7 +1108,7 @@ window.QUESTIONS = [
       "D. UNPA"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"UNESCO\"."
+    "explain": "UNESCO là tên viết tắt tiếng Anh của United Nations Educational, Scientific and Cultural Organization (Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp Quốc). Các tổ chức khác như UNICEF chuyên về trẻ em, UNDP về phát triển."
   },
   {
     "id": 87,
@@ -1121,7 +1121,7 @@ window.QUESTIONS = [
       "D. Bùng nổ thông tin"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Nền kinh tế tri thức\"."
+    "explain": "Trong nền kinh tế tri thức, tài sản quý nhất là chất xám và năng lực sáng tạo của con người. Do đó, đào tạo nguồn nhân lực chất lượng cao là đòi hỏi tất yếu để giáo dục thích ứng và phục vụ xu thế phát triển này."
   },
   {
     "id": 88,
@@ -1134,7 +1134,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc phát triển giáo dục phổ thông"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"4 trụ cột giáo dục\"."
+    "explain": "Theo báo cáo của UNESCO thế kỷ XXI, 4 trụ cột giáo dục gồm: học để biết, học để làm, học để chung sống và học để tự khẳng định (học để làm người), định hướng phát triển toàn diện cho người học."
   },
   {
     "id": 89,
@@ -1147,7 +1147,7 @@ window.QUESTIONS = [
       "D. Giáo dục con người Việt Nam phát triển toàn diện, có đạo đức, tri thức, sức khoẻ và thẩm mĩ, phát triển được năng lực của cá nhân"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án C: \"Học đi đôi với hành, giáo dục kết hợp với lao động sản xuất, lí luận gắn liền với thực tiễn, giáo dục nhà trường kết hợp với giáo dục gia đình và giáo dục xã hội\"."
+    "explain": "Nguyên lý giáo dục Việt Nam thể hiện tư tưởng gắn kết chặt chẽ giữa lý thuyết với thực hành, giữa nhà trường với gia đình và xã hội. Các nhận định còn lại đề cập đến mục tiêu giáo dục hoặc chính sách xã hội hóa giáo dục."
   },
   {
     "id": 90,
@@ -1160,7 +1160,7 @@ window.QUESTIONS = [
       "D. nhiều nguồn lực lao động"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"nhiều ngành kinh tế tri thức\"."
+    "explain": "Một quốc gia chỉ thực sự hình thành nền kinh tế tri thức khi cơ cấu kinh tế có tỷ trọng lớn các ngành kinh tế tri thức (công nghệ cao, dịch vụ tri thức, sáng tạo) đóng góp chủ yếu vào GDP và tăng trưởng."
   },
   {
     "id": 91,
@@ -1173,7 +1173,7 @@ window.QUESTIONS = [
       "D. Trình độ của người học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Các điều kiện lịch sử - xã hội cụ thể\"."
+    "explain": "Giáo dục mang tính lịch sử - xã hội sâu sắc nên mọi thành tố từ mục đích, nhiệm vụ, nội dung đến phương pháp và hình thức tổ chức đều bị quy định, giới hạn bởi điều kiện lịch sử - xã hội cụ thể."
   },
   {
     "id": 92,
@@ -1187,7 +1187,7 @@ window.QUESTIONS = [
       "E. Cả a,b,c,d."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án E: \"Cả a,b,c,d\"."
+    "explain": "Quá trình sư phạm là một hệ thống toàn vẹn bao gồm đầy đủ các thành tố tương tác lẫn nhau: chủ thể và khách thể giáo dục, mục đích, nội dung, phương pháp, hình thức tổ chức và kết quả giáo dục."
   },
   {
     "id": 93,
@@ -1201,7 +1201,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án E: \"Cả a, b, c\"."
+    "explain": "Giáo dục là hoạt động có ý thức, có mục đích và là chức năng đặc trưng để xã hội loài người truyền thụ kinh nghiệm sinh tồn, phát triển. Nhờ đặc trưng riêng biệt ấy, giáo dục hiện diện ở mọi nơi có cộng đồng con người."
   },
   {
     "id": 94,
@@ -1215,7 +1215,7 @@ window.QUESTIONS = [
       "E. Lý luận về các phương pháp giảng dạy bộ môn."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"GDH đại cương\"."
+    "explain": "Giáo dục học đại cương nghiên cứu những quy luật chung nhất, bản chất, mục đích và nội dung của quá trình sư phạm toàn vẹn, đóng vai trò lý thuyết gốc cho các phân ngành chuyên sâu như lý luận dạy học hay lý luận giáo dục."
   },
   {
     "id": 95,
@@ -1228,7 +1228,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Khóa họp lần thứ 27 của UNESCO (1993) nhấn mạnh tầm vóc nhân văn toàn diện của giáo dục: vừa khai phóng tiềm năng con người, vừa là điều kiện tiên quyết bảo đảm nhân quyền và thúc đẩy hợp tác trí tuệ, bình đẳng, tôn trọng lẫn nhau."
   },
   {
     "id": 96,
@@ -1241,7 +1241,7 @@ window.QUESTIONS = [
       "D. Phương pháp GD."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Mục tiêu GD\"."
+    "explain": "Mục tiêu giáo dục là sự cụ thể hóa mục đích giáo dục thành các chuẩn mực, yêu cầu có thể đo lường cho từng cấp học, bậc học hoặc giai đoạn đào tạo nhất định, khác với mục đích giáo dục mang tính khái quát chung."
   },
   {
     "id": 97,
@@ -1254,7 +1254,7 @@ window.QUESTIONS = [
       "D. Hình thức tổ chức GD."
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án A: \"Mục đích GD\"."
+    "explain": "Mỗi giai cấp cầm quyền đều định hướng giáo dục phục vụ lợi ích và hệ tư tưởng của mình thông qua việc xác định kiểu mẫu nhân cách cần đào tạo. Vì thế, tính giai cấp của giáo dục bộc lộ tập trung và trực tiếp nhất ở mục đích giáo dục."
   },
   {
     "id": 98,
@@ -1267,7 +1267,7 @@ window.QUESTIONS = [
       "D. Tất cả những điều nói trên đều không đúng."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Sự cụ thể hoá mục đích GD vào các cấp học, ngành học\"."
+    "explain": "Mục đích giáo dục mang tính định hướng chung cho cả nền giáo dục, còn mục tiêu giáo dục cụ thể hóa định hướng đó thành các yêu cầu về phẩm chất, năng lực phù hợp với từng cấp học, bậc học và ngành đào tạo."
   },
   {
     "id": 99,
@@ -1280,7 +1280,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Đổi mới căn bản, toàn diện giáo dục Việt Nam đòi hỏi thay đổi đồng bộ từ nhận thức về vị trí, vai trò của giáo dục, cải cách mục tiêu, nội dung, phương pháp cho đến nâng cao chất lượng đào tạo giáo viên và cán bộ quản lý."
   },
   {
     "id": 100,
@@ -1293,7 +1293,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Hệ thống giáo dục quốc dân đảm nhiệm đồng thời ba nhóm nhiệm vụ cơ bản: chăm sóc nuôi dạy thế hệ trẻ phát triển toàn diện, thực hiện phổ cập giáo dục nâng cao dân trí, và hướng nghiệp, đào tạo nghề đáp ứng nhu cầu lao động."
   },
   {
     "id": 101,
@@ -1306,7 +1306,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Thực hiện phổ cập giáo dục và nâng cao dân trí xuất phát từ cả ba cơ sở: đòi hỏi cấp thiết của sự nghiệp phát triển đất nước, nhu cầu học tập ngày càng tăng của nhân dân và việc phát huy truyền thống hiếu học của dân tộc."
   },
   {
     "id": 102,
@@ -1321,7 +1321,7 @@ window.QUESTIONS = [
       "F. Cả a, b, c, d, e."
     ],
     "correctIndex": 5,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án F: \"Cả a, b, c, d, e\"."
+    "explain": "Để hình thành con người phát triển toàn diện, nội dung giáo dục bao gồm năm mặt thống nhất và bổ trợ lẫn nhau: đức dục (đạo đức), trí dục (trí tuệ), thể dục (thể chất), mỹ dục (thẩm mỹ) và giáo dục lao động - hướng nghiệp."
   },
   {
     "id": 103,
@@ -1334,7 +1334,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Dạy học giữ vị trí trung tâm trong nhà trường bởi nó giúp người học lĩnh hội nhanh chóng, có hệ thống tri thức và kỹ năng, phát triển tư duy sáng tạo, đồng thời xây dựng thế giới quan khoa học và phẩm chất đạo đức."
   },
   {
     "id": 104,
@@ -1347,7 +1347,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Nghiên cứu khoa học khơi dậy tính độc lập, sáng tạo, rèn luyện phương pháp tự học suốt đời và giúp sinh viên sẵn sàng thích ứng với tốc độ đổi mới không ngừng của tri thức khoa học cũng như thực tiễn nghề nghiệp."
   },
   {
     "id": 105,
@@ -1360,7 +1360,7 @@ window.QUESTIONS = [
       "D. Chiến lược phát triển khoa học – kỹ thuật."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án C: \"Chiến lược phát triển kinh tế - xã hội\"."
+    "explain": "Giáo dục cung cấp nguồn nhân lực quyết định tốc độ và chất lượng tăng trưởng quốc gia, nên chiến lược phát triển giáo dục luôn gắn kết trực tiếp và phải đồng bộ với chiến lược phát triển kinh tế - xã hội của đất nước."
   },
   {
     "id": 106,
@@ -1374,7 +1374,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án E: \"Cả a, b, c, d\"."
+    "explain": "Theo phân loại truyền thống trong Giáo dục học, hệ thống giáo dục quốc dân Việt Nam được tổ chức liên thông gồm bốn ngành học cơ bản: giáo dục mầm non, giáo dục phổ thông, giáo dục chuyên nghiệp và giáo dục đại học."
   },
   {
     "id": 107,
@@ -1387,7 +1387,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Giáo dục đại học không chỉ đào tạo nhân lực trình độ cao phục vụ các thành phần kinh tế trong cơ chế thị trường mà còn đảm nhiệm sứ mệnh bồi dưỡng tinh hoa, nhân tài và góp phần nâng cao trình độ dân trí xã hội."
   },
   {
     "id": 108,
@@ -1401,7 +1401,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c."
     ],
     "correctIndex": 4,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án E: \"Cả a, b, c\"."
+    "explain": "Ứng dụng công nghệ giáo dục giúp tối ưu hóa quy trình dạy học nhằm nâng cao năng suất, đặt nền tảng khoa học - kỹ thuật hiện đại cho hoạt động sư phạm và tạo điều kiện cá thể hóa việc học theo nhịp độ từng người học."
   },
   {
     "id": 109,
@@ -1427,7 +1427,7 @@ window.QUESTIONS = [
       "D. nhà giáo dục luôn tỏ ra nghiêm khắc nhưng chân thành và thiện chí, giao việc phù hợp và đòi hỏi học sinh hoàn thành tốt công việc"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"nhà giáo dục luôn tỏ ra nghiêm khắc nhưng chân thành và thiện chí, giao việc phù hợp và đòi hỏi học sinh hoàn thành tốt công việc\"."
+    "explain": "Nguyên tắc này đòi hỏi sự kết hợp biện chứng giữa lòng yêu thương, tôn trọng nhân phẩm học sinh với yêu cầu cao, vừa sức và nghiêm túc; tránh cả cực đoan thô bạo độc đoán lẫn buông lỏng, nuông chiều dễ dãi."
   },
   {
     "id": 111,
@@ -1440,7 +1440,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính hệ thống, kế tiếp, liên tục trong công tác giáo dục"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"Nguyên tắc đảm bảo sự thống nhất giữa vai trò tổ chức sư phạm của nhà giáo dục và vai trò tự giác, tích cực, độc lập sáng tạo, tự giáo dục của người được giáo dục\"."
+    "explain": "Dù đề cao tính tích cực, tự giáo dục của học sinh, nhà giáo dục vẫn phải giữ vững vai trò tổ chức, định hướng sư phạm để quá trình giáo dục đi đúng mục đích; đây chính là nội dung cốt lõi của nguyên tắc thống nhất giữa hai vai trò này."
   },
   {
     "id": 112,
@@ -1453,7 +1453,7 @@ window.QUESTIONS = [
       "D. Tích cực"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Chủ đạo\"."
+    "explain": "Nhà giáo dục giữ vai trò chủ đạo vì là người xác định mục đích, lập kế hoạch, tổ chức, điều khiển và định hướng các hoạt động giáo dục cũng như phát huy tính tự giác, tích cực tự giáo dục của người học."
   },
   {
     "id": 113,
@@ -1466,7 +1466,7 @@ window.QUESTIONS = [
       "D. Giáo dục trong tập thể và bằng tập thể"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Giáo dục gắn với đời sống xã hội và lao động giáo dục\"."
+    "explain": "Gắn hoạt động giáo dục với thực tiễn đời sống và lao động giúp học sinh trực tiếp trải nghiệm, thấu hiểu các vấn đề xã hội và hình thành hệ giá trị sống bền vững, thay vì tiếp nhận giáo điều tách rời thực tế."
   },
   {
     "id": 114,
@@ -1479,7 +1479,7 @@ window.QUESTIONS = [
       "D. Có nguyên tắc hoạt động chặt chẽ"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Lợi ích của các thành viên thống nhất với lợi ích của xã hội\"."
+    "explain": "Khác với một nhóm ngẫu nhiên hay nhóm lợi ích cục bộ, tập thể chân chính luôn hướng tới mục đích chung có giá trị xã hội, trong đó lợi ích chính đáng của từng thành viên hài hòa và thống nhất với lợi ích cộng đồng."
   },
   {
     "id": 115,
@@ -1492,7 +1492,7 @@ window.QUESTIONS = [
       "D. Giáo viên xây dựng tập thể là môi trường để học sinh thi đua, rèn luyện và giúp đỡ lẫn nhau."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Giáo viên phải xây dựng tập thể học sinh trở thành môi trường, phương tiện để giáo dục học sinh thông qua các hoạt động chung, nội quy, kỉ luật tập thể, dư luận và truyền thống của tập thể\"."
+    "explain": "Nguyên tắc này coi tập thể học sinh vừa là môi trường sinh hoạt vừa là phương tiện giáo dục hữu hiệu; thông qua hoạt động chung, nội quy, dư luận lành mạnh và truyền thống tập thể để tác động trở lại từng cá nhân."
   },
   {
     "id": 116,
@@ -1505,7 +1505,7 @@ window.QUESTIONS = [
       "D. Giao việc"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"Giảng giải\"."
+    "explain": "Giảng giải là phương pháp dùng lời nói phân tích, chứng minh, giải thích rõ bản chất, ý nghĩa và cách thức thực hiện các chuẩn mực xã hội nhằm giúp học sinh hiểu sâu sắc và hình thành niềm tin đạo đức."
   },
   {
     "id": 117,
@@ -1518,7 +1518,7 @@ window.QUESTIONS = [
       "D. Hình thành và phát triển"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Hình thành và phát triển phẩm chất đạo đức\"."
+    "explain": "Nếu dạy học có chức năng trội là trau dồi học vấn và phát triển trí tuệ, thì giáo dục theo nghĩa hẹp có chức năng trội là hình thành hệ thống niềm tin, thái độ, thói quen hành vi và phát triển phẩm chất đạo đức."
   },
   {
     "id": 118,
@@ -1531,7 +1531,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính hệ thống, kế tiếp, liên tục trong công tác giáo dục"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Nguyên tắc đảm bảo tính hệ thống, kế tiếp, liên tục trong công tác giáo dục\"."
+    "explain": "Nhân cách được hình thành lâu dài và dễ bị ảnh hưởng bởi tác động tự phát, nên công tác giáo dục phải đảm bảo tính hệ thống, kế tiếp và duy trì liên tục ở mọi không gian, thời gian mà không bị đứt quãng."
   },
   {
     "id": 119,
@@ -1544,7 +1544,7 @@ window.QUESTIONS = [
       "D. Quá trình truyền thụ kinh nghiệm xã hội và quá trình tiếp thu kinh nghiệm xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Quá trình dạy học và quá trình giáo dục theo nghĩa hẹp\"."
+    "explain": "Quá trình giáo dục tổng thể (quá trình sư phạm) gồm hai bộ phận gắn bó hữu cơ: quá trình dạy học (trội về trau dồi học vấn, phát triển trí tuệ) và quá trình giáo dục theo nghĩa hẹp (trội về hình thành phẩm chất, đạo đức)."
   },
   {
     "id": 120,
@@ -1557,7 +1557,7 @@ window.QUESTIONS = [
       "D. Hợp tác"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Tự giáo dục\"."
+    "explain": "Các tác động sư phạm bên ngoài chỉ chuyển hóa thành phẩm chất bền vững khi kích thích được hoạt động tự giáo dục của người học. Vì vậy, quá trình giáo dục thực chất là quá trình tổ chức để người được giáo dục tự giác tự giáo dục."
   },
   {
     "id": 121,
@@ -1570,7 +1570,7 @@ window.QUESTIONS = [
       "D. Nhà giáo dục phải là tấm gương sáng về mọi mặt cho học sinh noi theo."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Nhà giáo dục phải là tấm gương sáng về mọi mặt cho học sinh noi theo\"."
+    "explain": "Học sinh chịu ảnh hưởng trực tiếp và thường xuyên nhất từ nhân cách người thầy. Do đó, yêu cầu then chốt của phương pháp nêu gương là bản thân nhà giáo dục phải gương mẫu trong lời nói, đạo đức và hành vi."
   },
   {
     "id": 122,
@@ -1583,7 +1583,7 @@ window.QUESTIONS = [
       "D. Khen thưởng chủ yếu dành cho học sinh giỏi ngoan, trong khi trách phạt dành cho các học sinh hư"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Khen thưởng để củng cố hành vi tốt, trong khi trách phạt để điều chỉnh hành vi chưa tốt\"."
+    "explain": "Về bản chất sư phạm, khen thưởng là sự khẳng định tích cực nhằm khuyến khích, củng cố hành vi đúng đắn, còn trách phạt là sự phê phán mang tính giáo dục nhằm ngăn chặn, điều chỉnh những sai lệch và hành vi chưa phù hợp."
   },
   {
     "id": 123,
@@ -1596,7 +1596,7 @@ window.QUESTIONS = [
       "D. A và C."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"A và C\"."
+    "explain": "Logic của quá trình giáo dục diễn ra qua các khâu cơ bản: bồi dưỡng nhận thức, ý thức cá nhân về chuẩn mực xã hội, từ đó bồi dưỡng tình cảm, thái độ và tổ chức rèn luyện hành vi, thói quen hành vi tương ứng."
   },
   {
     "id": 124,
@@ -1609,7 +1609,7 @@ window.QUESTIONS = [
       "D. Khen cá nhân và khen trước tập thể để trường hợp được khen có sự ảnh hưởng lan tỏa"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Bao gồm cả ngôn ngữ, giấy khen, kèm phần thưởng, kết hợp khen cá nhân và trước tập thể\"."
+    "explain": "Để phát huy tối đa hiệu quả động viên, khen thưởng cần đa dạng và linh hoạt cả về phương tiện (lời khen, giấy khen, hiện vật) lẫn phạm vi (khen trực tiếp cá nhân kết hợp tuyên dương trước tập thể)."
   },
   {
     "id": 125,
@@ -1622,7 +1622,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính hệ thống, kế tiếp, liên tục trong công tác giáo dục"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Nguyên tắc tôn trọng và yêu cầu hợp lí đối với người được giáo dục\"."
+    "explain": "Nguyên tắc tôn trọng và yêu cầu hợp lý yêu cầu nhà giáo dục vừa tin tưởng, tôn trọng nhân phẩm học sinh (tránh thô bạo, định kiến), vừa giữ thái độ nghiêm túc, đòi hỏi cao phù hợp (tránh nuông chiều, buông lỏng)."
   },
   {
     "id": 126,
@@ -1635,7 +1635,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục (nghĩa hẹp)"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"Quá trình giáo dục tổng thể\"."
+    "explain": "Giáo dục học là khoa học nghiên cứu quá trình giáo dục tổng thể (quá trình sư phạm toàn vẹn) diễn ra có mục đích, có tổ chức nhằm tìm ra bản chất, quy luật và cách thức tối ưu hóa việc hình thành nhân cách."
   },
   {
     "id": 127,
@@ -1648,7 +1648,7 @@ window.QUESTIONS = [
       "D. quá trình tham gia hoạt động cộng đồng"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"giáo dục đạo đức cho học sinh\"."
+    "explain": "Trong cấu trúc giáo dục nhà trường, nếu dạy học đảm nhận truyền thụ tri thức khoa học thì giáo dục theo nghĩa hẹp giữ vai trò trọng tâm là giáo dục tư tưởng, phẩm chất đạo đức, lối sống và hành vi văn hóa cho học sinh."
   },
   {
     "id": 128,
@@ -1661,7 +1661,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"Quá trình giáo dục diễn ra dưới những tác động phức hợp\"."
+    "explain": "Người được giáo dục cùng lúc chịu ảnh hưởng đan xen của gia đình, nhà trường, bạn bè, truyền thông và môi trường xã hội (cả tích cực lẫn tiêu cực). Do đó, quá trình giáo dục mang tính phức hợp, đòi hỏi sự phối hợp đồng bộ các lực lượng."
   },
   {
     "id": 129,
@@ -1674,7 +1674,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Quá trình giáo dục thống nhất biện chứng với quá trình dạy học\"."
+    "explain": "'Dạy chữ' là quá trình dạy học, còn 'dạy người' là quá trình giáo dục nhân cách. Câu nói khẳng định hai quá trình này không tách rời mà thống nhất biện chứng, đan xen và hỗ trợ lẫn nhau trong cùng hoạt động sư phạm."
   },
   {
     "id": 130,
@@ -1687,7 +1687,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Quá trình giáo dục mang tính cá biệt\"."
+    "explain": "Mỗi học sinh là một cá nhân độc đáo về tâm sinh lý, hoàn cảnh và kinh nghiệm sống nên không thể rập khuôn một công thức giáo dục chung cho mọi người. Điều này thể hiện rõ tính cá biệt, cụ thể của quá trình giáo dục."
   },
   {
     "id": 131,
@@ -1700,7 +1700,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Quá trình giáo dục mang tính lâu dài\"."
+    "explain": "Hình thành niềm tin, phẩm chất và thói quen hành vi bền vững, cũng như xóa bỏ thói quen xấu, không thể đạt được trong ngày một ngày hai mà diễn ra trong suốt đời người, đòi hỏi sự kiên trì lâu dài từ cả hai phía."
   },
   {
     "id": 132,
@@ -1713,7 +1713,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án A: \"Quá trình giáo dục diễn ra dưới những tác động phức hợp\"."
+    "explain": "Quá trình giáo dục không diễn ra trong môi trường khép kín mà luôn chịu sự chi phối đồng thời của nhiều nhân tố kinh tế, văn hóa, xã hội cũng như điều kiện chủ quan, khách quan đa dạng, tạo nên tính chất tác động phức hợp."
   },
   {
     "id": 133,
@@ -1726,7 +1726,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Quá trình giáo dục mang tính lâu dài\"."
+    "explain": "Sự chuyển biến về ý thức, tình cảm thành thói quen hành vi cần thời gian tích lũy và củng cố lặp đi lặp lại; do tính lâu dài này mà nhà giáo dục không thể nôn nóng, đốt cháy giai đoạn."
   },
   {
     "id": 134,
@@ -1739,7 +1739,7 @@ window.QUESTIONS = [
       "D. Tất cả các phương án trên."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Tất cả các phương án trên\"."
+    "explain": "Bản chất quá trình giáo dục được xác định dựa trên cả ba cơ sở: nhân cách hình thành qua hoạt động và giao lưu, quan hệ tương tác sư phạm giữa thầy và trò, cùng biểu hiện thực chất của nhân cách qua hành vi và thói quen."
   },
   {
     "id": 135,
@@ -1752,7 +1752,7 @@ window.QUESTIONS = [
       "D. Hành vi và thói quen hành vi có văn hóa"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Hành vi và thói quen hành vi có văn hóa\"."
+    "explain": "Nhận thức đúng đắn, tình cảm lành mạnh và thái độ phù hợp là những khâu tiền đề, nhưng thước đo và mục đích cuối cùng của quá trình giáo dục phải được hiện thực hóa thành hành vi và thói quen hành vi có văn hóa ổn định."
   },
   {
     "id": 136,
@@ -1765,7 +1765,7 @@ window.QUESTIONS = [
       "D. Cả A và C"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Người được giáo dục là chủ thể tự giác, tích cực tự giáo dục\"."
+    "explain": "Nếu người học chỉ tiếp nhận thụ động các tác động bên ngoài thì hiệu quả giáo dục chỉ mang tính hình thức. Quá trình giáo dục chỉ thực sự thành công khi chuyển hóa thành nhu cầu tự giác, tích cực tự giáo dục của chính người học."
   },
   {
     "id": 137,
@@ -1778,7 +1778,7 @@ window.QUESTIONS = [
       "D. Giáo dục – 1 hiện tượng của xã hội loài người."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Giáo dục – 1 hiện tượng của xã hội loài người\"."
+    "explain": "Xét ở cấp độ rộng nhất, sự truyền đạt và lĩnh hội kinh nghiệm lịch sử - xã hội giữa các thế hệ chính là đặc trưng bản chất phân biệt giáo dục với tư cách một hiện tượng xã hội đặc thù của loài người."
   },
   {
     "id": 138,
@@ -1791,7 +1791,7 @@ window.QUESTIONS = [
       "D. Quá trình truyền thụ kinh nghiệm xã hội và quá trình tiếp thu kinh nghiệm xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án B: \"Quá trình DH và quá trình GD\"."
+    "explain": "Quá trình sư phạm toàn vẹn được cấu thành từ hai quá trình bộ phận thống nhất chặt chẽ: quá trình dạy học (chú trọng học vấn, trí tuệ) và quá trình giáo dục theo nghĩa hẹp (chú trọng đạo đức, thái độ, hành vi)."
   },
   {
     "id": 139,
@@ -1805,7 +1805,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Quá trình gd (nghĩa hẹp)\"."
+    "explain": "Quá trình giáo dục theo nghĩa hẹp là bộ phận của quá trình sư phạm chuyên biệt hướng vào hình thành thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ, rèn luyện thể lực và các phẩm chất nhân cách ngoài nhiệm vụ truyền thụ học vấn thuần túy."
   },
   {
     "id": 140,
@@ -1817,7 +1817,7 @@ window.QUESTIONS = [
       "C. Cách thức tổ chức hoạt động GD dựa trên những hoạt động cụ thể."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Cách thức tổ chức hoạt động GD dựa trên những hoạt động cụ thể\"."
+    "explain": "Con đường giáo dục được hiểu là cách thức tổ chức quá trình giáo dục dựa trên các loại hình hoạt động cơ bản cụ thể của người học (như dạy học, lao động, hoạt động tập thể, vui chơi, nghiên cứu khoa học) để thực hiện mục tiêu đề ra."
   },
   {
     "id": 141,
@@ -1843,7 +1843,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Hoạt động tập thể vừa tạo môi trường giao lưu vừa là phương tiện sư phạm hữu hiệu để học sinh rèn luyện tinh thần kỷ luật, tính tổ chức, lòng đoàn kết và biết quan tâm, tương trợ lẫn nhau."
   },
   {
     "id": 143,
@@ -1869,7 +1869,7 @@ window.QUESTIONS = [
       "D. Tổ chức cho học sinh rút ra được thông điệp mang ý nghĩa giáo dục đối với học sinh"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Tổ chức cho học sinh rút ra được thông điệp mang ý nghĩa giáo dục đối với học sinh\"."
+    "explain": "Cốt lõi của hoạt động trải nghiệm không dừng ở việc tham gia sự kiện cho vui mà ở khâu chiêm nghiệm, phản hồi để học sinh tự rút ra bài học, giá trị và thông điệp giáo dục áp dụng vào đời sống."
   },
   {
     "id": 145,
@@ -1882,7 +1882,7 @@ window.QUESTIONS = [
       "D. Tất cả các phương án trên"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Tất cả các phương án trên\"."
+    "explain": "Kế hoạch chủ nhiệm lớp là kim chỉ nam giúp giáo viên và học sinh bám sát mục tiêu phấn đấu, giúp người giáo viên chủ động triển khai công việc khoa học, đồng thời làm cơ sở tranh thủ sự phối hợp, tư vấn từ các lực lượng giáo dục khác."
   },
   {
     "id": 146,
@@ -1895,7 +1895,7 @@ window.QUESTIONS = [
       "D. Cung cấp thông tin nghề và tư vấn nghề."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án B: \"Định hướng nghề, tư vấn nghề và tuyển chọn nghề\"."
+    "explain": "Giáo dục hướng nghiệp thực hiện đầy đủ ba nhiệm vụ liên kết nhau: định hướng nghề nghiệp giúp học sinh hiểu thế giới nghề và bản thân, tư vấn chọn nghề phù hợp, và hỗ trợ quá trình tuyển chọn nghề theo năng lực, nhu cầu xã hội."
   },
   {
     "id": 147,
@@ -1908,7 +1908,7 @@ window.QUESTIONS = [
       "D. Giáo dục kỹ năng thông qua hoạt động ngoại khóa"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án B: \"Giáo dục sức khỏe sinh sản thông qua hoạt động ngoại khóa\"."
+    "explain": "Chủ đề 'Tuổi dậy thì' tập trung vào những biến đổi tâm sinh lý, giới tính và cách tự chăm sóc, bảo vệ bản thân ở tuổi vị thành niên; hình thức tọa đàm ngoài giờ lên lớp thể hiện rõ nội dung giáo dục sức khỏe sinh sản qua hoạt động ngoại khóa."
   },
   {
     "id": 148,
@@ -1921,7 +1921,7 @@ window.QUESTIONS = [
       "D. Chương trình Hoạt động trải nghiệm, Hoạt động trải nghiệm và hướng nghiệp là môn học độc lập với các chương trình môn học khác"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án A: \"Chương trình Hoạt động trải nghiệm và Hoạt động trải nghiệm hướng nghiệp sử dụng kiến thức, kĩ năng của các môn học và lĩnh vực giáo dục khác nhau\"."
+    "explain": "Trong Chương trình GDPT 2018, Hoạt động trải nghiệm, hướng nghiệp là hoạt động giáo dục bắt buộc có tính tích hợp cao, huy động và vận dụng kiến thức, kỹ năng từ nhiều môn học khác nhau vào giải quyết các tình huống thực tiễn."
   },
   {
     "id": 149,
@@ -1934,7 +1934,7 @@ window.QUESTIONS = [
       "D. Lập hồ sơ chủ nhiệm lớp"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án C: \"Tìm hiểu và nắm vững đối tượng giáo dục\"."
+    "explain": "Việc trò chuyện trực tiếp với học sinh và thăm hỏi gia đình nhằm thu thập thông tin về hoàn cảnh, đặc điểm tâm lý, năng lực của từng em thuộc khâu đầu tiên và rất quan trọng là tìm hiểu, nắm vững đối tượng giáo dục."
   },
   {
     "id": 150,
@@ -1947,7 +1947,7 @@ window.QUESTIONS = [
       "D. tinh thần trách nhiệm của đội ngũ cán bộ lớp và giáo viên chủ nhiệm"
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án B: \"bầu không khí lớp thân thiện, thấu hiểu và chia sẻ\"."
+    "explain": "Sự đoàn kết của một tập thể lớp không chỉ nằm ở năng lực của giáo viên hay cán bộ lớp mà thể hiện trực tiếp qua mối quan hệ gắn bó giữa các thành viên, tạo nên bầu không khí tâm lý thân thiện, thấu hiểu và sẵn sàng chia sẻ."
   },
   {
     "id": 151,
@@ -1960,7 +1960,7 @@ window.QUESTIONS = [
       "D. chỉ cần theo dõi học sinh trong quá trình chủ nhiệm"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án A: \"kết hợp sử dụng nhiều phương pháp với nhau\"."
+    "explain": "Mỗi phương pháp tìm hiểu học sinh (quan sát, đàm thoại, nghiên cứu hồ sơ, điều tra...) đều có ưu điểm và giới hạn riêng. Vì vậy, giáo viên chủ nhiệm phải kết hợp đa dạng nhiều phương pháp để thu nhận thông tin khách quan, toàn diện."
   },
   {
     "id": 152,
@@ -1973,7 +1973,7 @@ window.QUESTIONS = [
       "D. Tất cả các nguyên tắc trên."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án C: \"Nguyên tắc đảm bảo tính khả thi\"."
+    "explain": "Xuất phát từ việc đánh giá sát đúng đặc điểm học sinh, nguồn lực cũng như thuận lợi và khó khăn thực tế của lớp giúp các chỉ tiêu, biện pháp đề ra phù hợp điều kiện thực hiện, qua đó đảm bảo tính khả thi của kế hoạch."
   },
   {
     "id": 153,
@@ -1986,7 +1986,7 @@ window.QUESTIONS = [
       "D. hoạt động hướng đến tự nhiên"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án A: \"giáo dục hướng nghiệp\"."
+    "explain": "Ở cấp THPT, khi học sinh đứng trước ngưỡng cửa lựa chọn con đường sau phổ thông, chương trình tăng cường mạch nội dung giáo dục hướng nghiệp giúp các em đánh giá sở trường, hứng thú và chuẩn bị phẩm chất, năng lực cho nghề nghiệp tương lai."
   },
   {
     "id": 154,
@@ -1999,7 +1999,7 @@ window.QUESTIONS = [
       "D. Thu thập, xử lý thông tin, xác định các nhiệm vụ trọng tâm. Xác định các biện pháp thực hiện Xây dựng yêu cầu và các chỉ tiêu. Dự kiến phân chia công việc và bố trí thời gian thực hiện"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án A: \"Thu thập xử lý thông tin, Xây dựng yêu cầu và các chỉ tiêu. Xác định các nhiệm vụ trọng tâm; Xác định các biện pháp thực hiện. Dự kiến phân chia công việc và bố trí thời gian thực hiện\"."
+    "explain": "Quy trình lập dự thảo kế hoạch chủ nhiệm đi từ cơ sở thực tiễn (thu thập, xử lý thông tin), đến định hướng đầu ra (xây dựng yêu cầu, chỉ tiêu và xác định nhiệm vụ trọng tâm), sau cùng mới đề ra biện pháp và phân công lịch trình thực hiện."
   },
   {
     "id": 155,
@@ -2012,7 +2012,7 @@ window.QUESTIONS = [
       "D. Đặc điểm tình hình kinh tế - văn hoá - xã hội của địa phương"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Đặc điểm tình hình kinh tế - văn hoá - xã hội của địa phương\"."
+    "explain": "Đặc điểm kinh tế - văn hóa - xã hội của địa phương là bối cảnh môi trường vĩ mô tồn tại độc lập bên ngoài mỗi cá nhân học sinh, thuộc nhóm yếu tố khách quan tác động đến nếp sống và việc học tập mà giáo viên cần nắm bắt."
   },
   {
     "id": 156,
@@ -2025,7 +2025,7 @@ window.QUESTIONS = [
       "D. Tất cả phương án trên"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Tất cả phương án trên\"."
+    "explain": "Trong dạy học phát huy tính tích cực của người học, vai trò chủ đạo của giáo viên bao trọn chu trình sư phạm: từ thiết kế nhiệm vụ học tập phù hợp, tổ chức hướng dẫn thực hiện đến gợi mở, động viên học sinh hoàn thành nhiệm vụ."
   },
   {
     "id": 157,
@@ -2038,7 +2038,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học đại cương (Chủ đề 5: Hoạt động trải nghiệm, Hướng nghiệp & Công tác chủ nhiệm lớp), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Đánh giá kết quả dạy học phải bám sát mục tiêu đào tạo làm thước đo chuẩn, kết hợp chặt chẽ giữa định lượng và định tính, đồng thời phản ánh đúng diễn biến quá trình giảng dạy để kịp thời điều chỉnh nâng cao chất lượng."
   },
   {
     "id": 158,
@@ -2050,7 +2050,7 @@ window.QUESTIONS = [
       "C. Cả a, b"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 4: Quá trình giáo dục (nghĩa hẹp), Nguyên tắc & Phương pháp giáo dục), đáp án chính xác là phương án C: \"Cả a, b\"."
+    "explain": "Chức năng trội của quá trình giáo dục theo nghĩa hẹp bao gồm việc hình thành các phẩm chất thế giới quan, chính trị, đạo đức, thẩm mỹ song song với việc xây dựng hệ thống niềm tin, lý tưởng, động cơ, thái độ, tính cách và thói quen hành vi."
   },
   {
     "id": 159,
@@ -2063,7 +2063,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 1: Những vấn đề chung về Giáo dục & Giáo dục học), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Là chủ thể nhận thức, người học không tiếp thu thụ động mà lĩnh hội tri thức, kỹ năng một cách có ý thức, độc lập, sáng tạo, đồng thời tự hình thành cho mình năng lực và thái độ học tập tích cực, đúng đắn."
   },
   {
     "id": 160,
@@ -2076,7 +2076,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 2: Giáo dục và sự phát triển nhân cách), đáp án chính xác là phương án D: \"Cả a, b, c\"."
+    "explain": "Thông qua giáo dục đặc biệt với phương pháp và phương tiện phù hợp (như chữ nổi Braille, ngôn ngữ ký hiệu), giáo dục giúp trẻ khiếm thị, khiếm thính hoặc câm khắc phục khiếm khuyết sinh học, phát triển trí tuệ và hòa nhập xã hội."
   },
   {
     "id": 161,
@@ -2089,6 +2089,6 @@ window.QUESTIONS = [
       "D. Chuẩn bị cho học sinh tham gia các kỳ thi quốc tế."
     ],
     "correctIndex": 1,
-    "explain": "Theo giáo trình Giáo dục học (Chủ đề 3: Mục đích, Mục tiêu, Nội dung & Hệ thống giáo dục), đáp án chính xác là phương án B: \"Giúp học sinh phát triển toàn diện về đạo đức, trí tuệ, thể chất, thẩm mỹ và các kỹ năng cơ bản\"."
+    "explain": "Giáo dục phổ thông nhằm đặt nền tảng phát triển toàn diện cho học sinh về đạo đức, trí tuệ, thể chất, thẩm mỹ và kỹ năng cơ bản để học lên hoặc đi vào cuộc sống lao động, không thiên về đào tạo chuyên sâu."
   }
 ];
