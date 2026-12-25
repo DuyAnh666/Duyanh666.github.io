@@ -2,7 +2,7 @@ window.COURSE = {
     title: 'Triết học Mác - Lênin',
     unit: 'đề ôn tập',
     banner: {
-        desc: 'Hệ thống 677 câu hỏi trắc nghiệm bao quát đầy đủ 3 chương, chia thành 25 đề ôn tập theo từng chương và đề thi thử kết thúc học phần chuẩn 40 câu trong 50 phút.'
+        desc: 'Hệ thống 677 câu hỏi trắc nghiệm bao quát đầy đủ 3 chương, chia thành 25 đề ôn tập theo chuyên đề và đề thi thử kết thúc học phần chuẩn 40 câu trong 50 phút.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Triết học Mác - Lênin',
@@ -30,152 +30,152 @@ window.COURSE = {
         {
             id: 'c1_d1',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 1: Khái lược về Triết học và nguồn gốc ra đời',
-            desc: 'Khái niệm triết học, nguồn gốc nhận thức - xã hội và vai trò của triết học trong đời sống xã hội.'
+            title: 'Chương 1 - Đề 1: Nguồn gốc, đối tượng và thế giới quan triết học',
+            desc: 'Sự ra đời của triết học, đối tượng nghiên cứu qua các thời kỳ lịch sử và hạt nhân lý luận của thế giới quan.'
         },
         {
             id: 'c1_d2',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 2: Vấn đề cơ bản của Triết học, duy vật và duy tâm',
-            desc: 'Hai mặt của vấn đề cơ bản triết học, các trường phái chủ nghĩa duy vật, duy tâm và phương pháp biện chứng - siêu hình.'
+            title: 'Chương 1 - Đề 2: Vấn đề cơ bản của triết học và hai phương pháp tư duy',
+            desc: 'Hai mặt của vấn đề cơ bản triết học, nhất nguyên - nhị nguyên luận và sự đối lập giữa biện chứng với siêu hình.'
         },
         {
             id: 'c1_d3',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 3: Sự ra đời và phát triển của Triết học Mác',
-            desc: 'Điều kiện kinh tế - xã hội, nguồn gốc lý luận, tiền đề khoa học tự nhiên và bước ngoặt cách mạng của Triết học Mác.'
+            title: 'Chương 1 - Đề 3: Điều kiện ra đời và các tác phẩm kinh điển của Triết học Mác',
+            desc: 'Bối cảnh lịch sử, bước chuyển lập trường của C. Mác - Ph. Ăngghen và giá trị các tác phẩm kinh điển như Bộ Tư bản.'
         },
         {
             id: 'c1_d4',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 4: Giai đoạn V.I. Lênin phát triển Triết học Mác',
-            desc: 'Bối cảnh lịch sử cuối thế kỷ XIX đầu thế kỷ XX và đóng góp của V.I. Lênin trong việc bảo vệ, phát triển Triết học Mác.'
+            title: 'Chương 1 - Đề 4: V.I. Lênin bảo vệ và phát triển Triết học Mác',
+            desc: 'Những đóng góp lý luận của V.I. Lênin trong giai đoạn chủ nghĩa đế quốc và cuộc đấu tranh chống chủ nghĩa duy tâm.'
         },
         {
             id: 'c1_d5',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 5: Đối tượng, chức năng và vai trò của Triết học Mác - Lênin',
-            desc: 'Mối quan hệ giữa Triết học Mác - Lênin với các khoa học cụ thể và chức năng thế giới quan, phương pháp luận.'
+            title: 'Chương 1 - Đề 5: Chức năng phương pháp luận và vai trò thời đại của Triết học Mác - Lênin',
+            desc: 'Quan hệ giữa triết học với các khoa học cụ thể, bản chất phương pháp luận và vai trò trong bối cảnh toàn cầu hóa.'
         },
         {
             id: 'c1_d6',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 6: Ôn tập tổng hợp Chương 1 (Phần 1)',
-            desc: 'Hệ thống câu hỏi tổng hợp về lịch sử khái niệm triết học phương Đông - phương Tây và vấn đề cơ bản của triết học.'
+            title: 'Chương 1 - Đề 6: Triết học phương Đông - phương Tây và lập trường thế giới quan',
+            desc: 'Quan niệm triết học ở Ấn Độ, Trung Hoa, Hy Lạp cổ đại, triết học tự nhiên và cơ sở của thế giới quan khoa học.'
         },
         {
             id: 'c1_d7',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 7: Ôn tập tổng hợp Chương 1 (Phần 2)',
-            desc: 'Hệ thống câu hỏi chuyên sâu về các hình thức chủ nghĩa duy vật, duy tâm, thuyết khả tri và bất khả tri.'
+            title: 'Chương 1 - Đề 7: Chủ nghĩa duy vật, duy tâm và phép biện chứng cổ điển Đức',
+            desc: 'Các hình thức lịch sử của chủ nghĩa duy vật, duy tâm, thuyết khả tri - bất khả tri và đóng góp của triết học Hegel.'
         },
         {
             id: 'c1_d8',
             chapter: 'chuong1',
-            title: 'Chương 1 - Đề 8: Ôn tập tổng hợp Chương 1 (Phần 3)',
-            desc: 'Hệ thống câu hỏi về tiền đề lý luận, thực tiễn và giá trị thời đại của Triết học Mác - Lênin.'
+            title: 'Chương 1 - Đề 8: Tiền đề khoa học tự nhiên, xã hội và bước ngoặt cách mạng',
+            desc: 'Ba phát minh lớn của khoa học tự nhiên, kế thừa chọn lọc tư tưởng nhân loại và biện chứng khách quan - chủ quan.'
         },
         {
             id: 'c2_d1',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 1: Vật chất và các quan niệm về vật chất',
-            desc: 'Quan niệm của chủ nghĩa duy vật cổ đại, cận đại, cuộc cách mạng vật lý và định nghĩa vật chất của V.I. Lênin.'
+            title: 'Chương 2 - Đề 1: Phạm trù vật chất và cuộc cách mạng trong vật lý học',
+            desc: 'Các quan niệm trước Mác về vật chất, cuộc khủng hoảng vật lý học cuối thế kỷ XIX và thực tại khách quan.'
         },
         {
             id: 'c2_d2',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 2: Vận động, không gian, thời gian và tính thống nhất vật chất',
-            desc: 'Phương thức tồn tại của vật chất, các hình thức vận động cơ bản, đứng im và tính thống nhất vật chất của thế giới.'
+            title: 'Chương 2 - Đề 2: Vận động, không gian, thời gian và tính thống nhất thế giới',
+            desc: 'Phương thức và hình thức tồn tại của vật chất, mối quan hệ giữa vận động - đứng im và tính thống nhất vật chất.'
         },
         {
             id: 'c2_d3',
             chapter: 'chuong2',
             title: 'Chương 2 - Đề 3: Nguồn gốc, bản chất và kết cấu của ý thức',
-            desc: 'Nguồn gốc tự nhiên - xã hội, bản chất phản ánh năng động sáng tạo và các yếu tố cấu thành ý thức.'
+            desc: 'Bộ óc người, phản ánh năng động sáng tạo, kết cấu ý thức - tiềm thức - vô thức và vai trò nhân tố chủ quan.'
         },
         {
             id: 'c2_d4',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 4: Mối quan hệ vật chất - ý thức và ý nghĩa phương pháp luận',
-            desc: 'Vai trò quyết định của vật chất, tính độc lập tương đối của ý thức và nguyên tắc tôn trọng khách quan.'
+            title: 'Chương 2 - Đề 4: Quan hệ vật chất - ý thức và nguyên lý về sự phát triển',
+            desc: 'Nguyên tắc xuất phát từ thực tế khách quan, đối tượng phép biện chứng và quan điểm phát triển trong thực tiễn.'
         },
         {
             id: 'c2_d5',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 5: Hai nguyên lý và các cặp phạm trù cơ bản',
-            desc: 'Nguyên lý mối liên hệ phổ biến, nguyên lý phát triển và 6 cặp phạm trù cơ bản của phép biện chứng duy vật.'
+            title: 'Chương 2 - Đề 5: Sáu cặp phạm trù cơ bản của phép biện chứng duy vật',
+            desc: 'Cái riêng - cái chung, nguyên nhân - kết quả, tất nhiên - ngẫu nhiên, nội dung - hình thức, bản chất - hiện tượng, khả năng - hiện thực.'
         },
         {
             id: 'c2_d6',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 6: Các quy luật cơ bản của phép biện chứng duy vật',
-            desc: 'Quy luật lượng - chất, quy luật mâu thuẫn và quy luật phủ định của phủ định.'
+            title: 'Chương 2 - Đề 6: Ba quy luật cơ bản của phép biện chứng và vai trò thực tiễn',
+            desc: 'Quy luật lượng - chất, quy luật thống nhất và đấu tranh các mặt đối lập, quy luật phủ định của phủ định.'
         },
         {
             id: 'c2_d7',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 7: Lý luận nhận thức duy vật biện chứng',
-            desc: 'Thực tiễn và vai trò của thực tiễn đối với nhận thức, các giai đoạn của quá trình nhận thức và chân lý.'
+            title: 'Chương 2 - Đề 7: Lý luận nhận thức, các giai đoạn nhận thức và chân lý',
+            desc: 'Chủ thể - khách thể nhận thức, trực quan sinh động đến tư duy trừu tượng, tiêu chuẩn thực tiễn và các tính chất của chân lý.'
         },
         {
             id: 'c2_d8',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 8: Ôn tập tổng hợp Chương 2 (Phần 1)',
-            desc: 'Bộ câu hỏi tổng hợp chuyên sâu về phạm trù vật chất, định nghĩa của Lênin và phương thức tồn tại của vật chất.'
+            title: 'Chương 2 - Đề 8: Định nghĩa vật chất của Lênin và nguyên tắc tôn trọng khách quan',
+            desc: 'Phương pháp định nghĩa đặc biệt của V.I. Lênin, ý nghĩa khoa học và vận dụng mối quan hệ vật chất - ý thức.'
         },
         {
             id: 'c2_d9',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 9: Ôn tập tổng hợp Chương 2 (Phần 2)',
-            desc: 'Bộ câu hỏi tổng hợp về lịch sử quan niệm vật chất, vận động, không gian - thời gian và mối quan hệ biện chứng.'
+            title: 'Chương 2 - Đề 9: Lịch sử quan niệm vật chất và năm hình thức vận động cơ bản',
+            desc: 'Đặc điểm quan niệm vật chất thời cổ đại - cận đại, phân loại năm hình thức vận động của Ph. Ăngghen và nguồn gốc ý thức.'
         },
         {
             id: 'c2_d10',
             chapter: 'chuong2',
-            title: 'Chương 2 - Đề 10: Ôn tập tổng hợp Chương 2 (Phần 3)',
-            desc: 'Bộ câu hỏi tổng hợp về nguồn gốc xã hội của ý thức, lao động, ngôn ngữ và phép biện chứng duy vật.'
+            title: 'Chương 2 - Đề 10: Nguồn gốc xã hội của ý thức và hai nguyên lý phép biện chứng',
+            desc: 'Vai trò quyết định của lao động và ngôn ngữ, nguyên lý mối liên hệ phổ biến và quan điểm toàn diện, lịch sử - cụ thể.'
         },
         {
             id: 'c3_d1',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 1: Sản xuất vật chất và hình thái kinh tế - xã hội',
-            desc: 'Vai trò của sản xuất vật chất, biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng, tiến trình lịch sử - tự nhiên.'
+            title: 'Chương 3 - Đề 1: Sản xuất vật chất và cơ sở hạ tầng - kiến trúc thượng tầng',
+            desc: 'Vai trò nền tảng của sản xuất vật chất, kết cấu cơ sở hạ tầng - kiến trúc thượng tầng và hình thái kinh tế - xã hội.'
         },
         {
             id: 'c3_d2',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 2: Lực lượng sản xuất và quan hệ sản xuất',
-            desc: 'Kết cấu lực lượng sản xuất, quan hệ sản xuất và quy luật quan hệ sản xuất phù hợp với trình độ phát triển LLSX.'
+            title: 'Chương 3 - Đề 2: Quy luật lực lượng sản xuất và quan hệ sản xuất',
+            desc: 'Cấu trúc lực lượng sản xuất, quan hệ sản xuất và quy luật cơ bản chi phối sự vận động, phát triển của xã hội.'
         },
         {
             id: 'c3_d3',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 3: Giai cấp và đấu tranh giai cấp',
-            desc: 'Định nghĩa giai cấp của V.I. Lênin, nguồn gốc hình thành và vai trò động lực của đấu tranh giai cấp.'
+            title: 'Chương 3 - Đề 3: Giai cấp, đấu tranh giai cấp và thời kỳ quá độ ở Việt Nam',
+            desc: 'Định nghĩa giai cấp của V.I. Lênin, các hình thức đấu tranh giai cấp và đặc điểm đấu tranh giai cấp ở Việt Nam hiện nay.'
         },
         {
             id: 'c3_d4',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 4: Dân tộc và các hình thức cộng đồng người',
-            desc: 'Thị tộc, bộ lạc, bộ tộc, dân tộc và mối quan hệ biện chứng giữa giai cấp - dân tộc - nhân loại.'
+            title: 'Chương 3 - Đề 4: Các hình thức cộng đồng người và vấn đề dân tộc',
+            desc: 'Tiến trình thị tộc - bộ lạc - bộ tộc - dân tộc, đặc trưng dân tộc Việt Nam và quan hệ giai cấp - dân tộc - nhân loại.'
         },
         {
             id: 'c3_d5',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 5: Nhà nước và cách mạng xã hội',
-            desc: 'Nguồn gốc, bản chất, chức năng của nhà nước và nguồn gốc, bản chất, phương pháp của cách mạng xã hội.'
+            title: 'Chương 3 - Đề 5: Nhà nước, cách mạng xã hội và cải cách xã hội',
+            desc: 'Bản chất, chức năng của nhà nước, điều kiện khách quan - chủ quan và phương pháp tiến hành cách mạng xã hội.'
         },
         {
             id: 'c3_d6',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 6: Ý thức xã hội và tồn tại xã hội',
-            desc: 'Kết cấu tồn tại xã hội, ý thức xã hội, các hình thái ý thức xã hội và tính độc lập tương đối của ý thức xã hội.'
+            title: 'Chương 3 - Đề 6: Ý thức xã hội, tồn tại xã hội và hiện tượng tha hóa lao động',
+            desc: 'Mối quan hệ biện chứng giữa tồn tại xã hội với ý thức xã hội, tính độc lập tương đối và nguyên nhân tha hóa lao động.'
         },
         {
             id: 'c3_d7',
             chapter: 'chuong3',
-            title: 'Chương 3 - Đề 7: Triết học về con người, cá nhân và quần chúng nhân dân',
-            desc: 'Bản chất con người, hiện tượng tha hóa, vai trò sáng tạo lịch sử của quần chúng nhân dân và lãnh tụ.'
+            title: 'Chương 3 - Đề 7: Bản chất con người, quần chúng nhân dân và xây dựng con người Việt Nam',
+            desc: 'Vai trò sáng tạo lịch sử của quần chúng nhân dân, quan hệ cá nhân - xã hội và định hướng phát triển con người Việt Nam.'
         }
     ]
 };
