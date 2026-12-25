@@ -216,16 +216,17 @@
                 <div class="filter-counter" id="filter-counter"></div>
             </div>`;
         }
-        if (FILTERS.length === 1 && FILTERS[0].options.length <= 5) {
+        if (FILTERS.length === 1 && FILTERS[0].options.length <= 8) {
             const f = FILTERS[0];
             const currentVal = activeFilterValues[f.id] || f.defaultValue || 'all';
             const items = f.target === 'question' && f.defaultValue
                 ? [...f.options, { value: 'all', label: f.all }]
                 : [{ value: 'all', label: f.all }, ...f.options];
             const pillsHtml = items.map(o => {
-                const shortLabel = filterOptionLabel(f, o).replace(/:\s+.*(\(\d+ đề\))$/, ' $1');
+                const fullLabel = filterOptionLabel(f, o);
+                const shortLabel = o.shortLabel || fullLabel.replace(/:\s+.*(\(\d+ đề\))$/, ' $1');
                 const active = o.value === currentVal ? ' active' : '';
-                return `<button type="button" class="cat-tab${active}" data-filter-id="${esc(f.id)}" data-filter-val="${esc(o.value)}" onclick="Quiz.setFilter('${esc(f.id)}', '${esc(o.value)}')">${esc(shortLabel)}</button>`;
+                return `<button type="button" class="cat-tab${active}" title="${esc(fullLabel)}" data-filter-id="${esc(f.id)}" data-filter-val="${esc(o.value)}" onclick="Quiz.setFilter('${esc(f.id)}', '${esc(o.value)}')">${esc(shortLabel)}</button>`;
             }).join('');
             return `
             <div class="topics-section-bar topics-section-bar-tabs">

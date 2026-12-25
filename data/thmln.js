@@ -2172,7 +2172,7 @@ window.QUESTIONS = [
   {
     "id": 156,
     "chapter": "chuong1",
-    "category": "c1_d6",
+    "category": "c1_d2",
     "question": "Vai trò và giá trị của thế giới quan được thể hiện trên hai phương diện chủ yếu nào?",
     "options": [
       "A. Trên phương diện nhận thức lý luận.",
@@ -2186,7 +2186,7 @@ window.QUESTIONS = [
   {
     "id": 157,
     "chapter": "chuong1",
-    "category": "c1_d6",
+    "category": "c1_d1",
     "question": "Nền triết học cổ đại nào hiểu triết học với nghĩa \"chiêm ngưỡng\" (Darshana), hàm ý là tri thức dựa trên lý trí dẫn dắt con người tới lẽ phải?",
     "options": [
       "A. Triết học Trung Quốc cổ đại.",
@@ -2620,7 +2620,7 @@ window.QUESTIONS = [
   {
     "id": 188,
     "chapter": "chuong1",
-    "category": "c1_d7",
+    "category": "c1_d4",
     "question": "Những nhận định nào sau đây phản ánh đúng đóng góp nổi bật và vị trí lịch sử của phép biện chứng duy tâm cổ điển Đức?",
     "options": [
       "A. Xây dựng được một hệ thống lôgic chặt chẽ, trong đó hầu hết các nguyên lý, quy luật cơ bản của phép biện chứng về mối liên hệ phổ biến, vận động và phát triển đã được trình bày thống nhất.",
@@ -2634,7 +2634,7 @@ window.QUESTIONS = [
   {
     "id": 189,
     "chapter": "chuong1",
-    "category": "c1_d7",
+    "category": "c1_d3",
     "question": "Ở Tây Âu, lối tư duy theo phương pháp siêu hình đã chi phối đời sống triết học chủ yếu trong khoảng thời gian nào?",
     "options": [
       "A. Từ thế kỷ X đến thế kỷ XI.",
@@ -3068,7 +3068,7 @@ window.QUESTIONS = [
   {
     "id": 220,
     "chapter": "chuong1",
-    "category": "c1_d8",
+    "category": "c1_d5",
     "question": "Xác định đối tượng nghiên cứu đặc thù của triết học Mác - Lênin:",
     "options": [
       "A. Mọi quy luật cụ thể vận hành trong thế giới nói chung.",
@@ -5926,7 +5926,7 @@ window.QUESTIONS = [
   {
     "id": 424,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d7",
     "question": "Trong phép biện chứng duy vật, phạm trù chất của sự vật được định nghĩa như thế nào?",
     "options": [
       "A. Là đặc điểm tồn tại tách rời bên ngoài sự vật và lệ thuộc vào ý thức con người.",
@@ -5940,7 +5940,7 @@ window.QUESTIONS = [
   {
     "id": 425,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d6",
     "question": "Hãy chọn cụm từ đúng nhất để hoàn chỉnh luận điểm kinh điển của C. Mác: “Ý thức chẳng qua là … được di chuyển vào trong đầu óc con người và được cải biến đi ở trong đó”.",
     "options": [
       "A. Vật chất.",
@@ -5954,7 +5954,7 @@ window.QUESTIONS = [
   {
     "id": 426,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d5",
     "question": "Hoàn thiện định nghĩa nổi tiếng của V.I. Lênin bằng cách chọn từ thích hợp điền vào các chỗ trống: “Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong …, được … của chúng ta chép lại, chụp lại, phản ánh và tồn tại không lệ thuộc vào …”.",
     "options": [
       "A. Ý thức.",
@@ -5968,7 +5968,7 @@ window.QUESTIONS = [
   {
     "id": 427,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d4",
     "question": "Khi phân tích kết cấu của ý thức theo chiều ngang (các yếu tố cơ bản hợp thành), ý thức bao gồm những thành tố nào?",
     "options": [
       "A. Tri thức, tình cảm và ý chí.",
@@ -5982,7 +5982,7 @@ window.QUESTIONS = [
   {
     "id": 428,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d3",
     "question": "Xét một cách khái quát theo triết học Mác - Lênin, sự hình thành của ý thức bắt nguồn từ hai nhóm yếu tố cơ bản nào?",
     "options": [
       "A. Nguồn gốc tự nhiên và yếu tố ngôn ngữ đơn lẻ.",
@@ -5996,7 +5996,7 @@ window.QUESTIONS = [
   {
     "id": 429,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d2",
     "question": "Chủ trương của Đảng Cộng sản Việt Nam: “Mọi đường lối, chủ trương của Đảng phải xuất phát từ thực tế, tôn trọng quy luật khách quan” được xây dựng trực tiếp trên cơ sở lý luận nào?",
     "options": [
       "A. Nguyên lý về mối liên hệ phổ biến.",
@@ -6010,7 +6010,7 @@ window.QUESTIONS = [
   {
     "id": 430,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d1",
     "question": "Vì ý thức mang bản chất xã hội, nếu thiếu phương tiện giao tiếp xã hội là ngôn ngữ thì sự tồn tại của ý thức sẽ ra sao?",
     "options": [
       "A. Ý thức không thể hình thành và cũng không thể vận động cơ học được.",
@@ -6024,7 +6024,7 @@ window.QUESTIONS = [
   {
     "id": 431,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d4",
     "question": "Tục ngữ Việt Nam có câu “Có thực mới vực được đạo”; xét dưới góc độ triết học Mác - Lênin, câu nói này phản ánh nội dung nào?",
     "options": [
       "A. Vật chất giữ vai trò quyết định đối với ý thức.",
@@ -6038,7 +6038,7 @@ window.QUESTIONS = [
   {
     "id": 432,
     "chapter": "chuong2",
-    "category": "c2_d8",
+    "category": "c2_d3",
     "question": "Dựa trên thành tựu khoa học tự nhiên và xã hội, Ph. Ăngghen đã phân chia vận động của vật chất thành bao nhiêu hình thức cơ bản?",
     "options": [
       "A. 2 hình thức.",
@@ -6472,7 +6472,7 @@ window.QUESTIONS = [
   {
     "id": 463,
     "chapter": "chuong2",
-    "category": "c2_d9",
+    "category": "c2_d5",
     "question": "Hạn chế mang tính lịch sử của các nhà triết học duy vật cổ đại khi bàn về vật chất là gì?",
     "options": [
       "A. Đồng nhất phạm trù vật chất với một hoặc một số dạng vật thể cụ thể, cảm tính.",
@@ -6486,7 +6486,7 @@ window.QUESTIONS = [
   {
     "id": 464,
     "chapter": "chuong2",
-    "category": "c2_d9",
+    "category": "c2_d4",
     "question": "Hãy chọn mệnh đề phản ánh đúng quy luật liên hệ giữa các hình thức vận động của vật chất:",
     "options": [
       "A. Các hình thức vận động của vật chất tồn tại cô lập, không tác động qua lại.",
@@ -6500,7 +6500,7 @@ window.QUESTIONS = [
   {
     "id": 465,
     "chapter": "chuong2",
-    "category": "c2_d9",
+    "category": "c2_d3",
     "question": "Khẳng định “vật chất tự thân vận động” trong chủ nghĩa duy vật biện chứng mang hàm ý gì?",
     "options": [
       "A. Vận động bắt nguồn từ sự tác động qua lại giữa các yếu tố, mặt đối lập cấu thành sự vật.",
@@ -6514,7 +6514,7 @@ window.QUESTIONS = [
   {
     "id": 466,
     "chapter": "chuong2",
-    "category": "c2_d9",
+    "category": "c2_d2",
     "question": "Yếu tố hợp lý và đúng đắn nhất trong cách tiếp cận về vật chất của các nhà triết học duy vật cổ đại là gì?",
     "options": [
       "A. Xuất phát từ chính thế giới vật chất khách quan và kinh nghiệm thực tiễn để lý giải nguồn gốc thế giới.",
@@ -6528,7 +6528,7 @@ window.QUESTIONS = [
   {
     "id": 467,
     "chapter": "chuong2",
-    "category": "c2_d9",
+    "category": "c2_d1",
     "question": "Đặc điểm chung phổ biến trong quan niệm về vật chất của hầu hết các trường phái duy vật thời cổ đại là gì?",
     "options": [
       "A. Đồng nhất vật chất với các dạng vật thể cụ thể cảm tính hoặc thuộc tính phổ biến của vật thể.",
@@ -6962,7 +6962,7 @@ window.QUESTIONS = [
   {
     "id": 498,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d4",
     "question": "Chủ nghĩa duy tâm lý giải nguồn gốc của sự phát triển ở các sự vật, hiện tượng trong thế giới theo hướng nào?",
     "options": [
       "A. Xem phát triển đơn thuần là sự tăng giảm về lượng mà không làm biến đổi về chất.",
@@ -6976,7 +6976,7 @@ window.QUESTIONS = [
   {
     "id": 499,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d3",
     "question": "Triết học Mác - Lênin khái quát bản chất của ý thức thông qua những luận điểm cơ bản nào?",
     "options": [
       "A. Là sự phản ánh năng động, sáng tạo hiện thực khách quan vào trong bộ óc con người.",
@@ -6990,7 +6990,7 @@ window.QUESTIONS = [
   {
     "id": 500,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d2",
     "question": "Theo quan điểm của phép biện chứng duy vật, phạm vi tồn tại của các mối liên hệ bao trùm những lĩnh vực nào?",
     "options": [
       "A. Lĩnh vực giới tự nhiên.",
@@ -7004,7 +7004,7 @@ window.QUESTIONS = [
   {
     "id": 501,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d1",
     "question": "Luận điểm nổi tiếng của V.I. Lênin phân biệt hai quan niệm cơ bản về sự phát triển — một bên coi phát triển chỉ là sự tăng giảm, lặp lại, còn một bên coi phát triển là sự thống nhất của các mặt đối lập — được trích từ tác phẩm nào?",
     "options": [
       "A. Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
@@ -7018,7 +7018,7 @@ window.QUESTIONS = [
   {
     "id": 502,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d7",
     "question": "Trong hệ thống phạm trù của triết học Mác - Lênin, khái niệm “phát triển” được định nghĩa chính xác là gì?",
     "options": [
       "A. Mọi hình thức vận động nói chung của vật chất.",
@@ -7032,7 +7032,7 @@ window.QUESTIONS = [
   {
     "id": 503,
     "chapter": "chuong2",
-    "category": "c2_d10",
+    "category": "c2_d6",
     "question": "Nhận định nào dưới đây phản ánh đúng quan niệm siêu hình về sự phát triển?",
     "options": [
       "A. Sự phát triển do ý chí của Thượng đế sắp đặt.",

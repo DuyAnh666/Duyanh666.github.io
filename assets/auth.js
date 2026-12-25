@@ -30,7 +30,7 @@
                 {
                     id: 'thmln',
                     href: 'thmln.html',
-                    meta: '3 chương • 677 câu',
+                    meta: '25 đề • 677 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Triết học Mác - Lênin',
                     desc: 'Hệ thống 677 câu hỏi về khái luận triết học, chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử chia thành 25 đề ôn tập.'
@@ -38,7 +38,7 @@
                 {
                     id: 'tthcm',
                     href: 'tthcm.html',
-                    meta: '6 chương • 400 câu',
+                    meta: '22 đề • 600 câu',
                     examSpec: '40 câu / 60 phút',
                     title: 'Tư tưởng Hồ Chí Minh',
                     desc: 'Tìm hiểu hệ thống quan điểm của Hồ Chí Minh về cách mạng Việt Nam, độc lập dân tộc, chủ nghĩa xã hội, đạo đức và con người.'
@@ -46,7 +46,7 @@
                 {
                     id: 'ktct',
                     href: 'ktct.html',
-                    meta: '6 chương • 948 câu',
+                    meta: '34 đề • 948 câu',
                     examSpec: '40 câu / 60 phút',
                     title: 'Kinh tế chính trị Mác - Lênin',
                     desc: 'Nghiên cứu các quy luật kinh tế, quan hệ sản xuất, giá trị thặng dư và sự vận động của nền kinh tế thị trường.'
@@ -54,7 +54,7 @@
                 {
                     id: 'cnxhkh',
                     href: 'cnxhkh.html',
-                    meta: '7 chương • 400 câu',
+                    meta: '21 đề • 600 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Chủ nghĩa xã hội khoa học',
                     desc: 'Tìm hiểu những nguyên lý cơ bản về chủ nghĩa xã hội, giai cấp công nhân và quá trình xây dựng xã hội xã hội chủ nghĩa.'
@@ -62,7 +62,7 @@
                 {
                     id: 'lsd',
                     href: 'lsd.html',
-                    meta: '3 chương • 450 câu',
+                    meta: '23 đề • 600 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Lịch sử Đảng Cộng sản Việt Nam',
                     desc: 'Khái quát quá trình ra đời, lãnh đạo cách mạng và những dấu mốc lịch sử quan trọng của Đảng Cộng sản Việt Nam.'
@@ -94,7 +94,7 @@
                 {
                     id: 'dggd',
                     href: 'dggd.html',
-                    meta: '6 chủ đề • 400 câu',
+                    meta: '26 đề • 600 câu',
                     examSpec: '40 ý / 50 phút',
                     title: 'Đánh giá trong giáo dục',
                     desc: 'Nghiên cứu nguyên tắc, phương pháp, công cụ kiểm tra đánh giá theo CT GDPT 2018, kèm 30 bài tình huống chọn Đúng/Sai thực tế.'
@@ -102,7 +102,7 @@
                 {
                     id: 'lldh',
                     href: 'lldh.html',
-                    meta: '5 chủ đề • 400 câu',
+                    meta: '20 đề • 600 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Lý luận dạy học',
                     desc: 'Hệ thống kiến thức về bản chất, động lực, nguyên tắc, các lý thuyết học tập hiện đại, phương pháp và hình thức tổ chức dạy học phát triển năng lực.'
@@ -110,7 +110,7 @@
                 {
                     id: 'gdh',
                     href: 'gdh.html',
-                    meta: '5 chủ đề • 400 câu',
+                    meta: '20 đề • 600 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Giáo dục học',
                     desc: 'Tổng hợp những vấn đề chung về giáo dục học, sự phát triển nhân cách, mục đích - hệ thống giáo dục, quá trình giáo dục và công tác chủ nhiệm lớp.'
@@ -124,7 +124,7 @@
                 {
                     id: 'lsvmtg',
                     href: 'lsvmtg.html',
-                    meta: '6 chủ đề • 400 câu',
+                    meta: '24 đề • 600 câu',
                     examSpec: '40 câu / 50 phút',
                     title: 'Lịch sử văn minh thế giới',
                     desc: 'Khái quát các nền văn minh tiêu biểu từ cổ đại đến trung đại và Phục hưng: Ai Cập, Lưỡng Hà, Ấn Độ, Đông Nam Á, Trung Quốc, Hy Lạp - La Mã, A Rập, châu Mỹ và Tây Âu.'
