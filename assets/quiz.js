@@ -519,7 +519,7 @@
                 const casePicked = [];
                 Object.entries(appendMap).forEach(([key, n]) => {
                     const cPool = pool.filter(q => q[EXAM.by] === key).slice(0, GUEST_CASE_TOPIC_LIMIT);
-                    shuffle(cPool).slice(0, n).forEach(q => casePicked.push(q));
+                    shuffle(cPool).slice(0, Math.min(n, 1)).forEach(q => casePicked.push(q));
                 });
                 const caseSubPoints = casePicked.reduce((acc, q) => acc + (isCaseTF(q) ? q.statements.length : 1), 0);
                 const mcqNeed = Math.max(1, limit - caseSubPoints);

@@ -3,16 +3,16 @@ window.COURSE = {
     subtitle: 'Hệ thống trắc nghiệm ôn tập theo 5 chủ đề, 30 bài tình huống Đúng/Sai và đề thi thử kết thúc học phần',
     unit: 'chủ đề',
     banner: {
-        desc: 'Hệ thống 400 câu hỏi (370 câu trắc nghiệm 5 chủ đề và 30 bài tình huống Đúng/Sai). Đề thi thử gồm 35 câu trắc nghiệm kết hợp ngẫu nhiên 1 bài tình huống (5 ý Đúng/Sai), tổng 40 ý chấm điểm trong 50 phút.'
+        desc: 'Hệ thống 400 câu hỏi (370 câu trắc nghiệm 5 chủ đề và 30 bài tình huống Đúng/Sai). Đề thi thử gồm 30 câu trắc nghiệm kết hợp ngẫu nhiên 2 bài tình huống (10 ý Đúng/Sai), tổng 40 ý chấm điểm trong 50 phút.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Đánh giá trong giáo dục',
         total: 40,
         minutes: 50,
         by: 'category',
-        matrix: { chude1: 7, chude2: 7, chude3: 7, chude4: 7, chude5: 7 },
-        appendMatrix: { tinh_huong: 1 },
-        note: 'gồm 35 câu trắc nghiệm theo 5 chủ đề và 1 bài tình huống ngẫu nhiên (5 ý Đúng/Sai) — tổng 40 ý chấm điểm'
+        matrix: { chude1: 6, chude2: 6, chude3: 6, chude4: 6, chude5: 6 },
+        appendMatrix: { tinh_huong: 2 },
+        note: 'gồm 30 câu trắc nghiệm theo 5 chủ đề và 2 bài tình huống ngẫu nhiên (10 ý Đúng/Sai) — tổng 40 ý chấm điểm'
     },
     topics: [
         {
