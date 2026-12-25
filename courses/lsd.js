@@ -1,7 +1,7 @@
 window.COURSE = {
     title: 'Lịch sử Đảng Cộng sản Việt Nam',
     banner: {
-        desc: 'Hệ thống 452 câu hỏi trắc nghiệm chia thành 10 chủ đề theo từng mốc sự kiện lịch sử thuộc 3 chương và đề thi thử kết thúc học phần chuẩn 40 câu trong 50 phút.'
+        desc: 'Hệ thống 450 câu hỏi trắc nghiệm chia thành 10 chủ đề theo từng mốc sự kiện lịch sử thuộc 3 chương và đề thi thử kết thúc học phần chuẩn 40 câu trong 50 phút.'
     },
     exam: {
         title: 'Đề thi thử tổng hợp Lịch sử Đảng Cộng sản Việt Nam',

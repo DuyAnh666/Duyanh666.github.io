@@ -10,7 +10,7 @@ window.COURSE = {
         total: 40,
         minutes: 50,
         by: 'category',
-        matrix: { chude1: 7, chude2: 6, chude3: 7, chude4: 9, chude5: 6 },
+        matrix: { chude1: 7, chude2: 7, chude3: 7, chude4: 7, chude5: 7 },
         appendMatrix: { tinh_huong: 1 },
         note: 'gồm 35 câu trắc nghiệm theo 5 chủ đề và 1 bài tình huống ngẫu nhiên (5 ý Đúng/Sai) — tổng 40 ý chấm điểm'
     },

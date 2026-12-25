@@ -4,7 +4,7 @@ window.COURSE = {
         desc: 'Mô phỏng kỳ thi kết thúc học phần với 40 câu hỏi trắc nghiệm ngẫu nhiên bao quát 6 chương, thời gian làm bài chuẩn 60 phút. Hỗ trợ 2 bộ câu hỏi độc lập (Bộ câu hỏi 1 và Bộ câu hỏi 2).'
     },
     questionSets: [
-        { value: 'bo1', label: 'Bộ câu hỏi 1 (453 câu)' },
+        { value: 'bo1', label: 'Bộ câu hỏi 1 (451 câu)' },
         { value: 'bo2', label: 'Bộ câu hỏi 2 (497 câu)' }
     ],
     exam: {
