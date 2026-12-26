@@ -23,7 +23,7 @@ window.QUESTIONS = [
       "Tự đánh giá của giáo viên về giờ dạy."
     ],
     "correctIndex": 1,
-    "explain": "Đo lường trong giáo dục tập trung lượng hóa các đặc trưng, mức độ đạt được của học sinh bằng những con số theo quy tắc và thang đo xác định, khác với mô tả định tính hay xếp loại hạnh kiểm.",
+    "explain": "Đo lường trong giáo dục dùng các con số theo quy tắc và thang đo rõ ràng để thể hiện mức độ đạt được của học sinh, khác với nhận xét định tính hay xếp loại.",
     "id": 2,
     "chapter": "chude1"
   },
@@ -121,7 +121,7 @@ window.QUESTIONS = [
       "Chỉ cần đo lường là đủ."
     ],
     "correctIndex": 1,
-    "explain": "Đo lường, kiểm tra và đánh giá gắn kết chặt chẽ thành một chu trình thống nhất: kiểm tra để thu thập thông tin, đo lường để lượng hóa kết quả và đánh giá để phân tích, kết luận sư phạm.",
+    "explain": "Kiểm tra, đo lường và đánh giá gắn bó thành một chuỗi liên hoàn: kiểm tra giúp thu thập thông tin, đo lường chuyển kết quả thành con số và đánh giá đưa ra kết luận.",
     "id": 9,
     "chapter": "chude1"
   },
@@ -177,7 +177,7 @@ window.QUESTIONS = [
       "Chỉ cần đo lường là đủ."
     ],
     "correctIndex": 0,
-    "explain": "Ba hoạt động kiểm tra, đo lường và đánh giá không tách rời nhau mà liên kết hữu cơ: kiểm tra thu thập minh chứng, đo lường lượng hóa bằng thang đo chuẩn, còn đánh giá tổng hợp để kết luận và ra quyết định.",
+    "explain": "Ba hoạt động này luôn đi cùng nhau trong dạy học: kiểm tra lấy minh chứng, đo lường biểu diễn kết quả bằng thang đo chuẩn, còn đánh giá tổng hợp để kết luận.",
     "id": 13,
     "chapter": "chude1"
   },
@@ -359,7 +359,7 @@ window.QUESTIONS = [
       "Bốc thăm vấn đáp không chuẩn bị."
     ],
     "correctIndex": 0,
-    "explain": "Năng lực giao tiếp trong bối cảnh thực tiễn bộc lộ rõ qua hoạt động thuyết trình hoặc đóng vai; kết hợp rubric có tiêu chí tường minh giúp thu thập minh chứng xác thực và chấm điểm nhất quán hơn trắc nghiệm hay hỏi ngẫu nhiên.",
+    "explain": "Năng lực giao tiếp bộc lộ rõ nhất khi học sinh thuyết trình hoặc đóng vai. Dùng rubric có tiêu chí rõ ràng giúp giáo viên quan sát và chấm điểm nhất quán hơn.",
     "id": 26,
     "chapter": "chude1"
   },
@@ -555,7 +555,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc kinh tế và tiết kiệm thời gian"
     ],
     "correctIndex": 1,
-    "explain": "Nguyên tắc toàn diện đòi hỏi đánh giá phải bao quát đầy đủ các mục tiêu giáo dục về kiến thức, kĩ năng thực hành, năng lực và phẩm chất, không phiến diện chỉ đo trí nhớ lí thuyết.",
+    "explain": "Nguyên tắc toàn diện yêu cầu đánh giá đủ kiến thức, kĩ năng thực hành, năng lực và phẩm chất. Nếu chỉ kiểm tra ghi nhớ lí thuyết trên giấy thì đánh giá sẽ bị phiến diện.",
     "id": 40,
     "chapter": "chude1"
   },
@@ -695,7 +695,7 @@ window.QUESTIONS = [
       "D. Áp dụng đánh giá nội bộ thay cho đánh giá diện rộng"
     ],
     "correctIndex": 0,
-    "explain": "Đánh giá trong nhà trường theo CT GDPT 2018 lấy đánh giá theo chuẩn tiêu chí làm nền tảng: mọi học sinh đáp ứng đầy đủ yêu cầu cần đạt và tiêu chí mức cao đều xứng đáng đạt kết quả tương ứng, không áp đặt tỉ lệ khống chế theo chuẩn nhóm.",
+    "explain": "Chương trình GDPT 2018 lấy đánh giá theo chuẩn tiêu chí làm gốc: học sinh đạt đủ yêu cầu cần đạt ở mức cao đều xứng đáng điểm giỏi, không giới hạn tỉ lệ theo nhóm.",
     "id": 50,
     "chapter": "chude1"
   },
@@ -751,7 +751,7 @@ window.QUESTIONS = [
       "D. Do từng giáo viên bộ môn tự biên soạn tự do theo kinh nghiệm cá nhân mà không cần thử nghiệm độ giá trị và độ tin cậy"
     ],
     "correctIndex": 0,
-    "explain": "Đánh giá diện rộng (Large-scale assessment) sử dụng công cụ được chuẩn hóa chặt chẽ và phương pháp phân tích dữ liệu quy mô lớn nhằm cung cấp bức tranh khách quan cho quản lí vĩ mô và điều chỉnh chính sách, không dùng để xếp loại từng cá nhân trong lớp.",
+    "explain": "Đánh giá diện rộng như PISA hay TIMSS dùng công cụ chuẩn hóa trên mẫu lớn để theo dõi chất lượng toàn hệ thống và điều chỉnh chính sách, không dùng để xếp loại cá nhân.",
     "id": 54,
     "chapter": "chude1"
   },
@@ -891,7 +891,7 @@ window.QUESTIONS = [
       "D. Khả năng dự báo thành tích học đại học của học sinh sau khi tốt nghiệp trung học phổ thông."
     ],
     "correctIndex": 1,
-    "explain": "Độ tin cậy nhất quán nội tại (KR-20 cho câu hỏi nhị phân đúng/sai, Cronbach's alpha cho câu hỏi đa mức điểm) kiểm tra sự đồng thuận bên trong giữa các mục hỏi của cùng một thang đo từ một lần khảo sát.",
+    "explain": "Hệ số KR-20 (cho câu đúng/sai) và Cronbach's alpha (cho câu nhiều mức điểm) giúp kiểm tra độ nhất quán bên trong giữa các câu hỏi chỉ sau một lần tổ chức kiểm tra.",
     "id": 64,
     "chapter": "chude1"
   },
@@ -1017,7 +1017,7 @@ window.QUESTIONS = [
       "D. Thay thế hoàn toàn vai trò nhận xét chuyên môn của giáo viên bằng phần mềm chấm điểm tự động."
     ],
     "correctIndex": 2,
-    "explain": "Mỗi phương pháp đánh giá đều có điểm mạnh và hạn chế riêng; việc đối chiếu minh chứng từ nhiều kênh (quan sát quá trình, sản phẩm thực hiện, trao đổi vấn đáp/bài viết) giúp phán đoán về năng lực học sinh chính xác và toàn diện hơn.",
+    "explain": "Mỗi phương pháp đánh giá đều có ưu và nhược điểm riêng. Kết hợp nhiều nguồn như quan sát, sản phẩm, hỏi đáp và bài viết giúp đánh giá năng lực học sinh chính xác hơn.",
     "id": 73,
     "chapter": "chude1"
   },
@@ -1031,7 +1031,7 @@ window.QUESTIONS = [
       "D. Đối chiếu dữ liệu thu thập được với mục tiêu/tiêu chí để đưa ra phán đoán giá trị và quyết định sư phạm nhằm điều chỉnh hoạt động dạy học."
     ],
     "correctIndex": 3,
-    "explain": "Đo lường dừng lại ở việc lượng hóa và mô tả dữ liệu bằng con số; đánh giá đòi hỏi phải diễn giải ý nghĩa dữ liệu đối chiếu với tiêu chí để phán đoán giá trị và ra quyết định cải thiện dạy học.",
+    "explain": "Đo lường chỉ dừng ở việc ghi nhận kết quả bằng con số. Đánh giá tiến thêm một bước là đối chiếu dữ liệu với tiêu chí để nhận định giá trị và điều chỉnh cách dạy học.",
     "id": 74,
     "chapter": "chude1"
   },
@@ -1255,7 +1255,7 @@ window.QUESTIONS = [
       "Các tham số câu hỏi (như độ khó, độ phân biệt) mang tính bất biến tương đối với mẫu thí sinh và năng lực thí sinh được ước lượng trên cùng một thang đo với độ khó câu hỏi"
     ],
     "correctIndex": 3,
-    "explain": "Trong CTT, độ khó và độ phân biệt phụ thuộc mạnh vào năng lực của nhóm thí sinh thử nghiệm; ngược lại, IRT mô hình hóa xác suất trả lời đúng theo hàm năng lực tiềm ẩn, tạo tính bất biến tham số làm nền tảng cho ngân hàng đề và thi thích ứng.",
+    "explain": "Khác với lí thuyết trắc nghiệm cổ điển phụ thuộc mẫu thí sinh, IRT giúp độ khó và độ phân biệt của câu hỏi ổn định hơn, đặt năng lực thí sinh và độ khó trên cùng một thang đo.",
     "id": 90,
     "chapter": "chude1"
   },
@@ -1465,7 +1465,7 @@ window.QUESTIONS = [
       "Kiểm định chất lượng giáo dục đánh giá toàn diện một cơ sở giáo dục hoặc chương trình đào tạo theo bộ tiêu chuẩn quy định nhằm công nhận đạt chuẩn và cải tiến chất lượng, còn đánh giá học tập tập trung vào phẩm chất, năng lực của người học"
     ],
     "correctIndex": 3,
-    "explain": "Kiểm định chất lượng hướng tới tổ chức/chương trình đào tạo (tự đánh giá và đánh giá ngoài theo tiêu chuẩn quản trị, đội ngũ, cơ sở vật chất, đầu ra), trong khi đánh giá học sinh hướng tới sự tiến bộ và mức độ đạt chuẩn của cá nhân người học.",
+    "explain": "Kiểm định chất lượng đánh giá toàn diện một nhà trường hay chương trình đào tạo theo bộ tiêu chuẩn, còn đánh giá học tập tập trung vào phẩm chất và năng lực của học sinh.",
     "id": 105,
     "chapter": "chude1"
   },
@@ -1577,7 +1577,7 @@ window.QUESTIONS = [
       "Tổ chức kiểm tra lại cho những học sinh có kết quả chưa đạt"
     ],
     "correctIndex": 0,
-    "explain": "Quy trình đánh giá đi theo trình tự logic: Xác định mục đích → Xác định mục tiêu/chuẩn và tiêu chí → Lựa chọn phương pháp và thiết kế công cụ → Thu thập minh chứng → Xử lí, phân tích → Phán xét giá trị, phản hồi và ra quyết định.",
+    "explain": "Sau khi xác định rõ mục đích và tiêu chí đánh giá, giáo viên cần chọn phương pháp phù hợp và thiết kế công cụ tương ứng rồi mới tiến hành thu thập, xử lí minh chứng.",
     "id": 113,
     "chapter": "chude1"
   },
@@ -1787,7 +1787,7 @@ window.QUESTIONS = [
       "D. Chỉ giữ lại Đánh giá vì học tập (FOR) do giáo viên thực hiện và xóa bỏ hoàn toàn mọi kì đánh giá định kì cuối cấp"
     ],
     "correctIndex": 2,
-    "explain": "Lorna Earl đề xuất đảo ngược kim tự tháp truyền thống: trong lớp học hiện đại, Assessment AS Learning và Assessment FOR Learning cần chiếm tỉ trọng lớn nhất trong tiến trình dạy học, còn Assessment OF Learning thu gọn về các thời điểm chốt cần xác nhận.",
+    "explain": "Lorna Earl đảo ngược kim tự tháp đánh giá truyền thống: đánh giá là học tập và đánh giá vì học tập chiếm tỉ trọng lớn nhất hằng ngày, còn đánh giá kết quả chỉ thu gọn ở mốc chốt.",
     "id": 128,
     "chapter": "chude2"
   },
@@ -1815,7 +1815,7 @@ window.QUESTIONS = [
       "D. Đánh giá vì học tập chỉ áp dụng cho nhóm môn Khoa học tự nhiên, còn đánh giá là học tập áp dụng cho Khoa học xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Cả FOR và AS Learning đều mang bản chất hỗ trợ quá trình học tập, nhưng FOR nhấn mạnh vai trò thu thập dữ liệu, phản hồi và điều chỉnh sư phạm của giáo viên, còn AS nhấn mạnh vai trò chủ động siêu nhận thức, tự đánh giá và tự điều chỉnh của chính học sinh.",
+    "explain": "Cả hai đều nhằm hỗ trợ việc học, nhưng đánh giá vì học tập nhấn mạnh vai trò điều chỉnh của giáo viên, còn đánh giá là học tập nhấn mạnh việc học sinh tự theo dõi và tự điều chỉnh.",
     "id": 130,
     "chapter": "chude2"
   },
@@ -1927,7 +1927,7 @@ window.QUESTIONS = [
       "D. Ngôn ngữ, Tính toán, Khoa học, Công nghệ, Tin học, Thẩm mĩ, Thể chất"
     ],
     "correctIndex": 3,
-    "explain": "CT GDPT 2018 quy định 7 năng lực đặc thù là: Ngôn ngữ, Tính toán, Khoa học, Công nghệ, Tin học, Thẩm mĩ và Thể chất; các năng lực Tự chủ và tự học, Giao tiếp và hợp tác, Giải quyết vấn đề và sáng tạo thuộc nhóm năng lực chung.",
+    "explain": "Chương trình GDPT 2018 quy định 7 năng lực đặc thù là Ngôn ngữ, Tính toán, Khoa học, Công nghệ, Tin học, Thẩm mĩ và Thể chất; ba năng lực còn lại thuộc nhóm năng lực chung.",
     "id": 138,
     "chapter": "chude2"
   },
@@ -1941,7 +1941,7 @@ window.QUESTIONS = [
       "D. Vì phẩm chất là thuộc tính tâm lí bẩm sinh bất biến nên không cần thu thập minh chứng trong quá trình giáo dục"
     ],
     "correctIndex": 2,
-    "explain": "Học sinh có thể trả lời đúng lí thuyết đạo đức trên giấy nhưng chưa chắc hành xử đúng trong thực tế; do đó đánh giá phẩm chất cần dựa chủ yếu vào quan sát hành vi, ghi chép sự kiện và minh chứng thực tiễn lặp lại theo thời gian.",
+    "explain": "Học sinh có thể trả lời rất đúng lí thuyết đạo đức trên giấy nhưng hành xử khác ngoài đời. Vì vậy, đánh giá phẩm chất cần dựa chủ yếu vào quan sát hành vi ổn định trong thực tế.",
     "id": 139,
     "chapter": "chude2"
   },
@@ -1969,7 +1969,7 @@ window.QUESTIONS = [
       "D. Đánh giá chỉ dựa vào duy nhất một kì kiểm tra tập trung cuối năm học để bảo đảm tính đồng nhất tuyệt đối"
     ],
     "correctIndex": 0,
-    "explain": "Cả Thông tư 27/2020 và Thông tư 22/2021 đều nhất quán quán triệt quan điểm đánh giá vì sự tiến bộ của học sinh, tôn trọng sự khác biệt, khuyến khích nỗ lực và đối chiếu với yêu cầu cần đạt chứ không so sánh gây tổn thương giữa các học sinh.",
+    "explain": "Cả Thông tư 27/2020 và Thông tư 22/2021 đều hướng tới mục đích đánh giá vì sự tiến bộ của học sinh, động viên nỗ lực cá nhân và không so sánh các em với nhau.",
     "id": 141,
     "chapter": "chude2"
   },
@@ -1983,7 +1983,7 @@ window.QUESTIONS = [
       "D. Toàn bộ các môn học tự chọn, các môn học lựa chọn và chuyên đề học tập lựa chọn ở cấp trung học phổ thông"
     ],
     "correctIndex": 2,
-    "explain": "Điều 5 Thông tư 22/2021/TT-BGDĐT quy định đánh giá bằng nhận xét (xếp loại Đạt/Chưa đạt) đối với Giáo dục thể chất, Nghệ thuật, Âm nhạc, Mĩ thuật, Nội dung giáo dục của địa phương và Hoạt động trải nghiệm, hướng nghiệp; các môn còn lại kết hợp nhận xét với điểm số.",
+    "explain": "Theo Điều 5 Thông tư 22/2021/TT-BGDĐT, các môn Giáo dục thể chất, Nghệ thuật (Âm nhạc, Mĩ thuật), Giáo dục địa phương và Hoạt động trải nghiệm, hướng nghiệp đánh giá bằng nhận xét.",
     "id": 142,
     "chapter": "chude2"
   },
@@ -2095,7 +2095,7 @@ window.QUESTIONS = [
       "D. Viết lại chính xác phương trình phản ứng trung hòa mẫu giữa axit clohiđric và dung dịch natri hiđroxit"
     ],
     "correctIndex": 2,
-    "explain": "Phương án C yêu cầu học sinh xử lí dữ liệu thực tế (đất vườn trường bị chua), huy động kiến thức về pH và phản ứng hóa học để đề xuất và biện luận giải pháp khả thi trong đời sống.",
+    "explain": "Đánh giá năng lực vận dụng thể hiện rõ khi học sinh xử lí dữ liệu pH đất vườn trường thực tế rồi huy động kiến thức hóa học để đề xuất và giải thích cách cải tạo khả thi.",
     "id": 150,
     "chapter": "chude2"
   },
@@ -2137,7 +2137,7 @@ window.QUESTIONS = [
       "D. Chỉ tập trung kiểm tra tốc độ ghi nhớ sự kiện trong điều kiện cách li tuyệt đối với tài liệu tham khảo"
     ],
     "correctIndex": 0,
-    "explain": "Đánh giá truyền thống thường đòi hỏi nhận diện/chọn đáp án có sẵn trong điều kiện tách biệt; đánh giá thực đòi hỏi kiến tạo sản phẩm/màn trình diễn phức hợp, gắn ngữ cảnh thực và có tính mở.",
+    "explain": "Khác với trắc nghiệm chọn sẵn đáp án, đánh giá thực yêu cầu học sinh tự tạo ra sản phẩm hoặc cách giải quyết mở gắn với đời sống và biết lập luận bảo vệ cách làm của mình.",
     "id": 153,
     "chapter": "chude2"
   },
@@ -2291,7 +2291,7 @@ window.QUESTIONS = [
       "D. Phản hồi hướng vào tính đúng – sai của sản phẩm nhiệm vụ cụ thể (Task level)"
     ],
     "correctIndex": 1,
-    "explain": "Hattie & Timperley chứng minh phản hồi cấp độ Cá nhân (Self) ít chứa thông tin liên quan đến nhiệm vụ hay chiến lược cải thiện, thậm chí lời khen chung chung về \"bản chất thông minh\" còn có thể làm giảm động lực đối mặt thử thách.",
+    "explain": "Hattie và Timperley chỉ ra phản hồi hướng vào cá nhân như khen \"em thông minh lắm\" có hiệu quả thấp nhất vì không gợi mở cách cải thiện bài làm, thậm chí dễ làm giảm nỗ lực.",
     "id": 164,
     "chapter": "chude2"
   },
@@ -2333,7 +2333,7 @@ window.QUESTIONS = [
       "D. Chỉ ghi nhận xét cụ thể (comment-only) giúp tiến bộ cao nhất, vì kèm điểm số dễ làm học sinh bỏ qua nhận xét"
     ],
     "correctIndex": 3,
-    "explain": "Nghiên cứu của Ruth Butler (1988) chỉ ra rằng khi bài làm vừa có điểm vừa có nhận xét, sự chú ý của học sinh bị \"hút\" vào con số điểm (so sánh cái tôi), làm triệt tiêu tác dụng cải thiện của lời nhận xét; hình thức chỉ phản hồi nhận xét cụ thể thúc đẩy tiến bộ rõ rệt nhất.",
+    "explain": "Nghiên cứu của Ruth Butler (1988) cho thấy nếu vừa ghi điểm vừa nhận xét, học sinh thường chỉ nhìn điểm và bỏ qua góp ý. Chỉ ghi nhận xét cụ thể giúp các em tiến bộ rõ nhất.",
     "id": 167,
     "chapter": "chude2"
   },
@@ -2361,7 +2361,7 @@ window.QUESTIONS = [
       "D. Chiều Độ khó thống kê của từng câu hỏi kiểm tra và Chiều Thời gian trung bình hoàn thành bài làm"
     ],
     "correctIndex": 0,
-    "explain": "Điểm đột phá của Bloom sửa đổi (2001) là ma trận 2 chiều kết hợp Chiều Quá trình nhận thức (6 mức động từ) với Chiều Kiến thức (4 loại danh từ: Factual, Conceptual, Procedural, Metacognitive), hỗ trợ trực tiếp việc thiết kế mục tiêu và ma trận đề kiểm tra.",
+    "explain": "Thang Bloom sửa đổi (2001) kết hợp hai trục là 6 mức quá trình nhận thức và 4 loại kiến thức (sự kiện, khái niệm, quy trình, siêu nhận thức), rất tiện khi lập mục tiêu và ma trận đề.",
     "id": 169,
     "chapter": "chude2"
   },
@@ -2501,7 +2501,7 @@ window.QUESTIONS = [
       "D. Soạn bộ đề thi chuẩn hóa cuối năm để xếp hạng kết quả giữa các lớp trong cùng khối."
     ],
     "correctIndex": 2,
-    "explain": "Năm chiến lược của Wiliam & Thompson bao gồm: (1) chia sẻ mục tiêu và tiêu chí; (2) khơi gợi minh chứng học tập; (3) cung cấp phản hồi thúc đẩy tiến bộ; (4) kích hoạt học sinh làm nguồn lực cho nhau; (5) kích hoạt học sinh làm chủ việc học của mình.",
+    "explain": "Trong 5 chiến lược đánh giá vì học tập của Wiliam và Thompson, việc tổ chức cho học sinh góp ý và đánh giá đồng đẳng có hướng dẫn giúp các em trở thành nguồn lực hỗ trợ lẫn nhau.",
     "id": 179,
     "chapter": "chude2"
   },
@@ -2585,7 +2585,7 @@ window.QUESTIONS = [
       "D. Đọc trôi chảy đoạn văn mẫu và tái hiện nguyên văn bảng niên biểu lịch sử theo trình tự thời gian."
     ],
     "correctIndex": 0,
-    "explain": "CT GDPT 2018 xác định năng lực Giải quyết vấn đề và sáng tạo gồm các biểu hiện cốt lõi: nhận ra ý tưởng mới, phát hiện và làm rõ vấn đề, hình thành và triển khai ý tưởng mới, đề xuất và lựa chọn giải pháp, thiết kế và tổ chức hoạt động, tư duy độc lập.",
+    "explain": "Chương trình GDPT 2018 mô tả năng lực Giải quyết vấn đề và sáng tạo qua việc phát hiện vấn đề trong tình huống mới, đề xuất giải pháp hợp lí, lập kế hoạch và tự đánh giá lại.",
     "id": 185,
     "chapter": "chude2"
   },
@@ -2711,7 +2711,7 @@ window.QUESTIONS = [
       "Năng lực đặc thù hoàn toàn tách biệt và không có mối quan hệ gì với ba năng lực chung cốt lõi"
     ],
     "correctIndex": 0,
-    "explain": "CT GDPT 2018 quy định năng lực đặc thù chủ yếu gắn với nhóm môn học nòng cốt (ví dụ Tính toán gắn với Toán, Khoa học tự nhiên, Công nghệ...) nhưng được củng cố liên môn và tương tác chặt chẽ với các năng lực chung.",
+    "explain": "Mỗi năng lực đặc thù được phát triển chủ yếu qua các môn học nòng cốt như Toán hay Khoa học tự nhiên, nhưng vẫn luôn được hỗ trợ, củng cố thêm từ nhiều môn học khác.",
     "id": 194,
     "chapter": "chude2"
   },
@@ -2781,7 +2781,7 @@ window.QUESTIONS = [
       "Ghi nhớ – Mô tả – Giải thích – Phê phán – Khái quát hóa"
     ],
     "correctIndex": 1,
-    "explain": "Thang SOLO đánh giá chất lượng câu trả lời và sản phẩm của học sinh theo mức độ phức hợp về cấu trúc hiểu biết, từ chưa nắm được bản chất (Tiền cấu trúc) đến tích hợp sâu và khái quát hóa (Mở rộng trừu tượng).",
+    "explain": "Thang SOLO đánh giá chiều sâu hiểu biết của học sinh qua 5 bậc tăng dần, từ Tiền cấu trúc (chưa nắm bản chất) đến Liên hệ và cao nhất là Mở rộng trừu tượng.",
     "id": 199,
     "chapter": "chude2"
   },
@@ -2809,7 +2809,7 @@ window.QUESTIONS = [
       "Học sinh so sánh hai ví dụ về chuỗi thức ăn đã được giáo viên phân tích sẵn trên lớp"
     ],
     "correctIndex": 2,
-    "explain": "Mức Mở rộng trừu tượng đòi hỏi người học vượt ra khỏi phạm vi dữ liệu đã cung cấp, khái quát hóa nguyên lí để đặt giả thuyết hoặc chuyển giao giải quyết một bối cảnh hoàn toàn mới.",
+    "explain": "Mức Mở rộng trừu tượng đòi hỏi học sinh vượt khỏi kiến thức đã học, khái quát nguyên lí cân bằng sinh thái để đặt giả thuyết và đề xuất mô hình cho một hệ sinh thái hoàn toàn mới.",
     "id": 201,
     "chapter": "chude2"
   },
@@ -2921,7 +2921,7 @@ window.QUESTIONS = [
       "Đặt ở điểm chuyển tiếp trọng yếu giữa tiết học để kiểm tra nhanh toàn lớp xem học sinh đã hiểu khái niệm cốt lõi chưa, từ đó quyết định ngay nên đi tiếp hay giảng lại"
     ],
     "correctIndex": 3,
-    "explain": "Câu hỏi bản lề thường ngắn gọn (mất khoảng 1–2 phút trả lời bằng bảng con/thẻ màu/ứng dụng), có các phương án nhiễu đại diện cho những hiểu nhầm điển hình để giáo viên ra quyết định điều chỉnh tiết dạy tức thì.",
+    "explain": "Câu hỏi bản lề được đặt ở điểm chuyển tiếp quan trọng giữa tiết để kiểm tra nhanh cả lớp trong 1–2 phút, giúp giáo viên quyết định ngay nên đi tiếp hay củng cố lại.",
     "id": 209,
     "chapter": "chude2"
   },
@@ -3047,7 +3047,7 @@ window.QUESTIONS = [
       "Mời toàn bộ cộng đồng dân cư địa phương đến chấm điểm cho mọi bài kiểm tra trên lớp"
     ],
     "correctIndex": 0,
-    "explain": "Bối cảnh xã hội trong khung đánh giá thực của Gulikers nhấn mạnh sự tương thích về quy trình xã hội: nếu vấn đề ngoài đời cần hợp tác đa vai trò thì bài đánh giá nên phản ánh sự cộng tác đó, và ngược lại nếu thực tế đòi hỏi giải quyết độc lập.",
+    "explain": "Yếu tố bối cảnh xã hội trong mô hình Gulikers đòi hỏi tổ chức hình thức tương tác giống ngoài đời thực: việc cần phối hợp thì cho làm nhóm, việc cần độc lập thì để cá nhân tự giải quyết.",
     "id": 218,
     "chapter": "chude2"
   },
@@ -3075,7 +3075,7 @@ window.QUESTIONS = [
       "Hai khái niệm này hoàn toàn đối lập nhau và không có điểm giao thoa nào"
     ],
     "correctIndex": 1,
-    "explain": "Một bài kiểm tra thực hành trong phòng thí nghiệm theo công thức có sẵn là đánh giá thực hiện (performance), nhưng chỉ khi học sinh vận dụng kĩ năng đó để giải quyết một vấn đề thực tiễn có ý nghĩa thì mới đạt trọn vẹn tính đánh giá thực (authentic).",
+    "explain": "Đánh giá thực hiện yêu cầu học sinh làm ra sản phẩm hay thao tác, nhưng chỉ trở thành đánh giá thực khi nhiệm vụ gắn với bối cảnh, thách thức và tiêu chuẩn gần với đời sống.",
     "id": 220,
     "chapter": "chude2"
   },
@@ -3131,7 +3131,7 @@ window.QUESTIONS = [
       "Mỗi học sinh được đánh giá theo một mục tiêu chương trình hoàn toàn khác nhau không có chuẩn chung"
     ],
     "correctIndex": 1,
-    "explain": "Đánh giá phân hóa không có nghĩa là hạ thấp chuẩn đầu ra mà là tạo nhiều con đường linh hoạt (viết, thuyết trình, mô hình, video, sơ đồ tư duy...) để mọi học sinh đều có cơ hội công bằng chứng minh năng lực đạt chuẩn.",
+    "explain": "Đánh giá phân hóa không hạ thấp yêu cầu cần đạt chung mà mở ra nhiều hình thức thể hiện linh hoạt như viết, thuyết trình hay làm mô hình để mọi học sinh phát huy thế mạnh.",
     "id": 224,
     "chapter": "chude2"
   },
@@ -3467,7 +3467,7 @@ window.QUESTIONS = [
       "D. Nghệ thuật, Tin học, Nội dung giáo dục của địa phương, Hoạt động trải nghiệm, hướng nghiệp."
     ],
     "correctIndex": 1,
-    "explain": "Theo điểm a Khoản 3 Điều 5 Thông tư 22/2021/TT-BGDĐT, các môn học và hoạt động giáo dục đánh giá bằng nhận xét gồm: Giáo dục thể chất, Nghệ thuật, Âm nhạc, Mĩ thuật, Nội dung giáo dục của địa phương, Hoạt động trải nghiệm, hướng nghiệp; kết quả được xếp 1 trong 2 mức: Đạt hoặc Chưa đạt. Các môn như GDCD, Tin học, Công nghệ, GDQP-AN đều đánh giá bằng nhận xét kết hợp điểm số.",
+    "explain": "Theo Khoản 3 Điều 5 Thông tư 22/2021, Giáo dục thể chất, Nghệ thuật (Âm nhạc, Mĩ thuật), Giáo dục địa phương và Hoạt động trải nghiệm, hướng nghiệp đánh giá bằng nhận xét.",
     "id": 248,
     "chapter": "chude3"
   },
@@ -3481,7 +3481,7 @@ window.QUESTIONS = [
       "D. Đạt, vì kết quả cả năm của môn đánh giá bằng nhận xét căn cứ vào kết quả học kì II."
     ],
     "correctIndex": 3,
-    "explain": "Theo điểm a Khoản 1 Điều 9 Thông tư 22/2021/TT-BGDĐT, đối với môn học đánh giá bằng nhận xét, kết quả học tập cả năm được đánh giá mức Đạt khi kết quả học tập học kì II được đánh giá mức Đạt (không bắt buộc học kì I phải Đạt). Điều này phản ánh quan điểm đánh giá vì sự tiến bộ của người học.",
+    "explain": "Theo điểm a Khoản 1 Điều 9 Thông tư 22/2021, môn đánh giá bằng nhận xét xếp mức Đạt cả năm khi kết quả học kì II đạt mức Đạt, thể hiện tinh thần ghi nhận sự tiến bộ của học sinh.",
     "id": 249,
     "chapter": "chude3"
   },
@@ -3495,7 +3495,7 @@ window.QUESTIONS = [
       "D. 03 ĐĐGtx; 04 ĐĐGtx; 05 ĐĐGtx."
     ],
     "correctIndex": 0,
-    "explain": "Khoản 2 Điều 6 Thông tư 22/2021/TT-BGDĐT quy định rõ trong mỗi học kì: môn học có từ 35 tiết trở xuống/năm học có 02 ĐĐGtx; môn học có từ trên 35 tiết đến 70 tiết/năm học có 03 ĐĐGtx; môn học có từ trên 70 tiết/năm học có 04 ĐĐGtx.",
+    "explain": "Khoản 2 Điều 6 Thông tư 22/2021 quy định mỗi học kì có 2 điểm đánh giá thường xuyên với môn tối đa 35 tiết/năm, 3 điểm với môn trên 35 đến 70 tiết và 4 điểm với môn trên 70 tiết.",
     "id": 250,
     "chapter": "chude3"
   },
@@ -3509,7 +3509,7 @@ window.QUESTIONS = [
       "D. Từ 90 phút đến 120 phút."
     ],
     "correctIndex": 2,
-    "explain": "Theo Khoản 1 Điều 7 Thông tư 22/2021/TT-BGDĐT, bài kiểm tra định kì trên giấy hoặc máy tính có thời gian làm bài bằng 45 phút đối với môn có từ 70 tiết trở xuống/năm học; từ 60 phút đến 90 phút đối với môn có trên 70 tiết/năm học; và tối đa 120 phút đối với môn chuyên.",
+    "explain": "Theo Khoản 1 Điều 7 Thông tư 22/2021, thời gian làm bài kiểm tra định kì là 45 phút cho môn từ 70 tiết/năm trở xuống, từ 60 đến 90 phút cho môn trên 70 tiết và tối đa 120 phút cho môn chuyên.",
     "id": 251,
     "chapter": "chude3"
   },
@@ -3537,7 +3537,7 @@ window.QUESTIONS = [
       "D. 7,8."
     ],
     "correctIndex": 3,
-    "explain": "Áp dụng công thức ĐTBmhk = (Tổng ĐĐGtx + 2 × ĐĐGgk + 3 × ĐĐGck) / (Số ĐĐGtx + 5) = (6,0 + 7,0 + 8,0 + 2 × 7,0 + 3 × 9,0) / (3 + 5) = (21 + 14 + 27) / 8 = 62 / 8 = 7,75. Theo quy định làm tròn đến chữ số thập phân thứ nhất, 7,75 làm tròn thành 7,8.",
+    "explain": "Tính điểm trung bình học kì theo Thông tư 22/2021: (6 + 7 + 8 + 2×7 + 3×9) / (3 + 5) = 62 / 8 = 7,75. Làm tròn đến một chữ số thập phân ta được 7,8.",
     "id": 253,
     "chapter": "chude3"
   },
@@ -3551,7 +3551,7 @@ window.QUESTIONS = [
       "D. 7,6."
     ],
     "correctIndex": 2,
-    "explain": "Theo điểm b Khoản 1 Điều 9 Thông tư 22/2021/TT-BGDĐT, ĐTBmcn = (ĐTBmhkI + 2 × ĐTBmhkII) / 3 = (6,8 + 2 × 7,9) / 3 = (6,8 + 15,8) / 3 = 22,6 / 3 ≈ 7,533... Làm tròn đến chữ số thập phân thứ nhất được 7,5.",
+    "explain": "Theo Thông tư 22/2021, điểm trung bình cả năm tính theo công thức (6,8 + 2 × 7,9) / 3 = 22,6 / 3 ≈ 7,53. Làm tròn đến chữ số thập phân thứ nhất ta được 7,5.",
     "id": 254,
     "chapter": "chude3"
   },
@@ -3565,7 +3565,7 @@ window.QUESTIONS = [
       "D. Mức Chưa đạt."
     ],
     "correctIndex": 0,
-    "explain": "Theo Khoản 2 Điều 8 Thông tư 22/2021/TT-BGDĐT, để đạt mức Tốt cả năm, học sinh phải đạt mức Tốt ở HKII và từ mức Khá trở lên ở HKI. Trường hợp HKII đạt mức Tốt nhưng HKI ở mức Đạt (hoặc Chưa đạt) thì kết quả rèn luyện cả năm được xếp mức Khá.",
+    "explain": "Theo Khoản 2 Điều 8 Thông tư 22/2021, muốn đạt rèn luyện mức Tốt cả năm thì học kì I phải từ Khá trở lên và học kì II mức Tốt. Nếu học kì I chỉ mức Đạt thì cả năm xếp mức Khá.",
     "id": 255,
     "chapter": "chude3"
   },
@@ -3579,7 +3579,7 @@ window.QUESTIONS = [
       "D. Tất cả môn đánh giá bằng nhận xét đạt mức Đạt; ĐTB chung tất cả các môn ≥ 8,0 trong đó Toán hoặc Ngữ văn ≥ 8,0."
     ],
     "correctIndex": 1,
-    "explain": "Thông tư 22/2021/TT-BGDĐT bỏ cách tính ĐTB chung tất cả các môn và không còn ưu tiên riêng Toán/Ngữ văn. Để đạt mức Tốt (điểm a Khoản 2 Điều 9), học sinh cần: tất cả môn nhận xét đạt mức Đạt; tất cả môn kết hợp điểm số có ĐTBm ≥ 6,5, trong đó ít nhất 06 môn có ĐTBm ≥ 8,0.",
+    "explain": "Thông tư 22/2021 bỏ điểm trung bình chung tất cả các môn. Để đạt kết quả học tập mức Tốt, mọi môn nhận xét phải Đạt, mọi môn tính điểm từ 6,5 trở lên và ít nhất 6 môn từ 8,0 trở lên.",
     "id": 256,
     "chapter": "chude3"
   },
@@ -3593,7 +3593,7 @@ window.QUESTIONS = [
       "D. Mức Chưa đạt vì có 02 môn điểm số dưới 5,0."
     ],
     "correctIndex": 2,
-    "explain": "Theo điểm c Khoản 2 Điều 9 Thông tư 22/2021/TT-BGDĐT, học sinh đạt mức Đạt khi: có nhiều nhất 01 môn đánh giá bằng nhận xét ở mức Chưa đạt; có ít nhất 06 môn điểm số có ĐTBm ≥ 5,0 và không có môn nào có ĐTBm dưới 3,5. Học sinh trên thỏa mãn trọn vẹn các tiêu chí này nên xếp mức Đạt.",
+    "explain": "Theo điểm c Khoản 2 Điều 9 Thông tư 22/2021, học sinh đạt mức Đạt khi tối đa 1 môn nhận xét Chưa đạt, ít nhất 6 môn tính điểm từ 5,0 trở lên và không có môn nào dưới 3,5.",
     "id": 257,
     "chapter": "chude3"
   },
@@ -3607,7 +3607,7 @@ window.QUESTIONS = [
       "D. Phải kiểm tra lại môn Vật lí trong kì nghỉ hè để xét lại xếp loại."
     ],
     "correctIndex": 0,
-    "explain": "Khoản 3 Điều 9 Thông tư 22/2021/TT-BGDĐT quy định: nếu mức đánh giá kết quả học tập của học kì hoặc cả năm học bị xuống từ 02 mức trở lên chỉ do kết quả đánh giá của duy nhất 01 môn học thì được điều chỉnh lên mức liền kề. Ở đây học sinh bị tụt 2 mức (từ Tốt xuống Đạt) chỉ do duy nhất môn Vật lí nên được điều chỉnh lên mức Khá.",
+    "explain": "Theo Khoản 3 Điều 9 Thông tư 22/2021, nếu kết quả học tập bị hạ từ 2 mức trở lên chỉ vì duy nhất một môn học thì được nâng lên mức liền kề. Tụt từ Tốt xuống Đạt nên được điều chỉnh lên Khá.",
     "id": 258,
     "chapter": "chude3"
   },
@@ -3621,7 +3621,7 @@ window.QUESTIONS = [
       "D. Kết quả rèn luyện cả năm từ mức Đạt trở lên, kết quả học tập cả năm từ mức Đạt trở lên và nghỉ học không quá 45 buổi trong một năm học."
     ],
     "correctIndex": 3,
-    "explain": "Khoản 1 Điều 12 Thông tư 22/2021/TT-BGDĐT quy định 03 điều kiện lên lớp: (1) Kết quả rèn luyện cả năm từ mức Đạt trở lên; (2) Kết quả học tập cả năm từ mức Đạt trở lên; (3) Nghỉ học không quá 45 buổi trong một năm học (tính theo 01 buổi/ngày, bao gồm cả nghỉ có phép và không phép).",
+    "explain": "Khoản 1 Điều 12 Thông tư 22/2021 quy định 3 điều kiện lên lớp thẳng: rèn luyện cả năm từ Đạt trở lên, học tập cả năm từ Đạt trở lên và nghỉ học không quá 45 buổi trong năm học.",
     "id": 259,
     "chapter": "chude3"
   },
@@ -3635,7 +3635,7 @@ window.QUESTIONS = [
       "D. Có, nếu Hội đồng trường biểu quyết đồng ý miễn trừ điều kiện chuyên cần."
     ],
     "correctIndex": 1,
-    "explain": "Điểm c Khoản 1 Điều 12 Thông tư 22/2021/TT-BGDĐT nêu rõ điều kiện nghỉ học không quá 45 buổi trong một năm học (tính theo kế hoạch giáo dục 01 buổi/ngày) bao gồm cả nghỉ học có phép và không phép, nghỉ liên tục hoặc không liên tục. Do đó, nghỉ 48 buổi là không đủ điều kiện lên lớp/hoàn thành chương trình.",
+    "explain": "Theo điểm c Khoản 1 Điều 12 Thông tư 22/2021, giới hạn không quá 45 buổi nghỉ một năm học tính cả nghỉ có phép lẫn không phép. Nghỉ 48 buổi là vượt ngưỡng nên chưa đủ điều kiện.",
     "id": 260,
     "chapter": "chude3"
   },
@@ -3649,7 +3649,7 @@ window.QUESTIONS = [
       "D. Chỉ các môn học đánh giá bằng điểm số mới được kiểm tra lại trong kì nghỉ hè, môn đánh giá bằng nhận xét không tổ chức đánh giá lại."
     ],
     "correctIndex": 0,
-    "explain": "Theo Điều 13 Thông tư 22/2021/TT-BGDĐT, HS có kết quả rèn luyện cả năm mức Chưa đạt phải rèn luyện trong kì nghỉ hè; nếu đạt yêu cầu thì được công nhận mức Đạt (không lên Khá). Theo Điều 14, chỉ HS chưa đủ điều kiện lên lớp (KQHT mức Chưa đạt) mới được đánh giá lại trong hè đối với các môn chưa đạt yêu cầu (bao gồm cả môn nhận xét ở mức Chưa đạt và môn điểm số dưới 5,0).",
+    "explain": "Theo Điều 13 Thông tư 22/2021, học sinh có kết quả rèn luyện cả năm mức Chưa đạt phải rèn luyện trong kì nghỉ hè; nếu hoàn thành đạt yêu cầu thì được công nhận kết quả cả năm ở mức Đạt.",
     "id": 261,
     "chapter": "chude3"
   },
@@ -3663,7 +3663,7 @@ window.QUESTIONS = [
       "D. Danh hiệu Học sinh Giỏi chỉ yêu cầu kết quả rèn luyện từ mức Khá trở lên và kết quả học tập ở mức Tốt."
     ],
     "correctIndex": 2,
-    "explain": "Theo điểm a Khoản 1 Điều 15 Thông tư 22/2021/TT-BGDĐT: Danh hiệu \"Học sinh Xuất sắc\" tặng cho HS có kết quả rèn luyện cả năm mức Tốt, kết quả học tập cả năm mức Tốt và có ít nhất 06 môn học đánh giá bằng nhận xét kết hợp điểm số có ĐTBmcn đạt từ 9,0 điểm trở lên. Danh hiệu \"Học sinh Giỏi\" tặng cho HS có kết quả rèn luyện cả năm mức Tốt và kết quả học tập cả năm mức Tốt.",
+    "explain": "Theo Điều 15 Thông tư 22/2021, cả hai danh hiệu đều cần rèn luyện và học tập cả năm mức Tốt, nhưng Học sinh Xuất sắc đòi hỏi thêm ít nhất 6 môn tính điểm đạt trung bình cả năm từ 9,0 trở lên.",
     "id": 262,
     "chapter": "chude3"
   },
@@ -3677,7 +3677,7 @@ window.QUESTIONS = [
       "D. Tổ chức cho học sinh kiểm tra, đánh giá bù với yêu cầu cần đạt tương đương; nếu vẫn không tham gia được thì đánh giá mức Chưa đạt hoặc 0 điểm đối với lần kiểm tra đó."
     ],
     "correctIndex": 3,
-    "explain": "Theo Khoản 3 Điều 7 Thông tư 22/2021/TT-BGDĐT, HS không tham gia kiểm tra, đánh giá đủ số lần theo quy định nếu có lí do bất khả kháng thì được kiểm tra, đánh giá bù với yêu cầu cần đạt tương đương với lần kiểm tra, đánh giá còn thiếu; việc kiểm tra bù thực hiện theo từng học kì. Trường hợp HS vẫn không tham gia kiểm tra bù thì được đánh giá mức Chưa đạt hoặc nhận 0 điểm cho lần kiểm tra còn thiếu.",
+    "explain": "Theo Khoản 3 Điều 7 Thông tư 22/2021, học sinh vắng kiểm tra định kì vì lí do bất khả kháng được kiểm tra bù tương đương yêu cầu cần đạt; nếu vẫn không dự thì xếp Chưa đạt hoặc 0 điểm.",
     "id": 263,
     "chapter": "chude3"
   },
@@ -3691,7 +3691,7 @@ window.QUESTIONS = [
       "D. Sử dụng bài kiểm tra trắc nghiệm ngắn 15 phút có chấm điểm nhưng không ghi vào học bạ."
     ],
     "correctIndex": 0,
-    "explain": "Theo Điều 6 Thông tư 27/2020/TT-BGDĐT, đánh giá thường xuyên ở cấp Tiểu học được thực hiện linh hoạt trong quá trình dạy học hoàn toàn bằng nhận xét (không dùng điểm số), bằng lời nói hoặc viết vào vở/sản phẩm học tập, nhằm chỉ ra điều học sinh làm được, chưa làm được và giải pháp khắc phục kịp thời.",
+    "explain": "Theo Điều 6 Thông tư 27/2020/TT-BGDĐT, đánh giá thường xuyên ở Tiểu học hoàn toàn bằng nhận xét lời nói hoặc viết vào vở, sản phẩm để kịp thời động viên và giúp học sinh sửa lỗi.",
     "id": 264,
     "chapter": "chude3"
   },
@@ -3705,7 +3705,7 @@ window.QUESTIONS = [
       "D. Khối lớp 4 và khối lớp 5 đối với các môn Tiếng Việt, Toán, Khoa học, Lịch sử và Địa lí."
     ],
     "correctIndex": 1,
-    "explain": "Theo điểm b Khoản 1 Điều 7 Thông tư 27/2020/TT-BGDĐT, vào giữa học kì I và giữa học kì II, chỉ tổ chức bài kiểm tra định kì đối với lớp 4 và lớp 5 ở hai môn Tiếng Việt và Toán. Các môn khác và các lớp 1, 2, 3 chỉ đánh giá định kì giữa kì bằng nhận xét.",
+    "explain": "Theo Khoản 1 Điều 7 Thông tư 27/2020, giữa học kì I và giữa học kì II ở Tiểu học chỉ tổ chức bài kiểm tra định kì cho lớp 4 và lớp 5 ở hai môn Tiếng Việt và Toán.",
     "id": 265,
     "chapter": "chude3"
   },
@@ -3719,7 +3719,7 @@ window.QUESTIONS = [
       "D. Chỉ ghi mức Hoàn thành tốt/Hoàn thành/Chưa hoàn thành trên bài kiểm tra, tuyệt đối không ghi điểm số."
     ],
     "correctIndex": 2,
-    "explain": "Điểm b Khoản 1 Điều 7 Thông tư 27/2020/TT-BGDĐT quy định rõ: bài kiểm tra định kì ở Tiểu học được giáo viên sửa lỗi, nhận xét, cho điểm theo thang điểm 10, không cho điểm thập phân và trả lại cho học sinh; điểm bài kiểm tra định kì không dùng để so sánh học sinh này với học sinh khác.",
+    "explain": "Thông tư 27/2020 quy định bài kiểm tra định kì ở Tiểu học chấm thang điểm 10, không cho điểm thập phân, có sửa lỗi kèm nhận xét trả lại cho học sinh và không dùng điểm để so sánh giữa các em.",
     "id": 266,
     "chapter": "chude3"
   },
@@ -3733,7 +3733,7 @@ window.QUESTIONS = [
       "D. Đề xuất với nhà trường cho học sinh làm bài kiểm tra khác để đánh giá đúng kết quả học tập của học sinh."
     ],
     "correctIndex": 3,
-    "explain": "Theo điểm b Khoản 1 Điều 7 Thông tư 27/2020/TT-BGDĐT: \"Nếu kết quả bài kiểm tra cuối học kì I và cuối năm học bất thường so với đánh giá thường xuyên, giáo viên đề xuất với nhà trường có thể cho học sinh làm bài kiểm tra khác để đánh giá đúng kết quả học tập của học sinh.\"",
+    "explain": "Theo Thông tư 27/2020, nếu điểm kiểm tra cuối học kì I hoặc cuối năm học bất thường so với đánh giá thường xuyên, giáo viên đề xuất nhà trường cho học sinh làm bài kiểm tra khác để đánh giá đúng.",
     "id": 267,
     "chapter": "chude3"
   },
@@ -3747,7 +3747,7 @@ window.QUESTIONS = [
       "D. Xuất sắc (XS), Đạt yêu cầu (Đ), Chưa đạt (CĐ)."
     ],
     "correctIndex": 0,
-    "explain": "Theo điểm a Khoản 1 Điều 7 Thông tư 27/2020/TT-BGDĐT, đánh giá định kì về nội dung học tập các môn học, hoạt động giáo dục gồm 3 mức: Hoàn thành tốt (T), Hoàn thành (H), Chưa hoàn thành (C). Còn 3 mức Tốt (T), Đạt (Đ), Cần cố gắng (C) là dành cho đánh giá định kì về phẩm chất chủ yếu và năng lực cốt lõi.",
+    "explain": "Theo Khoản 1 Điều 7 Thông tư 27/2020, đánh giá định kì các môn học ở Tiểu học gồm 3 mức: Hoàn thành tốt, Hoàn thành, Chưa hoàn thành. Ba mức Tốt, Đạt, Cần cố gắng dành cho phẩm chất và năng lực.",
     "id": 268,
     "chapter": "chude3"
   },
@@ -3761,7 +3761,7 @@ window.QUESTIONS = [
       "D. Hàng tháng trong năm học; theo 3 mức Tốt (T), Đạt (Đ), Cần cố gắng (C)."
     ],
     "correctIndex": 1,
-    "explain": "Theo Khoản 2 Điều 7 Thông tư 27/2020/TT-BGDĐT, đánh giá định kì về phẩm chất chủ yếu và năng lực cốt lõi được giáo viên chủ nhiệm phối hợp các giáo viên khác thực hiện vào 4 thời điểm: giữa HKI, cuối HKI, giữa HKII và cuối năm học, xếp theo 3 mức: Tốt (T), Đạt (Đ), Cần cố gắng (C).",
+    "explain": "Theo Khoản 2 Điều 7 Thông tư 27/2020, đánh giá định kì về phẩm chất và năng lực học sinh tiểu học diễn ra vào 4 mốc (giữa và cuối mỗi học kì) theo 3 mức: Tốt, Đạt và Cần cố gắng.",
     "id": 269,
     "chapter": "chude3"
   },
@@ -3775,7 +3775,7 @@ window.QUESTIONS = [
       "D. Chưa đủ dữ liệu để xếp loại."
     ],
     "correctIndex": 2,
-    "explain": "Theo Khoản 2 Điều 9 Thông tư 27/2020/TT-BGDĐT, mức Hoàn thành xuất sắc yêu cầu TẤT CẢ các bài kiểm tra định kì cuối năm học của các môn học đạt từ 9 điểm trở lên. Vì môn Ngoại ngữ đạt 8 điểm (≥ 7 điểm) cùng tất cả môn học Hoàn thành tốt và phẩm chất, năng lực đạt mức Tốt, học sinh được xếp mức Hoàn thành tốt.",
+    "explain": "Theo Điều 9 Thông tư 27/2020, mức Hoàn thành xuất sắc đòi hỏi mọi bài kiểm tra cuối năm từ 9 điểm trở lên. Vì môn Ngoại ngữ được 8 điểm (từ 7 trở lên), em đạt mức Hoàn thành tốt.",
     "id": 270,
     "chapter": "chude3"
   },
@@ -3789,7 +3789,7 @@ window.QUESTIONS = [
       "D. Chỉ cần có điểm bài kiểm tra cuối năm môn Toán và Tiếng Việt đạt từ 9 điểm trở lên."
     ],
     "correctIndex": 0,
-    "explain": "Điểm a Khoản 1 Điều 13 Thông tư 27/2020/TT-BGDĐT quy định hai danh hiệu khen thưởng cuối năm: \"Học sinh Xuất sắc\" (dành cho HS đạt mức Hoàn thành xuất sắc) và \"Học sinh Tiêu biểu hoàn thành tốt trong học tập và rèn luyện\" (dành cho HS đạt mức Hoàn thành tốt, có thành tích xuất sắc về ít nhất một môn học hoặc tiến bộ rõ rệt ít nhất một phẩm chất, năng lực, được tập thể lớp công nhận).",
+    "explain": "Theo Điều 13 Thông tư 27/2020, danh hiệu này tặng cho học sinh đạt mức Hoàn thành tốt, có thành tích xuất sắc ở ít nhất một môn hoặc tiến bộ rõ về phẩm chất, năng lực và được lớp công nhận.",
     "id": 271,
     "chapter": "chude3"
   },
@@ -3803,7 +3803,7 @@ window.QUESTIONS = [
       "D. Giáo viên lập kế hoạch, hướng dẫn, giúp đỡ và đánh giá bổ sung để xét hoàn thành chương trình lớp học; nếu sau đánh giá bổ sung vẫn chưa đạt mới xét không lên lớp."
     ],
     "correctIndex": 3,
-    "explain": "Theo Khoản 1 Điều 11 Thông tư 27/2020/TT-BGDĐT, đối với học sinh chưa được xác nhận hoàn thành chương trình lớp học, giáo viên lập kế hoạch, hướng dẫn, giúp đỡ và tổ chức đánh giá bổ sung (trong thời gian hè) để xét hoàn thành chương trình lớp học. Chỉ khi đánh giá bổ sung vẫn chưa đạt thì mới không được lên lớp.",
+    "explain": "Theo Điều 11 Thông tư 27/2020, học sinh tiểu học ở mức Chưa hoàn thành sẽ được giáo viên lập kế hoạch hướng dẫn, giúp đỡ và đánh giá bổ sung trong hè; chỉ khi vẫn chưa đạt mới xét không lên lớp.",
     "id": 272,
     "chapter": "chude3"
   },
@@ -3817,7 +3817,7 @@ window.QUESTIONS = [
       "D. Việc đánh giá học sinh khuyết tật học hòa nhập chỉ do phụ huynh và trung tâm hỗ trợ phát triển giáo dục hòa nhập thực hiện, không thuộc trách nhiệm của giáo viên bộ môn."
     ],
     "correctIndex": 1,
-    "explain": "Cả Thông tư 27/2020 (Điều 11, Điều 5) và Thông tư 22/2021 (Điều 11) đều quy định đánh giá học sinh khuyết tật theo nguyên tắc động viên, khuyến khích nỗ lực và tiến bộ. Với HS có khả năng đáp ứng CT GDPT thì đánh giá như HS bình thường nhưng có giảm nhẹ yêu cầu; với HS không đáp ứng được yêu cầu chung thì đánh giá theo Kế hoạch giáo dục cá nhân và không đánh giá những môn học/nội dung mà HS không đáp ứng được do dạng khuyết tật.",
+    "explain": "Cả hai thông tư đều đánh giá học sinh khuyết tật theo hướng động viên sự tiến bộ; em không đáp ứng được chương trình chung sẽ đánh giá theo Kế hoạch giáo dục cá nhân và miễn nội dung phù hợp.",
     "id": 273,
     "chapter": "chude3"
   },
@@ -3901,7 +3901,7 @@ window.QUESTIONS = [
       "D. Bắt buộc phải chuyển đổi kết quả dự án sang hình thức đánh giá nhận xét không chấm điểm."
     ],
     "correctIndex": 1,
-    "explain": "Khoản 1 Điều 7 Thông tư 22/2021 nêu rõ: bài kiểm tra điểm số phải xây dựng dựa trên ma trận, bản đặc tả; còn bài thực hành, dự án học tập và bài kiểm tra nhận xét phải có hướng dẫn và tiêu chí đánh giá theo YCCĐ trước khi thực hiện.",
+    "explain": "Theo Khoản 1 Điều 7 Thông tư 22/2021, khi đánh giá định kì bằng bài thực hành hay dự án, giáo viên phải xây dựng và công bố hướng dẫn cùng tiêu chí theo yêu cầu cần đạt trước khi thực hiện.",
     "id": 279,
     "chapter": "chude3"
   },
@@ -4013,7 +4013,7 @@ window.QUESTIONS = [
       "D. Học sinh phải rèn luyện trong kì nghỉ hè nếu đạt yêu cầu sẽ được nâng kết quả rèn luyện cả năm lên mức Khá."
     ],
     "correctIndex": 1,
-    "explain": "Theo Điều 13 Thông tư 22/2021, Hiệu trưởng quy định hình thức rèn luyện trong hè; GVCN giao nhiệm vụ và phối hợp với gia đình; cuối hè GVCN công nhận hoàn thành nhiệm vụ và báo cáo Hiệu trưởng xem xét quyết định đánh giá lại (để đạt mức Đạt xét lên lớp).",
+    "explain": "Theo Điều 13 Thông tư 22/2021, Hiệu trưởng quy định hình thức rèn luyện hè; giáo viên chủ nhiệm giao nhiệm vụ, phối hợp gia đình rồi công nhận hoàn thành để Hiệu trưởng quyết định đánh giá lại.",
     "id": 287,
     "chapter": "chude3"
   },
@@ -4055,7 +4055,7 @@ window.QUESTIONS = [
       "D. Giao toàn bộ quyền xét duyệt lên lớp và cấp giấy khen cuối năm cho ban đại diện cha mẹ học sinh."
     ],
     "correctIndex": 0,
-    "explain": "Điều 18 Thông tư 22/2021 quy định Hiệu trưởng kiểm tra việc thực hiện đánh giá, hằng tháng ghi nhận xét và kí xác nhận vào sổ theo dõi theo lớp học, phê duyệt sửa chữa điểm/mức đánh giá đã được GVCN xác nhận, và duyệt kết quả lên lớp, khen thưởng.",
+    "explain": "Điều 18 Thông tư 22/2021 quy định Hiệu trưởng kiểm tra việc ghi nhận kết quả, hằng tháng nhận xét và kí sổ theo dõi theo lớp, đồng thời phê duyệt sửa điểm sau khi giáo viên chủ nhiệm xác nhận.",
     "id": 290,
     "chapter": "chude3"
   },
@@ -4069,7 +4069,7 @@ window.QUESTIONS = [
       "D. Giáo viên môn học chỉ chịu trách nhiệm dạy kiến thức, không cần nhận xét về phẩm chất hay năng lực chung của học sinh."
     ],
     "correctIndex": 1,
-    "explain": "Theo Điều 19 và Điều 20 Thông tư 22/2021, GV môn học đánh giá, nhận xét và trực tiếp nhập điểm môn mình phụ trách; GVCN giúp Hiệu trưởng quản lí đánh giá của lớp, tổng hợp kết quả và đánh giá rèn luyện trên cơ sở phối hợp nhiều nguồn thông tin.",
+    "explain": "Theo Điều 19 và 20 Thông tư 22/2021, giáo viên môn học trực tiếp đánh giá và nhập kết quả môn mình dạy, còn giáo viên chủ nhiệm tổng hợp chung và phối hợp các bên để đánh giá kết quả rèn luyện.",
     "id": 291,
     "chapter": "chude3"
   },
@@ -4125,7 +4125,7 @@ window.QUESTIONS = [
       "D. Tiếng Việt, Toán, Lịch sử và Địa lí, Khoa học và Giáo dục thể chất."
     ],
     "correctIndex": 1,
-    "explain": "Ở lớp 3 theo CT GDPT 2018 và Thông tư 27/2020, Ngoại ngữ 1 và Tin học – Công nghệ bắt đầu trở thành môn bắt buộc có bài KTĐK cuối HKI và cuối năm học cùng Tiếng Việt, Toán; các môn Khoa học, Lịch sử và Địa lí chỉ học từ lớp 4.",
+    "explain": "Từ lớp 3 theo Chương trình GDPT 2018 và Thông tư 27/2020, Ngoại ngữ 1 cùng Tin học và Công nghệ là môn bắt buộc có bài kiểm tra định kì cuối kì I và cuối năm bên cạnh Tiếng Việt và Toán.",
     "id": 295,
     "chapter": "chude3"
   },
@@ -4139,7 +4139,7 @@ window.QUESTIONS = [
       "D. Mức 1: Trắc nghiệm đúng sai; Mức 2: Điền khuyết; Mức 3: Tự luận mở hoàn toàn."
     ],
     "correctIndex": 2,
-    "explain": "Thông tư 27/2020 rút gọn cấu trúc đề KTĐK ở Tiểu học từ 4 mức (theo TT22/2016 cũ) xuống còn 3 mức độ năng lực rõ ràng: Mức 1 (nhận biết/áp dụng trực tiếp quen thuộc), Mức 2 (kết nối, sắp xếp giải quyết vấn đề tương tự) và Mức 3 (vận dụng giải quyết vấn đề mới).",
+    "explain": "Thông tư 27/2020 thiết kế đề kiểm tra định kì Tiểu học theo 3 mức rõ ràng: Mức 1 nhận biết và áp dụng trực tiếp, Mức 2 kết nối giải quyết vấn đề tương tự và Mức 3 vận dụng giải quyết vấn đề mới.",
     "id": 296,
     "chapter": "chude3"
   },
@@ -4153,7 +4153,7 @@ window.QUESTIONS = [
       "D. Mức Hoàn thành tốt đòi hỏi toàn bộ môn học, hoạt động giáo dục đạt Hoàn thành tốt, toàn bộ phẩm chất và năng lực đạt mức Tốt, cùng điểm các bài kiểm tra cuối năm từ 7 điểm trở lên (chưa đủ mức 9 điểm để đạt Hoàn thành xuất sắc)."
     ],
     "correctIndex": 3,
-    "explain": "Khoản 2 Điều 9 Thông tư 27/2020 quy định mức Hoàn thành tốt yêu cầu toàn bộ môn học/HĐGD đạt Hoàn thành tốt, toàn bộ phẩm chất/năng lực đạt mức Tốt, và mọi bài KTĐK cuối năm đạt từ 7 điểm trở lên (nhưng chưa đạt 9 điểm trở lên ở tất cả các môn để đạt Hoàn thành xuất sắc).",
+    "explain": "Theo Điều 9 Thông tư 27/2020, mức Hoàn thành tốt yêu cầu mọi môn học Hoàn thành tốt, mọi phẩm chất năng lực đạt Tốt và các bài kiểm tra cuối năm từ 7 điểm trở lên (chưa đủ mốc 9 điểm).",
     "id": 297,
     "chapter": "chude3"
   },
@@ -4195,7 +4195,7 @@ window.QUESTIONS = [
       "D. Chỉ gửi thư khen động viên của giáo viên chủ nhiệm mà không cấp giấy khen Hiệu trưởng."
     ],
     "correctIndex": 2,
-    "explain": "Theo Điều 13 Thông tư 27/2020, danh hiệu Học sinh Xuất sắc cuối năm học tặng cho học sinh đạt mức Hoàn thành xuất sắc; còn danh hiệu Học sinh Tiêu biểu hoàn thành tốt trong học tập và rèn luyện dành cho học sinh đạt mức Hoàn thành tốt kết hợp thành tích xuất sắc ít nhất một môn hoặc tiến bộ rõ rệt về một phẩm chất, năng lực.",
+    "explain": "Theo Điều 13 Thông tư 27/2020, học sinh đạt mức Hoàn thành xuất sắc (mọi môn Hoàn thành tốt, phẩm chất năng lực Tốt và bài kiểm tra cuối năm từ 9 trở lên) nhận danh hiệu Học sinh Xuất sắc.",
     "id": 300,
     "chapter": "chude3"
   },
@@ -4209,7 +4209,7 @@ window.QUESTIONS = [
       "D. Giáo viên căn cứ quá trình đánh giá thường xuyên và yêu cầu cần đạt để đánh giá bằng nhận xét theo ba mức: Hoàn thành tốt, Hoàn thành, Chưa hoàn thành (không tổ chức bài kiểm tra định kì chấm điểm)."
     ],
     "correctIndex": 3,
-    "explain": "Theo Điều 7 Thông tư 27/2020, các môn và hoạt động giáo dục không thuộc diện có bài kiểm tra định kì bằng điểm số vẫn được đánh giá định kì (giữa HKI, cuối HKI, giữa HKII, cuối năm học) bằng nhận xét theo 3 mức Hoàn thành tốt, Hoàn thành, Chưa hoàn thành.",
+    "explain": "Theo Điều 7 Thông tư 27/2020, các môn như Đạo đức, Tự nhiên và Xã hội, Giáo dục thể chất, Nghệ thuật hay Hoạt động trải nghiệm không thi chấm điểm mà đánh giá định kì bằng nhận xét theo 3 mức.",
     "id": 301,
     "chapter": "chude3"
   },
@@ -4223,7 +4223,7 @@ window.QUESTIONS = [
       "D. Cả hai Thông tư đều nghiêm cấm nhà trường lưu trữ hồ sơ đánh giá dưới dạng cơ sở dữ liệu điện tử."
     ],
     "correctIndex": 0,
-    "explain": "Cả Thông tư 22/2021 (Học bạ, Sổ theo dõi và đánh giá học sinh) và Thông tư 27/2020 (Học bạ, Bảng tổng hợp kết quả đánh giá giáo dục của lớp) đều quy định tinh gọn hồ sơ, lấy Học bạ làm hồ sơ gốc và cho phép triển khai hồ sơ điện tử phù hợp điều kiện thực tiễn.",
+    "explain": "Cả Thông tư 27/2020 và Thông tư 22/2021 đều tinh gọn hồ sơ, lấy Học bạ làm hồ sơ pháp lí gốc và cho phép dùng hồ sơ điện tử như Học bạ số thay thế hồ sơ giấy theo điều kiện từng trường.",
     "id": 302,
     "chapter": "chude3"
   },
@@ -4265,7 +4265,7 @@ window.QUESTIONS = [
       "Số lượng giải thưởng học sinh đạt được trong các cuộc thi phong trào ngoài nhà trường"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 2 Điều 6 Thông tư 27/2020/TT-BGDĐT quy định giáo viên dùng linh hoạt các phương pháp đánh giá, căn cứ vào biểu hiện nhận thức, hành vi, thái độ đối chiếu với YCCĐ phẩm chất, năng lực để nhận xét và hỗ trợ kịp thời.",
+    "explain": "Theo Khoản 2 Điều 6 Thông tư 27/2020, giáo viên đánh giá thường xuyên phẩm chất và năng lực dựa trên biểu hiện nhận thức, hành vi, thái độ của học sinh so với yêu cầu cần đạt để kịp thời hỗ trợ.",
     "id": 305,
     "chapter": "chude3"
   },
@@ -4391,7 +4391,7 @@ window.QUESTIONS = [
       "Cha mẹ học sinh tự nhận phiếu kết quả cuối năm học và mang đến bàn giao trực tiếp cho giáo viên chủ nhiệm năm học kế tiếp"
     ],
     "correctIndex": 0,
-    "explain": "Điều 12 Thông tư 27/2020/TT-BGDĐT quy định đối với các lớp 1, 2, 3 và 4, Hiệu trưởng chỉ đạo nghiệm thu, bàn giao kết quả giáo dục trong nội bộ trường tiểu học để bảo đảm tính trung thực và trách nhiệm nối tiếp giữa các năm học.",
+    "explain": "Theo Điều 12 Thông tư 27/2020, Hiệu trưởng trường tiểu học tổ chức nghiệm thu, bàn giao kết quả lớp 1 đến lớp 4 trong nội bộ trường để đảm bảo tính khách quan, trung thực và trách nhiệm nối tiếp.",
     "id": 314,
     "chapter": "chude3"
   },
@@ -4405,7 +4405,7 @@ window.QUESTIONS = [
       "Tiếng Việt, Toán, Ngoại ngữ 1, Tự nhiên và Xã hội, Đạo đức"
     ],
     "correctIndex": 0,
-    "explain": "Theo Điểm b Khoản 1 Điều 7 Thông tư 27, các môn có bài kiểm tra định kì cuối kì I và cuối năm ở lớp 4, lớp 5 gồm đủ 6 môn: Tiếng Việt, Toán, Ngoại ngữ 1, Lịch sử và Địa lí, Khoa học, Tin học và Công nghệ (riêng giữa kì lớp 4, 5 chỉ có Tiếng Việt và Toán).",
+    "explain": "Theo Thông tư 27/2020, cuối học kì I và cuối năm học ở lớp 4 và lớp 5 có 6 môn bắt buộc làm bài kiểm tra định kì: Tiếng Việt, Toán, Ngoại ngữ 1, Lịch sử và Địa lí, Khoa học, Tin học và Công nghệ.",
     "id": 315,
     "chapter": "chude3"
   },
@@ -4419,7 +4419,7 @@ window.QUESTIONS = [
       "Bài kiểm tra định kì vào cuối học kì I và cuối năm học"
     ],
     "correctIndex": 3,
-    "explain": "Điểm d Khoản 1 Điều 7 Thông tư 27 nêu chính xác: nếu kết quả bài kiểm tra cuối học kì I và cuối năm học bất thường so với đánh giá thường xuyên, giáo viên đề xuất với nhà trường có thể cho học sinh làm bài kiểm tra khác để đánh giá đúng năng lực.",
+    "explain": "Điểm d Khoản 1 Điều 7 Thông tư 27/2020 quy định việc đề xuất cho học sinh tiểu học làm bài kiểm tra khác khi điểm bất thường so với đánh giá thường xuyên áp dụng cho cuối học kì I và cuối năm.",
     "id": 316,
     "chapter": "chude3"
   },
@@ -4489,7 +4489,7 @@ window.QUESTIONS = [
       "Bảng tổng hợp kết quả đánh giá giáo dục của lớp được giao cho từng học sinh mang về nhà lưu giữ cùng Học bạ"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 2 Điều 10 và Khoản 2 Điều 11 Thông tư 27 quy định rõ nhà trường lưu trữ Bảng tổng hợp kết quả của lớp và lưu trữ Học bạ trong suốt thời gian học, chỉ giao Học bạ (đã xác nhận Hoàn thành chương trình tiểu học với lớp 5) khi học sinh hoàn thành cấp học hoặc chuyển trường.",
+    "explain": "Theo Điều 10 và 11 Thông tư 27/2020, học sinh hoàn thành lớp 5 được xác nhận vào Học bạ. Trường lưu Học bạ suốt quá trình học và giao lại khi các em hoàn thành cấp tiểu học hoặc chuyển trường.",
     "id": 321,
     "chapter": "chude3"
   },
@@ -4517,7 +4517,7 @@ window.QUESTIONS = [
       "Số lần đánh giá giữa kì và cuối kì do tổ chuyên môn tự quyết định linh hoạt từ 02 đến 04 lần tùy kế hoạch năm học"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 2 Điều 7 Thông tư 22/2021/TT-BGDĐT quy định trong mỗi học kì, mỗi môn học đánh giá bằng nhận xét có 01 lần đánh giá giữa kì và 01 lần đánh giá cuối kì; mỗi môn học kết hợp điểm số có 01 điểm đánh giá giữa kì và 01 điểm đánh giá cuối kì.",
+    "explain": "Theo Khoản 2 Điều 7 Thông tư 22/2021, mỗi học kì ở bậc THCS và THPT, từng môn học đều có 1 lần đánh giá giữa kì và 1 lần đánh giá cuối kì, áp dụng cho cả môn nhận xét lẫn môn tính điểm.",
     "id": 323,
     "chapter": "chude3"
   },
@@ -4573,7 +4573,7 @@ window.QUESTIONS = [
       "Kết quả bình bầu xếp loại hạnh kiểm cuối học kì do ban cán sự lớp và tập thể học sinh cùng biểu quyết"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 1 Điều 8 Thông tư 22/2021/TT-BGDĐT quy định kết quả rèn luyện được đánh giá căn cứ vào yêu cầu cần đạt về phẩm chất chủ yếu và năng lực chung trong Chương trình tổng thể cùng yêu cầu cần đạt về năng lực đặc thù của môn học.",
+    "explain": "Theo Khoản 1 Điều 8 Thông tư 22/2021, đánh giá kết quả rèn luyện của học sinh THCS và THPT căn cứ trực tiếp vào yêu cầu cần đạt về phẩm chất, năng lực chung và năng lực đặc thù của môn học.",
     "id": 327,
     "chapter": "chude3"
   },
@@ -4587,7 +4587,7 @@ window.QUESTIONS = [
       "Mức Tốt do Hiệu trưởng trực tiếp xem xét phê duyệt từng hồ sơ, còn mức Khá do giáo viên chủ nhiệm tự quyết định không cần tham khảo"
     ],
     "correctIndex": 1,
-    "explain": "Điểm a Khoản 2 Điều 8 Thông tư 22/2021/TT-BGDĐT quy định mức Tốt là đáp ứng tốt yêu cầu cần đạt về phẩm chất và có nhiều biểu hiện nổi bật; mức Khá là đáp ứng yêu cầu cần đạt về phẩm chất và có biểu hiện nổi bật nhưng chưa đạt mức Tốt.",
+    "explain": "Theo điểm a Khoản 2 Điều 8 Thông tư 22/2021, cả hai mức đều đáp ứng yêu cầu cần đạt về phẩm chất, nhưng mức Tốt có nhiều biểu hiện nổi bật còn mức Khá có biểu hiện nổi bật nhưng chưa đạt mức Tốt.",
     "id": 328,
     "chapter": "chude3"
   },
@@ -4601,7 +4601,7 @@ window.QUESTIONS = [
       "Làm căn cứ xét công nhận hoàn thành chương trình cấp học và hỗ trợ học sinh kịp thời"
     ],
     "correctIndex": 2,
-    "explain": "Điều 16 Thông tư 22/2021/TT-BGDĐT quy định kết quả đánh giá dùng để xác định hoàn thành chương trình, điều chỉnh dạy học, xét lên lớp, khen thưởng và tư vấn hướng nghiệp; tuyệt đối không dùng để xếp hạng so sánh hay xử phạt học sinh.",
+    "explain": "Điều 16 Thông tư 22/2021 nêu rõ kết quả đánh giá dùng để xác nhận hoàn thành chương trình, điều chỉnh dạy học, xét lên lớp, khen thưởng và hướng nghiệp, không dùng để xếp hạng hay xử phạt.",
     "id": 329,
     "chapter": "chude3"
   },
@@ -4671,7 +4671,7 @@ window.QUESTIONS = [
       "Mức Đạt do được điều chỉnh lên mức liền kề theo Khoản 3 Điều 9"
     ],
     "correctIndex": 3,
-    "explain": "Nếu không tính môn 3,2 điểm thì An đạt mức Khá (đủ 6 môn từ 6,5 trở lên nhưng chưa đủ 6 môn từ 8,0); do duy nhất 01 môn làm kết quả hạ 02 mức từ Khá xuống Chưa đạt nên theo Khoản 3 Điều 9, em được điều chỉnh lên mức liền kề là Đạt.",
+    "explain": "Không tính môn 3,2 điểm thì An đạt mức Khá. Do duy nhất một môn làm kết quả tụt 2 bậc từ Khá xuống Chưa đạt, theo Khoản 3 Điều 9 Thông tư 22/2021, em được điều chỉnh lên mức liền kề là Đạt.",
     "id": 334,
     "chapter": "chude3"
   },
@@ -4699,7 +4699,7 @@ window.QUESTIONS = [
       "7,6"
     ],
     "correctIndex": 1,
-    "explain": "Áp dụng công thức ĐTBmhk = (Tổng ĐĐGtx + 2×ĐĐGgk + 3×ĐĐGck) / (Số ĐĐGtx + 5), ta có (31,0 + 15,0 + 24,0) / (4 + 5) = 70 / 9 ≈ 7,777..., làm tròn đến chữ số thập phân thứ nhất là 7,8.",
+    "explain": "Tính điểm trung bình học kì theo Thông tư 22/2021: (7 + 8 + 7,5 + 8,5 + 2×7,5 + 3×8) / (4 + 5) = 70 / 9 ≈ 7,78. Làm tròn đến một chữ số thập phân ta được 7,8.",
     "id": 336,
     "chapter": "chude3"
   },
@@ -4727,7 +4727,7 @@ window.QUESTIONS = [
       "Đơn đề nghị của học sinh kèm bệnh án hoặc giấy chứng nhận từ bệnh viện cấp huyện trở lên và do Hiệu trưởng quyết định"
     ],
     "correctIndex": 3,
-    "explain": "Điều 10 Thông tư 22/2021/TT-BGDĐT quy định hồ sơ xin miễn phần thực hành gồm đơn đề nghị của học sinh và bệnh án hoặc giấy chứng nhận thương tật do bệnh viện từ cấp huyện trở lên cấp; Hiệu trưởng nhà trường xem xét, quyết định.",
+    "explain": "Theo Điều 10 Thông tư 22/2021, học sinh xin miễn học phần thực hành cần nộp đơn đề nghị kèm bệnh án hoặc giấy chứng nhận từ bệnh viện cấp huyện trở lên để Hiệu trưởng xem xét, quyết định.",
     "id": 338,
     "chapter": "chude3"
   },
@@ -4741,7 +4741,7 @@ window.QUESTIONS = [
       "Học sinh khuyết tật hòa nhập chỉ kiểm tra hai môn Toán và Ngữ văn theo Kế hoạch giáo dục cá nhân, các môn khác tự động xếp mức Đạt"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 2 Điều 11 Thông tư 22/2021/TT-BGDĐT quy định môn học HS khuyết tật hòa nhập có khả năng đáp ứng theo CT GDPT được đánh giá như HS bình thường nhưng giảm nhẹ yêu cầu; môn không đáp ứng được thì đánh giá theo kết quả thực hiện Kế hoạch giáo dục cá nhân và không kiểm tra phần được miễn.",
+    "explain": "Theo Điều 11 Thông tư 22/2021, môn học sinh khuyết tật hòa nhập đáp ứng được thì đánh giá như bình thường có giảm nhẹ yêu cầu; môn không đáp ứng được thì đánh giá theo Kế hoạch giáo dục cá nhân.",
     "id": 339,
     "chapter": "chude3"
   },
@@ -4755,7 +4755,7 @@ window.QUESTIONS = [
       "Học sinh nghỉ học quá 45 buổi trong một năm học vẫn được tham gia kiểm tra lại tất cả các môn trong kì hè để xét lên lớp"
     ],
     "correctIndex": 1,
-    "explain": "Điều 14 Thông tư 22/2021/TT-BGDĐT quy định học sinh có kết quả học tập cả năm mức Chưa đạt được kiểm tra, đánh giá lại các môn học mức Chưa đạt (môn nhận xét) hoặc có ĐTBmcn dưới 5,0 điểm (môn điểm số) để thay thế kết quả cả năm môn đó khi xét lên lớp.",
+    "explain": "Theo Điều 14 Thông tư 22/2021, học sinh có kết quả học tập cả năm mức Chưa đạt được kiểm tra lại trong kì nghỉ hè các môn nhận xét Chưa đạt hoặc môn tính điểm dưới 5,0 để xét lên lớp.",
     "id": 340,
     "chapter": "chude3"
   },
@@ -4769,7 +4769,7 @@ window.QUESTIONS = [
       "Xếp thứ hạng điểm trung bình từ cao xuống thấp toàn khối để khen thưởng cố định nhóm 10% học sinh đứng đầu"
     ],
     "correctIndex": 2,
-    "explain": "Điều 15 Thông tư 22/2021/TT-BGDĐT bỏ danh hiệu 'Học sinh Tiên tiến', đồng thời quy định Hiệu trưởng khen thưởng học sinh có thành tích đột xuất trong năm học và nhà trường đề nghị cấp trên khen thưởng học sinh có thành tích đặc biệt.",
+    "explain": "Ngoài Học sinh Xuất sắc và Học sinh Giỏi, Điều 15 Thông tư 22/2021 còn quy định khen thưởng học sinh có thành tích đột xuất trong năm học và đề nghị cấp trên khen thưởng thành tích đặc biệt.",
     "id": 341,
     "chapter": "chude3"
   },
@@ -4783,7 +4783,7 @@ window.QUESTIONS = [
       "Sổ theo dõi và đánh giá học sinh (theo lớp và của giáo viên), Học bạ và Bảng tổng hợp kết quả đánh giá của lớp"
     ],
     "correctIndex": 3,
-    "explain": "Điều 21 Thông tư 22/2021/TT-BGDĐT quy định hồ sơ đánh giá ở mỗi năm học gồm bốn loại chính: Sổ theo dõi và đánh giá học sinh (theo lớp học), Sổ theo dõi và đánh giá học sinh (của giáo viên), Học bạ và Bảng tổng hợp kết quả đánh giá giáo dục của lớp học.",
+    "explain": "Điều 21 Thông tư 22/2021 quy định hồ sơ đánh giá mỗi năm học gồm Sổ theo dõi và đánh giá học sinh theo lớp, Sổ theo dõi của giáo viên, Học bạ và Bảng tổng hợp kết quả đánh giá của lớp.",
     "id": 342,
     "chapter": "chude3"
   },
@@ -4881,7 +4881,7 @@ window.QUESTIONS = [
       "Vô lí để HS bỏ qua."
     ],
     "correctIndex": 0,
-    "explain": "Trong câu hỏi trắc nghiệm một lựa chọn (MCQ), phương án nhiễu chất lượng phải hợp lí, có vẻ gần đúng với người học chưa vững kiến thức nhưng sai ở điểm mấu chốt, từ đó phân hóa hiệu quả năng lực học sinh.",
+    "explain": "Trong câu hỏi trắc nghiệm một lựa chọn, lựa chọn nhiễu tốt phải có vẻ hợp lí với học sinh chưa chắc bài nhưng sai ở điểm cốt lõi, nhờ đó phân hóa được mức độ hiểu biết thực sự.",
     "id": 349,
     "chapter": "chude4"
   },
@@ -5175,7 +5175,7 @@ window.QUESTIONS = [
       "Sử dụng số liệu vô lí."
     ],
     "correctIndex": 2,
-    "explain": "Cách xây dựng phương án nhiễu gần đúng hiệu quả là dựa vào những sai lầm phổ biến của học sinh, lược bớt điều kiện ràng buộc hoặc đảo thuật ngữ then chốt, giúp chẩn đoán chính xác lỗ hổng nhận thức.",
+    "explain": "Để tạo lựa chọn nhiễu gần đúng và có giá trị chẩn đoán, giáo viên nên khai thác những lỗi sai quen thuộc của học sinh, lược bớt điều kiện quan trọng hoặc đảo thuật ngữ then chốt.",
     "id": 370,
     "chapter": "chude4"
   },
@@ -5245,7 +5245,7 @@ window.QUESTIONS = [
       "D. Quan sát có cấu trúc chỉ tập trung đo lường kiến thức lí thuyết cá nhân của từng học sinh, còn quan sát không có cấu trúc chỉ dùng để xếp loại mức độ rèn luyện của cả tập thể lớp."
     ],
     "correctIndex": 1,
-    "explain": "Quan sát có cấu trúc (structured observation) được lập kế hoạch trước với đối tượng, hành vi chỉ báo rõ ràng và công cụ như bảng kiểm, thang đo; trong khi quan sát không có cấu trúc (unstructured observation) mang tính mở, ghi nhận các biểu hiện tự nhiên bất ngờ nảy sinh trong quá trình dạy học.",
+    "explain": "Quan sát có cấu trúc được lên kế hoạch trước với hành vi chỉ báo và bảng ghi chép rõ ràng, còn quan sát không có cấu trúc diễn ra tự nhiên, linh hoạt để ghi nhận các tình huống nảy sinh.",
     "id": 375,
     "chapter": "chude4"
   },
@@ -5259,7 +5259,7 @@ window.QUESTIONS = [
       "D. Mô tả ngắn gọn, khách quan hành vi và bối cảnh xảy ra, đồng thời tách biệt rõ dữ kiện quan sát thực tế với phần nhận định hay suy diễn chủ quan."
     ],
     "correctIndex": 3,
-    "explain": "Ghi chép sự kiện thường nhật (anecdotal records) có giá trị khi ghi kịp thời, trung thực hành vi cụ thể gắn với thời điểm, bối cảnh (cả tích cực lẫn cần hỗ trợ) và phân tách rõ dữ kiện quan sát được với bình luận/diễn giải của giáo viên.",
+    "explain": "Ghi chép sự kiện thường nhật chỉ có giá trị khi mô tả ngắn gọn, trung thực hành vi và bối cảnh xảy ra, đồng thời tách rạch ròi sự việc quan sát thấy với phần nhận xét hay suy diễn của giáo viên.",
     "id": 376,
     "chapter": "chude4"
   },
@@ -5287,7 +5287,7 @@ window.QUESTIONS = [
       "D. Vì thang dạng mô tả cho phép giáo viên đánh dấu nhanh bằng một đường kẻ ngang trên trục liên tục mà không cần đọc kĩ các tiêu chí thành phần."
     ],
     "correctIndex": 2,
-    "explain": "Thang dạng số (1–5) hay thang đồ thị đơn thuần dễ gây hiểu khác nhau về ranh giới giữa các mức; thang dạng mô tả (descriptive rating scale) giải thích rõ biểu hiện đặc trưng ở từng bậc nên giảm sai số chủ quan và tăng độ tin cậy liên giám khảo.",
+    "explain": "Thang dạng số hay đồ thị đơn thuần dễ khiến mỗi người chấm hiểu ranh giới khác nhau. Thang dạng mô tả nêu rõ dấu hiệu hành vi ở từng bậc nên hạn chế cảm tính và tăng độ tin cậy.",
     "id": 378,
     "chapter": "chude4"
   },
@@ -5329,7 +5329,7 @@ window.QUESTIONS = [
       "D. Xác định mục tiêu và hành vi chỉ báo → Chọn hoặc thiết kế công cụ ghi chép → Quan sát tự nhiên và ghi nhận kịp thời → Phân tích dữ liệu để phản hồi, điều chỉnh."
     ],
     "correctIndex": 3,
-    "explain": "Quy trình quan sát sư phạm khoa học gồm 4 bước: xác định mục tiêu và chỉ báo quan sát được, chuẩn bị công cụ ghi chép phù hợp, quan sát tự nhiên hạn chế gây tâm lí đối phó, và cuối cùng phân tích bằng chứng để phản hồi, hỗ trợ người học.",
+    "explain": "Quan sát trên lớp cần đi theo trình tự hợp lí: xác định mục tiêu và chỉ báo hành vi, chuẩn bị công cụ ghi chép, quan sát tự nhiên rồi phân tích dữ liệu để phản hồi và hỗ trợ học sinh.",
     "id": 381,
     "chapter": "chude4"
   },
@@ -5343,7 +5343,7 @@ window.QUESTIONS = [
       "D. Vấn đáp tổng kết nhằm hệ thống hóa cả chương học."
     ],
     "correctIndex": 2,
-    "explain": "Phương pháp vấn đáp gồm 4 dạng chủ yếu: vấn đáp gợi mở (dẫn dắt học sinh tự tìm tòi, chiếm lĩnh kiến thức mới), vấn đáp củng cố (khắc sâu kiến thức vừa học), vấn đáp tổng kết (hệ thống hóa sau một chủ đề/chương) và vấn đáp kiểm tra (đánh giá mức độ nắm vững kiến thức, kĩ năng).",
+    "explain": "Trong 4 dạng vấn đáp, vấn đáp gợi mở dùng hệ thống câu hỏi dẫn dắt logic giúp học sinh tự suy nghĩ, khám phá và rút ra tri thức mới, khác với vấn đáp củng cố, tổng kết hay kiểm tra.",
     "id": 382,
     "chapter": "chude4"
   },
@@ -5357,7 +5357,7 @@ window.QUESTIONS = [
       "D. Loại bỏ hoàn toàn nhu cầu sử dụng thêm các câu hỏi gợi ý phân nhỏ vấn đề hay phản hồi bổ sung của giáo viên sau khi học sinh phát biểu xong."
     ],
     "correctIndex": 1,
-    "explain": "Duy trì thời gian chờ 3–5 giây (cả sau câu hỏi của GV và sau câu trả lời của HS) giúp học sinh xử lí thông tin sâu hơn, giảm tỉ lệ trả lời \"không biết\", gia tăng câu trả lời mang tính giải thích và khuyến khích nhiều đối tượng học sinh tham gia.",
+    "explain": "Dừng chờ 3–5 giây sau khi đặt câu hỏi giúp học sinh có đủ thời gian suy nghĩ sâu hơn, lập luận chặt chẽ hơn và tạo cơ hội để những em ít tự tin cũng mạnh dạn tham gia trả lời.",
     "id": 383,
     "chapter": "chude4"
   },
@@ -5399,7 +5399,7 @@ window.QUESTIONS = [
       "D. Đòi hỏi kinh phí in ấn phiếu đề, bảo mật đề thi và trang thiết bị công nghệ thông tin đắt đỏ hơn rất nhiều so với phương pháp kiểm tra viết trên giấy."
     ],
     "correctIndex": 2,
-    "explain": "Vấn đáp rất linh hoạt và cung cấp phản hồi tức thời, nhưng hạn chế lớn là tốn thời gian, phạm vi câu hỏi giữa các học sinh khó đồng nhất hoàn toàn (giảm độ tin cậy và công bằng) và kết quả dễ chịu ảnh hưởng của tâm lí rụt rè hay ấn tượng giao tiếp.",
+    "explain": "Ở lớp sĩ số đông, vấn đáp kiểm tra tốn nhiều thời gian, khó đảm bảo độ khó câu hỏi tương đương cho mọi học sinh và kết quả dễ chịu ảnh hưởng bởi tâm lí rụt rè hay ấn tượng giao tiếp.",
     "id": 386,
     "chapter": "chude4"
   },
@@ -5427,7 +5427,7 @@ window.QUESTIONS = [
       "D. Giới hạn rõ phạm vi nội dung, số lượng ý hoặc cấu trúc trả lời, nhờ đó giảm tính chủ quan và tăng độ tin cậy khi chấm điểm."
     ],
     "correctIndex": 3,
-    "explain": "Tự luận hạn chế (restricted-response) đặt ra ranh giới rõ ràng về nội dung, tiêu chí hoặc độ dài (ví dụ: \"Phân tích 2 nguyên nhân chính trong khoảng 150 từ\"), giúp bao phủ nội dung rộng hơn và dễ chấm nhất quán hơn so với tự luận mở rộng.",
+    "explain": "Câu hỏi tự luận hạn chế đặt rõ ranh giới về nội dung, số lượng ý hoặc cấu trúc trả lời, nhờ vậy vừa kiểm tra được nhiều mảng kiến thức hơn vừa giảm chủ quan và tăng độ tin cậy khi chấm.",
     "id": 388,
     "chapter": "chude4"
   },
@@ -5455,7 +5455,7 @@ window.QUESTIONS = [
       "D. Tự điều chỉnh nới lỏng biểu điểm ở những bài chấm về sau khi nhận thấy mặt bằng điểm số của các bài chấm đầu tiên thấp hơn mức kì vọng ban đầu."
     ],
     "correctIndex": 2,
-    "explain": "Rọc phách ngăn hiệu ứng hào quang; chấm ngang (item-by-item grading) giúp giám khảo duy trì cùng một chuẩn mực thống nhất cho từng câu hỏi trên toàn bộ tập bài; rubric chi tiết và chấm chéo độc lập nâng cao rõ rệt độ tin cậy.",
+    "explain": "Rọc phách giúp tránh thiên kiến quen mặt, còn chấm ngang từng câu cho cả tập bài kèm rubric chi tiết và chấm kiểm tra độc lập giúp giữ chuẩn chấm ổn định và giảm sai số chủ quan.",
     "id": 390,
     "chapter": "chude4"
   },
@@ -5483,7 +5483,7 @@ window.QUESTIONS = [
       "D. Hiệu ứng tương phản/thứ tự (Contrast/Order effect); khắc phục bằng cách xáo trộn lại thứ tự tập bài giữa các câu chấm và bám sát rubric."
     ],
     "correctIndex": 3,
-    "explain": "Hiệu ứng tương phản/thứ tự (contrast/order effect) xảy ra khi chất lượng bài chấm trước tạo chuẩn so sánh vô thức ảnh hưởng đến bài liền sau. Bám sát tiêu chí chấm và xáo trộn thứ tự bài giữa các câu là cách khắc phục hiệu quả.",
+    "explain": "Đây là hiệu ứng tương phản theo thứ tự: bài xuất sắc đứng trước vô thức làm bài trung bình đứng sau bị chấm thấp hơn. Xáo trộn thứ tự bài giữa các câu và bám sát rubric giúp khắc phục lỗi này.",
     "id": 392,
     "chapter": "chude4"
   },
@@ -5497,7 +5497,7 @@ window.QUESTIONS = [
       "D. Cố tình lồng ghép thêm nhiều chi tiết ngoại lai không liên quan vào phần dẫn ở mọi câu hỏi nhận biết nhằm rèn luyện sức bền đọc hiểu của học sinh."
     ],
     "correctIndex": 0,
-    "explain": "Phần dẫn tốt phải tự chứa đựng một câu hỏi/vấn đề rõ ràng, tránh lặp từ ở các phương án, không đưa chi tiết thừa gây nhiễu không cần thiết (trừ khi cố ý đánh giá kĩ năng lọc dữ liệu) và phải làm nổi bật từ phủ định (KHÔNG, NGOẠI TRỪ) nếu bắt buộc sử dụng.",
+    "explain": "Phần dẫn của câu trắc nghiệm cần nêu trọn vẹn một vấn đề ngắn gọn, rõ ràng. Nên hạn chế câu phủ định, còn nếu bắt buộc dùng thì phải in đậm hoặc viết hoa từ phủ định để học sinh không đọc sót.",
     "id": 393,
     "chapter": "chude4"
   },
@@ -5511,7 +5511,7 @@ window.QUESTIONS = [
       "D. Thiết kế phương án đúng dài, đầy đủ và chặt chẽ gấp đôi các phương án nhiễu để bảo đảm học sinh giỏi không bị nhầm lẫn khi đọc kĩ đề kiểm tra."
     ],
     "correctIndex": 2,
-    "explain": "Phương án nhiễu có giá trị phải hấp dẫn đối với học sinh chưa nắm vững kiến thức (bắt nguồn từ lỗi nhận thức phổ biến), đồng nhất về ngữ pháp và độ dài với đáp án đúng, đồng thời tránh các từ khóa tuyệt đối dễ tạo manh mối loại trừ.",
+    "explain": "Lựa chọn nhiễu hiệu quả cần xây dựng từ lỗi sai và hiểu nhầm phổ biến của học sinh, đồng thời giữ sự tương đồng về ngữ pháp, độ dài và độ hợp lí với đáp án đúng để tránh tạo manh mối đoán mò.",
     "id": 394,
     "chapter": "chude4"
   },
@@ -5525,7 +5525,7 @@ window.QUESTIONS = [
       "D. Vì phương án này vi phạm trực tiếp giới hạn về số lượng kí tự tối đa cho phép trong một phương án trả lời của đề trắc nghiệm chuẩn hóa."
     ],
     "correctIndex": 1,
-    "explain": "Với \"Tất cả các phương án trên đều đúng\", thí sinh chỉ cần biết chắc 2 trong 3 ý là đúng (hoặc chỉ cần thấy 1 ý sai để loại trừ nó), tạo manh mối kĩ thuật (test-wiseness) làm giảm độ giá trị và độ phân biệt của câu hỏi; mặt khác nếu trộn phương án sẽ phá vỡ vị trí \"trên\".",
+    "explain": "Với lựa chọn \"Tất cả đều đúng\", học sinh chỉ cần chắc chắn hai ý đúng là chọn được ngay mà không cần xét ý còn lại, làm giảm độ chính xác đo lường và gây lỗi khi đảo thứ tự đáp án.",
     "id": 395,
     "chapter": "chude4"
   },
@@ -5539,7 +5539,7 @@ window.QUESTIONS = [
       "D. Ghép hai ý vào cùng một mệnh đề có một vế đúng và một vế sai, hoặc chép nguyên văn câu sách giáo khoa dẫn đến đánh giá học vẹt."
     ],
     "correctIndex": 3,
-    "explain": "Mệnh đề Đúng – Sai chuẩn mực phải chỉ chứa một ý hoàn toàn đúng hoặc hoàn toàn sai (tránh câu ghép nửa đúng nửa sai gây tranh cãi), tránh sao chép nguyên văn SGK để đánh giá thực chất sự hiểu và vận dụng, tránh từ tuyệt đối gây lộ đáp án.",
+    "explain": "Mỗi mệnh đề Đúng – Sai chỉ nên chứa một ý trọn vẹn hoàn toàn đúng hoặc hoàn toàn sai, tránh ghép nửa đúng nửa sai gây tranh cãi và không chép nguyên văn sách giáo khoa để tránh học vẹt.",
     "id": 396,
     "chapter": "chude4"
   },
@@ -5553,7 +5553,7 @@ window.QUESTIONS = [
       "D. Kéo dài danh sách bảng ghép đôi lên trên 20 mục và bố trí tách sang hai trang giấy liền kề nhau để đo lường thêm khả năng ghi nhớ ngắn hạn."
     ],
     "correctIndex": 0,
-    "explain": "Câu hỏi ghép đôi đạt chuẩn phải đồng nhất về nội dung (homogeneity), số mục vừa phải (5–8 mục), đặt trọn trong một trang, và cột trả lời nên nhiều hơn cột dẫn (hoặc cho phép chọn lặp) để triệt tiêu việc suy đoán cơ học mục cuối cùng.",
+    "explain": "Để hạn chế học sinh dùng loại trừ cơ học đoán cặp cuối trong câu ghép đôi, các mục phải đồng nhất nội dung và cột trả lời nên có nhiều lựa chọn hơn cột dẫn hoặc cho phép dùng lặp.",
     "id": 397,
     "chapter": "chude4"
   },
@@ -5581,7 +5581,7 @@ window.QUESTIONS = [
       "D. Trắc nghiệm khách quan hoàn toàn không thể đo lường được mức độ phân tích và vận dụng; ngược lại tự luận không thể dùng để kiểm tra mức độ thông hiểu."
     ],
     "correctIndex": 1,
-    "explain": "Trắc nghiệm khách quan đòi hỏi kĩ thuật và thời gian biên soạn công phu, đổi lại chấm nhanh, khách quan và lấy mẫu nội dung rộng; tự luận ra đề nhanh hơn nhưng chấm mất nhiều công sức, tiềm ẩn sai số người chấm và lấy mẫu nội dung hẹp hơn, bù lại đo rất tốt năng lực kiến tạo, lập luận.",
+    "explain": "Trắc nghiệm khách quan tốn công soạn nhưng chấm nhanh, khách quan và bao phủ kiến thức rộng. Tự luận ra đề nhanh hơn nhưng chấm lâu, dễ chủ quan và hẹp hơn, bù lại đo rất tốt khả năng lập luận.",
     "id": 399,
     "chapter": "chude4"
   },
@@ -5595,7 +5595,7 @@ window.QUESTIONS = [
       "D. Lỗi manh mối độ dài khi phương án đúng dài và giải thích chi tiết vượt trội so với ba phương án nhiễu."
     ],
     "correctIndex": 3,
-    "explain": "Khi người biên soạn cố gắng diễn đạt phương án đúng thật chặt chẽ mà quên cân bằng độ dài với các phương án nhiễu, học sinh có kĩ năng làm bài dễ dàng chọn đúng phương án C nhờ độ dài nổi trội mà không cần hiểu bản chất kiến thức.",
+    "explain": "Khi người ra đề giải thích đáp án đúng về lực đàn hồi quá dài và chi tiết so với ba lựa chọn còn lại, học sinh có mẹo làm bài dễ nhận ra ngay nhờ độ dài nổi trội mà không cần hiểu bài.",
     "id": 400,
     "chapter": "chude4"
   },
@@ -5623,7 +5623,7 @@ window.QUESTIONS = [
       "D. Vì bản thân sản phẩm hoàn thiện không bao giờ phản ánh được năng lực chuyên môn của người học nên giáo viên chỉ cần chấm điểm quá trình."
     ],
     "correctIndex": 2,
-    "explain": "Nếu chỉ chấm sản phẩm cuối cùng, giáo viên khó phát hiện hiện tượng làm hộ, \"ăn theo\" trong nhóm hoặc lỗi sai định hướng từ sớm; kết hợp theo dõi tiến trình giúp đảm bảo tính xác thực, công bằng và chức năng hỗ trợ phát triển.",
+    "explain": "Nếu chỉ chấm sản phẩm cuối cùng, giáo viên khó biết ai làm hộ hay thành viên nào đứng ngoài cuộc. Theo dõi quá trình giúp hỗ trợ kịp thời và đánh giá công bằng đóng góp của từng em.",
     "id": 402,
     "chapter": "chude4"
   },
@@ -5637,7 +5637,7 @@ window.QUESTIONS = [
       "D. Hồ sơ tiến bộ phục vụ duy nhất cho mục đích đánh giá tổng kết cuối năm học, còn hồ sơ trưng bày chỉ dùng riêng cho đánh giá chẩn đoán đầu năm học."
     ],
     "correctIndex": 1,
-    "explain": "Hồ sơ tiến bộ (Growth/Process portfolio) nhấn mạnh hành trình học tập và cải thiện năng lực qua các giai đoạn (phục vụ AfL/AaL); hồ sơ trưng bày (Showcase portfolio) tập trung giới thiệu những thành quả tiêu biểu nhất (thường phục vụ AoL).",
+    "explain": "Hồ sơ tiến bộ lưu cả bản nháp lẫn bản sửa qua thời gian để thấy rõ hành trình phát triển của học sinh, còn hồ sơ trưng bày chỉ chọn lọc những sản phẩm tốt nhất để giới thiệu thành quả.",
     "id": 403,
     "chapter": "chude4"
   },
@@ -5679,7 +5679,7 @@ window.QUESTIONS = [
       "D. Gây bất lợi và thiếu công bằng cho nhóm học sinh có năng lực học tập tốt; khắc phục bằng cách loại bỏ hoàn toàn phần tự đánh giá và viết suy ngẫm của học sinh."
     ],
     "correctIndex": 2,
-    "explain": "Do mỗi hồ sơ mang dấu ấn cá nhân hóa cao nên việc chấm tốn công sức và dễ thiếu nhất quán giữa các giáo viên; xây dựng hướng dẫn cấu trúc chuẩn, rubric cụ thể và tập huấn/chấm thử nghiệm (calibration) trong tổ chuyên môn giúp giải quyết hiệu quả.",
+    "explain": "Hồ sơ học tập mang tính cá nhân hóa cao nên tốn thời gian chấm và dễ lệch chuẩn giữa các giáo viên. Chuẩn hóa cấu trúc, dùng rubric rõ ràng và thống nhất chấm trong tổ sẽ khắc phục hiệu quả.",
     "id": 406,
     "chapter": "chude4"
   },
@@ -5693,7 +5693,7 @@ window.QUESTIONS = [
       "D. Lịch trình thời khóa biểu thực hiện dự án học tập, bảng phân công trực nhật của các nhóm trưởng và danh mục vật tư thí nghiệm cần trang bị."
     ],
     "correctIndex": 1,
-    "explain": "Cấu trúc chuẩn của một Rubric gồm 3 thành tố cốt lõi: (1) Tiêu chí đánh giá phản ánh các khía cạnh cốt lõi của mục tiêu; (2) Các mức độ chất lượng xếp bậc; (3) Phần mô tả cụ thể biểu hiện quan sát được ứng với từng ô giao giữa tiêu chí và mức độ.",
+    "explain": "Một phiếu đánh giá theo tiêu chí chuẩn mực luôn gồm ba thành phần: các tiêu chí đánh giá, các mức độ đạt được và phần mô tả hành vi hoặc chất lượng cụ thể cho từng mức ở mỗi tiêu chí.",
     "id": 407,
     "chapter": "chude4"
   },
@@ -5707,7 +5707,7 @@ window.QUESTIONS = [
       "D. Khi cần chẩn đoán rõ điểm mạnh, điểm yếu trên từng tiêu chí thành phần để gửi phản hồi cụ thể giúp học sinh cải thiện trong quá trình học."
     ],
     "correctIndex": 3,
-    "explain": "Rubric phân tích đánh giá riêng từng tiêu chí nên cung cấp thông tin chẩn đoán chi tiết (rất mạnh cho đánh giá quá trình/AfL); ngược lại, Rubric tổng thể đánh giá ấn tượng chung toàn bài nên chấm nhanh hơn, phù hợp đánh giá tổng kết quy mô lớn.",
+    "explain": "Rubric phân tích chấm riêng từng tiêu chí nên chỉ rõ điểm mạnh, điểm yếu để phản hồi giúp học sinh sửa bài; còn rubric tổng thể chấm nhanh hơn, hợp với đánh giá tổng kết quy mô lớn.",
     "id": 408,
     "chapter": "chude4"
   },
@@ -5721,7 +5721,7 @@ window.QUESTIONS = [
       "D. Rubric định lượng chỉ thiết kế dành cho học sinh tự đánh giá lẫn nhau theo nhóm, còn Rubric định tính chỉ dành riêng cho giáo viên bộ môn sử dụng khi chấm bài."
     ],
     "correctIndex": 0,
-    "explain": "Cả hai loại đều có tiêu chí và mô tả mức độ hành vi rõ ràng; điểm khác nhau là Rubric định lượng gán thang điểm/trọng số để lượng hóa kết quả, còn Rubric định tính tập trung hoàn toàn vào nhận xét mô tả mức đạt (rất phù hợp các môn đánh giá bằng nhận xét hoặc đánh giá thường xuyên).",
+    "explain": "Cả hai đều có tiêu chí và mô tả mức độ rõ ràng, nhưng rubric định lượng gắn điểm số hoặc trọng số để tính điểm, còn rubric định tính chỉ mô tả mức chất lượng để nhận xét mà không quy ra điểm.",
     "id": 409,
     "chapter": "chude4"
   },
@@ -5735,7 +5735,7 @@ window.QUESTIONS = [
       "D. Thiếu tiêu chí điểm danh chuyên cần và ý thức giữ trật tự của nhóm nghe trong cấu trúc bảng rubric chấm sản phẩm thuyết trình khoa học."
     ],
     "correctIndex": 2,
-    "explain": "Trọng số trong Rubric phải phản ánh đúng tầm quan trọng của từng tiêu chí đối với Yêu cầu cần đạt cốt lõi (nội dung khoa học, lập luận, minh chứng phải chiếm tỉ trọng lớn; hình thức trình bày chỉ nên chiếm tỉ trọng nhỏ hợp lí).",
+    "explain": "Trọng số trong rubric phải phản ánh đúng mục tiêu cốt lõi. Ở bài thuyết trình khoa học, nội dung, lập luận và minh chứng cần chiếm điểm chính, còn hình thức trình chiếu chỉ chiếm phần nhỏ.",
     "id": 410,
     "chapter": "chude4"
   },
@@ -5749,7 +5749,7 @@ window.QUESTIONS = [
       "D. Bảng tiêu chí chỉ chia thành 3 mức độ trong khi quy chuẩn quốc tế về xây dựng rubric bắt buộc phải thiết kế cố định đúng 6 mức độ."
     ],
     "correctIndex": 1,
-    "explain": "Mô tả mức độ (descriptors) trong Rubric phải tránh từ ngữ cảm tính (\"tốt\", \"khá\", \"sơ sài\") mà cần chỉ rõ dấu hiệu khách quan quan sát được (ví dụ: số lượng luận điểm, mức độ liên kết logic, tính xác thực của dẫn chứng) để hai người chấm đều cho cùng một mức.",
+    "explain": "Những từ cảm tính như \"rất tốt\", \"khá tốt\" hay \"sơ sài\" rất mơ hồ nên mỗi người chấm sẽ hiểu một kiểu. Mô tả mức độ trong rubric cần nêu dấu hiệu cụ thể, quan sát được để tách bạch từng mức.",
     "id": 411,
     "chapter": "chude4"
   },
@@ -5763,7 +5763,7 @@ window.QUESTIONS = [
       "D. Bảng kiểm chỉ xác nhận Có/Không; thang đánh giá bổ sung bậc mức độ chung; còn rubric mô tả hành vi cụ thể cho từng mức độ của mỗi tiêu chí."
     ],
     "correctIndex": 3,
-    "explain": "Ba công cụ tăng dần độ chi tiết: Checklist (nhị phân: Có/Không) → Rating scale (có thang mức độ 1–5 hoặc Hiếm khi–Thường xuyên, chưa mô tả riêng từng ô) → Rubric (mô tả tường minh dấu hiệu chất lượng tại từng mức của từng tiêu chí).",
+    "explain": "Ba công cụ tăng dần độ chi tiết: bảng kiểm chỉ xác nhận Có/Không, thang đánh giá thêm các bậc mức độ chung, còn rubric mô tả rõ biểu hiện cụ thể cho từng mức độ của mỗi tiêu chí.",
     "id": 412,
     "chapter": "chude4"
   },
@@ -5777,7 +5777,7 @@ window.QUESTIONS = [
       "D. Luôn xây dựng hướng tới một câu trả lời duy nhất đã được viết sẵn nguyên văn trong phần ghi nhớ tổng kết cuối mỗi bài học của sách giáo khoa."
     ],
     "correctIndex": 0,
-    "explain": "Bài tập thực tiễn và câu hỏi tình huống mô phỏng các vấn đề thực tế có bối cảnh giàu ngữ liệu, đòi hỏi người học lọc thông tin, kết nối kiến thức – kĩ năng để phân tích, ra quyết định và bảo vệ phương án của mình.",
+    "explain": "Bài tập thực tiễn và câu hỏi tình huống đặt học sinh vào bối cảnh gần đời sống với dữ liệu đa chiều, buộc các em biết chọn lọc thông tin, huy động kiến thức để đề xuất và bảo vệ giải pháp.",
     "id": 413,
     "chapter": "chude4"
   },
@@ -5805,7 +5805,7 @@ window.QUESTIONS = [
       "D. Yêu cầu học sinh chép lại đầy đủ nguyên văn nội dung bài ghi trên bảng vào quyển nhật kí học tập hằng ngày để chứng minh ý thức chăm chỉ học bài."
     ],
     "correctIndex": 1,
-    "explain": "Nhật kí học tập khuyến khích sự trung thực và phản tư siêu nhận thức; do đó giáo viên cần tạo không gian an toàn tâm lí, phản hồi mang tính đối thoại, hỗ trợ điều chỉnh phương pháp học chứ không biến nó thành bài kiểm tra chấm điểm gò bó.",
+    "explain": "Nhật kí học tập giúp học sinh trung thực nhìn lại cách học của mình. Giáo viên cần tôn trọng riêng tư, đọc định kì và phản hồi khích lệ về chiến lược học thay vì chấm điểm khắt khe lỗi trình bày.",
     "id": 415,
     "chapter": "chude4"
   },
@@ -5819,7 +5819,7 @@ window.QUESTIONS = [
       "D. Bảng KWL khảo sát kiến thức nền, nhu cầu học và tổng kết điều đã học; Thẻ màu đèn giao thông giúp nắm bắt tức thời mức độ hiểu của cả lớp."
     ],
     "correctIndex": 3,
-    "explain": "Bảng KWL (Know – Want to know – Learned) kết nối đánh giá chẩn đoán đầu bài với tự tổng kết cuối bài; Thẻ màu đèn giao thông giúp giáo viên quét nhanh toàn lớp (Xanh: hiểu rõ, Vàng: còn băn khoăn, Đỏ: chưa hiểu) để điều chỉnh nhịp độ dạy học ngay lập tức.",
+    "explain": "Bảng KWL vừa khảo sát kiến thức nền, nhu cầu học ở đầu giờ vừa giúp tổng kết cuối bài; thẻ màu đèn giao thông giúp giáo viên nắm nhanh mức độ hiểu của cả lớp để điều chỉnh nhịp dạy ngay.",
     "id": 416,
     "chapter": "chude4"
   },
@@ -5959,7 +5959,7 @@ window.QUESTIONS = [
       "Câu hỏi thiếu từ khóa chuyên ngành và không có đáp án thống nhất"
     ],
     "correctIndex": 1,
-    "explain": "Cụm từ 'Em có đồng ý rằng...' áp đặt sẵn quan điểm (câu hỏi dẫn dắt), đồng thời gộp hai vấn đề độc lập (tính cách yếu đuối và nguyên nhân duy nhất của bi kịch) khiến học sinh khó trả lời rạch ròi (câu hỏi kép).",
+    "explain": "Cách mở đầu \"Em có đồng ý rằng\" đã dẫn dắt áp đặt sẵn quan điểm, đồng thời câu hỏi lại gộp hai ý độc lập về tính cách nhân vật và nguyên nhân bi kịch nên mắc lỗi câu hỏi kép.",
     "id": 426,
     "chapter": "chude4"
   },
@@ -6113,7 +6113,7 @@ window.QUESTIONS = [
       "Vì bảng đáp án liệt kê ý chi tiết chỉ được phép áp dụng riêng cho dạng bài trắc nghiệm khách quan"
     ],
     "correctIndex": 0,
-    "explain": "Câu hỏi tự luận mở rộng nhằm đánh giá năng lực tư duy bậc cao, lập luận và sáng tạo đa chiều; Rubric phân tích cho phép ghi nhận các cách tiếp cận khác nhau dựa trên chuẩn chất lượng minh bạch thay vì áp đặt một khuôn mẫu văn bản duy nhất.",
+    "explain": "Câu hỏi tự luận mở khuyến khích tư duy bậc cao và nhiều hướng lập luận sáng tạo. Dùng rubric phân tích giúp ghi nhận đa dạng cách viết hợp lí theo tiêu chí minh bạch thay vì ép vào một khuôn mẫu.",
     "id": 437,
     "chapter": "chude4"
   },
@@ -6127,7 +6127,7 @@ window.QUESTIONS = [
       "Hồ sơ làm việc chỉ phù hợp triển khai ở cấp Tiểu học, còn hồ sơ đánh giá chỉ áp dụng cho học sinh cấp THPT cuối cấp"
     ],
     "correctIndex": 1,
-    "explain": "Working portfolio đóng vai trò kho lưu trữ động các sản phẩm đang hoàn thiện phục vụ đánh giá vì học tập, trong khi Assessment portfolio tập trung các minh chứng chuẩn hóa để đối chiếu với YCCĐ và xác nhận mức độ đạt chuẩn.",
+    "explain": "Hồ sơ làm việc lưu các sản phẩm đang hoàn thiện để theo dõi và hỗ trợ quá trình học, còn hồ sơ đánh giá tuyển chọn minh chứng tiêu biểu để đối chiếu với yêu cầu cần đạt và xác nhận mức đạt chuẩn.",
     "id": 438,
     "chapter": "chude4"
   },
@@ -6183,7 +6183,7 @@ window.QUESTIONS = [
       "Đánh giá bố cục trực quan và tính chính xác của thông điệp khoa học trên một áp phích tuyên truyền"
     ],
     "correctIndex": 1,
-    "explain": "Các kĩ năng biểu diễn, giao tiếp nói hoặc thao tác quy trình an toàn không tạo ra sản phẩm vật chất tĩnh hoặc kết quả cuối không phản ánh được học sinh đã thao tác đúng kĩ thuật và an toàn hay chưa, nên bắt buộc đánh giá trực tiếp quá trình.",
+    "explain": "Các kĩ năng như phát âm ngoại ngữ, sơ cứu hay thao tác an toàn hóa chất không thể kiểm chứng chỉ bằng sản phẩm cuối cùng, nên giáo viên bắt buộc phải quan sát trực tiếp quá trình thực hiện.",
     "id": 442,
     "chapter": "chude4"
   },
@@ -6239,7 +6239,7 @@ window.QUESTIONS = [
       "Chỉ phát huy hiệu quả trong các kì khảo sát diện rộng cấp quốc gia chứ không phù hợp sử dụng trên lớp học"
     ],
     "correctIndex": 1,
-    "explain": "Rubric chung mô tả các tiêu chí cốt lõi của một năng lực (không dính cứng vào chi tiết đáp án của một đề cụ thể), giúp học sinh thực hành tự đánh giá lặp đi lặp lại và chuyển giao chuẩn chất lượng sang các nhiệm vụ mới.",
+    "explain": "Rubric chung tập trung vào tiêu chí cốt lõi của một kĩ năng mà không làm lộ đáp án bài cụ thể, giúp học sinh dùng lặp lại qua nhiều nhiệm vụ để hiểu sâu tiêu chuẩn và vận dụng sang bài mới.",
     "id": 446,
     "chapter": "chude4"
   },
@@ -6281,7 +6281,7 @@ window.QUESTIONS = [
       "Liệt kê thật nhiều tiêu chí nhỏ → Chỉ ghi số điểm từ 1 đến 4 không cần mô tả → Giao bài → Để lớp trưởng tự chấm"
     ],
     "correctIndex": 0,
-    "explain": "Thiết kế Rubric phải bắt đầu từ YCCĐ, chọn lọc các tiêu chí trọng tâm, viết mô tả hành vi quan sát được ở từng mức, thử nghiệm hiệu chỉnh và đặc biệt phải công bố cho học sinh trước khi thực hiện nhiệm vụ.",
+    "explain": "Xây dựng rubric cho dự án cần đi từ yêu cầu cần đạt, chọn tiêu chí và trọng số, viết mô tả rõ ràng cho từng mức, thử nghiệm chỉnh sửa rồi công bố cho học sinh trước khi làm bài.",
     "id": 449,
     "chapter": "chude4"
   },
@@ -6533,7 +6533,7 @@ window.QUESTIONS = [
       "D. Khảo sát năng lực đầu vào → Xây dựng ma trận đề kiểm tra → Điều chỉnh yêu cầu cần đạt của chương trình."
     ],
     "correctIndex": 2,
-    "explain": "Mô hình Thiết kế ngược (Backward Design) gồm 3 giai đoạn: (1) Xác định kết quả mong muốn (Identify desired results - YCCĐ); (2) Xác định minh chứng đánh giá đạt mục tiêu (Determine acceptable evidence); (3) Lập kế hoạch các hoạt động dạy học và trải nghiệm học tập (Plan learning experiences and instruction).",
+    "explain": "Mô hình Thiết kế ngược đi theo 3 bước: trước hết xác định yêu cầu cần đạt mong muốn, tiếp theo xác định minh chứng đánh giá đạt chuẩn, sau cùng mới lập kế hoạch các hoạt động dạy học.",
     "id": 467,
     "chapter": "chude5"
   },
@@ -6547,7 +6547,7 @@ window.QUESTIONS = [
       "D. Giáo viên giao toàn bộ quyền quyết định mục tiêu và nội dung bài học cho học sinh ngay từ đầu năm học."
     ],
     "correctIndex": 0,
-    "explain": "Cách soạn truyền thống thường đi từ nội dung sách giáo khoa → hoạt động dạy → cuối cùng mới viết đề kiểm tra, dễ dẫn đến dạy lan man hoặc kiểm tra lệch mục tiêu. Backward Design buộc giáo viên tư duy như một nhà đánh giá ngay ở giai đoạn 2 (xác định minh chứng đạt YCCĐ trước khi thiết kế bài dạy), bảo đảm tính nhất quán cao.",
+    "explain": "Điểm mới của Thiết kế ngược là giáo viên xác định rõ minh chứng và tiêu chí đánh giá ngay sau mục tiêu, trước khi thiết kế bài dạy, nhờ vậy mọi hoạt động trên lớp đều bám sát đích cần đạt.",
     "id": 468,
     "chapter": "chude5"
   },
@@ -6561,7 +6561,7 @@ window.QUESTIONS = [
       "D. Những bằng chứng cụ thể nào chứng tỏ học sinh đã đạt được yêu cầu cần đạt và tiêu chí nào dùng để đánh giá mức độ hiểu sâu của các em?"
     ],
     "correctIndex": 3,
-    "explain": "Giai đoạn 2 của Backward Design tập trung trả lời: \"Làm thế nào ta biết học sinh đã đạt kết quả mong muốn? Bằng chứng nào (nhiệm vụ thực hành, sản phẩm, bài kiểm tra, quan sát) được chấp nhận để chứng minh sự hiểu và vận dụng của học sinh, với tiêu chí đánh giá nào?\"",
+    "explain": "Ở giai đoạn 2 của Thiết kế ngược, giáo viên cần làm rõ những bằng chứng nào chứng tỏ học sinh đã đạt yêu cầu cần đạt và dùng tiêu chí nào để đánh giá mức độ hiểu sâu, vận dụng của các em.",
     "id": 469,
     "chapter": "chude5"
   },
@@ -6575,7 +6575,7 @@ window.QUESTIONS = [
       "D. Số tiết lí thuyết – Số tiết thực hành – Thời lượng kiểm tra cuối kì."
     ],
     "correctIndex": 1,
-    "explain": "Nguyên lí Constructive Alignment (John Biggs) khẳng định ba trụ cột của quá trình giáo dục gồm: Kết quả học tập dự kiến (Intended Learning Outcomes / YCCĐ), Hoạt động dạy và học (Teaching/Learning Activities), và Nhiệm vụ đánh giá (Assessment Tasks) phải ăn khớp trực tiếp với nhau về cả nội dung lẫn mức độ nhận thức.",
+    "explain": "Nguyên lí tương thích kiến tạo của John Biggs đòi hỏi ba yếu tố gồm yêu cầu cần đạt, hoạt động dạy học và nhiệm vụ đánh giá phải ăn khớp chặt chẽ với nhau về cả nội dung lẫn mức độ tư duy.",
     "id": 470,
     "chapter": "chude5"
   },
@@ -6589,7 +6589,7 @@ window.QUESTIONS = [
       "D. Chỉ cần ghi tổng số đầu điểm của học kì I và học kì II mà không cần xác định hình thức đánh giá."
     ],
     "correctIndex": 2,
-    "explain": "Trong Phụ lục I của Công văn 5512/BGDĐT-GDTrH, mục Kiểm tra, đánh giá định kì của tổ chuyên môn gồm 5 cột cốt lõi: Bài kiểm tra/đánh giá (Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2), Thời gian (số phút), Thời điểm (tuần thứ mấy), Yêu cầu cần đạt và Hình thức (viết trên giấy/máy tính, thực hành, dự án học tập).",
+    "explain": "Theo Phụ lục I Công văn 5512, bảng kế hoạch đánh giá định kì của tổ chuyên môn gồm 5 thông tin cốt lõi: bài đánh giá, thời gian, thời điểm thực hiện, yêu cầu cần đạt và hình thức tổ chức.",
     "id": 471,
     "chapter": "chude5"
   },
@@ -6603,7 +6603,7 @@ window.QUESTIONS = [
       "D. Kế hoạch của tổ chuyên môn chỉ quy định các hình thức đánh giá thường xuyên, còn đánh giá định kì do từng giáo viên tự lập."
     ],
     "correctIndex": 0,
-    "explain": "Kế hoạch của tổ chuyên môn (Phụ lục I) đảm bảo tính đồng bộ toàn khối về khung đánh giá định kì và tiến độ thực hiện CT GDPT; từ đó, từng giáo viên cụ thể hóa kế hoạch dạy học và đánh giá thường xuyên trong từng bài dạy (Phụ lục IV) sao cho phù hợp đặc điểm lớp học nhưng vẫn nhất quán với định hướng chung của tổ.",
+    "explain": "Kế hoạch của tổ chuyên môn thống nhất khung đánh giá định kì toàn khối, từ đó mỗi giáo viên cụ thể hóa hoạt động đánh giá thường xuyên trong từng bài dạy sao cho phù hợp lớp mình mà vẫn đồng bộ.",
     "id": 472,
     "chapter": "chude5"
   },
@@ -6617,7 +6617,7 @@ window.QUESTIONS = [
       "D. Phân bổ nhịp độ nhiệm vụ đánh giá hợp lí theo tiến trình chủ đề, lồng ghép đánh giá thường xuyên ngay vào các hoạt động học tập và phối hợp lịch đánh giá giữa các môn học trong khối."
     ],
     "correctIndex": 3,
-    "explain": "Kế hoạch KTDG khả thi phải bảo đảm đủ quy định pháp lí nhưng không gây quá tải: đánh giá thường xuyên được tích hợp tự nhiên vào sản phẩm và hoạt động học trên lớp thay vì kiểm tra giấy liên miên, đồng thời nhà trường/tổ chuyên môn điều phối lịch kiểm tra giữa kì, dự án liên môn để tránh dồn ứ vào cùng một tuần.",
+    "explain": "Để tránh quá tải cho học sinh, giáo viên nên lồng ghép đánh giá thường xuyên ngay trong hoạt động học hằng ngày, phân bổ nhịp độ hợp lí và phối hợp lịch kiểm tra giữa các môn trong cùng khối.",
     "id": 473,
     "chapter": "chude5"
   },
@@ -6631,7 +6631,7 @@ window.QUESTIONS = [
       "D. Chỉ cần ghi tên đề mục sách giáo khoa tương ứng với tiết dạy."
     ],
     "correctIndex": 1,
-    "explain": "Để đánh giá khách quan, mục tiêu/chỉ báo hành vi phải bắt đầu bằng động từ hành động cụ thể, quan sát được (như phân tích, lập bảng so sánh, thiết kế sơ đồ, giải thích...), gắn với nội dung/đối tượng cụ thể và điều kiện hoặc mức độ chuẩn cần đạt (theo mô hình ABCD hoặc chuẩn viết Learning Outcomes).",
+    "explain": "Chỉ báo hành vi đạt chuẩn cần bắt đầu bằng động từ hành động quan sát và đo được, gắn với đối tượng nội dung cụ thể cùng điều kiện thực hiện hoặc mức độ chuẩn cần đạt.",
     "id": 474,
     "chapter": "chude5"
   },
@@ -6645,7 +6645,7 @@ window.QUESTIONS = [
       "D. Xác định, liệt kê, vẽ sơ đồ, đề xuất giải pháp."
     ],
     "correctIndex": 0,
-    "explain": "Các động từ như \"hiểu được\", \"nắm vững\", \"biết\", \"cảm nhận\" mô tả trạng thái nhận thức bên trong không quan sát trực tiếp được. Trong lập kế hoạch KTDG, giáo viên phải chuyển hóa chúng thành các động từ hành vi có thể thu thập minh chứng (ví dụ: thay \"hiểu định luật\" bằng \"phát biểu và vận dụng định luật để giải bài tập tình huống\").",
+    "explain": "Các động từ như \"hiểu được\", \"nắm vững\" hay \"cảm nhận được\" chỉ trạng thái bên trong nên rất khó quan sát trực tiếp. Giáo viên cần thay bằng động từ hành vi cụ thể để thu thập minh chứng rõ ràng.",
     "id": 475,
     "chapter": "chude5"
   },
@@ -6659,7 +6659,7 @@ window.QUESTIONS = [
       "D. Vận dụng (Applying)."
     ],
     "correctIndex": 2,
-    "explain": "Bậc Đánh giá (Evaluating) trong thang Bloom sửa đổi thể hiện qua việc học sinh đưa ra nhận định, phán xét có căn cứ về giá trị, tính hiệu quả hoặc ưu/nhược điểm của một phương án, lập luận hay sản phẩm dựa trên các tiêu chí và chuẩn mực xác định.",
+    "explain": "Bậc Đánh giá trong thang Bloom sửa đổi thể hiện khi học sinh biết đối chiếu với tiêu chí kinh tế và môi trường để nhận định ưu điểm, hạn chế và đưa ra phán xét có căn cứ về các phương án.",
     "id": 476,
     "chapter": "chude5"
   },
@@ -6673,7 +6673,7 @@ window.QUESTIONS = [
       "D. Xác định các biểu hiện quan sát được trong bối cảnh học tập như: ghi chép trung thực số liệu thí nghiệm dù kết quả lệch lí thuyết, trích dẫn rõ nguồn tài liệu tham khảo và tự giác nhận lỗi khi chưa hoàn thành nhiệm vụ."
     ],
     "correctIndex": 3,
-    "explain": "Phẩm chất không thể chỉ đánh giá qua câu hỏi lí thuyết về định nghĩa (vì HS biết trả lời đúng nhưng hành xử khác). Trong kế hoạch KTDG theo CT GDPT 2018, giáo viên phải chuyển hóa phẩm chất thành các chỉ báo hành vi cụ thể gắn trực tiếp với hoạt động học tập thực tế (thí nghiệm, làm bài, làm việc nhóm, trích dẫn nguồn).",
+    "explain": "Đánh giá phẩm chất Trung thực không thể chỉ hỏi lí thuyết suông mà cần chuyển thành các hành vi quan sát được trong học tập như ghi đúng số liệu thí nghiệm, trích dẫn nguồn và tự giác nhận lỗi.",
     "id": 477,
     "chapter": "chude5"
   },
@@ -6687,7 +6687,7 @@ window.QUESTIONS = [
       "D. Năng lực chung chỉ thuộc trách nhiệm đánh giá của Hoạt động trải nghiệm, hướng nghiệp, không liên quan đến các môn học khác."
     ],
     "correctIndex": 1,
-    "explain": "Theo CT GDPT 2018, năng lực chung được hình thành và phát triển thông qua tất cả các môn học và hoạt động giáo dục. Giáo viên không nhồi nhét mọi năng lực vào một tiết mà chọn lọc 1–2 biểu hiện năng lực chung phù hợp nhất với phương pháp dạy học của bài (như hợp tác khi thảo luận nhóm, tự học khi chuẩn bị hồ sơ) để đánh giá song song với năng lực đặc thù.",
+    "explain": "Năng lực đặc thù gắn chặt với yêu cầu cần đạt của môn học, còn năng lực chung được lồng ghép tự nhiên qua cách học sinh hợp tác, tự học hay giải quyết vấn đề khi thực hiện nhiệm vụ học tập.",
     "id": 478,
     "chapter": "chude5"
   },
@@ -6701,7 +6701,7 @@ window.QUESTIONS = [
       "D. \"Giáo viên trình bày cho học sinh hiểu rõ vai trò của rừng đối với đời sống con người.\""
     ],
     "correctIndex": 2,
-    "explain": "Phương án C sử dụng các động từ hành động đo lường được (\"giải thích được\", \"phân tích được\"), nêu rõ nội dung khoa học và điều kiện thực hiện (\"dựa trên số liệu cho trước\"), đồng thời lấy học sinh làm chủ thể. Phương án A, B vẫn dùng động từ mơ hồ, còn D nhầm lẫn mục tiêu học tập của HS với hoạt động của GV.",
+    "explain": "Mục tiêu đạt chuẩn phải lấy học sinh làm chủ thể, dùng động từ đo được như giải thích hay phân tích, đồng thời nêu rõ nội dung khoa học và điều kiện thực hiện dựa trên số liệu cho trước.",
     "id": 479,
     "chapter": "chude5"
   },
@@ -6715,7 +6715,7 @@ window.QUESTIONS = [
       "D. Đánh giá đồng đẳng toàn diện hồ sơ học tập của cả học kì."
     ],
     "correctIndex": 0,
-    "explain": "Hoạt động Mở đầu có nhiệm vụ kích hoạt kiến thức nền và tạo mâu thuẫn nhận thức. Do đó, đánh giá chẩn đoán (diagnostic assessment) với các công cụ nhanh, gọn như bảng KWL (cột K và W), câu hỏi nhanh (poll), sơ đồ tư duy khởi động giúp giáo viên nắm bắt điểm xuất phát của học sinh để điều chỉnh nhịp độ bài dạy.",
+    "explain": "Hoạt động Mở đầu nhằm khơi gợi kiến thức nền và phát hiện hiểu nhầm ban đầu của học sinh, nên phù hợp nhất với đánh giá chẩn đoán qua bảng KWL, câu hỏi gợi mở hoặc phiếu thăm dò nhanh.",
     "id": 480,
     "chapter": "chude5"
   },
@@ -6729,7 +6729,7 @@ window.QUESTIONS = [
       "D. Phương pháp quan sát quá trình kết hợp phiếu học tập có câu hỏi định hướng và bảng kiểm (checklist) theo dõi sự tham gia, thao tác của từng nhóm."
     ],
     "correctIndex": 3,
-    "explain": "Trong Hoạt động Hình thành kiến thức mới, giáo viên cần thu thập minh chứng ngay trong quá trình kiến tạo tri thức của HS. Kết hợp quan sát bằng bảng kiểm thao tác/hợp tác cùng phiếu học tập dẫn dắt giúp GV phát hiện kịp thời khó khăn, sai lệch nhận thức của từng nhóm và hỗ trợ ngay tại lớp.",
+    "explain": "Ở Hoạt động Hình thành kiến thức mới, kết hợp quan sát quá trình bằng bảng kiểm với phiếu học tập định hướng giúp giáo viên kịp thời phát hiện khó khăn, sai lệch của từng nhóm để hỗ trợ ngay.",
     "id": 481,
     "chapter": "chude5"
   },
@@ -6743,7 +6743,7 @@ window.QUESTIONS = [
       "D. Tạo áp lực kỉ luật để học sinh không nói chuyện trong những phút cuối tiết."
     ],
     "correctIndex": 1,
-    "explain": "Phiếu thoát (Exit Ticket) là kĩ thuật đánh giá quá trình (assessment for learning) rất hiệu quả ở cuối hoạt động Luyện tập hoặc cuối tiết học. Nó cung cấp dữ liệu nhanh về mức độ đạt mục tiêu của mọi HS (không chỉ vài em giơ tay), giúp GV phân nhóm hỗ trợ và điều chỉnh dạy học cho buổi sau.",
+    "explain": "Phiếu thoát cuối giờ giúp giáo viên kiểm tra nhanh mức độ nắm bài của tất cả học sinh chỉ trong 3–5 phút, từ đó kịp thời lên phương án hỗ trợ hoặc điều chỉnh tiết dạy tiếp theo.",
     "id": 482,
     "chapter": "chude5"
   },
@@ -6757,7 +6757,7 @@ window.QUESTIONS = [
       "D. Phương pháp quan sát tự do không cần tiêu chí ghi chép."
     ],
     "correctIndex": 2,
-    "explain": "Hoạt động Vận dụng hướng tới giải quyết vấn đề mở trong bối cảnh thực tiễn, thường tạo ra sản phẩm học tập đa dạng (báo cáo điều tra, poster, mô hình, video...). Đánh giá qua sản phẩm/dự án kết hợp Rubric phân tích công khai từ đầu vừa định hướng cho HS tự kiểm soát chất lượng sản phẩm, vừa đảm bảo chấm đánh giá khách quan, minh bạch.",
+    "explain": "Hoạt động Vận dụng hướng tới giải quyết vấn đề thực tiễn mở và tạo ra sản phẩm đa dạng, nên phù hợp nhất với đánh giá qua sản phẩm hoặc dự án kết hợp rubric phân tích công bố từ đầu.",
     "id": 483,
     "chapter": "chude5"
   },
@@ -6771,7 +6771,7 @@ window.QUESTIONS = [
       "D. Tách riêng thành một bước thứ 5 độc lập nằm ngoài tiến trình tổ chức hoạt động học."
     ],
     "correctIndex": 0,
-    "explain": "Theo tinh thần Công văn 5512 và đánh giá vì học tập, đánh giá thường xuyên được lồng ghép liền mạch vào cả 4 bước của hoạt động học: minh bạch yêu cầu/tiêu chí khi chuyển giao, quan sát và hỗ trợ kịp thời khi thực hiện, phát huy phản biện/đồng đẳng khi báo cáo thảo luận, và chốt kiến thức kèm phản hồi định hướng khi kết luận.",
+    "explain": "Đánh giá thường xuyên nên đi liền với cả 4 bước của hoạt động học: nêu rõ tiêu chí khi chuyển giao, quan sát hỗ trợ khi thực hiện, tổ chức góp ý khi báo cáo và tổng hợp phản hồi lúc kết luận.",
     "id": 484,
     "chapter": "chude5"
   },
@@ -6785,7 +6785,7 @@ window.QUESTIONS = [
       "D. Lỗi mất tính tương thích giữa công cụ đánh giá và mục tiêu (không có giá trị đo lường kĩ năng thực hành thao tác thực tế)."
     ],
     "correctIndex": 3,
-    "explain": "Trắc nghiệm trên giấy chỉ đo được hiểu biết lí thuyết về quy trình đo, không thể chứng minh học sinh biết đấu nối dây đúng cực, chọn thang đo và đọc chỉ số trên ampe kế thật. Để đo đúng mục tiêu kĩ năng thực hành (đảm bảo giá trị nội dung và tương thích kiến tạo), phải dùng phương pháp quan sát thực hành kết hợp bảng kiểm hoặc rubric thao tác.",
+    "explain": "Trắc nghiệm trên giấy chỉ đo hiểu biết lí thuyết, không chứng minh được học sinh biết đo ampe kế an toàn. Muốn đảm bảo tương thích với mục tiêu thực hành, phải quan sát thao tác trực tiếp.",
     "id": 485,
     "chapter": "chude5"
   },
@@ -6799,7 +6799,7 @@ window.QUESTIONS = [
       "D. Ma trận và bản đặc tả là hai tên gọi hoàn toàn đồng nhất của cùng một bảng thống kê."
     ],
     "correctIndex": 1,
-    "explain": "Ma trận đề kiểm tra là bảng hai chiều (Nội dung/Chủ đề × Mức độ nhận thức) quy định tỉ trọng điểm, số câu và tổng cấu trúc đề. Bản đặc tả (Test Specification) cụ thể hóa ma trận bằng cách liệt kê chi tiết từng yêu cầu cần đạt (chỉ báo cụ thể ở mỗi mức nhận thức) để người ra đề biên soạn đúng câu hỏi và đảm bảo các đề tương đương nhau.",
+    "explain": "Ma trận đề thể hiện khung tổng thể về số câu, điểm số và tỉ lệ theo chủ đề, mức độ tư duy; còn bản đặc tả mô tả chi tiết từng yêu cầu cần đạt và dạng câu hỏi cụ thể để người ra đề bám sát.",
     "id": 486,
     "chapter": "chude5"
   },
@@ -6813,7 +6813,7 @@ window.QUESTIONS = [
       "D. Không cần phân chia mức độ tư duy trong ma trận mà ra câu hỏi ngẫu nhiên theo cảm tính của giáo viên."
     ],
     "correctIndex": 0,
-    "explain": "Để đồng bộ với CT GDPT 2018 và cấu trúc kì thi mới, Bộ GD&ĐT hướng dẫn xây dựng ma trận và bản đặc tả theo 3 cấp độ tư duy (Biết, Hiểu, Vận dụng — hợp nhất Vận dụng và Vận dụng cao) với tỉ lệ gợi ý 40% Biết – 30% Hiểu – 30% Vận dụng, kết hợp các dạng thức trắc nghiệm (nhiều lựa chọn, đúng/sai, trả lời ngắn) và tự luận.",
+    "explain": "Theo định hướng đổi mới của Bộ GD&ĐT (Công văn 7991), ma trận đề kiểm tra định kì chia theo 3 mức Biết, Hiểu, Vận dụng với tỉ lệ tham khảo 40% – 30% – 30% và kết hợp đa dạng dạng thức câu hỏi.",
     "id": 487,
     "chapter": "chude5"
   },
@@ -6827,7 +6827,7 @@ window.QUESTIONS = [
       "D. Mức độ dễ hay khó khi chấm bài của các câu hỏi thuộc chủ đề đó."
     ],
     "correctIndex": 2,
-    "explain": "Tỉ trọng điểm của từng chủ đề trong ma trận phải tương xứng với tỉ lệ số tiết thực dạy của chủ đề đó trong phạm vi kiểm tra và tầm quan trọng của các yêu cầu cần đạt cốt lõi. Điều này đảm bảo đề kiểm tra đại diện cân đối cho chương trình đã học (độ giá trị nội dung cao).",
+    "explain": "Tỉ trọng điểm của từng chủ đề trong ma trận đề cần tương ứng với số tiết thực dạy và mức độ trọng tâm của yêu cầu cần đạt, nhờ đó đề kiểm tra phản ánh cân đối chương trình đã học.",
     "id": 488,
     "chapter": "chude5"
   },
@@ -6841,7 +6841,7 @@ window.QUESTIONS = [
       "D. Xác định mục đích và phạm vi YCCĐ → Xây dựng ma trận đề → Xây dựng bản đặc tả đề → Biên soạn câu hỏi cùng hướng dẫn chấm theo đặc tả → Rà soát, thẩm định và hoàn thiện đề."
     ],
     "correctIndex": 3,
-    "explain": "Quy trình chuẩn gồm 5 bước logic: (1) Xác định mục đích, đối tượng, phạm vi YCCĐ; (2) Thiết kế ma trận đề; (3) Xây dựng bản đặc tả chi tiết; (4) Biên soạn câu hỏi/nhiệm vụ song song với đáp án và hướng dẫn chấm; (5) Thẩm định, rà soát (thử nghiệm nếu có điều kiện) và chỉnh sửa hoàn thiện.",
+    "explain": "Quy trình chuẩn để xây dựng đề kiểm tra định kì đi từ xác định mục đích và yêu cầu cần đạt, lập ma trận, viết bản đặc tả, biên soạn câu hỏi kèm hướng dẫn chấm rồi rà soát, thẩm định hoàn thiện.",
     "id": 489,
     "chapter": "chude5"
   },
@@ -6855,7 +6855,7 @@ window.QUESTIONS = [
       "D. Vì phần mềm trộn đề tự động sẽ không chạy nếu thiếu thang điểm tự luận."
     ],
     "correctIndex": 1,
-    "explain": "Biên soạn hướng dẫn chấm song song với câu hỏi là một bước tự kiểm định chất lượng rất quan trọng: khi viết đáp án/tiêu chí chấm chi tiết, tác giả đề dễ phát hiện ngay câu hỏi mơ hồ, thừa/thiếu dữ kiện, vượt quá YCCĐ hoặc phân bổ điểm bất hợp lí so với thời lượng làm bài.",
+    "explain": "Viết hướng dẫn chấm đồng thời với câu hỏi giúp người ra đề tự kiểm tra ngay xem đề có rõ nghĩa, đúng yêu cầu cần đạt, tránh hiểu lầm và phân bổ điểm hợp lí với thời gian làm bài hay không.",
     "id": 490,
     "chapter": "chude5"
   },
@@ -6869,7 +6869,7 @@ window.QUESTIONS = [
       "D. Vi phạm nguyên tắc phân hóa vì có quá nhiều chương trong cùng một đề."
     ],
     "correctIndex": 2,
-    "explain": "Chương 1 chiếm 40% thời lượng (12/30 tiết) nhưng chỉ được phân bổ 10% điểm, trong khi Chương 3 chỉ chiếm 20% thời lượng (6/30 tiết) lại chiếm tới 50% điểm. Sự lệch pha quá lớn này làm đề kiểm tra không đại diện đúng cho miền nội dung đã dạy, tức là vi phạm độ giá trị nội dung (content validity).",
+    "explain": "Chương 1 chiếm 40% thời lượng nhưng chỉ có 10% điểm, còn Chương 3 chiếm 20% thời lượng lại chiếm tới 50% điểm. Sự mất cân đối lớn này làm đề mất độ giá trị nội dung so với chương trình đã dạy.",
     "id": 491,
     "chapter": "chude5"
   },
@@ -6883,7 +6883,7 @@ window.QUESTIONS = [
       "D. Thay thế hoàn toàn việc xây dựng ma trận và bản đặc tả đề kiểm tra."
     ],
     "correctIndex": 0,
-    "explain": "Phản biện chéo bởi đồng nghiệp có chuyên môn (người không trực tiếp viết đề) giúp soi chiếu khách quan đề kiểm tra đối chiếu với bản đặc tả và YCCĐ, phát hiện lỗi kiến thức, lỗi chính tả/diễn đạt, độ dài vượt thời gian quy định hay câu hỏi mang thiên kiến văn hóa/giới tính.",
+    "explain": "Phản biện chéo trong tổ chuyên môn giúp đồng nghiệp soi chiếu đề với bản đặc tả và yêu cầu cần đạt, kịp thời phát hiện lỗi khoa học, diễn đạt đa nghĩa hoặc thiên vị ngữ cảnh để đề công bằng hơn.",
     "id": 492,
     "chapter": "chude5"
   },
@@ -6897,7 +6897,7 @@ window.QUESTIONS = [
       "D. Là tỉ lệ thí sinh bỏ trống không làm câu hỏi đó trên tổng số thí sinh dự thi."
     ],
     "correctIndex": 1,
-    "explain": "Trong CTT, chỉ số độ khó (item difficulty index) p = R / N (số thí sinh làm đúng chia cho tổng số thí sinh làm bài), nhận giá trị từ 0 đến 1 (hoặc 0% đến 100%). Cần lưu ý tránh nhầm lẫn: p thực chất là tỉ lệ làm ĐÚNG, nên p càng tiến gần 1 câu hỏi càng dễ, p càng tiến gần 0 câu hỏi càng khó.",
+    "explain": "Trong lí thuyết trắc nghiệm cổ điển, chỉ số độ khó p là tỉ lệ thí sinh trả lời đúng trên tổng số thí sinh (từ 0 đến 1). Cần nhớ p càng lớn nghĩa là càng nhiều em làm đúng nên câu hỏi càng dễ.",
     "id": 493,
     "chapter": "chude5"
   },
@@ -6939,7 +6939,7 @@ window.QUESTIONS = [
       "D. D = 0,80."
     ],
     "correctIndex": 1,
-    "explain": "Áp dụng công thức D = (R_U − R_L) / n = (16 − 6) / 20 = 10 / 20 = 0,50 (hoặc p_U − p_L = 0,80 − 0,30 = 0,50). Với D = 0,50 (≥ 0,40), câu hỏi có độ phân biệt rất tốt. Lưu ý không chia nhầm cho tổng số 40 học sinh của cả hai nhóm.",
+    "explain": "Áp dụng công thức độ phân biệt D = (16 − 6) / 20 = 0,50 (lưu ý chia cho số bài của một nhóm là 20 chứ không chia cho tổng 40). Với D = 0,50, câu hỏi có khả năng phân biệt rất tốt.",
     "id": 496,
     "chapter": "chude5"
   },
@@ -6953,7 +6953,7 @@ window.QUESTIONS = [
       "D. Chứng tỏ học sinh nhóm điểm thấp đã học tiến bộ vượt bậc hơn hẳn học sinh giỏi."
     ],
     "correctIndex": 0,
-    "explain": "D < 0 có nghĩa là p_U < p_L (nhóm điểm thấp làm đúng nhiều hơn nhóm điểm cao). Nguyên nhân phổ biến là nhập sai đáp án chấm, câu hỏi chứa kiến thức sai/diễn đạt mơ hồ khiến HS giỏi suy luận sâu bị rơi vào bẫy. GV cần lập tức kiểm tra khóa đáp án, rà soát lại nội dung câu hỏi và xem xét phương án xử lí công bằng cho HS.",
+    "explain": "Độ phân biệt âm nghĩa là nhóm điểm thấp lại làm đúng nhiều hơn nhóm điểm cao. Giáo viên cần kiểm tra ngay khóa đáp án xem có nhập nhầm không và rà soát lỗi diễn đạt, lỗi khoa học của câu hỏi.",
     "id": 497,
     "chapter": "chude5"
   },
@@ -6967,7 +6967,7 @@ window.QUESTIONS = [
       "D. Câu hỏi có độ khó lí tưởng, không cần phân tích thêm."
     ],
     "correctIndex": 2,
-    "explain": "Theo tiêu chuẩn kinh điển của Ebel & Frisbie: D ≥ 0,40 là câu hỏi rất tốt; 0,30 ≤ D ≤ 0,39 là tốt (có thể cải thiện nhẹ); 0,20 ≤ D ≤ 0,29 là mức biên cần chỉnh sửa; D < 0,20 là độ phân biệt kém, cần loại bỏ hoặc viết lại (trừ câu đánh giá theo tiêu chí chuẩn tối thiểu mà đa số HS đã đạt làm p rất cao gần 1,0).",
+    "explain": "Theo tiêu chuẩn của Ebel và Frisbie, câu hỏi có độ phân biệt D dưới 0,20 là phân biệt kém nên cần loại bỏ hoặc viết lại, trừ câu kiểm tra chuẩn tối thiểu mà hầu hết học sinh đều làm được.",
     "id": 498,
     "chapter": "chude5"
   },
@@ -6981,7 +6981,7 @@ window.QUESTIONS = [
       "D. Phương án C hoạt động tốt; phương án A là nhiễu không hiệu quả (không thu hút được ai) cần thay thế; phương án D có dấu hiệu bất thường (thu hút nhóm cao nhiều hơn nhóm thấp) cần rà soát lại độ chính xác hoặc tính mơ hồ."
     ],
     "correctIndex": 3,
-    "explain": "Một phương án nhiễu tốt phải thu hút được một tỉ lệ nhất định thí sinh (thường ≥ 5%) và đặc biệt phải thu hút nhóm điểm thấp NHIỀU HƠN nhóm điểm cao (như phương án C). Nhiễu có 0% người chọn (A) là nhiễu chết, làm giảm số lựa chọn thực tế; nhiễu thu hút nhóm cao nhiều hơn nhóm thấp (D) thường chứa ý đúng một phần hoặc diễn đạt gây nhiễu sai lệch.",
+    "explain": "Lựa chọn nhiễu tốt phải hút nhóm thấp nhiều hơn nhóm cao (25% so với 5%). Lựa chọn có 0% người chọn là nhiễu kém cần thay, còn lựa chọn hút nhóm cao hơn cần rà soát lại độ chính xác.",
     "id": 499,
     "chapter": "chude5"
   },
@@ -6995,7 +6995,7 @@ window.QUESTIONS = [
       "D. Công khai điểm số thấp của nhóm yếu để tạo động lực thi đua giữa các tổ trong lớp."
     ],
     "correctIndex": 0,
-    "explain": "Dạy học phân hóa dựa trên dữ liệu đánh giá nhấn mạnh phân nhóm linh hoạt (flexible grouping) theo từng lỗ hổng kiến thức/kĩ năng cụ thể chứ không phân tầng hay dán nhãn cố định năng lực học sinh. Khi học sinh khắc phục được khó khăn ở chủ đề này, vị trí nhóm của các em sẽ được điều chỉnh tương ứng ở chủ đề sau.",
+    "explain": "Dạy học phân hóa dựa trên dữ liệu đánh giá cần phân nhóm linh hoạt theo từng lỗ hổng kiến thức hoặc nhu cầu mở rộng, và điều chỉnh lại nhóm khi học sinh tiến bộ thay vì dán nhãn cố định.",
     "id": 500,
     "chapter": "chude5"
   },
@@ -7009,7 +7009,7 @@ window.QUESTIONS = [
       "D. Em có chăm chỉ không? Phụ huynh đã kí vào bài chưa? Em chép đủ bài học chưa?"
     ],
     "correctIndex": 1,
-    "explain": "Hattie & Timperley (2007) chỉ ra 3 câu hỏi tạo nên phản hồi có tác động mạnh nhất đến việc học: (1) Where am I going? (Feed Up – làm rõ mục tiêu/tiêu chí); (2) How am I going? (Feed Back – chỉ rõ tiến độ hiện tại); (3) Where to next? (Feed Forward – gợi ý hành động cụ thể để cải thiện).",
+    "explain": "Theo Hattie và Timperley (2007), phản hồi hiệu quả giúp học sinh rõ 3 điều: mục tiêu đang hướng tới là gì, hiện tại em đang làm ra sao so với tiêu chí và bước tiếp theo cần làm gì để tiến bộ.",
     "id": 501,
     "chapter": "chude5"
   },
@@ -7023,7 +7023,7 @@ window.QUESTIONS = [
       "D. \"Đạt 6,5 điểm – Cần đọc thêm văn mẫu để nâng cao điểm số.\""
     ],
     "correctIndex": 2,
-    "explain": "Phản hồi hiệu quả không dừng ở khen/chê con người chung chung (A, B) hay chỉ ghi điểm kèm lời khuyên mơ hồ (D), mà phải cụ thể, khách quan, bám sát tiêu chí nhiệm vụ: chỉ rõ điểm mạnh đã đạt, lỗ hổng cụ thể trong lập luận và hành động kế tiếp có thể thực hiện ngay (Feed Forward).",
+    "explain": "Phản hồi hiệu quả hướng vào bài làm và quy trình: nêu rõ điểm đã tốt, chỉ cụ thể chỗ lập luận còn thiếu liên kết và gợi ý hành động cụ thể để học sinh sửa ngay, thay vì khen chê chung chung.",
     "id": 502,
     "chapter": "chude5"
   },
@@ -7037,7 +7037,7 @@ window.QUESTIONS = [
       "D. Khi vừa ghi điểm vừa ghi nhận xét, học sinh thường chỉ chú ý đến điểm số (so sánh cái tôi) và bỏ qua lời nhận xét; còn nhóm chỉ nhận nhận xét mang tính xây dựng lại có mức độ tiến bộ học tập cao nhất."
     ],
     "correctIndex": 3,
-    "explain": "Nghiên cứu của Ruth Butler (và được Black & Wiliam phổ biến rộng rãi trong Inside the Black Box) cho thấy: nhóm HS chỉ nhận nhận xét định hướng cải thiện đạt mức tiến bộ cao nhất, trong khi nhóm nhận cả điểm lẫn nhận xét gần như không cải thiện hơn nhóm chỉ nhận điểm vì điểm số đã lấn át sự chú ý của HS đối với phản hồi.",
+    "explain": "Nghiên cứu của Ruth Butler (1988) cho thấy khi vừa có điểm vừa có nhận xét, học sinh dễ bị điểm số thu hút và bỏ qua góp ý. Nhóm chỉ nhận nhận xét cụ thể để cải thiện lại có mức tiến bộ cao nhất.",
     "id": 503,
     "chapter": "chude5"
   },
@@ -7051,7 +7051,7 @@ window.QUESTIONS = [
       "D. Sử dụng thật nhiều thuật ngữ đo lường chuyên sâu (như chỉ số p, D, độ lệch chuẩn) mà không cần giải thích bằng ngôn ngữ dễ hiểu."
     ],
     "correctIndex": 0,
-    "explain": "Báo cáo tiến bộ cho phụ huynh theo CT GDPT 2018 cần minh bạch, dễ hiểu, dựa trên chuẩn tiêu chí (criterion-referenced) và tiến bộ cá nhân (ipsative), nhấn mạnh cả điểm mạnh lẫn khía cạnh cần cải thiện cùng giải pháp phối hợp gia đình – nhà trường, đồng thời tôn trọng quyền riêng tư của từng học sinh.",
+    "explain": "Báo cáo tiến bộ gửi phụ huynh nên nêu rõ mức độ đạt yêu cầu cần đạt, sự tiến bộ so với chính học sinh trước đó kèm minh chứng và gợi ý gia đình đồng hành, không xếp hạng so sánh công khai.",
     "id": 504,
     "chapter": "chude5"
   },
@@ -7065,7 +7065,7 @@ window.QUESTIONS = [
       "D. Loại bỏ kĩ năng đọc biểu đồ khỏi đề kiểm tra cuối kì để điểm số của lớp cao hơn."
     ],
     "correctIndex": 1,
-    "explain": "Khi trên 70% học sinh cùng sai một yêu cầu cần đạt cốt lõi, đây không còn là vấn đề cá biệt của vài em mà là tín hiệu cho thấy khâu dạy học ở nội dung đó chưa hiệu quả. Giáo viên phải sử dụng dữ liệu đánh giá để rà soát phương pháp và tổ chức dạy củng cố toàn lớp có trọng tâm ngay trước khi tiến sang mạch kiến thức mới.",
+    "explain": "Khi 72% học sinh cùng sai một kĩ năng cốt lõi, đây là tín hiệu cần điều chỉnh cách dạy. Giáo viên nên xem lại phương pháp, hướng dẫn mẫu và cho cả lớp luyện tập lại trước khi học bài mới.",
     "id": 505,
     "chapter": "chude5"
   },
@@ -7079,7 +7079,7 @@ window.QUESTIONS = [
       "D. Lưu trữ kết quả đánh giá của học sinh trên hệ thống quản lí học tập (LMS) có phân quyền truy cập cá nhân."
     ],
     "correctIndex": 2,
-    "explain": "Kết quả kiểm tra, đánh giá gắn với danh tính cá nhân học sinh là thông tin cần được bảo mật. Việc công khai danh sách học sinh điểm kém trên nhóm chat hoặc bảng tin gây tổn thương tâm lí, tự ti và vi phạm đạo đức nghề nghiệp cũng như quyền riêng tư của trẻ em.",
+    "explain": "Kết quả học tập gắn với tên học sinh là thông tin cần bảo mật. Đăng công khai danh sách em điểm kém lên nhóm phụ huynh hay bảng tin gây tổn thương tâm lí và vi phạm đạo đức nghề nghiệp.",
     "id": 506,
     "chapter": "chude5"
   },
@@ -7093,7 +7093,7 @@ window.QUESTIONS = [
       "D. Là thiên kiến mà ấn tượng tích cực (hoặc tiêu cực) sẵn có của giáo viên về một khía cạnh khác của học sinh (như chữ đẹp, lễ phép, học lực trước đó) chi phối việc chấm điểm bài làm; khắc phục bằng cách ẩn tên học sinh (rọc phách), chấm dọc theo từng câu và bám sát rubric chi tiết."
     ],
     "correctIndex": 3,
-    "explain": "Hiệu ứng hào quang (Halo Effect) là một dạng sai số chủ quan phổ biến làm giảm độ tin cậy và tính công bằng của đánh giá. Ba biện pháp kĩ thuật hiệu quả nhất để triệt tiêu thiên kiến này là: ẩn danh tính bài làm, chấm lần lượt từng câu trên tất cả các bài (thay vì chấm trọn từng bài một) và bám sát hướng dẫn chấm/rubric tường minh.",
+    "explain": "Hiệu ứng hào quang xảy ra khi ấn tượng sẵn có về học sinh chi phối việc chấm bài. Rọc phách ẩn tên, chấm từng câu cho cả tập bài và bám sát rubric chi tiết là cách khắc phục tốt nhất.",
     "id": 507,
     "chapter": "chude5"
   },
@@ -7107,7 +7107,7 @@ window.QUESTIONS = [
       "D. Tin tưởng hoàn toàn vào phần mềm phát hiện văn bản AI và tự động cho 0 điểm bất kì bài nào bị phần mềm cảnh báo."
     ],
     "correctIndex": 0,
-    "explain": "Cấm đoán cực đoan hay phụ thuộc tuyệt đối vào công cụ dò AI (vốn có tỉ lệ báo nhầm cao) đều không bền vững. Thiết kế đánh giá xác thực (authentic assessment) gắn bối cảnh cụ thể, theo dõi sản phẩm qua nhiều chặng tiến trình và yêu cầu HS giải trình/vấn đáp trực tiếp giúp xác minh năng lực thực chất đồng thời rèn liêm chính học thuật.",
+    "explain": "Để giữ liêm chính học thuật trước việc sao chép hay lạm dụng AI, nên giao nhiệm vụ gắn bối cảnh thực tế địa phương, theo dõi tiến trình nhiều chặng và kết hợp vấn đáp bảo vệ sản phẩm.",
     "id": 508,
     "chapter": "chude5"
   },
@@ -7121,7 +7121,7 @@ window.QUESTIONS = [
       "D. Chỉ phục vụ cho việc chấm điểm trắc nghiệm khách quan, không hỗ trợ đánh giá sản phẩm hay tự luận."
     ],
     "correctIndex": 1,
-    "explain": "LMS hỗ trợ toàn diện cho kế hoạch KTDG hiện đại: quản lí tiến độ nộp bài, chấm tự luận/sản phẩm bằng rubric điện tử, tự động phân tích dữ liệu thống kê (Item Analysis / phổ điểm theo YCCĐ) và gửi phản hồi tức thời có lưu vết, từ đó hỗ trợ đắc lực cho quyết định điều chỉnh dạy học.",
+    "explain": "Hệ thống quản lí học tập (LMS) giúp lưu minh chứng theo tiến trình, gắn rubric số vào bài nộp, thống kê nhanh câu hỏi hay yêu cầu cần đạt có tỉ lệ sai cao và phản hồi cá nhân kịp thời.",
     "id": 509,
     "chapter": "chude5"
   },
@@ -7135,7 +7135,7 @@ window.QUESTIONS = [
       "D. Đảm bảo mọi học sinh đều đạt cùng một mức điểm số như nhau vào cuối năm học."
     ],
     "correctIndex": 2,
-    "explain": "e-Portfolio vượt trội hơn hồ sơ giấy ở khả năng tích hợp minh chứng đa phương tiện (audio, video, sản phẩm lập trình, bản nháp qua các phiên bản), đặc biệt đề cao vai trò tự chiêm nghiệm (self-reflection) của người học để chứng minh sự trưởng thành năng lực theo thời gian (đánh giá là học tập).",
+    "explain": "Hồ sơ học tập điện tử vượt trội ở khả năng lưu minh chứng đa phương tiện như ảnh thí nghiệm, video thuyết trình hay sản phẩm số, kèm nhật kí tự chiêm nghiệm giúp thể hiện rõ hành trình tiến bộ.",
     "id": 510,
     "chapter": "chude5"
   },
@@ -7149,7 +7149,7 @@ window.QUESTIONS = [
       "D. Việc lựa chọn công cụ phải xuất phát từ mục tiêu và yêu cầu cần đạt, bảo đảm sự công bằng về điều kiện tiếp cận thiết bị cho mọi học sinh và không lạm dụng công nghệ để chỉ kiểm tra ghi nhớ máy móc."
     ],
     "correctIndex": 3,
-    "explain": "Công nghệ chỉ là phương tiện phục vụ mục tiêu sư phạm. Trong kế hoạch KTDG, giáo viên phải đảm bảo công cụ số phù hợp với loại năng lực cần đo (ví dụ: trò chơi tính tốc độ chỉ phù hợp khởi động/ôn nhớ nhanh, không phù hợp đo tư duy phân tích sâu), đồng thời tính đến tính công bằng hạ tầng thiết bị cho tất cả học sinh.",
+    "explain": "Công nghệ chỉ là phương tiện hỗ trợ nên việc chọn công cụ số phải bám sát yêu cầu cần đạt, đảm bảo công bằng về điều kiện thiết bị cho mọi học sinh và tránh lạm dụng để kiểm tra ghi nhớ máy móc.",
     "id": 511,
     "chapter": "chude5"
   },
@@ -7163,7 +7163,7 @@ window.QUESTIONS = [
       "D. (1) Lấy ý kiến khảo sát từ phụ huynh học sinh → (2) Lập ma trận đề kiểm tra cuối học kì → (3) Lược bỏ đánh giá thường xuyên → (4) Nộp báo cáo tổng hợp tổ chuyên môn."
     ],
     "correctIndex": 0,
-    "explain": "Quy trình 4 bước lập kế hoạch KTDG chủ đề/bài học đi từ phân tích YCCĐ/mục tiêu, xây dựng khung kế hoạch KTDG tích hợp vào tiến trình dạy học, thiết kế công cụ đo tương thích, đến triển khai và sử dụng dữ liệu điều chỉnh.",
+    "explain": "Quy trình 4 bước lập kế hoạch kiểm tra, đánh giá chủ đề đi từ phân tích yêu cầu cần đạt, gắn đánh giá vào hoạt động học, chọn thiết kế công cụ phù hợp rồi triển khai, xử lí dữ liệu để điều chỉnh.",
     "id": 512,
     "chapter": "chude5"
   },
@@ -7177,7 +7177,7 @@ window.QUESTIONS = [
       "D. Sở thích chuyên môn mang tính cá nhân của từng giáo viên trong tổ về việc ưa chuộng hình thức chấm bài tự luận hay trắc nghiệm khách quan."
     ],
     "correctIndex": 2,
-    "explain": "Kế hoạch KTDG môn học phải căn cứ cả cơ sở pháp lí – chương trình (CT GDPT 2018, TT 22/TT 27) lẫn bối cảnh thực tế của nhà trường (năng lực đầu vào HS, thiết bị thực hành, CNTT, khung thời gian năm học) mới khả thi và công bằng.",
+    "explain": "Ngoài yêu cầu cần đạt và quy định thông tư, tổ chuyên môn cần khảo sát trình độ học sinh, thiết bị thí nghiệm, hạ tầng công nghệ và quỹ thời gian thực tế để kế hoạch khả thi, công bằng.",
     "id": 513,
     "chapter": "chude5"
   },
@@ -7191,7 +7191,7 @@ window.QUESTIONS = [
       "D. Kí hiệu mã đề kiểm tra — Danh sách phòng thi dự kiến — Phân công giám thị coi thi — Dự trù kinh phí in ấn sao chụp đề thi."
     ],
     "correctIndex": 1,
-    "explain": "Bảng kế hoạch KTDG chủ đề cần thể hiện rõ chuỗi liên kết: Đánh giá cái gì (Mục tiêu/YCCĐ)? Khi nào (Hoạt động/Thời điểm)? Bằng cách nào (Phương pháp & Công cụ)? Ai thực hiện (GV, HS tự đánh giá, đồng đẳng)?",
+    "explain": "Trình bày liên kết ngang các cột mục tiêu, hoạt động, phương pháp, công cụ và chủ thể đánh giá giúp giáo viên kiểm soát hệ thống và dễ rà soát xem có bỏ sót yêu cầu cần đạt nào không.",
     "id": 514,
     "chapter": "chude5"
   },
@@ -7219,7 +7219,7 @@ window.QUESTIONS = [
       "D. Chỉ vi phạm quy định hành chính về số lượng câu hỏi trắc nghiệm khách quan tối thiểu cần bố trí trong một đề kiểm tra định kì giữa kì."
     ],
     "correctIndex": 0,
-    "explain": "Theo nguyên lí Constructive Alignment (John Biggs), đánh giá phải tương thích đồng bộ với cả mục tiêu lẫn trải nghiệm học tập thực tế trên lớp; nếu dạy học chỉ truyền thụ thụ động mà kiểm tra đòi hỏi năng lực giải quyết vấn đề phức tạp sẽ thiếu độ giá trị giảng dạy (instructional validity) và không công bằng.",
+    "explain": "Nguyên lí tương thích kiến tạo đòi hỏi dạy học và kiểm tra phải ăn khớp. Nếu suốt 4 tuần chỉ thuyết giảng một chiều mà đề thi lại toàn tình huống phức tạp thì đánh giá thiếu công bằng.",
     "id": 516,
     "chapter": "chude5"
   },
@@ -7233,7 +7233,7 @@ window.QUESTIONS = [
       "D. Giữ nguyên cấu trúc hoạt động dạy học lẫn công cụ kiểm tra cũ nhưng điều chỉnh nâng mức điểm sàn đạt chuẩn từ 5,0 lên mức 7,0 điểm."
     ],
     "correctIndex": 2,
-    "explain": "Sự tương thích kiến tạo đòi hỏi ba đỉnh tam giác (Mục tiêu – Hoạt động dạy học – Kiểm tra đánh giá) phải cùng vận hành ở một mức độ nhận thức; khi nâng mục tiêu lên bậc cao thì cả trải nghiệm học tập lẫn nhiệm vụ đánh giá phải nâng tương ứng.",
+    "explain": "Khi nâng mục tiêu lên mức Vận dụng hoặc Đánh giá, giáo viên cần điều chỉnh đồng bộ cả hoạt động học sang giải quyết vấn đề và công cụ đánh giá sang tình huống, sản phẩm hay câu mở có rubric.",
     "id": 517,
     "chapter": "chude5"
   },
@@ -7261,7 +7261,7 @@ window.QUESTIONS = [
       "D. Ma trận đề kiểm tra kết hợp Bản đặc tả chi tiết yêu cầu cần đạt và số câu hỏi theo từng mức độ tư duy."
     ],
     "correctIndex": 3,
-    "explain": "Ma trận và Bản đặc tả (Test Specification) quy định chính xác nội dung, yêu cầu cần đạt, dạng thức câu hỏi và mức độ tư duy cho từng câu, giúp biên soạn các đề song song (parallel forms) có độ tương đương cao về nội dung và độ khó.",
+    "explain": "Ma trận đề kết hợp bản đặc tả quy định rõ nội dung, yêu cầu cần đạt, dạng câu hỏi và mức độ tư duy, làm bản thiết kế chuẩn giúp các đề song song tương đương nhau về chất lượng.",
     "id": 519,
     "chapter": "chude5"
   },
@@ -7303,7 +7303,7 @@ window.QUESTIONS = [
       "D. Lỗi lệch mức độ tư duy (thực tế bị tụt về Nhận biết/Thông hiểu do tái hiện mẫu); cần thay bối cảnh, dữ liệu mới để đo đúng mức Vận dụng."
     ],
     "correctIndex": 3,
-    "explain": "Mức độ tư duy của câu hỏi phụ thuộc vào mối quan hệ giữa câu hỏi và trải nghiệm học trước đó của học sinh: một bài tập phức tạp nếu đã giải sẵn nguyên mẫu trên lớp sẽ chỉ còn đo trí nhớ tái hiện; cần thiết kế ngữ liệu/bối cảnh mới tương đương để đo đúng mức Vận dụng.",
+    "explain": "Nếu một câu ghi mức Vận dụng nhưng lại trùng hệt ví dụ đã giải mẫu trên lớp thì thực chất chỉ còn đo trí nhớ tái hiện. Giáo viên cần thay đổi ngữ liệu và bối cảnh mới để đo đúng mức tư duy.",
     "id": 522,
     "chapter": "chude5"
   },
@@ -7317,7 +7317,7 @@ window.QUESTIONS = [
       "D. Trong mọi bài kiểm tra chuẩn hóa, giá trị của chỉ số độ phân biệt D luôn phải lớn hơn hoặc bằng chỉ số độ khó p đối với tất cả các câu hỏi trắc nghiệm."
     ],
     "correctIndex": 0,
-    "explain": "Về mặt toán học, nếu mọi thí sinh đều làm đúng (p = 1) hoặc đều làm sai (p = 0) thì chênh lệch giữa nhóm cao và nhóm thấp bằng 0 (D = 0). Giá trị cực đại của D đạt được tại p = 0,50 (khi 100% nhóm cao đúng và 0% nhóm thấp đúng cho D = 1,0).",
+    "explain": "Khi câu hỏi quá dễ (p gần 1) hoặc quá khó (p gần 0), chênh lệch giữa nhóm cao và thấp tiến về 0 nên D rất nhỏ. Tiềm năng phân biệt thường tốt nhất quanh mức độ khó trung bình p ≈ 0,50.",
     "id": 523,
     "chapter": "chude5"
   },
@@ -7345,7 +7345,7 @@ window.QUESTIONS = [
       "D. Chỉnh sửa câu hỏi bằng cách chèn thêm nhiều bẫy ngôn ngữ phức tạp nhằm kéo tỉ lệ trả lời đúng xuống mức 50% ở lần kiểm tra tiếp theo."
     ],
     "correctIndex": 2,
-    "explain": "Khác với kiểm tra chuẩn nhóm (ưu tiên phân hạng cao–thấp), trong đánh giá chuẩn tiêu chí trên lớp học, mục tiêu là mọi học sinh đều đạt chuẩn YCCĐ; do đó câu hỏi kiểm tra chuẩn cơ bản có p rất cao (và kéo theo D nhỏ) sau dạy học thành công là hoàn toàn bình thường và có giá trị xác nhận đạt chuẩn.",
+    "explain": "Trong đánh giá chuẩn tiêu chí trên lớp, mục tiêu là mọi học sinh đều nắm vững yêu cầu cần đạt. Vì vậy, sau bài dạy hiệu quả, câu kiểm tra chuẩn cốt lõi có p cao và D thấp là bình thường.",
     "id": 525,
     "chapter": "chude5"
   },
@@ -7359,7 +7359,7 @@ window.QUESTIONS = [
       "D. Giúp phát hiện sớm xu hướng tiến bộ hay dấu hiệu tụt hậu ở từng kĩ năng của mỗi em để kịp thời tổ chức hỗ trợ phân tầng trước kì kiểm tra cuối kì."
     ],
     "correctIndex": 3,
-    "explain": "Lưu trữ và phân tích dữ liệu theo chiều dọc (longitudinal tracking) giúp phát hiện sớm lỗ hổng năng lực (early warning) của từng cá nhân để can thiệp phân tầng kịp thời, thay vì chỉ chờ kết quả tổng kết cuối kì khi đã quá muộn.",
+    "explain": "Theo dõi dữ liệu đánh giá theo chiều dọc qua nhiều mốc trong năm giúp giáo viên nhận ra sớm xu hướng tiến bộ hoặc dấu hiệu tụt lại ở từng kĩ năng để hỗ trợ kịp thời trước kì kiểm tra cuối kì.",
     "id": 526,
     "chapter": "chude5"
   },
@@ -7373,7 +7373,7 @@ window.QUESTIONS = [
       "D. Dồn toàn bộ thời lượng phụ đạo riêng cho nhóm học sinh dưới trung bình để bảo đảm tỉ lệ lên lớp, còn nhóm đạt chuẩn thì không cần giao thêm nhiệm vụ phát triển."
     ],
     "correctIndex": 0,
-    "explain": "Ma trận phân tích lỗi sai theo YCCĐ giúp phân nhóm linh hoạt theo nhu cầu học tập thực tế ở từng kĩ năng cụ thể (flexible grouping), đảm bảo mọi đối tượng học sinh đều nhận được nhiệm vụ vừa sức trong vùng phát triển gần nhất.",
+    "explain": "Ma trận lỗi sai theo từng yêu cầu cần đạt giúp giáo viên chia nhóm hỗ trợ linh hoạt đúng nhu cầu: củng cố lỗ hổng cho em chưa đạt, rèn luyện cho em đạt và mở rộng cho em vượt trội.",
     "id": 527,
     "chapter": "chude5"
   },
@@ -7387,7 +7387,7 @@ window.QUESTIONS = [
       "D. Thay thế hoàn toàn vai trò rà soát, thẩm định và phê duyệt kế hoạch kiểm tra, đánh giá định kì của Ban giám hiệu nhà trường đầu mỗi học kì."
     ],
     "correctIndex": 1,
-    "explain": "Hoạt động hiệu chuẩn chấm bài (moderation/calibration) trong tổ chuyên môn thống nhất cách diễn giải tiêu chí và xử lí các tình huống phát sinh của bài làm thực tế, giảm tối đa chênh lệch \"lỏng tay – chặt tay\" giữa các giáo viên cùng khối.",
+    "explain": "Chấm thử nghiệm và hiệu chuẩn tiêu chí giúp giáo viên trong tổ thống nhất cách hiểu từng mức rubric trên bài mẫu, từ đó giảm chênh lệch lỏng tay hay chặt tay và đảm bảo công bằng toàn khối.",
     "id": 528,
     "chapter": "chude5"
   },
@@ -7415,7 +7415,7 @@ window.QUESTIONS = [
       "D. Bảo đảm tính minh bạch và cơ sở minh chứng xác thực để giải trình khách quan khi phúc khảo, đồng thời bảo vệ quyền riêng tư và danh dự người học."
     ],
     "correctIndex": 3,
-    "explain": "Lưu trữ khoa học kết hợp bảo mật thông tin vừa đảm bảo trách nhiệm giải trình (accountability) minh bạch trước học sinh, phụ huynh và cơ quan quản lí, vừa tuân thủ nghiêm chuẩn mực đạo đức nghề nghiệp về bảo vệ dữ liệu cá nhân người học.",
+    "explain": "Lưu trữ có hệ thống và bảo mật dữ liệu đánh giá vừa cung cấp minh chứng rõ ràng để giải trình minh bạch khi cần phúc khảo, vừa bảo vệ quyền riêng tư và danh dự cho học sinh.",
     "id": 530,
     "chapter": "chude5"
   },
@@ -7429,7 +7429,7 @@ window.QUESTIONS = [
       "Kế hoạch khảo sát diện rộng của Sở GD&ĐT → Kế hoạch chấm bài của giáo viên bộ môn → Kế hoạch xây dựng ma trận cấp trường"
     ],
     "correctIndex": 0,
-    "explain": "Theo Công văn 5512/BGDĐT-GDTrH, việc kiểm tra, đánh giá được cụ thể hóa theo 3 cấp độ thống nhất: khung thời gian năm học của nhà trường, bảng kế hoạch kiểm tra định kì môn học của tổ chuyên môn và phương án đánh giá trong từng kế hoạch bài dạy của giáo viên.",
+    "explain": "Theo Công văn 5512, kế hoạch kiểm tra, đánh giá đi từ vĩ mô đến vi mô qua 3 tầng: kế hoạch năm học của trường, kế hoạch đánh giá định kì của tổ chuyên môn và kế hoạch bài dạy của giáo viên.",
     "id": 531,
     "chapter": "chude5"
   },
@@ -7443,7 +7443,7 @@ window.QUESTIONS = [
       "Xây dựng mục tiêu theo sách bài tập nâng cao trước rồi mới đối chiếu lại với YCCĐ ở cuối học kì"
     ],
     "correctIndex": 1,
-    "explain": "Yêu cầu cần đạt trong Chương trình GDPT 2018 là chuẩn tối thiểu bắt buộc trên phạm vi toàn quốc; giáo viên cần cụ thể hóa thành mục tiêu bài dạy đo lường được và thiết kế mức mở rộng phân hóa, không được cắt xén chuẩn chương trình.",
+    "explain": "Yêu cầu cần đạt trong Chương trình GDPT 2018 là chuẩn tối thiểu bắt buộc. Giáo viên cần cụ thể hóa thành mục tiêu đo được và có thể mở rộng để phân hóa học sinh, nhưng không hạ thấp chuẩn.",
     "id": 532,
     "chapter": "chude5"
   },
@@ -7457,7 +7457,7 @@ window.QUESTIONS = [
       "Mọi tiết học đều chấm điểm vào sổ; chỉ dùng trắc nghiệm khách quan; kéo dài thời lượng thi; chỉ giáo viên đánh giá"
     ],
     "correctIndex": 2,
-    "explain": "Kế hoạch kiểm tra, đánh giá phát triển năng lực phải bám sát YCCĐ (tính mục tiêu), phối hợp đa dạng phương pháp/công cụ đo cả phẩm chất và năng lực (toàn diện), diễn ra xuyên suốt (hệ thống, liên tục) và phù hợp điều kiện thực tế, đối tượng học sinh (khả thi, phân hóa).",
+    "explain": "Bốn nguyên tắc cốt lõi khi lập kế hoạch đánh giá năng lực là bám sát yêu cầu cần đạt, toàn diện và đa dạng công cụ, tiến hành liên tục có hệ thống, đồng thời đảm bảo khả thi và phân hóa.",
     "id": 533,
     "chapter": "chude5"
   },
@@ -7471,7 +7471,7 @@ window.QUESTIONS = [
       "Mục tiêu/YCCĐ → Hoạt động học tương ứng → Thời điểm đánh giá → Phương pháp, công cụ → Chủ thể và minh chứng"
     ],
     "correctIndex": 3,
-    "explain": "Sự liên kết hàng ngang giữa 5 cột này bảo đảm mọi mục tiêu/YCCĐ đều gắn với hoạt động học cụ thể, có thời điểm đánh giá xác định, chọn đúng phương pháp – công cụ và làm rõ ai đánh giá dựa trên minh chứng nào.",
+    "explain": "Liên kết ngang 5 cột từ mục tiêu, hoạt động học, thời điểm đến phương pháp, công cụ và chủ thể, minh chứng giúp mỗi yêu cầu cần đạt đều có cách đo rõ ràng, gắn chặt với bài dạy.",
     "id": 534,
     "chapter": "chude5"
   },
@@ -7485,7 +7485,7 @@ window.QUESTIONS = [
       "Phần kiến thức lấy điểm hệ số 1 thường xuyên và phần kiến thức dành riêng cho bài thi cuối học kì"
     ],
     "correctIndex": 0,
-    "explain": "Phân rã YCCĐ thành động từ hành động (ví dụ: 'phân tích được', 'thiết kế được') và đối tượng nội dung giúp giáo viên xác định chính xác mức độ tư duy cần đo và lựa chọn phương pháp, công cụ đánh giá tương thích.",
+    "explain": "Giải mã yêu cầu cần đạt là tách câu quy định thành động từ hành động (chỉ mức độ tư duy, kĩ năng) và kiến thức hoặc bối cảnh áp dụng, giúp giáo viên chọn đúng phương pháp và công cụ đánh giá.",
     "id": 535,
     "chapter": "chude5"
   },
@@ -7499,7 +7499,7 @@ window.QUESTIONS = [
       "Audience (Chủ thể thực hiện) và Behavior (Động từ hành động)"
     ],
     "correctIndex": 1,
-    "explain": "Trong mô hình ABCD, Condition (điều kiện) chỉ rõ công cụ, ngữ liệu hay bối cảnh được cung cấp khi thực hiện nhiệm vụ ('với bộ số liệu cho trước'), còn Degree (mức độ) xác định tiêu chuẩn chất lượng chấp nhận được ('đúng tỉ lệ trục và đủ đơn vị').",
+    "explain": "Trong mô hình ABCD, phần \"với bộ số liệu thời tiết địa phương cho trước\" là điều kiện thực hiện (Condition), còn \"đảm bảo đúng tỉ lệ trục và ghi đủ đơn vị đo\" là mức độ đạt chuẩn (Degree).",
     "id": 536,
     "chapter": "chude5"
   },
@@ -7513,7 +7513,7 @@ window.QUESTIONS = [
       "Giao hoàn toàn nhiệm vụ đánh giá cho cha mẹ học sinh nhận xét tại nhà rồi chuyển trực tiếp vào học bạ cuối năm"
     ],
     "correctIndex": 2,
-    "explain": "Theo Thông tư 22/2021/TT-BGDĐT, Hoạt động trải nghiệm, hướng nghiệp và Nội dung giáo dục của địa phương được đánh giá bằng nhận xét (Đạt/Chưa đạt), do đó kế hoạch cần chú trọng quan sát quá trình, sản phẩm thực tiễn và tự đánh giá/đồng đẳng thay vì thi viết lí thuyết.",
+    "explain": "Theo Thông tư 22/2021, hai nội dung này đánh giá bằng nhận xét (Đạt/Chưa đạt), nên kế hoạch cần ưu tiên quan sát quá trình, sản phẩm trải nghiệm, tự đánh giá và đồng đẳng thay vì thi viết.",
     "id": 537,
     "chapter": "chude5"
   },
@@ -7555,7 +7555,7 @@ window.QUESTIONS = [
       "Ngăn ngừa sự chênh lệch sĩ số và trình độ đầu vào giữa các lớp học trong cùng một khối của nhà trường"
     ],
     "correctIndex": 1,
-    "explain": "Bảng đối chiếu độ bao phủ YCCĐ (curriculum coverage mapping) bảo đảm giá trị nội dung của toàn bộ kế hoạch học kì, tránh tình trạng kiểm tra dồn vào kiến thức ghi nhớ mà bỏ quên các YCCĐ thực hành và vận dụng.",
+    "explain": "Lập bảng đối chiếu độ bao phủ giúp tổ chuyên môn rà soát đủ yêu cầu cần đạt trong học kì, tránh bỏ sót yêu cầu thực hành, vận dụng hoặc hỏi lặp quá dày ở những nội dung dễ ra đề.",
     "id": 540,
     "chapter": "chude5"
   },
@@ -7569,7 +7569,7 @@ window.QUESTIONS = [
       "Giống hệt nhau giữa mọi bộ môn, chỉ thu gom ở tuần cuối kì, không cần rubric và không cần phản hồi lại"
     ],
     "correctIndex": 2,
-    "explain": "Bốn nguyên tắc vàng của minh chứng đánh giá năng lực (VRSA/VCAR) gồm: Giá trị (Valid), Đáng tin cậy (Reliable), Đủ lượng (Sufficient) và Xác thực/Hiện hành (Authentic/Current) để kết luận về năng lực học sinh có cơ sở vững chắc.",
+    "explain": "Minh chứng đánh giá năng lực đáng tin cậy phải hội tụ 4 chuẩn: giá trị (đo đúng yêu cầu cần đạt), đáng tin cậy (nhất quán), đủ lượng và xác thực, hiện hành (thực sự do chính học sinh thực hiện).",
     "id": 541,
     "chapter": "chude5"
   },
@@ -7611,7 +7611,7 @@ window.QUESTIONS = [
       "Chỉ tiếp nhận phản hồi từ cha mẹ học sinh khi học sinh đạt thành tích cao và bỏ qua các thông tin về khó khăn học tập"
     ],
     "correctIndex": 1,
-    "explain": "Đa dạng hóa chủ thể đánh giá làm giàu góc nhìn và phát triển năng lực tự đánh giá cho học sinh, nhưng theo quy chế chuyên môn, giáo viên vẫn là chủ thể có thẩm quyền kiểm chứng, tổng hợp và chịu trách nhiệm cuối cùng về kết quả chính thức.",
+    "explain": "Tự đánh giá, đánh giá đồng đẳng và ý kiến cha mẹ giúp mở rộng góc nhìn và rèn tính tự chủ, nhưng giáo viên vẫn là người kiểm chứng, tổng hợp và chịu trách nhiệm về kết quả chính thức.",
     "id": 544,
     "chapter": "chude5"
   },
@@ -7639,7 +7639,7 @@ window.QUESTIONS = [
       "Minh chứng trực tiếp là bài làm, sản phẩm, hành vi thực; gián tiếp là phiếu khảo sát cảm nhận — lấy trực tiếp làm chính"
     ],
     "correctIndex": 3,
-    "explain": "Minh chứng trực tiếp cho thấy học sinh thực sự làm được gì (bài làm, thao tác, sản phẩm), còn minh chứng gián tiếp chỉ phản ánh nhận thức chủ quan về việc học (phiếu khảo sát tự đánh giá cảm giác); cần lấy minh chứng trực tiếp làm căn cứ chính.",
+    "explain": "Minh chứng trực tiếp như bài làm, sản phẩm hay thao tác thực cho thấy học sinh thật sự làm được gì, còn phiếu khảo sát cảm nhận chỉ là gián tiếp; vì vậy cần lấy minh chứng trực tiếp làm chính.",
     "id": 546,
     "chapter": "chude5"
   },
@@ -7653,7 +7653,7 @@ window.QUESTIONS = [
       "Bản cam kết xác nhận bằng lời của nhóm trưởng rằng tất cả thành viên trong nhóm đều hợp tác tích cực với nhau"
     ],
     "correctIndex": 0,
-    "explain": "Năng lực giao tiếp và hợp tác bộc lộ qua cách lập kế hoạch chung, lắng nghe, chia sẻ trách nhiệm, xử lí xung đột và trình bày thuyết phục; phối hợp biên bản, quan sát quá trình, đánh giá chéo và rubric thuyết trình bao phủ trọn vẹn các biểu hiện này.",
+    "explain": "Năng lực giao tiếp và hợp tác thể hiện qua cả quá trình phối hợp lẫn trình bày, nên kết hợp biên bản phân công, quan sát thảo luận, đánh giá đồng đẳng và rubric thuyết trình sẽ đầy đủ nhất.",
     "id": 547,
     "chapter": "chude5"
   },
@@ -7681,7 +7681,7 @@ window.QUESTIONS = [
       "Thiếu số lượng cột điểm đánh giá thường xuyên bắt buộc theo quy định tại Điều 6 Thông tư 22/2021/TT-BGDĐT"
     ],
     "correctIndex": 2,
-    "explain": "Dù kế hoạch của từng môn hợp lí riêng lẻ nhưng nếu thiếu điều phối lịch kiểm tra và hạn nộp dự án chung toàn khối, học sinh sẽ rơi vào tình trạng quá tải đánh giá, làm suy giảm chất lượng học tập và độ chính xác của kết quả đo.",
+    "explain": "Dù kế hoạch từng môn hợp lí riêng lẻ, việc để dồn nhiều bài kiểm tra định kì và dự án trong cùng một tuần cho thấy nhà trường và các tổ chuyên môn chưa điều phối tốt lịch đánh giá chung.",
     "id": 549,
     "chapter": "chude5"
   },
@@ -7695,7 +7695,7 @@ window.QUESTIONS = [
       "Chuẩn bị sẵn đề dự phòng tương đương bản đặc tả (kèm bản in giấy), phương án xử lí sự cố và lịch kiểm tra bù"
     ],
     "correctIndex": 3,
-    "explain": "Một kế hoạch kiểm tra, đánh giá chuyên nghiệp luôn có phương án dự phòng rủi ro kĩ thuật và bất khả kháng (đề dự phòng tương đương bản đặc tả, bản in dự phòng, lịch kiểm tra bù) để bảo đảm tính liên tục và công bằng.",
+    "explain": "Khi đánh giá trên máy tính hoặc trực tuyến, kế hoạch dự phòng phải có sẵn đề dự phòng tương đương bản đặc tả kèm bản in giấy, cách xử lí sự cố kĩ thuật và lịch kiểm tra bù để đảm bảo công bằng.",
     "id": 550,
     "chapter": "chude5"
   },
@@ -7709,7 +7709,7 @@ window.QUESTIONS = [
       "Việc chỉ dành thời gian viết nhận xét riêng cho nhóm học sinh yếu, còn nhóm học sinh khá giỏi chỉ cần ghi điểm số"
     ],
     "correctIndex": 0,
-    "explain": "Phản hồi cá nhân hóa không phải là nhận xét chung chung hay so sánh công khai mà là thông tin định hướng hành động được may đo theo bài làm, lỗi sai và nhịp độ phát triển riêng của từng học sinh so với chuẩn YCCĐ.",
+    "explain": "Phản hồi cá nhân hóa là nhận xét cụ thể, kịp thời dựa trên chính bài làm của từng học sinh, chỉ rõ điểm đã làm tốt, khoảng cách so với yêu cầu cần đạt và bước sửa phù hợp nhịp độ của từng em.",
     "id": 551,
     "chapter": "chude5"
   },
@@ -7751,7 +7751,7 @@ window.QUESTIONS = [
       "Vì sửa hộ khiến học sinh thụ động, còn gợi ý chiến lược buộc em tự phân tích lỗi sai và tự kiến tạo cách sửa bền vững"
     ],
     "correctIndex": 3,
-    "explain": "Phản hồi dạng gợi ý chiến lược (scaffolded cues / correction codes) chuyển gánh nặng tư duy trở lại cho người học, giúp học sinh tự phát hiện quy luật lỗi sai và rèn năng lực tự điều chỉnh thay vì chỉ nhìn lướt đáp án đã sửa sẵn.",
+    "explain": "Nếu giáo viên sửa hộ trọn vẹn thì học sinh dễ ỷ lại và chỉ lướt qua đáp án. Khoanh vùng lỗi kèm gợi ý chiến lược buộc học sinh tự phân tích sai sót và rèn khả năng tự điều chỉnh bền vững hơn.",
     "id": 554,
     "chapter": "chude5"
   },
@@ -7877,7 +7877,7 @@ window.QUESTIONS = [
       "Phổ điểm khẳng định chắc chắn nguyên nhân duy nhất là toàn bộ học sinh trong khối đều thiếu phẩm chất chăm chỉ"
     ],
     "correctIndex": 0,
-    "explain": "Phân bố lệch phải (đuôi kéo dài về phía điểm cao, đỉnh tập trung ở điểm thấp) cho thấy đa số học sinh chưa đạt chuẩn; giáo viên và tổ chuyên môn cần kiểm tra song song độ phù hợp của đề với YCCĐ và hiệu quả giảng dạy chủ đề đó.",
+    "explain": "Phổ điểm lệch phải cho thấy đa số học sinh tập trung ở điểm thấp, rất ít em điểm cao. Đây là tín hiệu cần rà soát đồng thời cả độ khó của đề so với yêu cầu cần đạt lẫn hiệu quả dạy học.",
     "id": 563,
     "chapter": "chude5"
   },
@@ -7947,7 +7947,7 @@ window.QUESTIONS = [
       "Không cần điều chỉnh phương pháp đánh giá vì điểm thường xuyên cao sẽ tự động kéo điểm trung bình môn của lớp lên"
     ],
     "correctIndex": 1,
-    "explain": "Sự chênh lệch hệ thống lớn giữa ĐGTX nội bộ và ĐGĐK chuẩn hóa toàn khối là dấu hiệu cảnh báo tiêu chuẩn ĐGTX bị 'lạm phát điểm' hoặc lệch chuẩn YCCĐ, khiến cả giáo viên lẫn học sinh ảo tưởng về mức độ sẵn sàng trước kì đánh giá định kì.",
+    "explain": "Khi điểm đánh giá thường xuyên quá cao nhưng điểm kiểm tra định kì chung toàn khối lại thấp, đó là dấu hiệu chấm thường xuyên quá dễ dãi hoặc lệch yêu cầu cần đạt, cần hiệu chuẩn lại tiêu chí.",
     "id": 568,
     "chapter": "chude5"
   },
@@ -7961,7 +7961,7 @@ window.QUESTIONS = [
       "Hoàn thiện biên bản họp hành chính cuối kì để nộp lưu trữ hồ sơ tổ mà không cần điều chỉnh kế hoạch các tiết dạy sau"
     ],
     "correctIndex": 2,
-    "explain": "Phân tích dữ liệu đánh giá trong tổ chuyên môn hướng tới cải tiến chất lượng dạy học tập thể (nhận diện điểm nghẽn chương trình, học hỏi phương pháp giữa đồng nghiệp và chuẩn hóa câu hỏi), không mang tính trừng phạt hành chính.",
+    "explain": "Phân tích phổ điểm và tỉ lệ làm đúng từng câu trong sinh hoạt tổ chuyên môn nhằm nhận diện những yêu cầu cần đạt khó, chia sẻ cách dạy hiệu quả và cải tiến kế hoạch cùng ngân hàng đề chung.",
     "id": 569,
     "chapter": "chude5"
   },
@@ -7975,7 +7975,7 @@ window.QUESTIONS = [
       "Giúp học sinh nhìn thấy trực quan đường tiến bộ và điểm nghẽn của mình, qua đó tăng tự chủ và điều chỉnh cách học"
     ],
     "correctIndex": 3,
-    "explain": "Khi học sinh trực tiếp theo dõi dữ liệu tiến bộ của chính mình theo từng kĩ năng/YCCĐ, đánh giá trở thành động lực nội tại (Assessment as Learning), thúc đẩy năng lực tự chủ, tự học và điều chỉnh phương pháp học tập cá nhân.",
+    "explain": "Khi học sinh tự cập nhật biểu đồ tiến bộ theo từng kĩ năng, các em nhìn thấy trực quan mình đã cải thiện ra sao và đang vướng ở đâu, từ đó tăng tính tự chủ và chủ động điều chỉnh cách học.",
     "id": 570,
     "chapter": "chude5"
   },
@@ -8184,7 +8184,7 @@ window.QUESTIONS = [
       {
         "text": "Theo Thông tư 27/2020/TT-BGDĐT, kết quả đánh giá định kì đối với từng môn học được xếp theo 4 mức: Hoàn thành xuất sắc, Hoàn thành tốt, Hoàn thành, Chưa hoàn thành.",
         "answer": false,
-        "explain": "Theo Điều 7 Thông tư 27/2020, từng môn học và hoạt động giáo dục chỉ có 3 mức: Hoàn thành tốt (T), Hoàn thành (H), Chưa hoàn thành (C). 4 mức (có thêm Hoàn thành xuất sắc) là mức đánh giá kết quả giáo dục tổng hợp cuối năm học."
+        "explain": "Theo Điều 7 Thông tư 27/2020, đánh giá định kì từng môn ở Tiểu học chỉ có 3 mức: Hoàn thành tốt, Hoàn thành và Chưa hoàn thành. Bốn mức (thêm Hoàn thành xuất sắc) dùng khi tổng hợp cuối năm."
       },
       {
         "text": "Ở cấp Tiểu học theo Thông tư 27/2020, bài kiểm tra định kì được giáo viên chấm điểm thang 10 (không cho điểm thập phân) kết hợp với nhận xét cụ thể.",
@@ -8246,12 +8246,12 @@ window.QUESTIONS = [
       {
         "text": "Ở Câu 9, việc đáp án đúng dài và chi tiết vượt trội so với ba phương án nhiễu là lỗi cung cấp \"manh mối hình thức\" giúp học sinh đoán trúng dù không hiểu bài.",
         "answer": true,
-        "explain": "Các phương án lựa chọn cần có độ dài, cấu trúc ngữ pháp và mức độ chi tiết tương đương nhau để tránh lộ đáp án đúng."
+        "explain": "Các lựa chọn trong câu hỏi trắc nghiệm cần tương đương nhau về độ dài, cấu trúc ngữ pháp và mức độ chi tiết; nếu đáp án đúng dài vượt trội sẽ tạo manh mối hình thức giúp học sinh đoán trúng."
       },
       {
         "text": "Các từ tuyệt đối hóa như \"luôn luôn\", \"tuyệt đối không bao giờ\" trong ba phương án nhiễu ở Câu 15 là cách viết nhiễu tốt vì chúng làm câu hỏi chặt chẽ hơn.",
         "answer": false,
-        "explain": "Những từ tuyệt đối hóa thường là dấu hiệu nhận biết phương án sai (manh mối loại trừ) đối với học sinh có kĩ năng làm bài trắc nghiệm, làm giảm chất lượng phương án nhiễu."
+        "explain": "Những từ tuyệt đối hóa như \"luôn luôn\" hay \"tuyệt đối không bao giờ\" thường là dấu hiệu lộ ý sai đối với học sinh có kinh nghiệm làm trắc nghiệm, nên không phải là cách viết lựa chọn nhiễu tốt."
       },
       {
         "text": "Việc 13/20 câu trong đề có đáp án đúng là phương án C vi phạm yêu cầu phân bố ngẫu nhiên và cân đối vị trí đáp án đúng.",
@@ -8261,7 +8261,7 @@ window.QUESTIONS = [
       {
         "text": "Phương án nhiễu tốt nhất trong câu hỏi trắc nghiệm khách quan là phương án thật vô lí, hoàn toàn không liên quan đến bài học để học sinh dễ phân biệt.",
         "answer": false,
-        "explain": "Phương án nhiễu tốt phải có tính hợp lí bề ngoài (dựa trên những lỗi sai, ngộ nhận phổ biến của học sinh) để chỉ học sinh thực sự nắm vững kiến thức mới chọn đúng."
+        "explain": "Lựa chọn nhiễu tốt không được quá vô lí hay lạc đề, mà phải có vẻ hợp lí dựa trên lỗi sai và hiểu nhầm phổ biến của học sinh để phân biệt được em hiểu bài thật sự với em chưa chắc kiến thức."
       }
     ],
     "id": 578,
@@ -8529,7 +8529,7 @@ window.QUESTIONS = [
       {
         "text": "Phản hồi của thầy Việt hiệu quả hơn vì nó tập trung vào nhiệm vụ cụ thể và chiến lược sửa lỗi thay vì dán nhãn phẩm chất cá nhân của học sinh.",
         "answer": true,
-        "explain": "Theo nghiên cứu về đánh giá quá trình (Hattie & Timperley), phản hồi hướng tới nhiệm vụ, quá trình và cách tự điều chỉnh mang lại hiệu quả học tập cao nhất, còn lời khen/chê dán nhãn cá nhân (\"thông minh\", \"kém quá\") ít tác dụng hoặc gây hại động lực."
+        "explain": "Theo Hattie và Timperley, phản hồi hướng vào nhiệm vụ cụ thể và chiến lược sửa lỗi giúp học sinh tiến bộ rõ rệt, còn lời khen chê dán nhãn cá nhân như \"thông minh\" hay \"kém\" ít hiệu quả."
       },
       {
         "text": "Kĩ thuật \"2 sao — 1 mong ước\" giúp cân bằng giữa việc ghi nhận điểm mạnh cụ thể (tạo động lực) và chỉ rõ bước hành động tiếp theo để tiến bộ.",
@@ -8549,7 +8549,7 @@ window.QUESTIONS = [
       {
         "text": "Nghiên cứu giáo dục chỉ ra rằng khi giáo viên ghi điểm số thật to bên cạnh lời nhận xét dài, học sinh thường có xu hướng đọc kĩ lời nhận xét hơn là chỉ nhìn điểm số.",
         "answer": false,
-        "explain": "Thực tế nghiên cứu (Ruth Butler) cho thấy khi điểm số đi kèm nhận xét, đa số học sinh chỉ tập trung xem điểm và so sánh với bạn rồi bỏ qua nhận xét; do đó ở các bài luyện tập/ĐGTX không bắt buộc ghi điểm, phản hồi bằng nhận xét thuần túy thường hiệu quả hơn."
+        "explain": "Nghiên cứu của Ruth Butler cho thấy khi ghi điểm số cạnh lời nhận xét, đa số học sinh chỉ nhìn điểm để so sánh rồi bỏ qua góp ý. Ở bài luyện tập, chỉ nhận xét cụ thể giúp tiến bộ hơn."
       }
     ],
     "id": 586,
@@ -8693,7 +8693,7 @@ window.QUESTIONS = [
       {
         "text": "Đánh giá theo chuẩn nhóm hoàn toàn vô dụng trong giáo dục và không bao giờ được áp dụng ở bất kì kì thi nào.",
         "answer": false,
-        "explain": "Đánh giá theo chuẩn nhóm vẫn có vai trò nhất định trong các kì thi tuyển chọn có chỉ tiêu giới hạn (như thi học sinh giỏi chọn đội tuyển, xét tuyển đầu vào cạnh tranh), nhưng không phù hợp để hạ điểm kiểm tra định kì trong lớp học phổ thông."
+        "explain": "Đánh giá theo chuẩn nhóm vẫn hữu ích trong các kì thi tuyển chọn có chỉ tiêu giới hạn như chọn đội tuyển hay xét tuyển cạnh tranh, chỉ không phù hợp để khống chế điểm kiểm tra định kì trên lớp."
       }
     ],
     "id": 590,
@@ -8750,7 +8750,7 @@ window.QUESTIONS = [
       {
         "text": "Theo Điều 9 Thông tư 22/2021, đối với môn đánh giá bằng nhận xét, học sinh có đủ số lần kiểm tra và có tất cả các lần kiểm tra (ĐGTX, ĐGgk, ĐGck) đều mức Đạt thì mới xếp mức Đạt cả học kì.",
         "answer": true,
-        "explain": "Theo Khoản 1 Điều 9 Thông tư 22/2021, môn đánh giá bằng nhận xét được xếp mức Đạt trong học kì khi có đủ số lần kiểm tra, đánh giá theo quy định và tất cả các lần đều được đánh giá mức Đạt; tuy nhiên giáo viên có thể tổ chức cho học sinh kiểm tra lại nội dung giữa kì chưa đạt để đánh giá sự tiến bộ trước khi chốt học kì."
+        "explain": "Theo Khoản 1 Điều 9 Thông tư 22/2021, môn đánh giá bằng nhận xét xếp mức Đạt cả học kì khi học sinh có đủ số lần kiểm tra theo quy định và tất cả các lần đều đạt mức Đạt."
       },
       {
         "text": "Vì môn GDTC chỉ đánh giá bằng nhận xét (không có điểm số) nên kể cả khi môn GDTC cả năm xếp mức Chưa đạt, học sinh vẫn đủ điều kiện xếp kết quả học tập cả năm mức \"Tốt\" nếu các môn còn lại đều trên 8,0.",
@@ -8791,7 +8791,7 @@ window.QUESTIONS = [
       {
         "text": "Câu 19 với p = 0,58 và D = 0,46 là một câu hỏi trắc nghiệm có chất lượng tốt, độ khó vừa phải và khả năng phân loại học sinh cao.",
         "answer": true,
-        "explain": "Trong khảo thí chuẩn, câu hỏi có p trong khoảng 0,30–0,75 và D >= 0,30 (đặc biệt >= 0,40) với các phương án nhiễu hoạt động hiệu quả được xem là câu hỏi rất tốt."
+        "explain": "Trong phân tích câu hỏi trắc nghiệm, câu có độ khó vừa phải (p trong khoảng 0,30–0,75) và độ phân biệt cao (D từ 0,40 trở lên) cho thấy chất lượng tốt và phân loại năng lực học sinh hiệu quả."
       },
       {
         "text": "Trong phân tích câu hỏi trắc nghiệm, chỉ số p càng lớn (càng gần 1,0) thì câu hỏi đó càng khó.",
@@ -8801,7 +8801,7 @@ window.QUESTIONS = [
       {
         "text": "Phân tích độ khó và độ phân biệt sau kiểm tra chỉ có ích cho các kì thi quốc gia, không giúp ích gì cho việc điều chỉnh dạy học và xây dựng ngân hàng đề của nhà trường.",
         "answer": false,
-        "explain": "Phân tích câu hỏi giúp tổ chuyên môn phát hiện lỗ hổng kiến thức phổ biến, sửa lỗi khóa chấm/phương án nhiễu và nâng cao chất lượng ngân hàng câu hỏi nhà trường."
+        "explain": "Phân tích độ khó và độ phân biệt rất hữu ích ngay tại trường phổ thông: giúp tìm ra lỗ hổng kiến thức phổ biến, sửa lỗi khóa chấm, cải thiện lựa chọn nhiễu và chuẩn hóa ngân hàng đề."
       }
     ],
     "id": 593,

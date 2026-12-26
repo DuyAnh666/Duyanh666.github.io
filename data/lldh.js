@@ -66,7 +66,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn trọng yếu"
     ],
     "correctIndex": 1,
-    "explain": "Trong quá trình dạy học, mâu thuẫn giữa người dạy (hoạt động dạy) và người học (hoạt động học) là mâu thuẫn cơ bản (đồng thời thuộc nhóm mâu thuẫn bên trong). Trong 4 phương án đã cho, đáp án chính xác là B (Mâu thuẫn cơ bản).",
+    "explain": "Mâu thuẫn giữa yêu cầu của người dạy với trình độ hiện có của người học là mâu thuẫn cơ bản, tồn tại xuyên suốt và thúc đẩy quá trình dạy học phát triển.",
     "chapter": "chu_de_1"
   },
   {
@@ -234,7 +234,7 @@ window.QUESTIONS = [
       "D. Nắm vững tri thức và thao tác kĩ năng thành thạo"
     ],
     "correctIndex": 0,
-    "explain": "Phát triển trí tuệ trong dạy học được đặc trưng bởi hai dấu hiệu gắn kết: mức độ nắm vững hệ thống tri thức khoa học và sự thành thạo các thao tác tư duy (phân tích, tổng hợp, khái quát hóa...).",
+    "explain": "Sự phát triển trí tuệ trong dạy học thể hiện ở hai dấu hiệu gắn liền nhau: học sinh nắm vững tri thức khoa học và thành thạo các thao tác tư duy như phân tích, tổng hợp.",
     "chapter": "chu_de_1"
   },
   {
@@ -318,7 +318,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn thứ yếu"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 1), mâu thuẫn nảy sinh giữa các thành tố cấu trúc của bản thân quá trình dạy học là mâu thuẫn bên trong (phương án A).",
+    "explain": "Mâu thuẫn nảy sinh giữa các thành tố cấu thành quá trình dạy học như mục tiêu, nội dung, phương pháp hay thầy và trò được gọi là mâu thuẫn bên trong.",
     "chapter": "chu_de_1"
   },
   {
@@ -570,7 +570,7 @@ window.QUESTIONS = [
       "D. Quá trình dạy học chỉ diễn ra trong không gian lớp học, còn quá trình giáo dục tổng thể chỉ diễn ra ở ngoài cộng đồng xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Theo Lý luận dạy học, quá trình giáo dục theo nghĩa rộng bao gồm quá trình dạy học và quá trình giáo dục theo nghĩa hẹp; trong đó quá trình dạy học là bộ phận trọng yếu, là con đường cơ bản thực hiện mục tiêu giáo dục toàn diện.",
+    "explain": "Quá trình giáo dục nghĩa rộng bao gồm cả dạy học và giáo dục nghĩa hẹp; trong đó, dạy học là bộ phận trọng yếu và là con đường cơ bản để phát triển toàn diện học sinh.",
     "chapter": "chu_de_1"
   },
   {
@@ -584,7 +584,7 @@ window.QUESTIONS = [
       "D. Vì các thành tố cấu trúc bên trong quá trình dạy học không có chức năng chuyên biệt và có thể thay thế hoàn toàn cho nhau."
     ],
     "correctIndex": 0,
-    "explain": "Tính chất hệ thống mở thể hiện ở mối tương tác hai chiều với môi trường: kinh tế - xã hội và khoa học - công nghệ quy định mục tiêu, nội dung, điều kiện dạy học, còn sản phẩm nhân lực của dạy học thúc đẩy sự phát triển xã hội.",
+    "explain": "Dạy học là hệ thống mở vì luôn gắn bó hai chiều với xã hội: xã hội đặt ra yêu cầu mục tiêu, nội dung, còn dạy học đào tạo nhân lực góp phần thúc đẩy xã hội phát triển.",
     "chapter": "chu_de_1"
   },
   {
@@ -626,7 +626,7 @@ window.QUESTIONS = [
       "D. Bằng chứng khoa học cho thấy nhân tố phương pháp vận hành độc lập, không chịu sự chi phối của nhân tố mục tiêu."
     ],
     "correctIndex": 1,
-    "explain": "Các nhân tố cấu thành quá trình dạy học có liên hệ biện chứng chặt chẽ; khi mục tiêu đổi mới mà phương pháp và đánh giá vẫn giữ nguyên kiểu cũ sẽ làm vỡ tính đồng bộ hệ thống, khiến mục tiêu năng lực không thể thành hiện thực.",
+    "explain": "Các thành tố dạy học gắn kết chặt chẽ với nhau. Nếu mục tiêu đổi mới theo hướng năng lực nhưng cách dạy và thi cử vẫn như cũ, tính đồng bộ sẽ bị phá vỡ và mục tiêu khó đạt được.",
     "chapter": "chu_de_1"
   },
   {
@@ -696,7 +696,7 @@ window.QUESTIONS = [
       "D. Vì học sinh chỉ giữ vai trò chủ thể lúc tự học ở nhà và chuyển thành khách thể thụ động hoàn toàn khi ngồi trong lớp học."
     ],
     "correctIndex": 2,
-    "explain": "Học sinh là khách thể của hoạt động dạy (đối tượng hướng tới của giáo viên), đồng thời là chủ thể của hoạt động học; mọi tác động sư phạm bên ngoài chỉ thành kết quả khi thông qua sự tự giác chiếm lĩnh bên trong của người học.",
+    "explain": "Học sinh vừa là khách thể tiếp nhận tác động sư phạm của giáo viên, vừa là chủ thể tự giác chiếm lĩnh tri thức. Chỉ khi các em chủ động học, tác động của thầy mới tạo ra kết quả.",
     "chapter": "chu_de_1"
   },
   {
@@ -724,7 +724,7 @@ window.QUESTIONS = [
       "D. Tính độc lập thuộc về phẩm chất đạo đức giao tiếp, còn tính tự giác chỉ liên quan đến kỹ năng thao tác thí nghiệm."
     ],
     "correctIndex": 1,
-    "explain": "Tính tự giác nhấn mạnh ý thức rõ ràng về mục đích, ý nghĩa việc học và sự tự nguyện nỗ lực; tính độc lập nhấn mạnh năng lực tự suy nghĩ, tự lựa chọn cách thức và tự giải quyết vấn đề không ỷ lại.",
+    "explain": "Tính tự giác thể hiện ở việc học sinh hiểu rõ mục đích và tự nguyện cố gắng, còn tính độc lập thể hiện ở khả năng tự suy nghĩ và tự giải quyết nhiệm vụ mà không ỷ lại.",
     "chapter": "chu_de_1"
   },
   {
@@ -738,7 +738,7 @@ window.QUESTIONS = [
       "D. Liên hệ ngược trong thuộc thẩm quyền của giáo viên chủ nhiệm lớp; liên hệ ngược ngoài thuộc thẩm quyền của giáo viên giảng dạy bộ môn."
     ],
     "correctIndex": 0,
-    "explain": "Theo điều khiển học sư phạm, liên hệ ngược trong giúp chủ thể học tự giám sát và điều chỉnh quá trình nhận thức của bản thân; liên hệ ngược ngoài cung cấp thông tin phản hồi từ học sinh để giáo viên kịp thời điều chỉnh hoạt động dạy.",
+    "explain": "Liên hệ ngược trong là việc học sinh tự theo dõi và điều chỉnh cách học của mình, còn liên hệ ngược ngoài là phản hồi từ học sinh giúp giáo viên kịp thời điều chỉnh cách dạy.",
     "chapter": "chu_de_1"
   },
   {
@@ -766,7 +766,7 @@ window.QUESTIONS = [
       "D. Cả hai đều tuân theo quy luật nhận thức biện chứng: từ trực quan sinh động đến tư duy trừu tượng và về thực tiễn."
     ],
     "correctIndex": 3,
-    "explain": "Dù có nhiều nét độc đáo khác biệt, quá trình nhận thức của học sinh vẫn là sự phản ánh hiện thực khách quan, tuân theo con đường nhận thức biện chứng chung của V.I. Lênin: trực quan sinh động -> tư duy trừu tượng -> thực tiễn.",
+    "explain": "Dù có những nét riêng của việc học ở trường, nhận thức của học sinh vẫn tuân theo quy luật nhận thức chung: đi từ trực quan sinh động đến tư duy trừu tượng rồi trở về thực tiễn.",
     "chapter": "chu_de_1"
   },
   {
@@ -808,7 +808,7 @@ window.QUESTIONS = [
       "D. Đề xuất giả thuyết giải thích hiện tượng và kiểm chứng tính đúng đắn của nhận định bằng thực tiễn."
     ],
     "correctIndex": 2,
-    "explain": "Khác với nghiên cứu khoa học hướng tới phát hiện chân lý khách quan mới, quá trình nhận thức của học sinh bắt buộc phải có các khâu củng cố tri thức, rèn luyện kỹ năng - kỹ xảo và kiểm tra đánh giá để biến tri thức thành tài sản bền vững.",
+    "explain": "Khác với nhà khoa học đi tìm chân lý mới, học sinh cần thêm các khâu củng cố trí nhớ, rèn kỹ năng và kiểm tra đánh giá để biến tri thức tiếp thu được thành vốn hiểu biết bền vững.",
     "chapter": "chu_de_1"
   },
   {
@@ -976,7 +976,7 @@ window.QUESTIONS = [
       "D. Dạy học phải đi sau sự chín muồi sinh học tự nhiên, chờ trẻ phát triển hoàn thiện rồi mới tổ chức giảng dạy."
     ],
     "correctIndex": 2,
-    "explain": "Vygotsky khẳng định dạy học phải đi trước và dẫn dắt sự phát triển bằng cách tác động vào 'vùng phát triển gần nhất' (khoảng cách giữa mức tự giải quyết hiện tại và mức đạt được khi có sự hướng dẫn của giáo viên hoặc hợp tác cùng bạn).",
+    "explain": "Vygotsky cho rằng dạy học cần đi trước sự phát triển bằng cách hướng vào vùng phát triển gần nhất, nơi học sinh giải quyết được nhiệm vụ khó hơn một chút nhờ gợi mở của thầy cô.",
     "chapter": "chu_de_1"
   },
   {
@@ -1004,7 +1004,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn do phụ huynh học sinh đề xuất; nội dung vượt quá chương trình quy định; học sinh được tự quyết định điểm số."
     ],
     "correctIndex": 1,
-    "explain": "Theo Lý luận dạy học (M.A. Danilov và giáo trình ĐHSP), mâu thuẫn cơ bản trở thành động lực khi hội đủ 3 điều kiện: (1) HS ý thức được khó khăn và có nhu cầu giải quyết, (2) yêu cầu vừa sức nhận thức, và (3) nảy sinh tự nhiên từ tiến trình logic của dạy học.",
+    "explain": "Mâu thuẫn cơ bản chỉ trở thành động lực học tập khi học sinh nhận ra khó khăn và muốn vượt qua, nhiệm vụ phải vừa sức và mâu thuẫn nảy sinh tự nhiên từ tiến trình bài học.",
     "chapter": "chu_de_1"
   },
   {
@@ -1129,7 +1129,7 @@ window.QUESTIONS = [
       "Quá trình dạy học hoàn toàn do đội ngũ giáo viên bộ môn đảm nhận độc lập, còn quá trình giáo dục chỉ thuộc phạm vi trách nhiệm của giáo viên chủ nhiệm và các tổ chức đoàn thể"
     ],
     "correctIndex": 1,
-    "explain": "Cả hai quá trình đều hướng tới phát triển toàn diện nhân cách học sinh và thống nhất biện chứng với nhau, nhưng khác nhau ở chức năng trội. Quá trình dạy học ưu tiên tổ chức hoạt động nhận thức chiếm lĩnh tri thức, kỹ năng, năng lực trí tuệ để qua đó giáo dục; còn quá trình giáo dục nghĩa hẹp trực tiếp hình thành chuẩn mực giá trị, tình cảm và thói quen hành vi.",
+    "explain": "Cả hai quá trình đều phát triển nhân cách học sinh nhưng có thế mạnh riêng: dạy học ưu tiên tổ chức nhận thức và phát triển trí tuệ, còn giáo dục nghĩa hẹp chú trọng bồi dưỡng đạo đức, hành vi.",
     "id": 81,
     "chapter": "chu_de_1"
   },
@@ -1143,7 +1143,7 @@ window.QUESTIONS = [
       "Một bài học (tiết lên lớp) phản ánh đầy đủ mục tiêu, nội dung, phương pháp, phương tiện và tương tác dạy - học"
     ],
     "correctIndex": 3,
-    "explain": "Theo lý luận dạy học ĐHSP Hà Nội, mỗi bài học/giờ lên lớp đóng vai trò như một 'tế bào' hoàn chỉnh của quá trình dạy học. Nó tích hợp đầy đủ các thành tố cấu trúc (mục tiêu, nội dung, phương pháp, phương tiện, kết quả) và tái hiện trọn vẹn tương tác hai mặt giữa thầy và trò.",
+    "explain": "Mỗi bài học hay tiết lên lớp như một tế bào hoàn chỉnh của quá trình dạy học, chứa đựng đầy đủ mục tiêu, nội dung, phương pháp, phương tiện và sự tương tác giữa thầy với trò.",
     "id": 82,
     "chapter": "chu_de_1"
   },
@@ -1157,7 +1157,7 @@ window.QUESTIONS = [
       "Môi trường vĩ mô và môi trường vi mô vận hành theo hai cơ chế hoàn toàn tách biệt, không có sự chuyển hóa hay tương tác qua lại đối với hoạt động học của học sinh"
     ],
     "correctIndex": 0,
-    "explain": "Môi trường vĩ mô (xu thế phát triển kinh tế, văn hóa, khoa học - công nghệ) đặt ra đơn đặt hàng xã hội và định hướng mục tiêu, nội dung dạy học. Trong khi đó, bầu không khí sư phạm của trường lớp và sự phối hợp của gia đình (môi trường vi mô) ảnh hưởng trực tiếp đến động cơ, cảm xúc và chất lượng học tập hằng ngày của học sinh.",
+    "explain": "Môi trường vĩ mô như kinh tế và khoa học đặt ra yêu cầu chung về mục tiêu, nội dung dạy học. Còn môi trường vi mô như lớp học và gia đình lại ảnh hưởng trực tiếp tới hứng thú mỗi giờ học.",
     "id": 83,
     "chapter": "chu_de_1"
   },
@@ -1171,7 +1171,7 @@ window.QUESTIONS = [
       "Giáo viên phải giảng bài liên tục không ngắt quãng trong suốt thời lượng tiết học để bảo đảm mạch tri thức khoa học không bị đứt đoạn"
     ],
     "correctIndex": 2,
-    "explain": "Quá trình dạy học không đứng yên mà phát triển theo chiều thời gian qua các nấc thang nối tiếp nhau (từ tiết học đến chương, lớp học và cấp học). Kết quả của giai đoạn trước trở thành tiền đề nhận thức để khởi đầu và nâng cao trình độ ở giai đoạn tiếp theo.",
+    "explain": "Quá trình dạy học vận động đi lên qua nhiều nấc thang nối tiếp nhau từ tiết học, chương đến lớp và cấp học. Kết quả của giai đoạn trước luôn là nền tảng cho giai đoạn tiếp theo.",
     "id": 84,
     "chapter": "chu_de_1"
   },
@@ -1185,7 +1185,7 @@ window.QUESTIONS = [
       "Vì tập trung dạy cách học giúp rút ngắn ngay thời lượng chương trình phổ thông xuống một nửa mà vẫn giữ nguyên khối lượng bài kiểm tra"
     ],
     "correctIndex": 1,
-    "explain": "Nhà trường không thể truyền đạt hết toàn bộ lượng tri thức nhân loại vốn luôn biến đổi nhanh chóng. Do đó, vai trò chủ đạo của giáo viên hiện đại tập trung vào việc tổ chức, hướng dẫn học sinh nắm vững phương pháp tư duy và kỹ năng tự học để chủ động thích ứng và học tập suốt đời.",
+    "explain": "Tri thức nhân loại biến đổi quá nhanh nên nhà trường không thể truyền đạt hết. Vì vậy, giáo viên cần chú trọng dạy cách học để học sinh tự tin khám phá tri thức mới suốt đời.",
     "id": 85,
     "chapter": "chu_de_1"
   },
@@ -1199,7 +1199,7 @@ window.QUESTIONS = [
       "Từ sự phối hợp đa dạng nhiều phương pháp dạy học tích cực dần thu hẹp lại thành phương pháp thuyết trình để thống nhất ghi chép"
     ],
     "correctIndex": 0,
-    "explain": "Trong quá trình dạy học, giáo viên giữ vai trò điều khiển ban đầu thông qua giao nhiệm vụ, định hướng và phản hồi. Cùng với sự trưởng thành về nhận thức, học sinh dần nội tâm hóa các cách thức hoạt động đó thành năng lực tự lập kế hoạch, tự kiểm tra và tự điều chỉnh việc học.",
+    "explain": "Ban đầu giáo viên giữ vai trò tổ chức, hướng dẫn từ bên ngoài. Dần dần, khi nhận thức trưởng thành hơn, học sinh sẽ biến cách học ấy thành năng lực tự lập kế hoạch và tự điều chỉnh việc học.",
     "id": 86,
     "chapter": "chu_de_1"
   },
@@ -1213,7 +1213,7 @@ window.QUESTIONS = [
       "Giúp học sinh đối chiếu kết quả với mục tiêu, phát hiện lỗ hổng nhận thức và chủ động điều chỉnh cách học"
     ],
     "correctIndex": 3,
-    "explain": "Học sinh chỉ thực sự trở thành chủ thể tự giác khi có khả năng tự giám sát quá trình tư duy của chính mình. Việc đối chiếu tiến độ cá nhân với mục tiêu giúp người học nhận ra điểm mạnh, sai sót và kịp thời điều chỉnh chiến lược học tập.",
+    "explain": "Học sinh chỉ thực sự làm chủ việc học khi biết tự đối chiếu kết quả với mục tiêu đề ra. Nhờ đó, các em sớm nhận ra chỗ còn yếu và chủ động điều chỉnh cách học cho hiệu quả hơn.",
     "id": 87,
     "chapter": "chu_de_1"
   },
@@ -1227,7 +1227,7 @@ window.QUESTIONS = [
       "Là bộ công cụ kỹ thuật trung gian nhằm thay thế hoàn toàn vai trò tương tác ngôn ngữ trực tiếp giữa thầy và trò trên lớp"
     ],
     "correctIndex": 2,
-    "explain": "Hoạt động dạy và hoạt động học không tồn tại trống rỗng mà luôn gặp gỡ nhau trên nền tảng nội dung dạy học. Giáo viên chuyển hóa nội dung thành các nhiệm vụ học tập vừa sức, còn học sinh thông qua giải quyết nhiệm vụ để chiếm lĩnh tri thức, kỹ năng và giá trị.",
+    "explain": "Nội dung dạy học là chiếc cầu nối trực tiếp giữa thầy và trò. Giáo viên chuyển hóa nội dung thành nhiệm vụ học tập vừa sức, còn học sinh giải quyết nhiệm vụ đó để chiếm lĩnh tri thức.",
     "id": 88,
     "chapter": "chu_de_1"
   },
@@ -1241,7 +1241,7 @@ window.QUESTIONS = [
       "Thay thế hoàn toàn chức năng kiểm tra, đánh giá thường xuyên và định kỳ kết quả học tập của học sinh trong nhà trường"
     ],
     "correctIndex": 0,
-    "explain": "Hình thức tổ chức dạy học (bài lên lớp, thảo luận nhóm, tham quan, thực hành, tự học...) là dạng tồn tại bên ngoài của quá trình dạy học. Nó tạo khuôn khổ về không gian, thời gian và mối quan hệ tổ chức để các phương pháp và phương tiện dạy học vận hành hiệu quả.",
+    "explain": "Hình thức tổ chức dạy học như tiết lên lớp, thảo luận nhóm hay tham quan tạo ra khuôn khổ về không gian, thời gian và cách phối hợp thầy trò để triển khai phương pháp dạy học hiệu quả.",
     "id": 89,
     "chapter": "chu_de_1"
   },
@@ -1255,7 +1255,7 @@ window.QUESTIONS = [
       "Do sự đứt gãy giữa ghi nhớ ngôn ngữ bề ngoài với tư duy phân tích bản chất và vận dụng vào thực hành"
     ],
     "correctIndex": 3,
-    "explain": "Chủ nghĩa hình thức xuất hiện khi quá trình dạy học dừng lại ở mức tái hiện máy móc câu chữ mà đứt gãy mối liên hệ giữa biểu tượng cảm tính, khái quát hóa lý tính và thực tiễn vận dụng. Khi đó, tri thức không trở thành công cụ tư duy thực sự của người học.",
+    "explain": "Chủ nghĩa hình thức xảy ra khi học sinh chỉ học thuộc câu chữ máy móc mà thiếu hiểu bản chất và ít thực hành. Khi đó, tri thức rời rạc và không trở thành công cụ tư duy thực sự.",
     "id": 90,
     "chapter": "chu_de_1"
   },
@@ -1269,7 +1269,7 @@ window.QUESTIONS = [
       "Chứng minh rằng mọi bài học ở bậc trung học phổ thông đều bắt buộc phải khởi đầu bằng hoạt động thí nghiệm ngoài trời"
     ],
     "correctIndex": 2,
-    "explain": "Công thức nhận thức biện chứng duy vật là nền tảng triết học của bản chất quá trình dạy học. Theo đó, nhận thức của học sinh cần điểm tựa cảm tính để xây dựng khái niệm, quy luật lý tính, rồi quay trở lại thực hành và thực tiễn để củng cố, kiểm nghiệm và phát triển năng lực.",
+    "explain": "Luận điểm của Lênin là cơ sở giúp hiểu rõ con đường nhận thức của học sinh: bắt đầu từ quan sát cảm tính, rút ra khái niệm lý tính, rồi quay lại thực hành để kiểm chứng và rèn năng lực.",
     "id": 91,
     "chapter": "chu_de_1"
   },
@@ -1283,7 +1283,7 @@ window.QUESTIONS = [
       "Được giữ nguyên vẹn toàn bộ cấu trúc chuyên sâu của các công trình nghiên cứu hàn lâm nhằm bảo đảm tính hiện đại tuyệt đối"
     ],
     "correctIndex": 1,
-    "explain": "Đối tượng nhận thức của học sinh là những tri thức nhân loại đã phát hiện và được các nhà giáo dục chọn lọc, tinh giản, sắp xếp lại theo logic sư phạm. Quá trình gia công sư phạm vừa giữ vững bản chất khoa học vừa bảo đảm tính vừa sức cho từng cấp học.",
+    "explain": "Tri thức đưa vào nhà trường đã được chọn lọc, tinh giản và sắp xếp lại theo logic sư phạm. Nhờ sự gia công này, kiến thức vừa giữ đúng bản chất khoa học vừa phù hợp tâm lý lứa tuổi.",
     "id": 92,
     "chapter": "chu_de_1"
   },
@@ -1297,7 +1297,7 @@ window.QUESTIONS = [
       "Cung cấp tài liệu thực tế sinh động làm điểm tựa cho các thao tác phân tích, so sánh và khái quát hóa lý tính"
     ],
     "correctIndex": 3,
-    "explain": "Nhận thức cảm tính phản ánh các thuộc tính bề ngoài của sự vật qua giác quan, tạo nên biểu tượng trực quan làm 'nguyên liệu' đầu vào cho tư duy. Thiếu cơ sở cảm tính xác thực, quá trình hình thành khái niệm dễ trở nên trừu tượng rỗng tuếch.",
+    "explain": "Nhận thức cảm tính mang lại hình ảnh, biểu tượng trực quan làm chất liệu đầu vào cho tư duy. Nếu thiếu điểm tựa thực tế này, việc học khái niệm rất dễ trở nên khô khan và khó hiểu.",
     "id": 93,
     "chapter": "chu_de_1"
   },
@@ -1311,7 +1311,7 @@ window.QUESTIONS = [
       "Thực tiễn trong học tập của học sinh luôn diễn ra hoàn toàn tự phát ngoài đời sống xã hội và không chịu sự định hướng của mục tiêu môn học"
     ],
     "correctIndex": 0,
-    "explain": "Nếu nhà khoa học dùng thực tiễn để kiểm nghiệm giả thuyết mới và sáng tạo giá trị mới cho xã hội, thì học sinh tham gia thực hành, thí nghiệm, vận dụng bài tập để kiểm chứng mức độ thông hiểu của bản thân, chuyển hóa tri thức thành kỹ năng và năng lực hành động.",
+    "explain": "Nhà khoa học dùng thực tiễn để kiểm chứng phát minh mới cho xã hội, còn học sinh thực hành, làm thí nghiệm chủ yếu để hiểu sâu kiến thức và rèn luyện kỹ năng cho bản thân.",
     "id": 94,
     "chapter": "chu_de_1"
   },
@@ -1325,7 +1325,7 @@ window.QUESTIONS = [
       "Làm cho hoạt động nhận thức của mọi học sinh diễn ra đồng nhất tuyệt đối, triệt tiêu sự khác biệt cá nhân trong lớp"
     ],
     "correctIndex": 2,
-    "explain": "Nhờ chương trình được thiết kế khoa học và sự dẫn dắt có chủ đích của giáo viên, học sinh tránh được sự mò mẫm tự phát kéo dài. Nhờ vậy, trong vài năm học phổ thông, các em có thể tiếp thu tinh hoa tri thức mà nhân loại đã tích lũy qua hàng nghìn năm.",
+    "explain": "Nhờ chương trình khoa học và sự dẫn dắt có chủ đích của giáo viên, học sinh không phải mò mẫm tự phát mà vẫn nắm bắt được tinh hoa tri thức nhân loại trong quỹ thời gian học tập có hạn.",
     "id": 95,
     "chapter": "chu_de_1"
   },
@@ -1339,7 +1339,7 @@ window.QUESTIONS = [
       "Giúp cân bằng hoàn hảo cả ba nhiệm vụ giáo dưỡng, phát triển và giáo dục trong mọi giờ lên lớp phổ thông"
     ],
     "correctIndex": 1,
-    "explain": "Lý luận dạy học tránh cả hai cực đoan: không đồng nhất việc học với nghiên cứu khoa học thuần túy, nhưng cũng không phủ nhận bản chất tìm tòi của hoạt động nhận thức. Truyền thụ một chiều khiến học sinh thụ động, hạn chế phát triển trí tuệ và năng lực giải quyết vấn đề.",
+    "explain": "Nếu chỉ truyền thụ kiến thức có sẵn để học sinh chép và nhớ thụ động, giờ học sẽ đánh mất tinh thần tìm tòi. Điều này làm giảm tính tích cực, tư duy độc lập và khả năng sáng tạo của các em.",
     "id": 96,
     "chapter": "chu_de_1"
   },
@@ -1353,7 +1353,7 @@ window.QUESTIONS = [
       "Chuyển hóa nội dung các môn khoa học tự nhiên thành các chuẩn mực giáo dục đạo đức thuần túy trong nhà trường phổ thông"
     ],
     "correctIndex": 0,
-    "explain": "Thông qua hoạt động nhận thức tích cực và tự giác, học sinh không chỉ tiếp nhận thông tin bên ngoài mà nội tâm hóa tinh hoa văn hóa, khoa học của nhân loại thành cấu trúc tâm lý, năng lực và nhân cách riêng của bản thân.",
+    "explain": "Học tập không đơn thuần là thu nạp thông tin bên ngoài. Qua quá trình nhận thức tự giác, học sinh chuyển hóa vốn kinh nghiệm của nhân loại thành tri thức, kỹ năng và phẩm chất của riêng mình.",
     "id": 97,
     "chapter": "chu_de_1"
   },
@@ -1367,7 +1367,7 @@ window.QUESTIONS = [
       "Vì mỗi học sinh phải tự mình tư duy mới chiếm lĩnh được tri thức, nhưng quá trình đó luôn diễn ra qua tương tác với thầy cô, bạn bè và chuẩn mực xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Sự chiếm lĩnh tri thức luôn đòi hỏi nỗ lực tư duy tự thân của từng cá nhân người học. Đồng thời, ngôn ngữ, đối thoại sư phạm và hợp tác nhóm lại là môi trường xã hội quan trọng giúp kích thích tư duy, kiểm chứng hiểu biết và mở rộng góc nhìn.",
+    "explain": "Không ai có thể tư duy thay học sinh, nên việc học luôn mang dấu ấn cá nhân sâu sắc. Đồng thời, sự trao đổi với thầy cô và bạn bè lại giúp các em mở rộng góc nhìn và kiểm chứng hiểu biết.",
     "id": 98,
     "chapter": "chu_de_1"
   },
@@ -1381,7 +1381,7 @@ window.QUESTIONS = [
       "Luôn chờ đợi gợi ý chi tiết từng bước từ giáo viên trước khi mạnh dạn đưa ra bất kỳ nhận định cá nhân nào"
     ],
     "correctIndex": 1,
-    "explain": "Tính phê phán là một trong những phẩm chất quan trọng của hoạt động trí tuệ (bên cạnh tính định hướng, bề rộng, chiều sâu, tính linh hoạt, tính độc lập, tính nhất quán). Nó thể hiện ở khả năng thẩm định thông tin dựa trên lập luận logic và bằng chứng khoa học, đồng thời biết tự phản biện.",
+    "explain": "Tính phê phán của trí tuệ thể hiện ở việc học sinh biết xem xét vấn đề khách quan, có căn cứ khoa học, đồng thời phát hiện được điểm chưa hợp lý trong lập luận của người khác và của chính mình.",
     "id": 99,
     "chapter": "chu_de_1"
   },
@@ -1409,7 +1409,7 @@ window.QUESTIONS = [
       "Giá trị vận dụng thực tiễn: kỹ năng có thể chuyển giao linh hoạt suốt đời, còn kỹ xảo luôn gây cản trở hoàn toàn cho tư duy sáng tạo"
     ],
     "correctIndex": 0,
-    "explain": "Kỹ năng là khả năng vận dụng tri thức để thực hiện một hành động có kết quả dưới sự kiểm soát tích cực của ý thức. Khi hành động được luyện tập củng cố nhiều lần đến mức thành thục, ít tiêu tốn năng lượng ý thức cho từng thao tác nhỏ thì chuyển hóa thành kỹ xảo.",
+    "explain": "Kỹ năng đòi hỏi học sinh vận dụng tri thức dưới sự kiểm soát chặt chẽ của ý thức. Khi được luyện tập lặp lại đến mức thành thục và gần như tự động, kỹ năng sẽ chuyển thành kỹ xảo.",
     "id": 101,
     "chapter": "chu_de_1"
   },
@@ -1423,7 +1423,7 @@ window.QUESTIONS = [
       "Học sinh sẽ giảm được áp lực căng thẳng tâm lý vì không phải tham gia các hoạt động thực hành và trải nghiệm thực tế"
     ],
     "correctIndex": 2,
-    "explain": "Ba nhiệm vụ dạy học gắn bó hữu cơ; nếu chỉ nhồi nhét tri thức một chiều (thiên lệch Giáo dưỡng) thì kiến thức dễ rơi vào học vẹt, không phát triển được năng lực trí tuệ, giải quyết vấn đề và bỏ ngỏ việc hình thành phẩm chất, thái độ.",
+    "explain": "Ba nhiệm vụ dạy học gắn bó chặt chẽ với nhau. Nếu chỉ nhồi nhét kiến thức để thi cử, học sinh dễ học vẹt, yếu tư duy độc lập và thiếu đi nền tảng bồi dưỡng phẩm chất nhân cách.",
     "id": 102,
     "chapter": "chu_de_1"
   },
@@ -1437,7 +1437,7 @@ window.QUESTIONS = [
       "Nhiệm vụ giáo dục chỉ thuộc phạm vi các môn Khoa học xã hội nên các môn Khoa học tự nhiên chỉ cần hoàn thành tốt nhiệm vụ giáo dưỡng"
     ],
     "correctIndex": 1,
-    "explain": "Mọi môn học đều chứa đựng tiềm năng giáo dục sâu sắc. Các môn Khoa học tự nhiên trực tiếp bồi dưỡng thế giới quan duy vật khoa học, tư duy khách quan, thái độ trung thực với số liệu thí nghiệm và trách nhiệm với tự nhiên, cộng đồng.",
+    "explain": "Các môn Khoa học tự nhiên cũng chứa đựng giá trị giáo dục rất lớn: giúp học sinh hình thành thế giới quan khoa học, rèn đức tính trung thực với số liệu, sự kiên trì và ý thức yêu thiên nhiên.",
     "id": 103,
     "chapter": "chu_de_1"
   },
@@ -1451,7 +1451,7 @@ window.QUESTIONS = [
       "Bảo vệ, phát triển thể chất học đường (chống quá tải, vệ sinh học đường) và bồi dưỡng năng lực cảm thụ, sáng tạo thẩm mỹ"
     ],
     "correctIndex": 3,
-    "explain": "Nhiệm vụ Phát triển trong dạy học lấy phát triển trí tuệ làm trọng tâm, nhưng gắn liền với phát triển thể chất (nhịp điệu lao động trí óc hợp lý, tránh quá tải mệt mỏi) và phát triển năng lực thẩm mỹ (cảm nhận vẻ đẹp logic, ngôn ngữ, tự nhiên và nghệ thuật).",
+    "explain": "Nhiệm vụ phát triển lấy trí tuệ làm trọng tâm nhưng vẫn hướng tới sự phát triển toàn diện, gồm cả bảo vệ thể chất, chống quá tải và nuôi dưỡng khả năng cảm thụ cái đẹp cho học sinh.",
     "id": 104,
     "chapter": "chu_de_1"
   },
@@ -1465,7 +1465,7 @@ window.QUESTIONS = [
       "Thu hẹp ba nhiệm vụ về duy nhất mục tiêu ghi nhớ tri thức hàn lâm theo chuẩn đánh giá các kỳ thi tuyển sinh quốc tế"
     ],
     "correctIndex": 2,
-    "explain": "Chương trình GDPT 2018 kế thừa tinh thần phát triển toàn diện của ba nhiệm vụ dạy học: nhiệm vụ Giáo dục được cụ thể hóa thành 5 phẩm chất chủ yếu, còn nhiệm vụ Giáo dưỡng và Phát triển được tích hợp sâu sắc trong hệ thống 3 năng lực chung và 7 năng lực đặc thù.",
+    "explain": "Chương trình GDPT 2018 kế thừa trọn vẹn ba nhiệm vụ dạy học: nhiệm vụ giáo dục cụ thể hóa thành 5 phẩm chất, còn giáo dưỡng và phát triển hòa quyện trong các năng lực.",
     "id": 105,
     "chapter": "chu_de_1"
   },
@@ -1479,7 +1479,7 @@ window.QUESTIONS = [
       "Mục đích, nội dung và phương pháp là ba nhân tố ngang hàng, vận động hoàn toàn độc lập và không có sự quy định hay chi phối lẫn nhau"
     ],
     "correctIndex": 0,
-    "explain": "Trong cấu trúc hệ thống của quá trình dạy học, mục đích định hướng việc lựa chọn nội dung, và cả hai quy định việc lựa chọn phương pháp, phương tiện phù hợp. Tuy nhiên phương pháp không thụ động mà có tính độc lập tương đối, có thể nâng cao chất lượng chiếm lĩnh nội dung và đạt mục đích.",
+    "explain": "Mục đích định hướng việc chọn nội dung, cả hai cùng chi phối phương pháp dạy học. Ngược lại, phương pháp hiện đại giúp học sinh lĩnh hội sâu sắc hơn và đạt mục tiêu ở tầm cao mới.",
     "id": 106,
     "chapter": "chu_de_1"
   },
@@ -1493,7 +1493,7 @@ window.QUESTIONS = [
       "Mọi hoạt động dạy học đích thực đều chứa đựng tác động giáo dục nhân cách; ngược lại, phẩm chất và động cơ đúng đắn thúc đẩy hiệu quả dạy học"
     ],
     "correctIndex": 3,
-    "explain": "Không có hoạt động dạy học nào hoàn toàn trung lập về giáo dục: nội dung khoa học, phương pháp tổ chức và nhân cách người thầy đều tác động tới phẩm chất học sinh. Ngược lại, ý thức trách nhiệm và động cơ học tập tích cực lại là đòn bẩy nâng cao kết quả dạy học.",
+    "explain": "Mọi giờ dạy chân chính đều tác động đến nhân cách học sinh qua kiến thức, cách tổ chức và tấm gương người thầy. Ngược lại, thái độ và động cơ học tập tốt sẽ thúc đẩy kết quả học tập đi lên.",
     "id": 107,
     "chapter": "chu_de_1"
   },
@@ -1507,7 +1507,7 @@ window.QUESTIONS = [
       "Mâu thuẫn quan điểm cá nhân giữa đội ngũ giáo viên bộ môn và giáo viên chủ nhiệm trong cùng một nhà trường"
     ],
     "correctIndex": 1,
-    "explain": "Mâu thuẫn giữa yêu cầu phát triển của xã hội, khoa học - công nghệ hiện đại với hiện trạng chương trình, nội dung dạy học của nhà trường thuộc nhóm mâu thuẫn bên ngoài. Giải quyết mâu thuẫn này tạo điều kiện thúc đẩy cải cách và đổi mới giáo dục.",
+    "explain": "Khoảng cách giữa bước tiến nhanh của AI, kinh tế số với chương trình còn chậm đổi mới là mâu thuẫn bên ngoài giữa nhà trường và xã hội. Giải quyết nó sẽ tạo sức bật cho cải cách giáo dục.",
     "id": 108,
     "chapter": "chu_de_1"
   },
@@ -1521,7 +1521,7 @@ window.QUESTIONS = [
       "Mâu thuẫn nhận thức giữa hệ thống tri thức khoa học khách quan với tri thức kinh nghiệm dân gian thường nhật"
     ],
     "correctIndex": 2,
-    "explain": "Trong hệ thống quá trình dạy học, các thành tố cần tương thích đồng bộ với nhau. Sự lệch pha giữa phương pháp dạy học tích cực với không gian lớp học, sĩ số và cơ sở vật chất là một dạng mâu thuẫn bên trong cần được tháo gỡ bằng giải pháp tổ chức linh hoạt.",
+    "explain": "Khi phương pháp dạy học tích cực không khớp với phòng học chật hẹp hay sĩ số quá đông, đó là mâu thuẫn bên trong giữa các thành tố dạy học, đòi hỏi giáo viên tổ chức hoạt động thật linh hoạt.",
     "id": 109,
     "chapter": "chu_de_1"
   },
@@ -1535,7 +1535,7 @@ window.QUESTIONS = [
       "Vì nó xuất phát trực tiếp từ sự bất đồng quan điểm giáo dục giữa giáo viên đứng lớp với phụ huynh học sinh trong quá trình phối hợp"
     ],
     "correctIndex": 0,
-    "explain": "Mâu thuẫn cơ bản đặc trưng cho bản chất bên trong của sự vật, tồn tại từ đầu đến cuối quá trình. Việc liên tục đặt ra và giải quyết mâu thuẫn giữa nhiệm vụ mới với trình độ hiện có trực tiếp làm biến đổi, nâng tầm năng lực nhận thức của người học.",
+    "explain": "Mâu thuẫn giữa yêu cầu học tập ngày càng cao với trình độ hiện có của học sinh diễn ra xuyên suốt mọi giờ học. Giải quyết liên tục mâu thuẫn này trực tiếp giúp năng lực học sinh lớn lên.",
     "id": 110,
     "chapter": "chu_de_1"
   },
@@ -1549,7 +1549,7 @@ window.QUESTIONS = [
       "Cao hơn trình độ hiện có một mức hợp lý trong vùng phát triển gần nhất để học sinh nỗ lực tư duy kết hợp sự gợi mở của giáo viên"
     ],
     "correctIndex": 3,
-    "explain": "Nhiệm vụ quá dễ không tạo ra mâu thuẫn nhận thức, còn nhiệm vụ quá khó lại gây bế tắc, chán nản. Độ khó tối ưu nằm ở giới hạn trên của vùng phát triển gần nhất: thách thức đủ lớn để kích thích tư duy nhưng vẫn có thể chinh phục được nhờ nỗ lực và sự hỗ trợ sư phạm.",
+    "explain": "Nhiệm vụ quá dễ sẽ gây nhàm chán, còn quá khó dễ khiến học sinh nản lòng. Độ khó hợp lý cần nhỉnh hơn trình độ hiện có một chút để các em cố gắng suy nghĩ và vượt qua nhờ gợi mở của thầy cô.",
     "id": 111,
     "chapter": "chu_de_1"
   },
@@ -1563,7 +1563,7 @@ window.QUESTIONS = [
       "Thay thế hoàn toàn vai trò của vốn tri thức nền tảng và hệ thống kỹ năng học tập trước đó của bản thân người học"
     ],
     "correctIndex": 1,
-    "explain": "Một mâu thuẫn khách quan trong nhiệm vụ học tập chỉ thực sự tạo ra động lực khi được học sinh ý thức và cảm nhận như nhu cầu của chính mình. Động cơ nhận thức bên trong giúp quá trình nội tâm hóa mâu thuẫn diễn ra tự nguyện và bền vững.",
+    "explain": "Mâu thuẫn trong bài học chỉ thực sự thúc đẩy việc học khi học sinh thấy tò mò và muốn tự mình giải đáp. Động cơ học tập từ bên trong giúp các em chủ động, bền bỉ vượt qua khó khăn.",
     "id": 112,
     "chapter": "chu_de_1"
   },
@@ -1577,7 +1577,7 @@ window.QUESTIONS = [
       "Vận động ngẫu nhiên không có tính quy luật, hoàn toàn phụ thuộc vào cảm hứng tức thời của giáo viên trong từng buổi dạy"
     ],
     "correctIndex": 0,
-    "explain": "Khi học sinh giải quyết thành công nhiệm vụ học tập, trình độ tri thức và năng lực được nâng lên một nấc thang mới. Ngay sau đó, yêu cầu học tập cao hơn lại xuất hiện, hình thành mâu thuẫn mới ở tầm cao hơn, thúc đẩy sự phát triển không ngừng.",
+    "explain": "Động lực dạy học vận động như đường xoáy ốc đi lên: mỗi lần học sinh vượt qua một thử thách, năng lực lại tăng thêm một bậc, mở ra nhiệm vụ và mâu thuẫn mới ở mức cao hơn.",
     "id": 113,
     "chapter": "chu_de_1"
   },
@@ -1605,7 +1605,7 @@ window.QUESTIONS = [
       "Khi nội dung bài học mang tính tiên đề thuần túy, không có bất kỳ ví dụ thực tế hay hiện tượng trực quan nào minh họa"
     ],
     "correctIndex": 1,
-    "explain": "Con đường quy nạp bám sát tiến trình nhận thức từ cụ thể đến trừu tượng, giúp học sinh tự phân tích các trường hợp riêng lẻ để phát hiện quy luật chung. Cách tiếp cận này đặc biệt phù hợp với học sinh nhỏ tuổi và khi hình thành khái niệm mới từ thực nghiệm.",
+    "explain": "Con đường quy nạp đi từ ví dụ, thí nghiệm cụ thể đến quy luật chung nên rất gần gũi với tư duy trực quan. Cách này đặc biệt hợp với học sinh nhỏ tuổi hoặc khi lần đầu hình thành khái niệm mới.",
     "id": 115,
     "chapter": "chu_de_1"
   },
@@ -1619,7 +1619,7 @@ window.QUESTIONS = [
       "Tạo áp lực tâm lý căng thẳng thường xuyên nhằm buộc học sinh phải học thuộc lòng nguyên văn tài liệu sách giáo khoa"
     ],
     "correctIndex": 2,
-    "explain": "Kiểm tra, đánh giá không chỉ xác nhận kết quả đầu ra mà còn đảm nhận chức năng chẩn đoán, phản hồi và điều khiển. Nhờ thông tin phản hồi chính xác, cả giáo viên lẫn học sinh đều có căn cứ điều chỉnh quá trình dạy và học hiệu quả hơn.",
+    "explain": "Kiểm tra, đánh giá không chỉ để cho điểm xếp loại mà còn tạo kênh phản hồi hai chiều. Nhờ đó, giáo viên kịp điều chỉnh cách dạy và học sinh sớm nhận ra lỗ hổng để tự cải thiện.",
     "id": 116,
     "chapter": "chu_de_1"
   },
@@ -1633,7 +1633,7 @@ window.QUESTIONS = [
       "Loại bỏ nhu cầu xây dựng các chuẩn đánh giá và tiêu chí chấm điểm khách quan trong nhà trường phổ thông"
     ],
     "correctIndex": 1,
-    "explain": "Khi học sinh biết tự đối chiếu sản phẩm của mình với tiêu chí đánh giá, các em trực tiếp thực hiện chức năng liên hệ ngược trong. Điều này rèn luyện khả năng tự giám sát tư duy, tự phát hiện lỗi sai và hình thành tính tự chủ trong học tập.",
+    "explain": "Khi được tự đối chiếu bài làm với tiêu chí đánh giá, học sinh sẽ rèn được thói quen tự theo dõi tư duy của mình. Đây là bước quan trọng giúp các em tự phát hiện lỗi sai và chủ động học tập.",
     "id": 117,
     "chapter": "chu_de_1"
   },
@@ -1647,7 +1647,7 @@ window.QUESTIONS = [
       "Củng cố bộ phận thay thế hoàn toàn khâu kiểm tra định kỳ, còn củng cố hệ thống hóa thay thế khâu lĩnh hội tri thức mới"
     ],
     "correctIndex": 0,
-    "explain": "Củng cố cần tiến hành liên tục theo hai tầng: dừng lại chốt ý, tái hiện ngắn sau mỗi tiểu mục để ghi nhớ kịp thời (củng cố bộ phận), sau đó tổng kết sơ đồ hóa, so sánh mối liên hệ ở cuối bài/chương để tạo cấu trúc nhận thức bền vững.",
+    "explain": "Củng cố bộ phận ngay sau mỗi mục giúp học sinh khắc sâu từng ý nhỏ khi mới học. Kết hợp củng cố hệ thống cuối bài, cuối chương sẽ kết nối kiến thức thành mạng lưới rõ ràng, khó quên.",
     "id": 118,
     "chapter": "chu_de_1"
   },
@@ -1661,7 +1661,7 @@ window.QUESTIONS = [
       "Giúp học sinh nắm chắc quy trình chuẩn, biết vận dụng linh hoạt khi điều kiện thay đổi và giải quyết được tình huống mới lạ"
     ],
     "correctIndex": 3,
-    "explain": "Quá trình hình thành kỹ năng đi từ làm quen quy trình chuẩn (tái tạo) sang điều chỉnh thao tác khi bối cảnh thay đổi (biến đổi) và vận dụng tổng hợp giải quyết vấn đề mới (sáng tạo). Tiến trình phân bậc này vừa củng cố kỹ năng vững chắc vừa phát triển tính mềm dẻo của tư duy.",
+    "explain": "Sắp xếp bài tập từ mẫu sang biến đổi rồi sáng tạo giúp học sinh nắm chắc quy trình cơ bản trước, sau đó tập thích ứng khi dữ kiện thay đổi và tự tin giải quyết các tình huống mới lạ.",
     "id": 119,
     "chapter": "chu_de_1"
   },
@@ -1675,7 +1675,7 @@ window.QUESTIONS = [
       "Chỉ dựa vào thói quen sư phạm cố định nhiều năm của giáo viên để giữ nguyên một nhịp điệu ổn định cho học sinh"
     ],
     "correctIndex": 2,
-    "explain": "Các khâu của logic quá trình dạy học phản ánh chu trình nhận thức tổng thể chứ không phải khuôn mẫu cứng nhắc cho từng tiết 45 phút. Chẳng hạn, bài ôn tập chú trọng khâu củng cố hệ thống hóa, còn bài thực hành tập trung sâu vào rèn luyện kỹ năng và vận dụng.",
+    "explain": "Các khâu của logic dạy học không phải khuôn mẫu cứng nhắc cho mọi tiết 45 phút. Giáo viên cần linh hoạt điều chỉnh tùy loại bài, đặc điểm nội dung và trình độ thực tế của học sinh.",
     "id": 120,
     "chapter": "chu_de_1"
   },
@@ -1914,7 +1914,7 @@ window.QUESTIONS = [
       "D. Tạo điều kiện cho học sinh tự do phát triển."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lý luận dạy học (Chủ đề 2: Mục tiêu, Nội dung & Nguyên tắc dạy học), nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính giáo dục yêu cầu giáo viên đảm bảo học sinh nắm vững kiến thức khoa học đồng thời hình thành thế giới quan khoa học và phẩm chất đạo đức (phương án C).",
+    "explain": "Nguyên tắc thống nhất giữa tính khoa học và tính giáo dục đòi hỏi giờ dạy vừa truyền tải tri thức chuẩn xác, vừa bồi dưỡng thế giới quan khoa học và phẩm chất đạo đức tốt đẹp cho học sinh.",
     "chapter": "chu_de_2"
   },
   {
@@ -2110,7 +2110,7 @@ window.QUESTIONS = [
       "D. Mục đích dạy học chỉ đề cập đến hệ thống tri thức khoa học, còn mục tiêu dạy học chỉ đề cập đến thái độ ứng xử."
     ],
     "correctIndex": 2,
-    "explain": "Mục đích dạy học thể hiện yêu cầu tổng thể, tầm vĩ mô đối với mô hình nhân cách sau cả bậc học/cấp học; mục tiêu dạy học cụ thể hóa mục đích thành những kết quả tường minh, quan sát và đo lường được sau từng bài học hoặc chủ đề.",
+    "explain": "Mục đích dạy học mang tầm định hướng khái quát cho cả bậc học hay cấp học. Còn mục tiêu dạy học cụ thể hóa định hướng ấy thành những kết quả rõ ràng, đo lường được sau từng bài học.",
     "chapter": "chu_de_2"
   },
   {
@@ -2124,7 +2124,7 @@ window.QUESTIONS = [
       "D. Đánh giá cuối kỳ (Assessment), Khung đề thi (Blueprint), Tiêu chí điểm số (Criteria), Bảng thống kê dữ liệu (Data)."
     ],
     "correctIndex": 0,
-    "explain": "Mô hình ABCD chuẩn hóa cách viết mục tiêu đo lường được gồm: A (Audience — đối tượng người học), B (Behavior — hành vi cụ thể dùng động từ hành động), C (Condition — điều kiện/phương tiện thực hiện), D (Degree — tiêu chuẩn/mức độ đạt thành).",
+    "explain": "Mô hình ABCD giúp viết mục tiêu rõ ràng và đo lường được với bốn yếu tố: đối tượng học sinh (A), hành vi cụ thể (B), điều kiện thực hiện (C) và mức độ đạt chuẩn (D).",
     "chapter": "chu_de_2"
   },
   {
@@ -2166,7 +2166,7 @@ window.QUESTIONS = [
       "D. Thay thế toàn bộ 6 mức độ của miền nhận thức bằng 5 mức độ của miền cảm xúc - thái độ."
     ],
     "correctIndex": 0,
-    "explain": "Thang Bloom sửa đổi (2001) chuyển sang dạng động từ (Nhớ, Hiểu, Vận dụng, Phân tích, Đánh giá, Sáng tạo) để nhấn mạnh tính năng động của tư duy, đồng thời đổi 'Tổng hợp' thành 'Sáng tạo' và xếp ở đỉnh cao nhất trên 'Đánh giá'.",
+    "explain": "Thang Bloom sửa đổi năm 2001 chuyển các bậc sang động từ hành động để phản ánh quá trình tư duy năng động, đồng thời đổi Tổng hợp thành Sáng tạo và đưa lên bậc cao nhất.",
     "chapter": "chu_de_2"
   },
   {
@@ -2180,7 +2180,7 @@ window.QUESTIONS = [
       "D. Kiến thức bắt buộc theo khung, Kiến thức tự chọn mở rộng, Kiến thức thực nghiệm và Kiến thức ngoại khóa."
     ],
     "correctIndex": 2,
-    "explain": "Ma trận hai chiều của Anderson & Krathwohl kết hợp 6 quá trình nhận thức với 4 loại kiến thức: kiến thức sự kiện (Factual), kiến thức khái niệm (Conceptual), kiến thức quy trình (Procedural) và kiến thức siêu nhận thức (Metacognitive).",
+    "explain": "Bảng phân loại hai chiều của Anderson và Krathwohl kết hợp 6 bậc tư duy với 4 loại kiến thức: sự kiện, khái niệm, quy trình và siêu nhận thức.",
     "chapter": "chu_de_2"
   },
   {
@@ -2250,7 +2250,7 @@ window.QUESTIONS = [
       "D. Đối chiếu hai phương án dạy học dựa trên bộ tiêu chí khoa học để lựa chọn và bảo vệ phương án tối ưu."
     ],
     "correctIndex": 3,
-    "explain": "Mức độ 'Đánh giá' yêu cầu người học đưa ra nhận định phê phán, phán quyết hoặc lựa chọn có căn cứ dựa trên các tiêu chí và chuẩn mực rõ ràng.",
+    "explain": "Ở mức độ Đánh giá trong thang Bloom sửa đổi, học sinh cần dựa trên những tiêu chí khoa học rõ ràng để đối chiếu, đưa ra phán đoán và bảo vệ cách giải quyết tối ưu.",
     "chapter": "chu_de_2"
   },
   {
@@ -2334,7 +2334,7 @@ window.QUESTIONS = [
       "D. Kỹ xảo luôn hình thành hoàn chỉnh trước khi học sinh tiếp nhận bất kỳ tri thức cơ bản hay kỹ năng sơ khai nào."
     ],
     "correctIndex": 0,
-    "explain": "Kỹ năng dựa trên tri thức để thực hiện có ý thức phương thức hành động (thích ứng cả khi hoàn cảnh biến đổi); kỹ xảo là cấp độ hành động đã được luyện tập lặp lại tới mức thuần thục, ít đòi hỏi sự kiểm soát trực tiếp của ý thức.",
+    "explain": "Kỹ năng là khả năng vận dụng tri thức để hành động có ý thức trong tình huống quen hoặc biến đổi. Khi luyện tập nhiều lần đến mức thành thục và tự động cao, kỹ năng trở thành kỹ xảo.",
     "chapter": "chu_de_2"
   },
   {
@@ -2390,7 +2390,7 @@ window.QUESTIONS = [
       "D. Có thể lược bỏ hoàn toàn thành phần tri thức và kỹ năng mẫu để trực tiếp dạy kinh nghiệm sáng tạo ngay từ đầu."
     ],
     "correctIndex": 0,
-    "explain": "Bốn thành phần có mối quan hệ phụ thuộc hữu cơ theo tầng bậc (tri thức -> kỹ năng -> sáng tạo, gắn với thái độ), song mỗi thành phần có cơ chế chiếm lĩnh riêng nên không thể tự động nảy sinh nếu thiếu phương pháp dạy học phù hợp.",
+    "explain": "Trong cấu trúc nội dung của Lerner, bốn thành phần làm tiền đề nối tiếp nhau nhưng không tự động hình thành; giáo viên phải thiết kế hoạt động phù hợp cho từng thành phần.",
     "chapter": "chu_de_2"
   },
   {
@@ -2404,7 +2404,7 @@ window.QUESTIONS = [
       "D. Hệ thống khái niệm cơ bản của môn học và kỹ năng tái hiện nguyên văn nội dung sách giáo khoa."
     ],
     "correctIndex": 2,
-    "explain": "Lối dạy học truyền thống tập trung quá mức vào truyền đạt tri thức sẵn có và luyện kỹ năng theo mẫu (thành phần 1 và 2), dẫn tới xem nhẹ việc tổ chức trải nghiệm sáng tạo (thành phần 3) và giáo dục thái độ - giá trị (thành phần 4).",
+    "explain": "Cách dạy truyền thống thường dồn sức vào giảng kiến thức sẵn có và luyện bài tập mẫu. Vì vậy, trải nghiệm hoạt động sáng tạo và giáo dục thái độ, giá trị rất dễ bị xem nhẹ.",
     "chapter": "chu_de_2"
   },
   {
@@ -2474,7 +2474,7 @@ window.QUESTIONS = [
       "D. Xác định mục tiêu môn học, yêu cầu cần đạt theo lớp, phạm vi mạch nội dung, tỷ lệ thời lượng và định hướng phương pháp, đánh giá."
     ],
     "correctIndex": 3,
-    "explain": "Chương trình môn học là văn bản pháp quy cụ thể hóa Chương trình tổng thể cho từng môn: nêu rõ mục tiêu, yêu cầu cần đạt ở mỗi lớp, phạm vi hệ thống kiến thức - kỹ năng, phân bổ thời lượng tương đối và định hướng phương pháp, đánh giá.",
+    "explain": "Chương trình môn học cụ thể hóa chương trình tổng thể cho từng môn: xác định rõ mục tiêu, yêu cầu cần đạt theo từng lớp, mạch nội dung, thời lượng và định hướng phương pháp, đánh giá.",
     "chapter": "chu_de_2"
   },
   {
@@ -2502,7 +2502,7 @@ window.QUESTIONS = [
       "D. Mỗi nhà xuất bản sách giáo khoa được tự ý điều chỉnh danh mục yêu cầu cần đạt khác với chương trình quốc gia."
     ],
     "correctIndex": 0,
-    "explain": "Trong cơ chế 'một chương trình, nhiều sách giáo khoa', Chương trình môn học là pháp lệnh thống nhất quy định chuẩn yêu cầu cần đạt; các bộ sách giáo khoa là các phương án cụ thể hóa chương trình để đa dạng hóa học liệu sư phạm.",
+    "explain": "Với chủ trương một chương trình, nhiều sách giáo khoa, chương trình là văn bản pháp lệnh thống nhất toàn quốc, còn sách giáo khoa là học liệu cụ thể hóa để giáo viên linh hoạt khai thác.",
     "chapter": "chu_de_2"
   },
   {
@@ -2558,7 +2558,7 @@ window.QUESTIONS = [
       "D. Quan điểm viết sách cá nhân của tác giả biên soạn sách giáo khoa cho từng bộ môn riêng lẻ."
     ],
     "correctIndex": 0,
-    "explain": "Các nguyên tắc dạy học không mang tính tùy tiện mà được xây dựng trên bốn nền tảng vững chắc: mục đích giáo dục, quy luật khách quan của quá trình dạy học, quy luật tâm sinh lý lứa tuổi và tổng kết thực tiễn giáo dục tiên tiến.",
+    "explain": "Các nguyên tắc dạy học được xây dựng trên bốn căn cứ vững chắc: mục đích giáo dục, quy luật của quá trình dạy học, đặc điểm tâm sinh lý lứa tuổi và kinh nghiệm dạy học tiên tiến.",
     "chapter": "chu_de_2"
   },
   {
@@ -2628,7 +2628,7 @@ window.QUESTIONS = [
       "D. Quá trình tư duy trừu tượng luôn mâu thuẫn và cản trở khả năng tri giác các sự vật cụ thể bên ngoài."
     ],
     "correctIndex": 2,
-    "explain": "Nguyên tắc cụ thể - trừu tượng (trực quan) dựa trên quy luật nhận thức luận biện chứng (từ cảm tính đến lý tính) và học thuyết Pavlov về mối tương tác giữa hệ thống tín hiệu thứ nhất (cảm tính) và thứ hai (ngôn ngữ, khái niệm).",
+    "explain": "Nguyên tắc thống nhất giữa cái cụ thể và cái trừu tượng dựa trên quy luật nhận thức đi từ cảm tính đến lý tính, kết hợp với sự phối hợp giữa trực quan và ngôn ngữ trong hoạt động thần kinh.",
     "chapter": "chu_de_2"
   },
   {
@@ -2642,7 +2642,7 @@ window.QUESTIONS = [
       "D. Vì nó níu kéo nhận thức ở mức độ cảm tính, kìm hãm nhu cầu khái quát hóa và phát triển tư duy trừu tượng."
     ],
     "correctIndex": 3,
-    "explain": "Trực quan là phương tiện hỗ trợ quá trình trừu tượng hóa chứ không phải đích cuối cùng. Lạm dụng trực quan khi học sinh đã có tư duy khái niệm phát triển sẽ hạn chế rèn luyện năng lực tư duy trừu tượng, lý luận.",
+    "explain": "Đồ dùng trực quan chỉ là cầu nối dẫn tới khái niệm, không phải đích cuối. Nếu lạm dụng ở bậc THPT hay đại học, việc học dễ bị giữ ở cảm tính và kém phát triển tư duy lý luận.",
     "chapter": "chu_de_2"
   },
   {
@@ -2656,7 +2656,7 @@ window.QUESTIONS = [
       "D. Phân tách riêng giờ quan sát trực quan và giờ phân tích lý thuyết ở hai giai đoạn học kỳ khác nhau."
     ],
     "correctIndex": 1,
-    "explain": "Sự thống nhất cụ thể - trừu tượng mang tính hai chiều: từ trực quan cụ thể khái quát thành tri thức trừu tượng (quy nạp), đồng thời dùng tri thức trừu tượng quay trở lại giải thích, minh họa các hiện tượng cụ thể (diễn dịch).",
+    "explain": "Vận dụng nguyên tắc cụ thể – trừu tượng cần kết hợp hai chiều: từ hình ảnh, ví dụ cụ thể rút ra khái niệm chung, đồng thời dùng khái niệm trừu tượng quay lại giải thích hiện tượng thực tế.",
     "chapter": "chu_de_2"
   },
   {
@@ -2782,7 +2782,7 @@ window.QUESTIONS = [
       "D. Cảm xúc tích cực chỉ có tác dụng tạo không khí giải trí bề nổi, không ảnh hưởng tới chất lượng chiếm lĩnh tri thức khoa học."
     ],
     "correctIndex": 0,
-    "explain": "Tâm lý học và khoa học thần kinh giáo dục khẳng định cảm xúc tích cực kích hoạt động lực nội tại, tăng cường tập trung chú ý và củng cố trí nhớ dài hạn, trong khi căng thẳng lo âu kéo dài ức chế hoạt động tư duy.",
+    "explain": "Khi cảm thấy an toàn và hứng thú khám phá, học sinh dễ tập trung chú ý, nhớ lâu và tư duy sáng tạo hơn. Ngược lại, áp lực và lo âu kéo dài sẽ kìm hãm mạnh mẽ hoạt động nhận thức.",
     "chapter": "chu_de_2"
   },
   {
@@ -2809,7 +2809,7 @@ window.QUESTIONS = [
       "Mục tiêu kiểm tra đánh giá cuối kỳ -> Mục tiêu chương trình tổng thể -> Mục tiêu rèn luyện phẩm chất cá nhân"
     ],
     "correctIndex": 2,
-    "explain": "Hệ thống mục tiêu được xây dựng theo cấu trúc phân tầng chặt chẽ: mục tiêu cấp dưới là sự cụ thể hóa mục tiêu cấp trên, từ định hướng tổng quát của cả cấp học xuống từng môn học, chương và cuối cùng là mục tiêu đo lường được của từng bài học.",
+    "explain": "Hệ thống mục tiêu được phân tầng chặt chẽ từ vĩ mô xuống vi mô: từ mục tiêu tổng quát của cấp học, xuống mục tiêu trung gian của môn học, chương và cuối cùng là mục tiêu cụ thể của từng bài.",
     "id": 201,
     "chapter": "chu_de_2"
   },
@@ -2823,7 +2823,7 @@ window.QUESTIONS = [
       "Mối liên hệ cấu trúc giữa các hệ thống phân loại, nguyên lý nền tảng và học thuyết lớn trong một lĩnh vực khoa học"
     ],
     "correctIndex": 0,
-    "explain": "Bốn loại kiến thức trong bảng Bloom sửa đổi gồm: Kiến thức sự kiện (Factual), Kiến thức khái niệm (Conceptual), Kiến thức quy trình (Procedural) và Kiến thức siêu nhận thức (Metacognitive). Kiến thức siêu nhận thức giúp người học biết cách tự lập kế hoạch, giám sát và chọn chiến lược học phù hợp.",
+    "explain": "Kiến thức siêu nhận thức là sự hiểu biết về chính quá trình tư duy của bản thân. Nó giúp học sinh nhận ra điểm mạnh, điểm yếu để chọn chiến lược học tập và tự điều chỉnh hiệu quả.",
     "id": 202,
     "chapter": "chu_de_2"
   },
@@ -2837,7 +2837,7 @@ window.QUESTIONS = [
       "Kiến thức khái niệm là hiểu về nguyên lý, phân loại, mô hình; kiến thức quy trình là biết thuật toán, phương pháp và cách thực hiện"
     ],
     "correctIndex": 3,
-    "explain": "Kiến thức khái niệm trả lời câu hỏi về cấu trúc và mối quan hệ bản chất giữa các yếu tố trong một hệ thống (như định luật, mô hình, thuyết khoa học). Kiến thức quy trình tập trung vào 'cách làm' (các bước giải bài toán, phương pháp thí nghiệm và điều kiện áp dụng chúng).",
+    "explain": "Kiến thức khái niệm giúp học sinh hiểu nguyên lý, cấu trúc và mối liên hệ bản chất của sự vật. Còn kiến thức quy trình tập trung vào cách làm, các bước thực hiện và điều kiện áp dụng.",
     "id": 203,
     "chapter": "chu_de_2"
   },
@@ -2851,7 +2851,7 @@ window.QUESTIONS = [
       "Mục tiêu bồi dưỡng học sinh giỏi, mục tiêu phụ đạo học sinh trung bình và kế hoạch phối hợp với phụ huynh"
     ],
     "correctIndex": 1,
-    "explain": "Kế hoạch bài dạy theo định hướng phát triển phẩm chất, năng lực yêu cầu mục tiêu phải nêu tường minh: học sinh học kiến thức gì để hình thành những biểu hiện cụ thể nào của năng lực đặc thù, năng lực chung và phẩm chất chủ yếu.",
+    "explain": "Theo Công văn 5512, phần mục tiêu kế hoạch bài dạy cần chỉ rõ học sinh học kiến thức nào để hình thành những biểu hiện cụ thể của năng lực đặc thù, năng lực chung và phẩm chất chủ yếu.",
     "id": 204,
     "chapter": "chu_de_2"
   },
@@ -2865,7 +2865,7 @@ window.QUESTIONS = [
       "Cả bốn mức độ kiểm tra đánh giá ở nhà trường phổ thông đều chỉ nằm trong phạm vi hai bậc nhận thức thấp nhất (Nhớ và Hiểu) của thang Bloom"
     ],
     "correctIndex": 0,
-    "explain": "Thang 4 mức độ đánh giá ở Việt Nam là sự tinh gọn thực tiễn từ thang 6 bậc Bloom sửa đổi: hai mức đầu (Nhận biết, Thông hiểu) tương ứng trực tiếp với Nhớ và Hiểu, còn hai mức sau (Vận dụng, Vận dụng cao) tích hợp từ Vận dụng đến Phân tích, Đánh giá và Sáng tạo.",
+    "explain": "Thang bốn mức độ đánh giá ở Việt Nam tinh gọn từ thang Bloom sửa đổi: Nhận biết và Thông hiểu tương ứng Nhớ và Hiểu, còn Vận dụng và Vận dụng cao bao quát từ Vận dụng đến Đánh giá, Sáng tạo.",
     "id": 205,
     "chapter": "chu_de_2"
   },
@@ -2879,7 +2879,7 @@ window.QUESTIONS = [
       "Tiếp nhận chỉ diễn ra tự phát trong sinh hoạt ngoài lớp học, còn Đáp ứng chỉ thể hiện qua điểm số bài thi viết cuối kỳ"
     ],
     "correctIndex": 2,
-    "explain": "Thang miền Thái độ của Krathwohl gồm 5 bậc: Tiếp nhận -> Đáp ứng -> Định giá -> Tổ chức giá trị -> Đặc trưng hóa. Ở bậc Tiếp nhận học sinh mới mở lòng quan sát, chú ý; đến bậc Đáp ứng học sinh bắt đầu hành động phản hồi, tự nguyện tham gia hoạt động.",
+    "explain": "Trong thang miền thái độ của Krathwohl, bậc Tiếp nhận mới dừng ở việc sẵn lòng chú ý lắng nghe. Sang bậc Đáp ứng, học sinh đã chủ động tham gia và bày tỏ phản hồi tích cực.",
     "id": 206,
     "chapter": "chu_de_2"
   },
@@ -2893,7 +2893,7 @@ window.QUESTIONS = [
       "Thực hiện chuỗi kỹ năng thành thục, tự động, tiết kiệm năng lượng và thích ứng linh hoạt trong tình huống phức tạp"
     ],
     "correctIndex": 3,
-    "explain": "Thang tâm vận động của Dave phát triển qua 5 bậc: Bắt chước -> Thao tác theo hướng dẫn -> Chính xác hóa -> Phối hợp nhuần nhuyễn -> Tự nhiên hóa. Ở bậc Tự nhiên hóa, kỹ năng đạt trình độ cao đến mức tự động, uyển chuyển và thích ứng linh hoạt.",
+    "explain": "Tự nhiên hóa là bậc cao nhất trong thang tâm vận động của Dave. Ở mức này, học sinh thực hiện chuỗi kỹ năng một cách nhuần nhuyễn, gần như tự động và xử lý linh hoạt tình huống phức tạp.",
     "id": 207,
     "chapter": "chu_de_2"
   },
@@ -2907,7 +2907,7 @@ window.QUESTIONS = [
       "Chép nguyên văn nội dung sách giáo khoa vào giáo án -> Chia đều số trang cho từng tiết -> Cuối tiết học mới nêu mục tiêu đạt được"
     ],
     "correctIndex": 1,
-    "explain": "Thiết kế ngược đặt mục tiêu đầu ra ở vị trí xuất phát và làm chuẩn đối chiếu xuyên suốt. Sau khi xác định rõ học sinh cần đạt gì và sẽ chứng minh điều đó bằng sản phẩm/đánh giá nào, giáo viên mới thiết kế hoạt động học nhằm đưa học sinh tới đích.",
+    "explain": "Thiết kế ngược bắt đầu từ đích đến: xác định mục tiêu đầu ra trước, chọn minh chứng đánh giá tương ứng, rồi mới thiết kế hoạt động và phương pháp dạy học để dẫn học sinh tới đích.",
     "id": 208,
     "chapter": "chu_de_2"
   },
@@ -2921,7 +2921,7 @@ window.QUESTIONS = [
       "Chỉ đề cập đến các yêu cầu thuộc miền tâm vận động mà bỏ sót hoàn toàn miền thái độ cảm xúc của học sinh"
     ],
     "correctIndex": 2,
-    "explain": "Mục tiêu dạy học phải hướng vào kết quả đầu ra mà người học làm được sau bài học (không viết hoạt động của thầy như 'giảng giải') và sử dụng động từ hành động cụ thể, quan sát, lượng hóa được (như 'trình bày được', 'phân tích được') thay vì 'hiểu tường tận'.",
+    "explain": "Mục tiêu bài dạy phải mô tả kết quả học sinh làm được bằng động từ cụ thể, quan sát được như trình bày hay phân tích, chứ không ghi việc của thầy hay dùng từ mơ hồ như hiểu tường tận.",
     "id": 209,
     "chapter": "chu_de_2"
   },
@@ -2935,7 +2935,7 @@ window.QUESTIONS = [
       "Chỉ nêu các định hướng triết lý giáo dục chung ở cấp độ quốc gia mà không cụ thể hóa theo từng lớp hay cấp học"
     ],
     "correctIndex": 0,
-    "explain": "Yêu cầu cần đạt là căn cứ pháp lý cốt lõi của CT GDPT 2018, diễn đạt chuẩn đầu ra dưới dạng các hành vi, biểu hiện năng lực cụ thể (ví dụ: nêu được, giải thích được, vận dụng được, thiết kế được...) làm chuẩn chung cho biên soạn SGK, tổ chức dạy học và đánh giá.",
+    "explain": "Yêu cầu cần đạt trong Chương trình GDPT 2018 mô tả chuẩn đầu ra bằng những động từ hành động cụ thể, quan sát được. Đây là căn cứ chung để viết sách giáo khoa, tổ chức dạy học và đánh giá.",
     "id": 210,
     "chapter": "chu_de_2"
   },
@@ -2949,7 +2949,7 @@ window.QUESTIONS = [
       "Nhiệm vụ (1) thuộc bậc Đánh giá (Evaluating); Nhiệm vụ (2) thuộc bậc Nhớ (Remembering)"
     ],
     "correctIndex": 1,
-    "explain": "Diễn đạt lại khái niệm bằng ngôn ngữ riêng và lấy ví dụ minh họa là dấu hiệu đặc trưng của bậc Hiểu (Understanding). Sử dụng công thức, quy tắc đã học để giải quyết một bài toán hay tình huống cụ thể thuộc bậc Vận dụng (Applying).",
+    "explain": "Diễn đạt lại định luật bằng lời của mình kèm ví dụ cho thấy học sinh đạt bậc Hiểu. Còn dùng công thức để tính toán một bài tập cụ thể thuộc bậc Vận dụng trong thang Bloom sửa đổi.",
     "id": 211,
     "chapter": "chu_de_2"
   },
@@ -2963,7 +2963,7 @@ window.QUESTIONS = [
       "Điều kiện thực hiện (Condition) và Mức độ/tiêu chí đạt (Degree)"
     ],
     "correctIndex": 3,
-    "explain": "Trong mô hình ABCD: A (Audience - học sinh), B (Behavior - xác định tên và vị trí), C (Condition - công cụ/hoàn cảnh thực hiện: dựa vào Atlat), và D (Degree - ngưỡng tiêu chí đánh giá đạt: chính xác ít nhất 5/6 vùng trong 3 phút).",
+    "explain": "Trong mô hình ABCD, cụm dựa vào Atlat Địa lí Việt Nam nêu điều kiện thực hiện (C), còn xác định chính xác ít nhất 5/6 vùng trong 3 phút nêu tiêu chuẩn đánh giá mức độ đạt (D).",
     "id": 212,
     "chapter": "chu_de_2"
   },
@@ -2977,7 +2977,7 @@ window.QUESTIONS = [
       "Thay đổi liên tục toàn bộ chương trình sách giáo khoa mỗi năm học theo mọi xu hướng ngắn hạn xuất hiện trên mạng xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Tính hiện đại đòi hỏi nội dung dạy học bắt kịp trình độ phát triển đương đại của khoa học, kỹ thuật và đời sống xã hội. Tuy nhiên, tri thức đưa vào nhà trường phổ thông phải là những thành tựu đã được kiểm chứng vững chắc và phù hợp khả năng nhận thức của học sinh.",
+    "explain": "Tính hiện đại đòi hỏi chương trình cập nhật kịp thời thành tựu khoa học – công nghệ mới, nhưng chỉ đưa vào những tri thức đã được khẳng định vững chắc và vừa sức với học sinh phổ thông.",
     "id": 213,
     "chapter": "chu_de_2"
   },
@@ -2991,7 +2991,7 @@ window.QUESTIONS = [
       "Ghi chép lại đầy đủ lời giải mẫu của bạn bè làm tài liệu học thuộc trước khi bước vào bài kiểm tra định kỳ"
     ],
     "correctIndex": 2,
-    "explain": "I.Ia. Lerner chỉ rõ các dấu hiệu đặc trưng của hoạt động sáng tạo gồm: tự chuyển giao tri thức/kỹ năng sang tình huống mới, phát hiện vấn đề mới hoặc chức năng mới của đối tượng quen thuộc, và tái cấu trúc, kết hợp các cách làm đã biết thành cách giải quyết mới.",
+    "explain": "Việc tự kẻ đường phụ và kết hợp định lý quen thuộc để giải bài toán lạ thể hiện rõ kinh nghiệm sáng tạo: học sinh biết vận dụng kiến thức sang bối cảnh mới và tạo ra cách giải mới.",
     "id": 214,
     "chapter": "chu_de_2"
   },
@@ -3019,7 +3019,7 @@ window.QUESTIONS = [
       "Thống nhất chuẩn yêu cầu cần đạt cốt lõi trên toàn quốc, đồng thời trao quyền chủ động cho địa phương và nhà trường tổ chức thực hiện"
     ],
     "correctIndex": 3,
-    "explain": "Chương trình GDPT 2018 kết hợp hài hòa hai nguyên tắc: thống nhất chuẩn đầu ra cốt lõi để bảo đảm công bằng và chất lượng quốc gia, đồng thời mở quyền chủ động qua nội dung giáo dục địa phương, kế hoạch giáo dục nhà trường và không gian sáng tạo sư phạm của giáo viên.",
+    "explain": "Chương trình GDPT 2018 thống nhất chuẩn yêu cầu cần đạt trên cả nước để bảo đảm công bằng, đồng thời trao quyền chủ động cho địa phương và nhà trường linh hoạt xây dựng kế hoạch giáo dục.",
     "id": 216,
     "chapter": "chu_de_2"
   },
@@ -3033,7 +3033,7 @@ window.QUESTIONS = [
       "Giai đoạn giáo dục cơ bản cho học sinh tự do chọn toàn bộ môn học, còn giai đoạn định hướng nghề nghiệp bắt buộc học đồng nhất mọi môn"
     ],
     "correctIndex": 1,
-    "explain": "CT GDPT 2018 thiết kế lộ trình hợp lý: 9 năm đầu bảo đảm nền tảng học vấn phổ thông toàn diện theo hướng tích hợp (như Tự nhiên và Xã hội, KHTN, LS&ĐL); 3 năm THPT thực hiện phân hóa sâu gắn với sở thích, năng lực và định hướng nghề nghiệp của từng học sinh.",
+    "explain": "Chương trình GDPT 2018 chia hai giai đoạn hợp lý: 9 năm đầu dạy học tích hợp cao để tạo nền học vấn chung, còn 3 năm THPT phân hóa sâu theo năng lực, sở thích và định hướng nghề nghiệp.",
     "id": 217,
     "chapter": "chu_de_2"
   },
@@ -3047,7 +3047,7 @@ window.QUESTIONS = [
       "Quy định sẵn kịch bản chi tiết từng phút nói của giáo viên trên lớp nhằm bảo đảm mọi lớp học trên cả nước diễn ra đồng nhất như nhau"
     ],
     "correctIndex": 0,
-    "explain": "SGK hiện đại chuyển từ 'tài liệu chứa sẵn kết luận để truyền thụ' sang 'kịch bản hoạt động học tập'. Hệ thống nhiệm vụ khám phá, thảo luận, luyện tập và vận dụng giúp học sinh từng bước tự chiếm lĩnh tri thức và phát triển năng lực.",
+    "explain": "Sách giáo khoa mới không chỉ đưa sẵn kết luận để học thuộc mà thiết kế thành chuỗi câu hỏi, thí nghiệm và tình huống. Nhờ đó, học sinh được dẫn dắt để tự tìm tòi, khám phá và thực hành.",
     "id": 218,
     "chapter": "chu_de_2"
   },
@@ -3061,7 +3061,7 @@ window.QUESTIONS = [
       "Sách giáo viên gợi ý phương pháp, tiến trình tổ chức dạy học; Sách bài tập cung cấp bài tập đa dạng hỗ trợ củng cố và phân hóa trình độ"
     ],
     "correctIndex": 3,
-    "explain": "Sách giáo khoa cụ thể hóa trực tiếp chương trình cho hoạt động dạy - học chính khóa; Sách giáo viên hỗ trợ định hướng sư phạm, phương án tổ chức cho giáo viên; còn Sách bài tập mở rộng không gian luyện tập, tự kiểm tra phù hợp nhiều mức độ năng lực của học sinh.",
+    "explain": "Sách giáo khoa cụ thể hóa nội dung học tập cốt lõi; Sách giáo viên gợi ý cách tổ chức giờ dạy cho thầy cô; còn Sách bài tập cung cấp thêm nhiệm vụ luyện tập phong phú cho nhiều mức trình độ.",
     "id": 219,
     "chapter": "chu_de_2"
   },
@@ -3075,7 +3075,7 @@ window.QUESTIONS = [
       "Ưu điểm là phù hợp tuyệt đối với đặc điểm nhận thức của bậc mầm non và tiểu học; hạn chế là không thể triển khai ở bậc đại học"
     ],
     "correctIndex": 2,
-    "explain": "Cấu trúc tuyến tính trình bày mỗi đơn vị kiến thức một lần trọn vẹn theo trình tự kế tiếp nhau nên rất gọn, tiết kiệm thời gian và chặt chẽ về logic môn học, nhưng ít có dịp quay lại đào sâu nên đòi hỏi độ chín nhận thức cao hơn ở người học.",
+    "explain": "Cấu trúc tuyến tính sắp xếp mỗi nội dung học một lần trọn vẹn theo mạch kế tiếp nên gọn gàng, tiết kiệm thời gian. Tuy nhiên, kiến thức ít được quay lại đào sâu nên dễ gây khó cho học sinh nhỏ.",
     "id": 220,
     "chapter": "chu_de_2"
   },
@@ -3089,7 +3089,7 @@ window.QUESTIONS = [
       "Để phát huy ưu thế bổ trợ: vừa nâng cao, đào sâu phù hợp tâm lý lứa tuổi (đồng tâm) vừa đảm bảo mạch phát triển gọn, tránh lặp nhàm chán (tuyến tính)"
     ],
     "correctIndex": 3,
-    "explain": "Cấu trúc đồng tâm thuần túy dễ gây lặp lại tẻ nhạt và tốn thời gian, còn cấu trúc tuyến tính thuần túy lại khó đáp ứng đặc điểm phát triển lứa tuổi. Sự kết hợp linh hoạt giúp kiến thức trụ cột được mở rộng theo độ chín nhận thức trong khi vẫn phát triển những mạch mới liên tục.",
+    "explain": "Kết hợp cấu trúc đồng tâm và tuyến tính giúp dung hòa hai ưu điểm: kiến thức cốt lõi được mở rộng dần theo độ chín lứa tuổi, đồng thời mạch bài học vẫn gọn gàng và tránh lặp lại nhàm chán.",
     "id": 221,
     "chapter": "chu_de_2"
   },
@@ -3103,7 +3103,7 @@ window.QUESTIONS = [
       "Tách biệt hoàn toàn hoạt động quản lý chuyên môn của ban giám hiệu nhà trường với kế hoạch giảng dạy của từng tổ bộ môn"
     ],
     "correctIndex": 1,
-    "explain": "Chương trình quốc gia quy định chuẩn đầu ra cốt lõi; trên cơ sở đó, nhà trường và tổ chuyên môn chủ động xây dựng kế hoạch giáo dục, điều chỉnh tiến độ, tích hợp chủ đề và lựa chọn hình thức tổ chức phù hợp thực tiễn địa phương nhưng vẫn bảo đảm đủ yêu cầu cần đạt.",
+    "explain": "Chương trình quốc gia quy định chuẩn chung, còn nhà trường và tổ chuyên môn chủ động xây dựng kế hoạch phù hợp điều kiện thực tế và học sinh địa phương nhưng vẫn bảo đảm yêu cầu cần đạt.",
     "id": 222,
     "chapter": "chu_de_2"
   },
@@ -3117,7 +3117,7 @@ window.QUESTIONS = [
       "Là nội dung thay thế toàn bộ hai môn Lịch sử và Địa lí quốc gia nhằm rút gọn số lượng môn học bắt buộc ở cấp trung học cơ sở"
     ],
     "correctIndex": 0,
-    "explain": "Theo CT GDPT 2018, Nội dung giáo dục của địa phương có vị trí tương đương các môn học/hoạt động giáo dục bắt buộc (từ cấp THCS, THPT; còn ở Tiểu học được tích hợp vào các môn học và Hoạt động trải nghiệm). Tài liệu do UBND cấp tỉnh tổ chức biên soạn và Bộ GD&ĐT phê duyệt.",
+    "explain": "Nội dung giáo dục địa phương là phần học bắt buộc do địa phương biên soạn theo khung của Bộ GD&ĐT, giúp học sinh hiểu sâu về lịch sử, văn hóa, kinh tế và cơ hội nghề nghiệp ngay tại quê hương.",
     "id": 223,
     "chapter": "chu_de_2"
   },
@@ -3131,7 +3131,7 @@ window.QUESTIONS = [
       "Khắc phục tình trạng thiếu giáo viên cục bộ bằng cách ghép ngẫu nhiên những môn học không liên quan vào chung một tiết dạy"
     ],
     "correctIndex": 2,
-    "explain": "Các vấn đề trong tự nhiên và xã hội luôn mang tính tổng hợp, đa chiều. Cách tổ chức nội dung tích hợp giúp kết nối mạch tri thức liên quan, xóa bỏ ranh giới cứng nhắc giữa các phân môn và hình thành năng lực giải quyết vấn đề thực tiễn cho học sinh.",
+    "explain": "Vấn đề trong đời sống vốn liên kết nhiều lĩnh vực. Dạy học tích hợp và liên môn khắc phục lối học rời rạc, giảm trùng lặp và rèn cho học sinh khả năng phối hợp kiến thức để giải quyết thực tiễn.",
     "id": 224,
     "chapter": "chu_de_2"
   },
@@ -3145,7 +3145,7 @@ window.QUESTIONS = [
       "Phải vận dụng đồng bộ, hài hòa hệ thống nguyên tắc vì chúng liên hệ chặt chẽ và vi phạm một nguyên tắc sẽ ảnh hưởng dây chuyền"
     ],
     "correctIndex": 3,
-    "explain": "Hệ thống nguyên tắc dạy học phản ánh tính toàn vẹn của quá trình dạy học. Chẳng hạn, nếu vi phạm nguyên tắc vừa sức sẽ đồng thời phá vỡ tính cảm xúc tích cực, cản trở tính tự giác tích cực và làm suy giảm tính vững chắc của tri thức.",
+    "explain": "Các nguyên tắc dạy học tạo thành chỉnh thể thống nhất nên giáo viên cần vận dụng hài hòa. Chỉ cần vi phạm một nguyên tắc, như dạy quá sức, sẽ kéo theo mất hứng thú và giảm độ bền kiến thức.",
     "id": 225,
     "chapter": "chu_de_2"
   },
@@ -3159,7 +3159,7 @@ window.QUESTIONS = [
       "Vì mỗi lần thay đổi sách giáo khoa mới thì toàn bộ các nguyên tắc dạy học kinh điển trước đó đều trở nên sai lầm và bị bãi bỏ"
     ],
     "correctIndex": 1,
-    "explain": "Mặc dù bắt nguồn từ các quy luật khách quan, nguyên tắc dạy học là phạm trù lý luận - chỉ đạo mang tính lịch sử. Khi mục tiêu giáo dục chuyển dịch và khoa học thần kinh, tâm lý học có phát hiện mới, hệ thống nguyên tắc được bổ sung nội hàm mới (như tính cảm xúc tích cực, phân hóa).",
+    "explain": "Nguyên tắc dạy học mang tính lịch sử và luôn phát triển. Khi yêu cầu xã hội đổi thay và khoa học tâm lý, giáo dục có phát hiện mới, hệ thống nguyên tắc cũng được bổ sung thêm nội dung mới.",
     "id": 226,
     "chapter": "chu_de_2"
   },
@@ -3173,7 +3173,7 @@ window.QUESTIONS = [
       "Nguyên tắc đảm bảo sự thống nhất giữa vai trò chủ đạo của giáo viên và tính tự giác, tích cực của học sinh"
     ],
     "correctIndex": 2,
-    "explain": "Nguyên tắc thống nhất giữa tính khoa học và tính giáo dục đòi hỏi tri thức truyền đạt phải chính xác, chân thực, cập nhật thành tựu khoa học để hình thành thế giới quan khoa học và bài trừ tư tưởng phản khoa học, mê tín dị đoan.",
+    "explain": "Dùng giai thoại mê tín thay cho giải thích khoa học đã đi ngược nguyên tắc thống nhất tính khoa học và giáo dục, vốn đòi hỏi tri thức chuẩn xác để xây dựng thế giới quan khoa học.",
     "id": 227,
     "chapter": "chu_de_2"
   },
@@ -3215,7 +3215,7 @@ window.QUESTIONS = [
       "Gắn bài học với đời sống đương đại, địa phương; tổ chức xử lý tình huống đạo đức - pháp luật, dự án cộng đồng và tham quan di tích"
     ],
     "correctIndex": 3,
-    "explain": "Nguyên tắc gắn lý luận với thực tiễn không chỉ áp dụng cho các môn khoa học tự nhiên hay kỹ thuật. Ở các môn xã hội và nhân văn, thực tiễn chính là đời sống văn hóa, xã hội, pháp luật và trải nghiệm ứng xử hằng ngày của học sinh.",
+    "explain": "Ở các môn Khoa học xã hội và nhân văn, gắn lý luận với thực tiễn thể hiện qua việc liên hệ đời sống đương đại, xử lý tình huống đạo đức – pháp luật, tham quan di tích và làm dự án cộng đồng.",
     "id": 230,
     "chapter": "chu_de_2"
   },
@@ -3229,7 +3229,7 @@ window.QUESTIONS = [
       "Xóa bỏ triệt để sự chênh lệch về trình độ nhận thức và nhịp độ tư duy giữa các nhóm học sinh trong cùng một lớp"
     ],
     "correctIndex": 0,
-    "explain": "Phương tiện trực quan chỉ là công cụ phục vụ mục tiêu nhận thức. Nếu trưng bày dàn trải, thiếu chọn lọc hoặc thiếu câu hỏi định hướng, học sinh sẽ bị cuốn vào yếu tố trang trí bề mặt thay vì nhận diện dấu hiệu bản chất để khái quát thành khái niệm.",
+    "explain": "Đồ dùng trực quan chỉ phát huy tác dụng khi bám sát trọng tâm và có câu hỏi định hướng. Trưng bày quá nhiều hình ảnh sặc sỡ dễ làm học sinh rối mắt, phân tán chú ý và khó nắm được bản chất.",
     "id": 231,
     "chapter": "chu_de_2"
   },
@@ -3257,7 +3257,7 @@ window.QUESTIONS = [
       "Trực quan vật thật (mẫu vật, thí nghiệm) -> Trực quan tạo hình (tranh, mô hình, video) -> Trực quan quy ước (sơ đồ, đồ thị, bản đồ)"
     ],
     "correctIndex": 3,
-    "explain": "Các loại trực quan có độ khái quát tăng dần: vật thật phản ánh trực tiếp nguyên bản tự nhiên; phương tiện tạo hình mô phỏng lại hình dáng bên ngoài; còn sơ đồ, biểu đồ, bản đồ đã sử dụng hệ thống ký hiệu quy ước ở mức trừu tượng cao hơn.",
+    "explain": "Độ trừu tượng của phương tiện trực quan tăng dần từ vật thật, thí nghiệm nguyên bản đến tranh ảnh, mô hình mô phỏng, và cao nhất là các ký hiệu quy ước như sơ đồ, đồ thị hay bản đồ.",
     "id": 233,
     "chapter": "chu_de_2"
   },
@@ -3271,7 +3271,7 @@ window.QUESTIONS = [
       "Bỏ qua khâu ôn tập kiến thức đã học vì chương trình dạy học hiện đại chỉ đánh giá năng lực sáng tạo ngẫu hứng tức thời"
     ],
     "correctIndex": 0,
-    "explain": "Theo nghiên cứu về trí nhớ của Ebbinghaus, tốc độ quên diễn ra nhanh nhất ngay trong những giờ và ngày đầu tiên sau khi học. Do đó, củng cố kịp thời kết hợp ôn tập phân tán theo chu kỳ và liên kết hệ thống là biện pháp khoa học nhất để bảo đảm tính vững chắc của tri thức.",
+    "explain": "Theo đường cong lãng quên của Ebbinghaus, ta quên nhanh nhất ngay sau khi học. Vì thế, củng cố kịp thời kết hợp ôn tập ngắt quãng và hệ thống hóa định kỳ là cách giữ kiến thức bền vững nhất.",
     "id": 234,
     "chapter": "chu_de_2"
   },
@@ -3285,7 +3285,7 @@ window.QUESTIONS = [
       "Sự thông hiểu bản chất chỉ phục vụ cho tính mềm dẻo của tư duy chứ không hề tác động đến khả năng lưu giữ trí nhớ lâu dài"
     ],
     "correctIndex": 2,
-    "explain": "Ghi nhớ logic trên nền tảng thông hiểu giúp kiến thức được mã hóa sâu vào mạng lưới nhận thức sẵn có. Nhờ vậy, học sinh không chỉ nhớ lâu hơn mà còn dễ dàng tái hiện, suy luận lại công thức hay nguyên lý ngay cả khi quên chi tiết bề mặt.",
+    "explain": "Kiến thức chỉ bền lâu khi học sinh thực sự hiểu bản chất và gắn được với điều đã biết. Nhờ ghi nhớ trên nền tảng thông hiểu, các em có thể tự suy luận lại quy tắc ngay cả khi quên chi tiết nhỏ.",
     "id": 235,
     "chapter": "chu_de_2"
   },
@@ -3299,7 +3299,7 @@ window.QUESTIONS = [
       "Hạn chế học sinh nêu cách giải khác sách giáo khoa nhằm tránh gây phân tán tư duy cho những bạn có học lực còn yếu trong lớp"
     ],
     "correctIndex": 1,
-    "explain": "Tính mềm dẻo của tư duy biểu hiện ở khả năng thoát khỏi lối mòn khuôn mẫu, linh hoạt chuyển hướng tiếp cận khi điều kiện thay đổi. Việc tìm đa phương án giải quyết và biến đổi bài toán trực tiếp rèn luyện phẩm chất tư duy này.",
+    "explain": "Tính mềm dẻo của tư duy giúp học sinh không bị bó buộc theo một lối mòn duy nhất. Việc khuyến khích tìm nhiều cách giải và đổi giả thiết bài toán là cách trực tiếp rèn luyện phẩm chất này.",
     "id": 236,
     "chapter": "chu_de_2"
   },
@@ -3313,7 +3313,7 @@ window.QUESTIONS = [
       "Nguyên tắc này chỉ được xây dựng nhằm mục tiêu phân tách sớm học sinh thành các lớp chọn chuyên sâu và lớp đại trà ngay từ bậc tiểu học"
     ],
     "correctIndex": 0,
-    "explain": "Lớp học phổ thông quy tụ những học sinh cùng độ tuổi có mẫu số chung về trình độ phát triển lứa tuổi, nhưng mỗi em lại là một cá thể khác biệt. Vì vậy, dạy học phải bảo đảm chuẩn chung cho cả lớp đồng thời chú ý cá biệt hóa, phân hóa phù hợp từng đối tượng.",
+    "explain": "Học sinh cùng lớp vừa có nét chung của lứa tuổi, vừa khác nhau về năng lực, nhịp độ và hứng thú. Do đó, dạy học cần giữ chuẩn chung đồng thời phân hóa linh hoạt cho phù hợp từng cá nhân.",
     "id": 237,
     "chapter": "chu_de_2"
   },
@@ -3327,7 +3327,7 @@ window.QUESTIONS = [
       "Dạy học 'cào bằng' bỏ qua khác biệt cá nhân và hiểu sai 'vừa sức' thành dễ dãi, hạ thấp chuẩn yêu cầu tư duy"
     ],
     "correctIndex": 3,
-    "explain": "Dạy học cào bằng bỏ qua sự khác biệt cá nhân (vi phạm tính vừa sức riêng); ngược lại, hạ thấp yêu cầu quá mức để học sinh dễ dàng vượt qua sẽ triệt tiêu động lực phát triển trí tuệ vì 'vừa sức' đúng nghĩa luôn đòi hỏi sự cố gắng nỗ lực nhất định.",
+    "explain": "Giáo viên cần tránh hai thái cực: dạy cào bằng sẽ bỏ rơi sự khác biệt cá nhân, còn hiểu nhầm vừa sức thành dễ dãi, hạ thấp yêu cầu sẽ làm mất động lực cố gắng vươn lên của học sinh.",
     "id": 238,
     "chapter": "chu_de_2"
   },
@@ -3341,7 +3341,7 @@ window.QUESTIONS = [
       "Chỉ tập trung truyền đạt trọn vẹn phần kiến thức mới mà không cần kiểm tra xem học sinh có nắm vững kiến thức tiền đề hay không"
     ],
     "correctIndex": 2,
-    "explain": "Tính hệ thống và liên thông đòi hỏi bài dạy phải có kết cấu logic mạch lạc: kích hoạt kiến thức nền, làm nổi bật trục kiến thức cốt lõi theo trình tự chặt chẽ từ đơn giản đến phức tạp, và tổng kết giúp học sinh thấy bức tranh toàn cảnh.",
+    "explain": "Để bảo đảm tính hệ thống và liên thông trong tiết học, giáo viên cần kích hoạt kiến thức nền, triển khai ý trọng tâm theo mạch nhân quả rõ ràng và chốt lại bằng sơ đồ tổng kết dễ nhớ.",
     "id": 239,
     "chapter": "chu_de_2"
   },
@@ -3355,7 +3355,7 @@ window.QUESTIONS = [
       "Vì các nghiên cứu khoa học thần kinh khẳng định cảm xúc hoàn toàn độc lập với quá trình ghi nhớ và giải quyết vấn đề nhận thức"
     ],
     "correctIndex": 1,
-    "explain": "Cảm xúc và nhận thức gắn bó chặt chẽ trong hoạt động của não bộ. Lo âu và sợ bị chê cười kích hoạt cơ chế phòng vệ căng thẳng, làm tắc nghẽn khả năng xử lý thông tin ở vỏ não trước trán và triệt tiêu động cơ khám phá của học sinh.",
+    "explain": "Cảm xúc và nhận thức luôn gắn bó chặt chẽ. Không khí lớp học căng thẳng, chê bai lỗi sai khiến học sinh sợ hãi, giảm khả năng ghi nhớ và tư duy, từ đó thu mình và ngại tham gia bài học.",
     "id": 240,
     "chapter": "chu_de_2"
   },
@@ -3426,7 +3426,7 @@ window.QUESTIONS = [
       "D. Trí tuệ âm nhạc"
     ],
     "correctIndex": 2,
-    "explain": "Theo Thuyết đa trí tuệ của Howard Gardner, khả năng khéo léo sử dụng cơ thể, cử chỉ, điệu bộ để thể hiện cảm xúc và ý tưởng là biểu hiện đặc trưng của trí tuệ hình thể / vận động - cơ thể (phương án C).",
+    "explain": "Trong thuyết Đa trí tuệ của Howard Gardner, sự khéo léo khi dùng cơ thể, cử chỉ và điệu bộ để biểu đạt cảm xúc hay ý tưởng là nét đặc trưng của trí tuệ hình thể, vận động cơ thể.",
     "chapter": "chu_de_3"
   },
   {
@@ -3692,7 +3692,7 @@ window.QUESTIONS = [
       "D. Đòi hỏi quá nhiều thời gian để học sinh tự khám phá tự do nên không bao giờ kịp tiến độ chương trình"
     ],
     "correctIndex": 2,
-    "explain": "Hạn chế lớn nhất của thuyết Hành vi là coi nhẹ tư duy sáng tạo, cảm xúc và năng lực tự chủ nhận thức; đồng thời việc lạm dụng củng cố bên ngoài dễ làm giảm hứng thú học tập tự thân (động cơ nội tại).",
+    "explain": "Nếu vận dụng thuyết Hành vi quá cứng nhắc, giờ học dễ bỏ qua tư duy sáng tạo và tính tự chủ của học sinh. Lạm dụng phần thưởng bên ngoài còn có thể làm giảm hứng thú học tập tự thân.",
     "chapter": "chu_de_3"
   },
   {
@@ -3832,7 +3832,7 @@ window.QUESTIONS = [
       "D. Quá trình truy xuất kiến thức nền từ trí nhớ dài hạn khi học sinh giải quyết bài tập mới"
     ],
     "correctIndex": 0,
-    "explain": "Sweller phân biệt tải nội tại (độ phức tạp vốn có của nội dung), tải ngoại lai (do thiết kế dạy học kém) và tải hữu ích (dành cho việc xây dựng sơ đồ). Thiết kế sư phạm tốt cần giảm tối đa tải ngoại lai (extraneous load) để giải phóng dung lượng cho tải hữu ích.",
+    "explain": "John Sweller chỉ ra rằng bài giảng trình bày rườm rà sẽ tạo ra tải nhận thức ngoại lai gây nhiễu trí nhớ làm việc. Cắt giảm phần nhiễu này giúp học sinh tập trung xây dựng hiểu biết bền vững.",
     "chapter": "chu_de_3"
   },
   {
@@ -4000,7 +4000,7 @@ window.QUESTIONS = [
       "D. Ngôn ngữ xã hội → Ngôn ngữ tự kỷ → Ngôn ngữ bên trong"
     ],
     "correctIndex": 3,
-    "explain": "Vygotsky chỉ ra rằng ngôn ngữ ban đầu là phương tiện giao tiếp bên ngoài (ngôn ngữ xã hội), sau đó trở thành ngôn ngữ tự kỷ (nói thành tiếng tự điều chỉnh hành động) và cuối cùng nhập tâm thành ngôn ngữ bên trong (công cụ của tư duy).",
+    "explain": "Theo Vygotsky, ngôn ngữ khởi đầu là công cụ giao tiếp xã hội bên ngoài, chuyển sang ngôn ngữ tự kỷ để tự điều khiển hành động, rồi lắng sâu thành ngôn ngữ bên trong phục vụ tư duy.",
     "chapter": "chu_de_3"
   },
   {
@@ -4140,7 +4140,7 @@ window.QUESTIONS = [
       "D. 4 loại hình trí tuệ"
     ],
     "correctIndex": 1,
-    "explain": "Ban đầu Gardner đề xuất 7 loại trí tuệ (1983) và bổ sung loại thứ 8 là Trí tuệ Tự nhiên học (Naturalist) vào giữa thập niên 1990: Ngôn ngữ, Logic-Toán, Không gian, Âm nhạc, Vận động cơ thể, Giao tiếp, Nội tâm và Tự nhiên học.",
+    "explain": "Từ 7 loại ban đầu năm 1983, Howard Gardner bổ sung thêm Trí tuệ tự nhiên học, hoàn thiện mô hình chuẩn gồm 8 loại trí tuệ phổ biến hiện nay trong giáo dục.",
     "chapter": "chu_de_3"
   },
   {
@@ -4210,7 +4210,7 @@ window.QUESTIONS = [
       "D. Chỉ duy trì bài kiểm tra viết ngôn ngữ - toán học đồng loạt để đảm bảo tiêu chuẩn đánh giá duy nhất"
     ],
     "correctIndex": 2,
-    "explain": "Gardner khuyên giáo viên áp dụng đa phương thức (pluralization) — trình bày các khái niệm quan trọng qua nhiều \"cánh cửa tiếp cận\" và cá nhân hóa sản phẩm học tập — thay vì ép buộc mọi bài học phải chứa đủ cả 8 trí tuệ một cách máy móc.",
+    "explain": "Vận dụng đúng thuyết Đa trí tuệ không phải là nhồi đủ 8 loại vào mọi tiết học, mà là mở nhiều cách tiếp cận và đánh giá linh hoạt để mỗi học sinh có cơ hội phát huy thế mạnh riêng.",
     "chapter": "chu_de_3"
   },
   {
@@ -4336,7 +4336,7 @@ window.QUESTIONS = [
       "D. Chứng minh con người có thể học hành vi mới qua quan sát người mẫu cùng các quá trình nhận thức trung gian"
     ],
     "correctIndex": 3,
-    "explain": "Bandura là cầu nối giữa thuyết Hành vi và thuyết Nhận thức: ông chứng minh con người học rất hiệu quả bằng cách quan sát hành vi của người mẫu (modeling) và xử lý nhận thức mà không nhất thiết phải trực tiếp trải qua thử - sai.",
+    "explain": "Albert Bandura tạo cầu nối giữa thuyết Hành vi và thuyết Nhận thức khi chứng minh con người có thể học hành vi mới nhờ quan sát người mẫu và suy ngẫm, mà không cần tự trải qua thử và sai.",
     "chapter": "chu_de_3"
   },
   {
@@ -4364,7 +4364,7 @@ window.QUESTIONS = [
       "D. Chú ý → Tái tạo → Lưu giữ → Động cơ"
     ],
     "correctIndex": 1,
-    "explain": "Bandura chỉ ra 4 điều kiện/quá trình thiết yếu của học tập qua quan sát: Chú ý tới mẫu (Attention), Mã hóa lưu giữ trong trí nhớ (Retention), Khả năng tái tạo hành vi (Reproduction) và có Động cơ thúc đẩy thực hiện (Motivation).",
+    "explain": "Học tập qua quan sát của Bandura diễn ra hiệu quả qua bốn khâu nối tiếp nhau: chú ý vào người mẫu, lưu giữ hình ảnh trong trí nhớ, tái tạo lại hành vi và có động cơ để thực hiện.",
     "chapter": "chu_de_3"
   },
   {
@@ -4448,7 +4448,7 @@ window.QUESTIONS = [
       "D. Năng lực biết tìm tri thức ở đâu (know-where), chọn lọc, kết nối và đánh giá độ tin cậy thông tin"
     ],
     "correctIndex": 3,
-    "explain": "Bên cạnh \"know-how\" và \"know-what\", Siemens bổ sung \"know-where\" (biết tìm tri thức ở đâu): khi tri thức thay đổi nhanh chóng, năng lực tìm kiếm, chọn lọc, kết nối và học tập suốt đời quan trọng hơn những gì hiện đang lưu trong trí nhớ.",
+    "explain": "Trong thời đại tri thức thay đổi từng ngày, George Siemens nhấn mạnh năng lực biết tìm tri thức ở đâu, chọn lọc và kết nối thông tin đáng tin cậy còn quan trọng hơn việc ghi nhớ máy móc.",
     "chapter": "chu_de_3"
   },
   {
@@ -4489,7 +4489,7 @@ window.QUESTIONS = [
       "Khi cho đối tượng thí nghiệm nghỉ ngơi tách biệt một thời gian ngắn rồi tiếp tục bật tiếng chuông đi kèm với thức ăn"
     ],
     "correctIndex": 1,
-    "explain": "Trong điều kiện hóa cổ điển, mối liên kết giữa kích thích có điều kiện (CS) và kích thích không điều kiện (UCS) cần được củng cố định kỳ. Nếu CS lặp lại nhiều lần mà không còn UCS đi kèm, phản xạ có điều kiện sẽ suy yếu dần và bị dập tắt.",
+    "explain": "Trong thí nghiệm của Pavlov, phản xạ có điều kiện cần được củng cố thường xuyên. Nếu tiếng chuông vang lên nhiều lần mà không còn thức ăn đi kèm, phản xạ tiết nước bọt sẽ yếu dần rồi tắt hẳn.",
     "id": 321,
     "chapter": "chu_de_3"
   },
@@ -4503,7 +4503,7 @@ window.QUESTIONS = [
       "Khái quát hóa kích thích (Stimulus Generalization)"
     ],
     "correctIndex": 3,
-    "explain": "Khái quát hóa kích thích xảy ra khi phản ứng có điều kiện (lo âu) được mở rộng từ kích thích ban đầu (kiểm tra Toán) sang các kích thích tương tự khác (kiểm tra các môn khác). Ngược lại, phân biệt kích thích là khả năng chỉ phản ứng với kích thích đặc thù nhất định.",
+    "explain": "Khi trải nghiệm lo âu từ giờ kiểm tra Toán lan sang giờ kiểm tra của mọi môn khác, đó là cơ chế phản ứng lan tỏa sang các kích thích tương tự trong điều kiện hóa cổ điển.",
     "id": 322,
     "chapter": "chu_de_3"
   },
@@ -4517,7 +4517,7 @@ window.QUESTIONS = [
       "Xây dựng mô hình cấu trúc bốn giai đoạn phát triển trí tuệ nối tiếp theo lứa tuổi từ giai đoạn cảm giác - vận động đến thao tác hình thức"
     ],
     "correctIndex": 0,
-    "explain": "J.B. Watson bác bỏ phương pháp nội quan chủ quan, đặt đối tượng nghiên cứu vào hành vi bên ngoài có thể đo lường được qua cơ chế S–R. Ông cũng nhấn mạnh sức mạnh tạo hình của môi trường và sự luyện tập trong việc hình thành hành vi con người.",
+    "explain": "John B. Watson khai sinh Tâm lý học Hành vi với chủ trương nghiên cứu khách quan các hành vi quan sát được theo cơ chế kích thích – phản ứng, đồng thời đề cao vai trò định hình của môi trường.",
     "id": 323,
     "chapter": "chu_de_3"
   },
@@ -4531,7 +4531,7 @@ window.QUESTIONS = [
       "Giáo viên nên để học sinh hoàn toàn tự do nghỉ học cho đến khi nào các em tự cảm thấy có hứng thú quay lại lớp"
     ],
     "correctIndex": 2,
-    "explain": "Định luật Sẵn sàng của Thorndike chỉ ra rằng khi một đơn vị dẫn truyền đã sẵn sàng hành động thì việc thực hiện sẽ gây hài lòng, còn bị ngăn cản hoặc bị ép hành động khi chưa sẵn sàng sẽ gây ức chế. Trong dạy học, điều này nhấn mạnh vai trò của khâu khởi động, tạo tâm thế và kích thích động cơ.",
+    "explain": "Định luật Sẵn sàng của Thorndike cho thấy việc học chỉ hiệu quả khi học sinh đã sẵn sàng tâm thế, động cơ; ép buộc lúc chưa sẵn sàng chỉ gây ức chế. Do đó khâu khởi động rất quan trọng.",
     "id": 324,
     "chapter": "chu_de_3"
   },
@@ -4545,7 +4545,7 @@ window.QUESTIONS = [
       "Lặp lại thuần túy mà thiếu thông tin phản hồi kết quả và sự củng cố đúng đắn sẽ rất ít đem lại tiến bộ thực chất"
     ],
     "correctIndex": 3,
-    "explain": "Ban đầu Thorndike nhấn mạnh Luật Sử dụng (càng lặp lại càng bền) và Luật Không sử dụng (không dùng sẽ suy yếu). Tuy nhiên qua thực nghiệm sau đó, ông khẳng định luyện tập mù quáng không có phản hồi kết quả (gắn với Định luật Hiệu quả) không tự động cải thiện năng lực.",
+    "explain": "Thorndike lưu ý rằng lặp lại máy móc mà thiếu phản hồi kết quả sẽ khó giúp học sinh tiến bộ. Luyện tập chỉ thực sự hiệu quả khi người học biết mình làm đúng hay sai để kịp điều chỉnh.",
     "id": 325,
     "chapter": "chu_de_3"
   },
@@ -4559,7 +4559,7 @@ window.QUESTIONS = [
       "Củng cố tiêu cực chỉ phát huy tác dụng đối với học sinh trung học phổ thông, còn trừng phạt chỉ nên áp dụng ở lứa tuổi tiểu học"
     ],
     "correctIndex": 1,
-    "explain": "Cả củng cố tích cực lẫn củng cố tiêu cực đều có chung mục tiêu là tăng cường hành vi mong muốn (củng cố tiêu cực tăng hành vi bằng cách gỡ bỏ một điều gây khó chịu). Ngược lại, mọi hình thức trừng phạt đều nhằm làm suy giảm tần suất của một hành vi không mong muốn.",
+    "explain": "Trong thuyết của Skinner, củng cố tiêu cực nhằm tăng hành vi tốt bằng cách bỏ đi điều gây khó chịu, còn mọi hình thức trừng phạt đều nhằm làm giảm tần suất hành vi không mong muốn.",
     "id": 326,
     "chapter": "chu_de_3"
   },
@@ -4573,7 +4573,7 @@ window.QUESTIONS = [
       "Trừng phạt tiêu cực (tước bỏ quyền lợi) và Củng cố tích cực (khen thưởng hành vi đúng)"
     ],
     "correctIndex": 0,
-    "explain": "Trong thuật ngữ của Skinner, 'tích cực' (positive) nghĩa là đưa thêm vào, 'tiêu cực' (negative) nghĩa là lấy bớt đi. Giao thêm bài chép phạt để giảm hành vi nói chuyện là trừng phạt tích cực; lấy đi quyền chơi trò chơi ưa thích để giảm hành vi vi phạm là trừng phạt tiêu cực.",
+    "explain": "Theo cách gọi của Skinner, tích cực là thêm vào và tiêu cực là lấy bớt đi. Giao thêm bài chép phạt là trừng phạt tích cực, còn tước quyền tham gia trò chơi yêu thích là trừng phạt tiêu cực.",
     "id": 327,
     "chapter": "chu_de_3"
   },
@@ -4587,7 +4587,7 @@ window.QUESTIONS = [
       "Vì các thực nghiệm hành vi chứng minh rằng trừng phạt hoàn toàn không thể làm thay đổi bất kỳ hành vi bề ngoài nào của học sinh"
     ],
     "correctIndex": 2,
-    "explain": "Skinner chứng minh rằng trừng phạt thường chỉ ức chế nhất thời hành vi không mong muốn khi có mặt người giám sát và dễ sinh ra phản ứng cảm xúc tiêu cực (sợ hãi, đối phó, chống đối). Ngược lại, củng cố tích cực trực tiếp khẳng định và bền vững hóa hành vi tích cực.",
+    "explain": "Skinner khuyên ưu tiên củng cố tích cực vì nó trực tiếp khích lệ và xây dựng thói quen tốt. Trừng phạt chỉ tạm ngăn hành vi sai trước mắt nhưng dễ gây sợ hãi, đối phó hoặc phản kháng.",
     "id": 328,
     "chapter": "chu_de_3"
   },
@@ -4601,7 +4601,7 @@ window.QUESTIONS = [
       "Loại bỏ hoàn toàn hệ thống mục tiêu học tập tường minh để học sinh tự do khám phá không cần theo trật tự định sẵn"
     ],
     "correctIndex": 1,
-    "explain": "Theo Skinner, phản hồi tức thì ngay sau khi trả lời đúng một bước nhỏ đóng vai trò là phần thưởng củng cố liên tục. Chia nhỏ kiến thức giúp giảm tối đa khả năng trả lời sai, từ đó dẫn dắt người học tiến bộ chắc chắn theo tốc độ cá nhân.",
+    "explain": "Dạy học chương trình hóa chia bài thành từng bước nhỏ từ dễ đến khó kèm phản hồi ngay lập tức. Tỷ lệ trả lời đúng cao giúp học sinh liên tục được khích lệ và tự tin tiến bộ theo nhịp riêng.",
     "id": 329,
     "chapter": "chu_de_3"
   },
@@ -4615,7 +4615,7 @@ window.QUESTIONS = [
       "Củng cố thứ cấp / củng cố có điều kiện (Secondary Reinforcer)"
     ],
     "correctIndex": 3,
-    "explain": "Bản thân ngôi sao hay phiếu điểm không thỏa mãn nhu cầu sinh học trực tiếp (củng cố sơ cấp), nhưng trở thành tác nhân củng cố thứ cấp có giá trị mạnh mẽ khi được gắn kết với sự công nhận xã hội hoặc khả năng quy đổi sang phần thưởng mong muốn.",
+    "explain": "Phiếu khen hay sao thi đua ban đầu không có giá trị tự thân, nhưng trở thành củng cố thứ cấp rất hiệu quả khi gắn với sự ghi nhận của thầy cô và có thể đổi lấy phần thưởng học sinh yêu thích.",
     "id": 330,
     "chapter": "chu_de_3"
   },
@@ -4629,7 +4629,7 @@ window.QUESTIONS = [
       "Thực hiện thành thạo mọi thao tác tư duy thuận nghịch nhưng hoàn toàn không có khả năng nhận diện hình dạng và màu sắc"
     ],
     "correctIndex": 0,
-    "explain": "Ở giai đoạn Tiền thao tác, trẻ đã phát triển mạnh ngôn ngữ và tư duy biểu tượng, nhưng tư duy vẫn bị chi phối bởi cảm tính trực quan bề ngoài (chưa hiểu tính bảo toàn khi rót nước sang cốc cao hơn) và mang tính duy kỷ (nhìn sự vật từ góc nhìn duy nhất của bản thân).",
+    "explain": "Trẻ ở giai đoạn Tiền thao tác đã dùng được ngôn ngữ và biểu tượng, nhưng vẫn nhìn sự vật theo góc riêng (tính duy kỷ) và dễ bị đánh lừa bởi vẻ ngoài do chưa hiểu tính bảo toàn.",
     "id": 331,
     "chapter": "chu_de_3"
   },
@@ -4643,7 +4643,7 @@ window.QUESTIONS = [
       "Chỉ bắt đầu hình thành ở giai đoạn Thao tác hình thức (từ 12 tuổi trở lên), nên bậc tiểu học chưa thể giảng dạy phép cộng trừ"
     ],
     "correctIndex": 2,
-    "explain": "Giai đoạn Thao tác cụ thể đánh dấu bước ngoặt tư duy logic trên các đối tượng trực quan: nhờ nắm được tính bảo toàn và tính thuận nghịch, học sinh tiểu học có thể tư duy hai chiều (cộng - trừ, nhân - chia) và hiểu sự bất biến của số lượng, khối lượng, diện tích.",
+    "explain": "Ở giai đoạn Thao tác cụ thể, học sinh tiểu học bắt đầu hiểu tính bảo toàn và tính thuận nghịch. Nhờ vậy, các em biết đại lượng không đổi khi đổi hình dạng và trừ là ngược của cộng.",
     "id": 332,
     "chapter": "chu_de_3"
   },
@@ -4657,7 +4657,7 @@ window.QUESTIONS = [
       "Tất cả học sinh trong cùng một độ tuổi đều sở hữu cấu trúc nhận thức đồng nhất tuyệt đối nên không cần phân hóa nhiệm vụ học"
     ],
     "correctIndex": 1,
-    "explain": "Piaget nhấn mạnh sự tương thích giữa nhiệm vụ học tập với cấu trúc nhận thức lứa tuổi. Ở bậc tiểu học (thao tác cụ thể), việc dạy học cần gắn với vật thật, thao tác hành động và tình huống cụ thể để tạo nền vững chắc trước khi chuyển sang khái quát trừu tượng.",
+    "explain": "Học thuyết của Piaget nhắc giáo viên thiết kế nội dung và cách dạy phù hợp độ chín nhận thức lứa tuổi, tạo điểm tựa trực quan vững chắc trước khi chuyển sang lý thuyết trừu tượng.",
     "id": 333,
     "chapter": "chu_de_3"
   },
@@ -4671,7 +4671,7 @@ window.QUESTIONS = [
       "Bruner xem ba phương thức này không thay thế nhau cứng nhắc theo tuổi mà cùng tồn tại, bổ trợ nhau suốt đời ở mọi trình độ học tập"
     ],
     "correctIndex": 3,
-    "explain": "Theo Bruner, các phương thức biểu diễn Enactive (hành động), Iconic (hình ảnh) và Symbolic (ký hiệu) tích hợp và hỗ trợ nhau ở mọi lứa tuổi. Vì thế, giáo viên có thể dạy những ý tưởng cốt lõi của khoa học theo dạng biểu diễn phù hợp ở nhiều cấp độ khác nhau.",
+    "explain": "Khác với Piaget chia giai đoạn theo tuổi khá rõ, Bruner cho rằng ba cách biểu diễn hành động, hình ảnh và ký hiệu cùng tồn tại, bổ trợ lẫn nhau suốt đời để hỗ trợ học tập ở mọi trình độ.",
     "id": 334,
     "chapter": "chu_de_3"
   },
@@ -4685,7 +4685,7 @@ window.QUESTIONS = [
       "Ausubel phủ nhận hoàn toàn vai trò của cấu trúc kiến thức nền đã có, còn Bruner coi kiến thức nền là yếu tố quyết định duy nhất"
     ],
     "correctIndex": 2,
-    "explain": "Ausubel phân biệt rạch ròi hai trục độc lập: Tiếp nhận – Khám phá và Học vẹt – Học có ý nghĩa. Ông chứng minh dạy học diễn dịch/tiếp nhận không đồng nghĩa với học vẹt; nếu bài giảng được tổ chức có cấu trúc và móc nối vào kiến thức nền của người học thì vẫn mang lại sự thông hiểu sâu sắc.",
+    "explain": "Ausubel chứng minh tiếp nhận bài giảng không hề đồng nghĩa với học vẹt. Nếu giáo viên tổ chức kiến thức mạch lạc và kết nối chặt với điều học sinh đã biết, các em vẫn đạt sự thông hiểu sâu sắc.",
     "id": 335,
     "chapter": "chu_de_3"
   },
@@ -4699,7 +4699,7 @@ window.QUESTIONS = [
       "Dùng Tổ chức so sánh khi học sinh chưa có bất kỳ kiến thức nền nào và dùng Tổ chức giải thích khi học sinh đã nắm vững toàn bộ bài học"
     ],
     "correctIndex": 0,
-    "explain": "Cấu trúc tổ chức trước là cầu nối ở mức khái quát cao hơn bài học mới. Tổ chức giải thích tạo 'điểm neo' nhận thức cho chủ đề hoàn toàn lạ lẫm, còn tổ chức so sánh giúp tích hợp khái niệm mới với khái niệm quen thuộc và ngăn ngừa sự nhầm lẫn.",
+    "explain": "Cấu trúc tổ chức trước đóng vai trò cầu nối nhận thức: loại giải thích dùng cho bài học hoàn toàn mới để tạo khung ban đầu, còn loại so sánh giúp đối chiếu với kiến thức cũ tránh nhầm.",
     "id": 336,
     "chapter": "chu_de_3"
   },
@@ -4713,7 +4713,7 @@ window.QUESTIONS = [
       "Kết hợp hài hòa lời giảng ngắn gọn với sơ đồ, hình ảnh tinh gọn (mã hóa kép) để tận dụng cả hai kênh mà không gây quá tải"
     ],
     "correctIndex": 3,
-    "explain": "Trí nhớ làm việc có dung lượng hạn chế ở từng kênh riêng biệt. Kết hợp hợp lý giữa kênh thính giác (lời giảng) và kênh thị giác (hình vẽ, sơ đồ tinh gọn) giúp mở rộng hiệu suất xử lý thông tin, ngược lại việc chiếu nhiều chữ đồng thời đọc nguyên văn lại gây nhiễu và quá tải kênh ngôn ngữ.",
+    "explain": "Trí nhớ làm việc có hai kênh riêng xử lý lời nói và hình ảnh. Kết hợp lời giảng ngắn gọn với sơ đồ tinh gọn sẽ khai thác tốt cả hai kênh, tránh chiếu dày chữ rồi đọc nguyên văn gây quá tải.",
     "id": 337,
     "chapter": "chu_de_3"
   },
@@ -4727,7 +4727,7 @@ window.QUESTIONS = [
       "Giữ nguyên Tải ngoại lai ở mức cao cố định và chỉ điều chỉnh Tải nội tại bằng cách lược bỏ toàn bộ các kiến thức cốt lõi khó hiểu"
     ],
     "correctIndex": 1,
-    "explain": "Sweller phân chia tổng tải trên trí nhớ làm việc thành: Tải nội tại (phụ thuộc độ phức tạp kiến thức và trình độ nền), Tải ngoại lai (do thiết kế bài giảng kém hiệu quả gây ra — cần cắt giảm) và Tải sinh thành (năng lượng tư duy trực tiếp tạo lập sơ đồ tri thức bền vững — cần khuyến khích).",
+    "explain": "Thuyết Tải nhận thức khuyên giáo viên điều tiết độ phức tạp sẵn có cho vừa sức, cắt bỏ chi tiết trình bày rườm rà gây nhiễu và dành không gian tư duy cho việc kết nối kiến thức bền vững.",
     "id": 338,
     "chapter": "chu_de_3"
   },
@@ -4741,7 +4741,7 @@ window.QUESTIONS = [
       "Hai phân hệ trí nhớ này chỉ tồn tại tạm thời ở giai đoạn trí nhớ ngắn hạn và tự xóa bỏ hoàn toàn khi chuyển sang trí nhớ dài hạn"
     ],
     "correctIndex": 2,
-    "explain": "Trí nhớ dài hạn phân hóa rõ: Trí nhớ trần thuật (gồm trí nhớ ngữ nghĩa và trí nhớ sự kiện) chứa tri thức tường minh về sự vật, khái niệm ('know-what'); còn Trí nhớ quy trình chứa các kỹ năng, quy trình thực hành được củng cố qua luyện tập ('know-how').",
+    "explain": "Trí nhớ dài hạn gồm hai phân hệ rõ rệt: trí nhớ trần thuật lưu giữ sự kiện, khái niệm và định lý (biết cái gì), còn trí nhớ quy trình lưu giữ kỹ năng và thao tác thực hành (biết làm thế nào).",
     "id": 339,
     "chapter": "chu_de_3"
   },
@@ -4755,7 +4755,7 @@ window.QUESTIONS = [
       "Vì chiến lược nhắc lại cơ học chỉ có thể áp dụng hiệu quả cho hình ảnh trực quan chứ không thể áp dụng cho con số hay từ ngữ"
     ],
     "correctIndex": 0,
-    "explain": "Nhắc lại cơ học (đọc nhẩm lặp lại nguyên văn) chủ yếu chỉ kéo dài thời gian lưu tạm trong trí nhớ ngắn hạn nên rất dễ quên. Ngược lại, chế biến sâu (đặt câu hỏi 'vì sao', lấy ví dụ, so sánh, sơ đồ hóa) mã hóa thông tin theo tầng ngữ nghĩa sâu và tạo nhiều đường dẫn truy xuất trong trí nhớ dài hạn.",
+    "explain": "Nhắc lại nguyên văn chỉ giữ thông tin thoáng qua nên rất chóng quên. Ngược lại, chế biến sâu bằng cách tự hỏi vì sao, lấy ví dụ và liên kết kiến thức cũ sẽ khắc sâu thông tin vào trí nhớ dài hạn.",
     "id": 340,
     "chapter": "chu_de_3"
   },
@@ -4769,7 +4769,7 @@ window.QUESTIONS = [
       "Khởi đầu bằng tư duy suy luận giả định – diễn dịch trừu tượng ở trẻ nhỏ, sau đó mới quay trở lại gắn kết với hoạt động thao tác cụ thể hằng ngày"
     ],
     "correctIndex": 2,
-    "explain": "Vygotsky khẳng định mọi chức năng tâm lí bậc cao đều xuất hiện hai lần: trước hết ở bình diện xã hội giữa người với người (liên tâm lí), sau đó mới được tiếp thu và chuyển hóa thành cấu trúc bên trong cá nhân (nội tâm lí).",
+    "explain": "Theo Vygotsky, mọi năng lực tâm lí bậc cao đều xuất hiện hai lần: trước hết hình thành qua giao tiếp xã hội giữa người với người, rồi thấm sâu thành khả năng tự điều chỉnh bên trong.",
     "id": 341,
     "chapter": "chu_de_3"
   },
@@ -4825,7 +4825,7 @@ window.QUESTIONS = [
       "Quan sát phương tiện trực quan, thực hiện thí nghiệm biểu diễn minh họa, lập bảng số liệu và trình bày báo cáo"
     ],
     "correctIndex": 2,
-    "explain": "Dạy học tương hỗ tổ chức đối thoại có cấu trúc giữa giáo viên và nhóm học sinh qua bốn chiến lược: dự đoán (predicting), đặt câu hỏi (questioning), làm rõ (clarifying) và tóm tắt (summarizing) nhằm thúc đẩy hiểu sâu và siêu nhận thức.",
+    "explain": "Dạy học tương hỗ tạo cuộc đối thoại có cấu trúc giữa thầy và trò qua bốn chiến lược đọc hiểu: dự đoán, đặt câu hỏi, làm rõ chỗ khó và tóm tắt, giúp học sinh hiểu sâu và tự chủ việc đọc.",
     "id": 345,
     "chapter": "chu_de_3"
   },
@@ -4839,7 +4839,7 @@ window.QUESTIONS = [
       "Danh mục hệ thống câu hỏi trắc nghiệm khách quan có sẵn đáp án chuẩn để học sinh tự đối chiếu ngay sau mỗi tiết học"
     ],
     "correctIndex": 1,
-    "explain": "Khác với học nghề thủ công chỉ quan sát thao tác bên ngoài, học nghề nhận thức giúp học sinh nhìn thấy quá trình lập luận, giải quyết vấn đề của người thành thạo thông qua chuỗi bước: làm mẫu, huấn luyện, bắc giàn, diễn đạt, phản tư và khám phá.",
+    "explain": "Học nghề nhận thức làm rõ những bước tư duy vốn ẩn sâu của chuyên gia. Giáo viên làm mẫu, kèm cặp, hỗ trợ từng bước rồi rút dần để học sinh tự tin làm chủ cách giải quyết vấn đề.",
     "id": 346,
     "chapter": "chu_de_3"
   },
@@ -4853,7 +4853,7 @@ window.QUESTIONS = [
       "Hệ thống hóa và trình bày lại chính xác toàn bộ định nghĩa trong sách giáo khoa để học sinh ghi chép thống nhất vào vở"
     ],
     "correctIndex": 0,
-    "explain": "Nếu pha Giải thích tập trung hệ thống hóa khái niệm từ dữ liệu khám phá, thì pha Mở rộng yêu cầu học sinh chuyển giao và áp dụng tri thức mới sang tình huống tương tự hoặc phức tạp hơn để củng cố và khái quát hóa.",
+    "explain": "Trong mô hình 5E, pha Giải thích giúp chốt lại khái niệm từ phần khám phá, còn pha Mở rộng đưa kiến thức vừa học sang tình huống mới để học sinh vận dụng linh hoạt và hiểu bản chất sâu sắc hơn.",
     "id": 347,
     "chapter": "chu_de_3"
   },
@@ -4923,7 +4923,7 @@ window.QUESTIONS = [
       "Mỗi người đều sở hữu cả tám loại trí tuệ ở mức độ riêng, chúng phối hợp linh hoạt và đều phát triển được"
     ],
     "correctIndex": 3,
-    "explain": "Gardner khẳng định cấu trúc đa trí tuệ mang tính động: mọi cá nhân đều có đủ các loại trí tuệ ở cấu hình riêng, chúng thường kết hợp khi thực hiện các nhiệm vụ phức hợp và đều có thể bồi dưỡng trong môi trường giáo dục phù hợp.",
+    "explain": "Gardner nhấn mạnh cấu trúc đa trí tuệ không hề bất biến: ai cũng có cả tám loại trí tuệ ở mức độ khác nhau, chúng phối hợp linh hoạt khi giải quyết vấn đề và đều có thể bồi dưỡng qua giáo dục.",
     "id": 352,
     "chapter": "chu_de_3"
   },
@@ -5092,7 +5092,7 @@ window.QUESTIONS = [
       "D. mục tiêu dạy học"
     ],
     "correctIndex": 1,
-    "explain": "Đây là yêu cầu của nguyên tắc đảm bảo sự thống nhất giữa lý luận và thực tiễn trong dạy học (thuộc phạm trù nguyên tắc dạy học - phương án B).",
+    "explain": "Việc giúp học sinh thấy rõ nguồn gốc thực tiễn của tri thức khoa học thuộc yêu cầu của nguyên tắc thống nhất giữa lý luận và thực tiễn trong dạy học.",
     "chapter": "chu_de_4"
   },
   {
@@ -5456,7 +5456,7 @@ window.QUESTIONS = [
       "D. mâu thuẫn giữa người dạy với người học"
     ],
     "correctIndex": 3,
-    "explain": "Xét ở bình diện hai chủ thể trung tâm, mâu thuẫn cơ bản của quá trình dạy học thể hiện ở mâu thuẫn giữa yêu cầu, nhiệm vụ do người dạy đặt ra với trình độ nhận thức hiện có của người học.",
+    "explain": "Xét trên mối quan hệ hai chủ thể trung tâm của giờ dạy, mâu thuẫn cơ bản chính là khoảng cách giữa yêu cầu, nhiệm vụ giáo viên đặt ra với trình độ nhận thức hiện có của học sinh.",
     "chapter": "chu_de_4"
   },
   {
@@ -5582,7 +5582,7 @@ window.QUESTIONS = [
       "D. không thuộc 3 cấp độ trên"
     ],
     "correctIndex": 1,
-    "explain": "Theo mô hình 3 bình diện của phương pháp dạy học (Bernd Meier & Nguyễn Văn Cường): cấp độ vĩ mô là quan điểm dạy học, cấp độ trung gian là các phương pháp dạy học cụ thể (trong đó có phương pháp Thuyết trình), và cấp độ vi mô là kĩ thuật dạy học (phương án B).",
+    "explain": "Trong mô hình ba cấp độ của Bernd Meier và Nguyễn Văn Cường, cấp vĩ mô là quan điểm dạy học, cấp trung gian là các phương pháp cụ thể như Thuyết trình, còn cấp vi mô là kĩ thuật dạy học.",
     "chapter": "chu_de_4"
   },
   {
@@ -5624,7 +5624,7 @@ window.QUESTIONS = [
       "D. Phương pháp chỉ dành cho các môn khoa học xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Nhóm phương pháp dạy học dùng lời (thuyết trình, vấn đáp...) sử dụng lời nói sinh động, chuẩn xác của giáo viên làm phương tiện cơ bản để truyền đạt tri thức và dẫn dắt tư duy học sinh.",
+    "explain": "Nhóm phương pháp dạy học dùng lời như thuyết trình hay vấn đáp lấy lời nói sinh động, chuẩn xác của giáo viên làm phương tiện chính để truyền tải kiến thức và dẫn dắt tư duy học sinh.",
     "chapter": "chu_de_4"
   },
   {
@@ -5764,7 +5764,7 @@ window.QUESTIONS = [
       "D. Kĩ thuật đặt câu hỏi mở, kĩ thuật phòng tranh, kĩ thuật tia chớp"
     ],
     "correctIndex": 0,
-    "explain": "Quan điểm dạy học (cấp độ vĩ mô) là những định hướng tổng thể, chiến lược cho các hành động phương pháp (như dạy học định hướng người học, dạy học định hướng hành động, dạy học tích hợp) mà chưa quy định quy trình hành động chi tiết.",
+    "explain": "Quan điểm dạy học nằm ở cấp vĩ mô, đóng vai trò định hướng chiến lược tổng thể cho hoạt động dạy học như dạy học tích hợp hay hướng vào người học, chứ chưa quy định từng bước thao tác cụ thể.",
     "chapter": "chu_de_4"
   },
   {
@@ -5778,7 +5778,7 @@ window.QUESTIONS = [
       "D. Kĩ thuật Khăn trải bàn, kĩ thuật Mảnh ghép, kĩ thuật KWL, kĩ thuật Phòng tranh"
     ],
     "correctIndex": 3,
-    "explain": "Kĩ thuật dạy học là những biện pháp, cách thức hành động nhỏ nhất ở cấp độ vi mô (Khăn trải bàn, Mảnh ghép, KWL, Phòng tranh, Sơ đồ tư duy...) giúp điều khiển hiệu quả từng tình huống trong nhiều PPDH khác nhau.",
+    "explain": "Kĩ thuật dạy học là những cách thức tổ chức cụ thể ở cấp vi mô như Khăn trải bàn, Mảnh ghép, KWL hay Phòng tranh. Giáo viên có thể lồng ghép linh hoạt chúng vào nhiều phương pháp khác nhau.",
     "chapter": "chu_de_4"
   },
   {
@@ -5848,7 +5848,7 @@ window.QUESTIONS = [
       "D. Thí nghiệm thực hành của học sinh diễn ra hoàn toàn tự do mà không cần quy trình hướng dẫn hay giám sát an toàn của giáo viên"
     ],
     "correctIndex": 1,
-    "explain": "Thí nghiệm biểu diễn (GV thực hiện) phù hợp khi thiết bị hiếm, thao tác phức tạp/nguy hiểm hoặc để minh họa, tạo tình huống có vấn đề; thí nghiệm thực hành (HS trực tiếp tiến hành dưới sự hướng dẫn) giúp rèn kỹ năng thao tác và tư duy thực nghiệm.",
+    "explain": "Thí nghiệm biểu diễn do giáo viên thực hiện để minh họa, nêu vấn đề hoặc xử lý thao tác khó, nguy hiểm. Thí nghiệm thực hành để học sinh trực tiếp thao tác nhằm rèn kỹ năng thực nghiệm.",
     "chapter": "chu_de_4"
   },
   {
@@ -5876,7 +5876,7 @@ window.QUESTIONS = [
       "D. Phát hiện vấn đề → Tìm giải pháp, đặt giả thuyết → Thực hiện giải pháp → Đánh giá, kết luận"
     ],
     "correctIndex": 3,
-    "explain": "Tiến trình chuẩn của Dạy học giải quyết vấn đề gồm 4 bước logic: (1) Tiếp cận và nhận diện vấn đề, (2) Phân tích, đề xuất giả thuyết/giải pháp, (3) Thực hiện giải pháp đã chọn, (4) Kiểm tra, đánh giá kết quả và khái quát tri thức.",
+    "explain": "Dạy học giải quyết vấn đề đi theo bốn bước mạch lạc: nhận diện vấn đề, đề xuất giả thuyết và giải pháp, triển khai thực hiện giải pháp, rồi kiểm tra đánh giá và rút ra kết luận khoa học.",
     "chapter": "chu_de_4"
   },
   {
@@ -5890,7 +5890,7 @@ window.QUESTIONS = [
       "D. Giáo viên không phân công vai trò cụ thể và không bao giờ đánh giá mức độ đóng góp của từng cá nhân"
     ],
     "correctIndex": 0,
-    "explain": "Theo Johnson & Johnson, dạy học hợp tác thực sự đòi hỏi sự phụ thuộc tích cực lẫn nhau (thành công của mỗi người gắn với thành công chung), trách nhiệm cá nhân (chống hiện tượng \"ăn theo\"), tương tác trực diện, kỹ năng xã hội và tự đánh giá nhóm.",
+    "explain": "Dạy học hợp tác thực thụ không chỉ là ngồi chung bàn. Nó đòi hỏi sự gắn kết vì mục tiêu chung, trách nhiệm cá nhân rõ ràng để tránh ỷ lại, cùng tương tác trực tiếp hỗ trợ nhau tiến bộ.",
     "chapter": "chu_de_4"
   },
   {
@@ -5904,7 +5904,7 @@ window.QUESTIONS = [
       "D. Giáo viên trực tiếp hoàn thiện toàn bộ sản phẩm mẫu rồi giao học sinh sao chép theo đúng quy cách"
     ],
     "correctIndex": 2,
-    "explain": "Dạy học dự án mang các đặc trưng cốt lõi: định hướng thực tiễn, định hướng hứng thú người học, tính tự lực và cộng tác cao trong thời gian tương đối dài, tích hợp liên môn và định hướng tạo ra sản phẩm thực tế có thể trình bày, công bố.",
+    "explain": "Dạy học dự án nổi bật ở nhiệm vụ phức hợp gắn với đời sống thực tế. Học sinh tự lực nghiên cứu, hợp tác trong thời gian dài để tạo ra sản phẩm cụ thể có thể trình bày, công bố.",
     "chapter": "chu_de_4"
   },
   {
@@ -5932,7 +5932,7 @@ window.QUESTIONS = [
       "D. Ở dạy học theo góc, các góc tổ chức theo phong cách học tập khác nhau (phân tích, trải nghiệm, áp dụng, quan sát) cho cùng một nội dung"
     ],
     "correctIndex": 3,
-    "explain": "Nếu dạy học theo trạm chia nhỏ nội dung thành các phần kiến thức/kỹ năng tương đối độc lập ở mỗi trạm, thì dạy học theo góc tổ chức các cách tiếp cận đa dạng theo phong cách học tập (trải nghiệm, phân tích, áp dụng, quan sát) cho cùng một chủ đề/mục tiêu học tập.",
+    "explain": "Dạy học theo trạm chia nội dung thành các phần kiến thức tương đối độc lập ở từng trạm. Còn dạy học theo góc tiếp cận cùng một nội dung qua nhiều phong cách học như trải nghiệm, phân tích.",
     "chapter": "chu_de_4"
   },
   {
@@ -5946,7 +5946,7 @@ window.QUESTIONS = [
       "D. Học sinh được toàn quyền bỏ qua tất cả các nhiệm vụ bắt buộc của chương trình để chỉ làm những bài tập mình yêu thích"
     ],
     "correctIndex": 0,
-    "explain": "Dạy học theo hợp đồng (Bernd Meier & Nguyễn Văn Cường) là phương pháp cá nhân hóa sâu: học sinh ký bản hợp đồng học tập (gồm nhiệm vụ bắt buộc + tự chọn) và tự lập kế hoạch về trình tự, thời lượng, mức trợ giúp để hoàn thành đúng thời hạn.",
+    "explain": "Dạy học theo hợp đồng đề cao tính cá nhân hóa: học sinh nhận gói nhiệm vụ gồm phần bắt buộc và tự chọn, rồi tự quyết định thứ tự làm, phân bổ thời gian và mức hỗ trợ theo cam kết.",
     "chapter": "chu_de_4"
   },
   {
@@ -5960,7 +5960,7 @@ window.QUESTIONS = [
       "D. Cho phép toàn bộ lớp học cùng phát biểu tự do liên tiếp mà không cần ghi chép lại ý kiến cá nhân."
     ],
     "correctIndex": 2,
-    "explain": "Trong kĩ thuật Khăn trải bàn, mỗi thành viên trước hết tự ghi ý kiến cá nhân vào góc giấy của mình, sau đó cả nhóm thảo luận, chắt lọc để ghi ý kiến thống nhất vào ô trung tâm. Cách làm này vừa phát huy tư duy độc lập, vừa hạn chế tình trạng ỷ lại khi làm việc nhóm.",
+    "explain": "Với kĩ thuật Khăn trải bàn, mỗi học sinh viết ý kiến riêng vào góc của mình trước khi cả nhóm thảo luận chốt ý chung ở ô giữa. Cách này vừa rèn tư duy độc lập vừa hạn chế tình trạng ỷ lại.",
     "chapter": "chu_de_4"
   },
   {
@@ -5974,7 +5974,7 @@ window.QUESTIONS = [
       "D. Vòng trưng bày tranh ảnh, sơ đồ sản phẩm quanh lớp và vòng bình chọn nhóm có cách trình bày ấn tượng nhất."
     ],
     "correctIndex": 0,
-    "explain": "Kĩ thuật Mảnh ghép gồm 2 vòng: ở vòng 1 (nhóm chuyên sâu/chuyên gia), mỗi nhóm nghiên cứu sâu một phần nội dung khác nhau; ở vòng 2 (nhóm mảnh ghép), các nhóm mới được thành lập gồm đủ đại diện từ các nhóm vòng 1 để chia sẻ thông tin và cùng hoàn thành nhiệm vụ phức hợp.",
+    "explain": "Kĩ thuật Mảnh ghép triển khai qua hai vòng: vòng đầu mỗi nhóm chuyên sâu tìm hiểu một phần nội dung riêng, vòng hai các thành viên ghép thành nhóm mới để chia sẻ và hoàn thành nhiệm vụ chung.",
     "chapter": "chu_de_4"
   },
   {
@@ -5988,7 +5988,7 @@ window.QUESTIONS = [
       "D. Trưng bày sản phẩm quanh lớp, di chuyển quan sát bài của nhóm khác để ghi nhận xét và góp ý bổ sung."
     ],
     "correctIndex": 3,
-    "explain": "Kĩ thuật Phòng tranh mô phỏng không gian triển lãm: sản phẩm của các nhóm được dán quanh tường hoặc đặt trên bàn, học sinh đi vòng quanh quan sát, đối chiếu, đặt câu hỏi hoặc ghi góp ý trực tiếp, từ đó mở rộng góc nhìn và hoàn thiện sản phẩm.",
+    "explain": "Kĩ thuật Phòng tranh biến lớp học thành không gian triển lãm: các nhóm trưng bày sản phẩm quanh lớp, rồi di chuyển quan sát bài của bạn để đối chiếu, đặt câu hỏi và ghi nhận xét góp ý bổ sung.",
     "chapter": "chu_de_4"
   },
   {
@@ -6030,7 +6030,7 @@ window.QUESTIONS = [
       "D. Bố trí học sinh ngồi tách biệt theo từng bàn độc lập để hoàn thành phiếu kiểm tra trong thời gian quy định."
     ],
     "correctIndex": 2,
-    "explain": "Kĩ thuật Ổ bi sắp xếp học sinh thành hai vòng tròn đồng tâm (vòng trong quay mặt ra ngoài, vòng ngoài quay mặt vào trong). Sau mỗi lượt trao đổi ngắn theo cặp, một vòng dịch chuyển theo chiều kim đồng hồ giúp mỗi em tiếp xúc và đối thoại với nhiều bạn khác nhau.",
+    "explain": "Kĩ thuật Ổ bi xếp học sinh thành hai vòng tròn đồng tâm đối diện nhau. Sau mỗi lượt trao đổi nhanh theo cặp, một vòng xoay vị trí để mỗi em được trò chuyện và chia sẻ với nhiều bạn khác nhau.",
     "chapter": "chu_de_4"
   },
   {
@@ -6058,7 +6058,7 @@ window.QUESTIONS = [
       "D. X thành viên một nhóm, mỗi người viết Y ý kiến trong Z phút rồi chuyển phiếu xoay vòng bổ sung tiếp."
     ],
     "correctIndex": 3,
-    "explain": "Trong kĩ thuật XYZ (ví dụ 635: 6 người, mỗi người viết 3 ý kiến trong 5 phút), mỗi thành viên viết ý tưởng của mình lên phiếu rồi luân chuyển cho người kế tiếp phát triển tiếp, giúp thu được lượng ý tưởng lớn và tránh ảnh hưởng tâm lí đám đông.",
+    "explain": "Ở kĩ thuật XYZ (như 635: 6 người viết 3 ý trong 5 phút), mỗi thành viên viết ý tưởng ra phiếu rồi chuyển xoay vòng cho bạn phát triển tiếp, thu được nhiều ý mà tránh tâm lí đám đông.",
     "chapter": "chu_de_4"
   },
   {
@@ -6072,7 +6072,7 @@ window.QUESTIONS = [
       "D. Loại bỏ ngay lập tức những ý kiến khác thường hoặc mang tính giả định để tiết kiệm thời gian cho hoạt động luyện tập."
     ],
     "correctIndex": 2,
-    "explain": "Giai đoạn phát ý tưởng của kĩ thuật Công não nhằm giải phóng tư duy sáng tạo nên áp dụng nguyên tắc trì hoãn phán xét: không chỉ trích bất kì ý kiến nào, coi trọng số lượng và khuyến khích liên tưởng, kết hợp ý tưởng; việc sàng lọc chỉ tiến hành ở giai đoạn sau.",
+    "explain": "Ở giai đoạn phát ý tưởng của kĩ thuật Công não, quy tắc vàng là tạm gác việc phán xét: không chê bai bất kỳ ý kiến nào, khuyến khích nêu thật nhiều ý tưởng nối tiếp nhau rồi mới sàng lọc sau.",
     "chapter": "chu_de_4"
   },
   {
@@ -6086,7 +6086,7 @@ window.QUESTIONS = [
       "D. Không đòi hỏi giáo viên phải thiết kế kế hoạch dạy học chi tiết hay chuẩn bị phương tiện trực quan minh họa."
     ],
     "correctIndex": 0,
-    "explain": "Hình thức bài lên lớp bảo đảm tiến độ ổn định, hệ thống tri thức logic và tổ chức dạy học đồng loạt hiệu quả cho số đông học sinh. Tuy có hạn chế về mức độ cá biệt hóa, nó vẫn là hình thức cơ bản cần kết hợp bổ trợ với tự học, tham quan, ngoại khóa.",
+    "explain": "Bài lên lớp vẫn là hình thức cơ bản nhất vì bảo đảm tiến độ kế hoạch, truyền tải tri thức hệ thống và hiệu quả cho đông đảo học sinh cùng độ tuổi, lại dễ kết hợp hình thức bổ trợ.",
     "chapter": "chu_de_4"
   },
   {
@@ -6114,7 +6114,7 @@ window.QUESTIONS = [
       "D. Chuẩn bị kế hoạch, nhiệm vụ quan sát – Tiến hành tham quan, thu thập tư liệu – Tổng kết, báo cáo thu hoạch."
     ],
     "correctIndex": 3,
-    "explain": "Tham quan học tập là hình thức tổ chức dạy học có mục đích rõ ràng, gồm ba khâu chặt chẽ: chuẩn bị (xác định mục tiêu, phiếu quan sát, nội quy), thực hiện tham quan có hướng dẫn tại hiện trường và tổng kết, hệ thống hóa kiến thức thu được.",
+    "explain": "Để tham quan học tập không trở thành buổi đi chơi tự phát, giáo viên cần tổ chức đủ ba chặng: chuẩn bị mục tiêu và phiếu quan sát, hướng dẫn thu thập tư liệu tại thực địa, rồi tổng kết báo cáo.",
     "chapter": "chu_de_4"
   },
   {
@@ -6142,7 +6142,7 @@ window.QUESTIONS = [
       "D. Học sinh thay giáo viên giảng lại toàn bộ bài mới trước lớp mà không cần chuẩn bị học liệu hay định hướng sư phạm trước."
     ],
     "correctIndex": 0,
-    "explain": "Lớp học đảo ngược (một biến thể tiêu biểu của dạy học kết hợp B-Learning) đảo ngược trình tự truyền thống: việc tiếp nhận thông tin cơ bản diễn ra ở nhà theo nhịp độ riêng, giúp tối ưu thời gian gặp mặt trên lớp cho các hoạt động tư duy bậc cao có giáo viên hỗ trợ.",
+    "explain": "Lớp học đảo ngược đổi ngược quy trình quen thuộc: học sinh xem trước kiến thức nền ở nhà theo nhịp độ riêng, để dành trọn thời gian trên lớp cho thảo luận sâu, giải đáp và vận dụng cùng thầy cô.",
     "chapter": "chu_de_4"
   },
   {
@@ -6156,7 +6156,7 @@ window.QUESTIONS = [
       "D. Thay thế hoàn toàn tư duy trừu tượng và ngôn ngữ phân tích của giáo viên bằng các hình ảnh minh họa sinh động."
     ],
     "correctIndex": 2,
-    "explain": "Sử dụng phương tiện dạy học hiệu quả phải tuân thủ nguyên tắc đúng lúc (chỉ đưa ra khi cần thiết), đúng chỗ (bảo đảm mọi học sinh đều quan sát rõ) và đúng cường độ (không lạm dụng gây nhiễu thông tin hay cản trở quá trình khái quát hóa).",
+    "explain": "Phương tiện dạy học phát huy hiệu quả nhất khi dùng đúng lúc cần thiết, đặt đúng chỗ dễ quan sát và vừa đủ cường độ. Lạm dụng thiết bị quá mức dễ gây nhiễu và làm học sinh mất tập trung.",
     "chapter": "chu_de_4"
   },
   {
@@ -6169,7 +6169,7 @@ window.QUESTIONS = [
       "Thời lượng quy định cố định cho mỗi tiết học cùng số lượng học sinh tham dự chính thức trong lớp"
     ],
     "correctIndex": 1,
-    "explain": "Mặt bên ngoài của phương pháp dạy học là các hình thức hoạt động quan sát được (nói, viết, trình chiếu, thao tác), còn mặt bên trong là tiến trình nhận thức và thao tác tư duy (phân tích, so sánh, khái quát hóa) diễn ra trong chủ thể.",
+    "explain": "Mặt bên ngoài của phương pháp là các hành động quan sát được như nói, viết hay thí nghiệm. Mặt bên trong là quá trình tư duy, phân tích, so sánh diễn ra trong trí óc thầy và trò.",
     "id": 441,
     "chapter": "chu_de_4"
   },
@@ -6379,7 +6379,7 @@ window.QUESTIONS = [
       "Trình bày nêu vấn đề -> Tìm tòi từng phần (ơrixtic) -> Nghiên cứu có hướng dẫn -> Tự lực nghiên cứu toàn phần"
     ],
     "correctIndex": 3,
-    "explain": "Ở mức thấp nhất, giáo viên nêu vấn đề và tự trình bày cách giải mẫu; mức cao hơn học sinh tham gia giải từng khâu với gợi ý của giáo viên; mức cao nhất học sinh tự phát hiện vấn đề, đề xuất giả thuyết và hoàn thành giải quyết độc lập.",
+    "explain": "Tính tự lực của học sinh trong dạy học giải quyết vấn đề tăng dần qua bốn mức: từ nghe thầy nêu và giải mẫu, sang tìm tòi từng phần có gợi ý, đến nghiên cứu có hướng dẫn và tự lực hoàn toàn.",
     "id": 456,
     "chapter": "chu_de_4"
   },
@@ -6421,7 +6421,7 @@ window.QUESTIONS = [
       "Dự án khởi động mở đầu, dự án củng cố lí thuyết, dự án ôn tập học kì và dự án phụ đạo bổ trợ"
     ],
     "correctIndex": 2,
-    "explain": "Theo mục tiêu và bản chất nhiệm vụ, Bernd Meier và Nguyễn Văn Cường phân biệt bốn loại dự án phổ biến: tìm hiểu (khảo sát thực trạng), nghiên cứu (giải thích hiện tượng), kiến tạo (tạo ra vật phẩm/sản phẩm) và hành động (tác động cộng đồng).",
+    "explain": "Dựa vào mục tiêu nhiệm vụ, dự án học tập thường chia thành bốn loại: dự án tìm hiểu thực trạng, dự án nghiên cứu giải thích hiện tượng, dự án thực hành tạo sản phẩm và dự án hành động cộng đồng.",
     "id": 459,
     "chapter": "chu_de_4"
   },
@@ -6603,7 +6603,7 @@ window.QUESTIONS = [
       "Tách biệt các góc nhìn tư duy (dữ kiện, cảm xúc, ưu điểm, rủi ro, sáng tạo, điều phối) để phân tích vấn đề toàn diện"
     ],
     "correctIndex": 3,
-    "explain": "Kĩ thuật Sáu chiếc mũ tư duy (tư duy song song) hướng người học cùng khảo sát từng khía cạnh cụ thể của vấn đề (mũ trắng thông tin, đỏ cảm xúc, đen thận trọng, vàng lạc quan, xanh lá sáng tạo, xanh dương tổng hợp) thay vì đối đầu cảm tính.",
+    "explain": "Sáu chiếc mũ tư duy giúp cả nhóm cùng nhìn vấn đề theo từng lăng kính tách biệt như dữ kiện, cảm xúc, rủi ro hay sáng tạo. Nhờ vậy, buổi thảo luận toàn diện hơn và tránh tranh cãi cảm tính.",
     "id": 472,
     "chapter": "chu_de_4"
   },
@@ -6645,7 +6645,7 @@ window.QUESTIONS = [
       "Dạy học đồng bộ không cần giáo viên xây dựng kế hoạch bài dạy, còn không đồng bộ chỉ phục vụ chấm bài tự động"
     ],
     "correctIndex": 2,
-    "explain": "E-Learning đồng bộ (lớp học trực tuyến qua Zoom, Teams...) tạo tương tác tức thời cùng thời điểm; E-Learning không đồng bộ (video bài giảng, diễn đàn, bài tập trên LMS) tối ưu tính linh hoạt về thời gian và tốc độ học cá nhân.",
+    "explain": "Dạy học trực tuyến đồng bộ diễn ra cùng lúc qua lớp học ảo để tương tác ngay. Còn không đồng bộ dùng video, diễn đàn hay bài tập trực tuyến giúp học sinh chủ động học theo giờ riêng.",
     "id": 475,
     "chapter": "chu_de_4"
   },
@@ -6842,7 +6842,7 @@ window.QUESTIONS = [
       "D. Học tập đa phương tiện"
     ],
     "correctIndex": 0,
-    "explain": "Học tập trải nghiệm vận hành theo cơ chế người học huy động trực tiếp vốn hiểu biết, kinh nghiệm cá nhân vào hoạt động thực tiễn rồi phản ánh, khái quát hóa để kiến tạo tri thức mới.",
+    "explain": "Học tập trải nghiệm lấy vốn hiểu biết và kinh nghiệm sẵn có của người học làm điểm tựa. Qua hoạt động thực tiễn và suy ngẫm, học sinh tự rút ra bài học và kiến tạo tri thức mới cho bản thân.",
     "chapter": "chu_de_5"
   },
   {
@@ -6884,7 +6884,7 @@ window.QUESTIONS = [
       "D. Tập hợp các kĩ xảo thao tác lặp đi lặp lại một cách máy móc trong những hoàn cảnh quen thuộc đã được luyện tập cố định."
     ],
     "correctIndex": 1,
-    "explain": "Chương trình GDPT 2018 định nghĩa năng lực là thuộc tính cá nhân được hình thành, phát triển nhờ tố chất sẵn có và quá trình học tập, rèn luyện, cho phép huy động tổng hợp kiến thức, kĩ năng và các thuộc tính cá nhân khác (hứng thú, niềm tin, ý chí...) thực hiện thành công một loại hoạt động nhất định.",
+    "explain": "Chương trình GDPT 2018 hiểu năng lực là thuộc tính cá nhân hình thành từ tố chất và rèn luyện, giúp học sinh huy động tổng hợp kiến thức, kĩ năng và thái độ để làm tốt hoạt động thực tế.",
     "chapter": "chu_de_5"
   },
   {
@@ -6940,7 +6940,7 @@ window.QUESTIONS = [
       "D. Năng lực giải quyết vấn đề và sáng tạo, năng lực thẩm mĩ, năng lực khoa học, năng lực công nghệ, năng lực tin học, năng lực thể chất."
     ],
     "correctIndex": 1,
-    "explain": "Bảy năng lực đặc thù trong CT GDPT 2018 gồm: Ngôn ngữ, Tính toán, Khoa học, Công nghệ, Tin học, Thẩm mĩ và Thể chất. Các lựa chọn còn lại đều lẫn các năng lực chung.",
+    "explain": "Bảy năng lực đặc thù trong Chương trình GDPT 2018 gồm: ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ và thể chất, được hình thành chủ yếu qua các môn học tương ứng.",
     "chapter": "chu_de_5"
   },
   {
@@ -6954,7 +6954,7 @@ window.QUESTIONS = [
       "D. Phẩm chất phản ánh thái độ, giá trị đạo đức và cách ứng xử; năng lực phản ánh khả năng thực hiện hiệu quả một hoạt động cụ thể."
     ],
     "correctIndex": 3,
-    "explain": "Phẩm chất gắn với phương diện đạo đức, thái độ, giá trị sống (cái \"đức\"), trong khi năng lực gắn với khả năng hành động hiệu quả trong lĩnh vực cụ thể (cái \"tài\"). Cả hai gắn bó thống nhất và được phát triển qua mọi môn học, hoạt động giáo dục.",
+    "explain": "Phẩm chất thể hiện đạo đức, thái độ và cách ứng xử (cái đức), còn năng lực thể hiện khả năng làm tốt một hoạt động cụ thể (cái tài). Hai yếu tố này luôn gắn bó trong mọi hoạt động dạy học.",
     "chapter": "chu_de_5"
   },
   {
@@ -6968,7 +6968,7 @@ window.QUESTIONS = [
       "D. Năng lực quan sát trực quan, năng lực mô phỏng, năng lực giải trí và năng lực vận động."
     ],
     "correctIndex": 0,
-    "explain": "Mô hình năng lực hành động (được sử dụng rộng rãi trong lí luận dạy học hiện đại) gồm 4 trụ cột: năng lực chuyên môn (tri thức, kĩ năng ngành), năng lực phương pháp (cách thức học tập, giải quyết vấn đề), năng lực xã hội (giao tiếp, hợp tác) và năng lực cá thể (tự chủ, tự đánh giá, trách nhiệm).",
+    "explain": "Năng lực hành động được cấu thành từ bốn trụ cột: năng lực chuyên môn (kiến thức, kĩ năng ngành), phương pháp (cách học, giải quyết vấn đề), xã hội (hợp tác) và cá thể (tự chủ, trách nhiệm).",
     "chapter": "chu_de_5"
   },
   {
@@ -7038,7 +7038,7 @@ window.QUESTIONS = [
       "D. Từ người sử dụng thiết bị dạy học sang người chỉ đọc chép nội dung sách giáo khoa theo phân phối chương trình."
     ],
     "correctIndex": 1,
-    "explain": "Trong dạy học phát triển năng lực, giáo viên không còn là trung tâm phát thông tin một chiều mà giữ vai trò kiến trúc sư của hoạt động học: thiết kế nhiệm vụ, tổ chức trải nghiệm, hướng dẫn và hỗ trợ học sinh tự chiếm lĩnh tri thức.",
+    "explain": "Trong dạy học phát triển năng lực, giáo viên chuyển từ vai trò giảng giải một chiều sang người thiết kế nhiệm vụ, tổ chức trải nghiệm và cố vấn để học sinh tự mình chiếm lĩnh tri thức.",
     "chapter": "chu_de_5"
   },
   {
@@ -7052,7 +7052,7 @@ window.QUESTIONS = [
       "D. Là học liệu cụ thể hóa yêu cầu cần đạt của chương trình, giáo viên khai thác linh hoạt cùng các học liệu khác."
     ],
     "correctIndex": 3,
-    "explain": "Trong CT GDPT 2018, chương trình là pháp lệnh, còn sách giáo khoa là phương tiện/học liệu cụ thể hóa yêu cầu cần đạt. Giáo viên căn cứ vào yêu cầu cần đạt để tổ chức dạy học linh hoạt, không lệ thuộc cứng nhắc vào một cuốn sách.",
+    "explain": "Theo chủ trương một chương trình, nhiều sách giáo khoa, chương trình là chuẩn pháp lệnh thống nhất, còn sách giáo khoa là học liệu để giáo viên khai thác linh hoạt cùng nguồn tài liệu khác.",
     "chapter": "chu_de_5"
   },
   {
@@ -7066,7 +7066,7 @@ window.QUESTIONS = [
       "D. Không gian học tập chỉ thay đổi về hình thức trang trí thẩm mĩ mà không gắn với thay đổi cách tổ chức hoạt động."
     ],
     "correctIndex": 2,
-    "explain": "Để phát triển năng lực gắn với thực tiễn, môi trường dạy học phải mở rộng và đa dạng hóa: kết hợp lớp học bố trí linh hoạt theo nhóm với phòng thực hành, vườn trường, cơ sở sản xuất, di sản địa phương và không gian trực tuyến.",
+    "explain": "Để năng lực gắn liền với đời sống, không gian học tập không còn gói gọn trong lớp học mà mở rộng linh hoạt sang phòng thí nghiệm, thư viện, thực địa địa phương và môi trường số.",
     "chapter": "chu_de_5"
   },
   {
@@ -7136,7 +7136,7 @@ window.QUESTIONS = [
       "D. Tin rằng học sinh có thể tự đánh giá tiến bộ của bản thân một cách trung thực khi được cung cấp tiêu chí rõ ràng."
     ],
     "correctIndex": 1,
-    "explain": "Lấy người học làm trung tâm không hề làm giảm vai trò của giáo viên; ngược lại, nó đòi hỏi giáo viên có trình độ chuyên môn và nghiệp vụ sư phạm cao hơn để thiết kế tình huống, định hướng kịp thời và chốt kiến thức chuẩn xác.",
+    "explain": "Lấy người học làm trung tâm không hề thả nổi hay hạ thấp vai trò của thầy cô. Trái lại, giáo viên cần vững chuyên môn hơn để thiết kế tình huống, dẫn dắt kịp thời và chốt kiến thức chuẩn.",
     "chapter": "chu_de_5"
   },
   {
@@ -7276,7 +7276,7 @@ window.QUESTIONS = [
       "D. Vì học sinh chỉ cần vận dụng kinh nghiệm sống cá nhân mà không cần huy động bất kì kiến thức khoa học nào."
     ],
     "correctIndex": 2,
-    "explain": "Tích hợp xuyên môn đặt bối cảnh thực tiễn đời sống và dự án cộng đồng làm trung tâm; kiến thức, kĩ năng của nhiều lĩnh vực được huy động tự nhiên theo yêu cầu giải quyết vấn đề mà không bị bó buộc bởi khung môn học truyền thống.",
+    "explain": "Tích hợp xuyên môn đạt mức độ cao nhất vì xuất phát trực tiếp từ vấn đề đời sống và dự án cộng đồng, vượt qua ranh giới môn học để huy động tự nhiên kiến thức của nhiều lĩnh vực cùng lúc.",
     "chapter": "chu_de_5"
   },
   {
@@ -7332,7 +7332,7 @@ window.QUESTIONS = [
       "D. Quan sát sản phẩm mẫu của giáo viên → Lắp ráp giống hệt bản mẫu → Chấm điểm hình thức thẩm mĩ → Thu dọn dụng cụ."
     ],
     "correctIndex": 2,
-    "explain": "Quy trình thiết kế kĩ thuật trong bài học STEM gồm 5 hoạt động cốt lõi (hoặc cụ thể hóa thành 8 bước): từ xác định yêu cầu sản phẩm, tìm hiểu kiến thức nền, thiết kế bản vẽ/phương án, chế tạo - thử nghiệm đến báo cáo và cải tiến.",
+    "explain": "Quy trình thiết kế kĩ thuật trong bài học STEM đi theo năm bước mạch lạc: xác định vấn đề, tìm hiểu kiến thức nền, đề xuất giải pháp, chế tạo thử nghiệm rồi chia sẻ và cải tiến sản phẩm.",
     "chapter": "chu_de_5"
   },
   {
@@ -7346,7 +7346,7 @@ window.QUESTIONS = [
       "D. Mua bộ lắp ráp kĩ thuật thương mại; Tổ chức hội chợ ẩm thực cuối năm; Trưng bày áp phích tuyên truyền khoa học."
     ],
     "correctIndex": 0,
-    "explain": "Theo Công văn 3089/BGDĐT-GDTrH, giáo dục STEM trong trường trung học được triển khai qua 3 hình thức: (1) dạy học các môn khoa học theo bài học STEM (hình thức chủ yếu trong chính khóa), (2) hoạt động trải nghiệm STEM và (3) hoạt động nghiên cứu khoa học, kĩ thuật.",
+    "explain": "Theo Công văn 3089 của Bộ GD&ĐT, giáo dục STEM ở trường trung học triển khai qua ba hình thức: bài học STEM trong môn chính khóa, hoạt động trải nghiệm STEM và nghiên cứu khoa học kĩ thuật.",
     "chapter": "chu_de_5"
   },
   {
@@ -7402,7 +7402,7 @@ window.QUESTIONS = [
       "D. Độ tuổi nhập học tối thiểu, sĩ số học sinh toàn khối, đồng phục nhà trường và nội quy chấm điểm thi đua."
     ],
     "correctIndex": 2,
-    "explain": "Carol Ann Tomlinson chỉ ra 4 phương diện cốt lõi để phân hóa trong lớp học: Nội dung (Content), Quá trình (Process), Sản phẩm (Product) và Môi trường học tập (Learning Environment), dựa trên mức độ sẵn sàng, hứng thú và hồ sơ học tập của học sinh.",
+    "explain": "Theo Carol Ann Tomlinson, để đáp ứng sự đa dạng của học sinh về trình độ và hứng thú, giáo viên có thể điều chỉnh linh hoạt bốn yếu tố: nội dung, quá trình học, sản phẩm và môi trường lớp học.",
     "chapter": "chu_de_5"
   },
   {
@@ -7458,7 +7458,7 @@ window.QUESTIONS = [
       "D. Quan sát phản ánh lí thuyết → Trải nghiệm cụ thể tại lớp → Thử nghiệm tích cực → Khái quát hóa khái niệm."
     ],
     "correctIndex": 0,
-    "explain": "Chu trình học tập trải nghiệm của David Kolb (1984) đi qua 4 giai đoạn khép kín và phát triển xoáy ốc: Trải nghiệm cụ thể (CE) → Quan sát phản ánh (RO) → Hình thành khái niệm trừu tượng/Khái quát hóa (AC) → Thử nghiệm tích cực (AE).",
+    "explain": "Chu trình học tập trải nghiệm của David Kolb gồm bốn bước nối tiếp: bắt đầu từ trải nghiệm cụ thể, qua quan sát phản ánh, rút ra khái niệm chung, rồi thử nghiệm tích cực vào thực tế.",
     "chapter": "chu_de_5"
   },
   {
@@ -7472,7 +7472,7 @@ window.QUESTIONS = [
       "D. Dùng để kiểm tra kỉ luật trật tự lớp học và tổng kết điểm thi đua trước khi chuyển sang tiết học kế tiếp."
     ],
     "correctIndex": 2,
-    "explain": "Nếu dừng lại ở trải nghiệm trực tiếp mà thiếu khâu khái quát hóa, hiểu biết của học sinh chỉ mang tính kinh nghiệm vụn vặt. Giai đoạn này giúp rút ra bản chất, quy luật và kết nối với hệ thống tri thức khoa học.",
+    "explain": "Nếu chỉ dừng ở trải nghiệm mà không đúc rút khái niệm chung, hiểu biết của học sinh dễ vụn vặt. Giai đoạn này giúp các em nhận ra bản chất, quy luật và nối kết với hệ thống tri thức khoa học.",
     "chapter": "chu_de_5"
   },
   {
@@ -7640,7 +7640,7 @@ window.QUESTIONS = [
       "D. Thực hiện nhiệm vụ → Báo cáo, thảo luận → Chuyển giao nhiệm vụ → Kết luận, nhận định."
     ],
     "correctIndex": 2,
-    "explain": "Quy trình 4 bước tổ chức hoạt động học theo Công văn 5512 gồm: (1) Chuyển giao nhiệm vụ rõ ràng; (2) Học sinh thực hiện nhiệm vụ, giáo viên theo dõi hỗ trợ; (3) Báo cáo, thảo luận kết quả; (4) Giáo viên đánh giá, kết luận, nhận định.",
+    "explain": "Theo Công văn 5512, mỗi hoạt động học gồm bốn bước: giáo viên giao nhiệm vụ rõ ràng, học sinh thực hiện có hỗ trợ, báo cáo thảo luận, rồi giáo viên nhận xét và chốt kiến thức.",
     "chapter": "chu_de_5"
   },
   {
@@ -7654,7 +7654,7 @@ window.QUESTIONS = [
       "D. Mô tả cụ thể kết quả học sinh phải hoàn thành (câu trả lời, phiếu học tập, sơ đồ...) làm căn cứ đánh giá."
     ],
     "correctIndex": 3,
-    "explain": "Sản phẩm học tập là minh chứng cụ thể (bài viết, sơ đồ, kết quả thí nghiệm, bản trình bày...) chứng tỏ học sinh đã hoàn thành nhiệm vụ được giao, giúp giáo viên có cơ sở khách quan để nhận xét và chuẩn hóa kiến thức.",
+    "explain": "Mục Sản phẩm trong kế hoạch bài dạy nêu rõ minh chứng cụ thể học sinh cần tạo ra như phiếu học tập, sơ đồ hay câu trả lời. Đây là căn cứ khách quan để giáo viên đánh giá và chuẩn hóa kiến thức.",
     "chapter": "chu_de_5"
   },
   {
@@ -7710,7 +7710,7 @@ window.QUESTIONS = [
       "D. Vì nhận xét chỉ rõ điểm mạnh, hạn chế và cách khắc phục cụ thể, giúp học sinh biết hướng tiến bộ hơn con số đơn lẻ."
     ],
     "correctIndex": 3,
-    "explain": "Một con điểm chỉ phản ánh mức độ tổng quát mà không cho biết học sinh đang vướng ở khâu nào. Phản hồi bằng nhận xét cụ thể, kịp thời giúp định hướng sửa sai và nuôi dưỡng động lực học tập nội tại.",
+    "explain": "Điểm số đơn lẻ chỉ báo mức kết quả chung mà chưa chỉ ra học sinh vướng ở đâu. Kết hợp lời nhận xét cụ thể, kịp thời giúp các em thấy điểm mạnh, cách sửa sai và có thêm động lực tiến bộ.",
     "chapter": "chu_de_5"
   },
   {
@@ -7766,7 +7766,7 @@ window.QUESTIONS = [
       "D. Chuyển đổi số tái cấu trúc toàn diện cách tổ chức dạy học, quản trị, đánh giá và cá nhân hóa dựa trên hệ sinh thái số."
     ],
     "correctIndex": 3,
-    "explain": "Nếu ứng dụng CNTT thường dừng ở mức số hóa bài giảng hoặc hỗ trợ minh họa từng khâu rời rạc, thì chuyển đổi số làm thay đổi căn bản mô hình dạy – học – đánh giá, tạo môi trường học tập mở, tương tác và cá nhân hóa nhờ dữ liệu số.",
+    "explain": "Ứng dụng CNTT thường dừng ở số hóa bài giảng hay minh họa riêng lẻ. Còn chuyển đổi số tái cấu trúc toàn diện cách dạy, học, đánh giá và hỗ trợ cá nhân hóa dựa trên hệ sinh thái số.",
     "chapter": "chu_de_5"
   },
   {
@@ -7794,7 +7794,7 @@ window.QUESTIONS = [
       "D. Kiến thức lịch sử giáo dục, Kiến thức bảo trì phần cứng máy tính và Kiến thức kiểm toán nội bộ."
     ],
     "correctIndex": 0,
-    "explain": "Mô hình TPACK (Mishra & Koehler) nhấn mạnh hiệu quả dạy học với công nghệ chỉ đạt được tại vùng giao thoa giữa kiến thức chuyên môn (dạy cái gì), kiến thức sư phạm (dạy như thế nào) và kiến thức công nghệ (dùng công cụ gì để hỗ trợ tối ưu).",
+    "explain": "Mô hình TPACK khẳng định công nghệ chỉ thực sự nâng cao chất lượng dạy học khi giáo viên kết hợp hài hòa ba mảng kiến thức: chuyên môn (dạy gì), sư phạm (dạy ra sao) và công nghệ.",
     "chapter": "chu_de_5"
   },
   {
@@ -7822,7 +7822,7 @@ window.QUESTIONS = [
       "D. Lấy mục tiêu sư phạm làm trung tâm, coi công nghệ là công cụ hỗ trợ tư duy gắn với đạo đức học thuật và phản biện."
     ],
     "correctIndex": 3,
-    "explain": "Công nghệ và AI là phương tiện phục vụ mục tiêu phát triển người học, không phải mục đích tự thân. Giáo viên cần hướng dẫn học sinh sử dụng có trách nhiệm, biết kiểm chứng thông tin và không lệ thuộc làm thui chột tư duy độc lập.",
+    "explain": "Công nghệ số và AI là công cụ hỗ trợ tư duy, còn mục tiêu sư phạm mới là trung tâm. Giáo viên cần hướng dẫn học sinh dùng AI có đạo đức, biết kiểm chứng và không lệ thuộc máy móc.",
     "chapter": "chu_de_5"
   },
   {
@@ -7836,7 +7836,7 @@ window.QUESTIONS = [
       "D. Chỉ phục vụ mục đích công khai bảng xếp hạng điểm số từ cao xuống thấp của từng học sinh trên bảng tin toàn trường."
     ],
     "correctIndex": 1,
-    "explain": "Learning Analytics khai thác dữ liệu vết học tập (tỉ lệ làm đúng, thời gian hoàn thành, mức độ tương tác...) giúp giáo viên phát hiện kịp thời khó khăn của từng cá nhân/nhóm học sinh, từ đó thực hiện dạy học phân hóa chính xác hơn.",
+    "explain": "Phân tích dữ liệu học tập giúp giáo viên theo dõi sát kết quả và mức độ tương tác của từng em trên nền tảng số, từ đó phát hiện sớm lỗ hổng kiến thức để điều chỉnh cách dạy và hỗ trợ cá nhân hóa.",
     "chapter": "chu_de_5"
   },
   {
@@ -7849,7 +7849,7 @@ window.QUESTIONS = [
       "Giai đoạn giáo dục tích hợp đồng nhất (lớp 1 đến lớp 11) và giai đoạn ôn luyện thi tuyển sinh đại học (lớp 12)"
     ],
     "correctIndex": 1,
-    "explain": "Chương trình GDPT 2018 cấu trúc rõ hai giai đoạn: giáo dục cơ bản (Tiểu học và THCS) nhằm trang bị học vấn phổ thông nền tảng, và giáo dục định hướng nghề nghiệp (THPT) nhằm phân hóa sâu theo sở thích và định hướng nghề nghiệp.",
+    "explain": "Chương trình GDPT 2018 thiết kế lộ trình 12 năm thành hai chặng rõ ràng: giáo dục cơ bản từ lớp 1 đến lớp 9 tạo nền tảng toàn diện, và định hướng nghề nghiệp từ lớp 10 đến lớp 12 để phân hóa sâu.",
     "id": 561,
     "chapter": "chu_de_5"
   },
@@ -8017,7 +8017,7 @@ window.QUESTIONS = [
       "Hai quy trình hoàn toàn đồng nhất về mục tiêu đầu ra, trình tự các bước triển khai và chỉ khác nhau ở thuật ngữ gọi tên"
     ],
     "correctIndex": 1,
-    "explain": "Khoa học trả lời câu hỏi 'tại sao / như thế nào' (khám phá tri thức bằng giả thuyết và thực nghiệm), còn kĩ thuật trả lời câu hỏi 'làm thế nào để giải quyết nhu cầu thực tiễn' thông qua thiết kế, chế tạo và thử nghiệm sản phẩm.",
+    "explain": "Trong giáo dục STEM, nghiên cứu khoa học trả lời câu hỏi vì sao để khám phá quy luật tự nhiên. Còn thiết kế kĩ thuật trả lời câu hỏi làm thế nào để tạo sản phẩm đáp ứng nhu cầu thực tiễn.",
     "id": 573,
     "chapter": "chu_de_5"
   },
@@ -8157,7 +8157,7 @@ window.QUESTIONS = [
       "Phương thức đọc hiểu văn bản mẫu, giải bài tập lí thuyết, thí nghiệm phòng bộ môn và bồi dưỡng học sinh giỏi"
     ],
     "correctIndex": 2,
-    "explain": "Bốn nhóm phương thức đặc thù của HĐTN, HN gồm: Khám phá (tham quan, thực địa...), Thể nghiệm – tương tác (diễn đàn, đóng vai, trò chơi...), Cống hiến (tình nguyện, nhân đạo...) và Nghiên cứu (khảo sát, dự án khoa học xã hội...).",
+    "explain": "Hoạt động trải nghiệm và hướng nghiệp trong Chương trình 2018 tổ chức qua bốn nhóm phương thức chính: khám phá thực địa, thể nghiệm tương tác, cống hiến cộng đồng và nghiên cứu khảo sát.",
     "id": 583,
     "chapter": "chu_de_5"
   },
@@ -8199,7 +8199,7 @@ window.QUESTIONS = [
       "Tiếp tục thuyết trình mở rộng thêm kiến thức mới trên bục giảng trong khi học sinh đang tập trung thực hiện nhiệm vụ"
     ],
     "correctIndex": 0,
-    "explain": "Trong khi học sinh thực hiện nhiệm vụ, giáo viên giữ vai trò người quan sát – cố vấn: vừa phát hiện nhóm cần hỗ trợ vừa chủ động chọn lọc các sản phẩm điển hình (kể cả sai lầm phổ biến) để khai thác ở bước báo cáo, thảo luận.",
+    "explain": "Khi học sinh đang thực hiện nhiệm vụ ở bước 2, giáo viên quan sát sát sao, kịp thời gợi mở cho nhóm gặp khó và ghi nhận những sản phẩm tiêu biểu, kể cả lỗi sai hay gặp, để đưa ra thảo luận chung.",
     "id": 586,
     "chapter": "chu_de_5"
   },
@@ -8213,7 +8213,7 @@ window.QUESTIONS = [
       "Mức độ cầu kì của hiệu ứng trình chiếu đa phương tiện cùng số lượng thiết bị công nghệ đắt tiền được đưa vào tiết dạy"
     ],
     "correctIndex": 2,
-    "explain": "Công văn 5555 chuyển trọng tâm dự giờ từ 'chấm điểm giáo viên giảng hay' sang phân tích việc học thực tế của học sinh: các em có sẵn sàng tiếp nhận nhiệm vụ, tích cực tương tác và đạt được kết quả học tập thực chất hay không.",
+    "explain": "Công văn 5555 chuyển trọng tâm dự giờ từ chấm điểm màn giảng của thầy sang quan sát việc học của trò: học sinh có hứng thú nhận nhiệm vụ, tích cực hợp tác và tạo ra sản phẩm chất lượng không.",
     "id": 587,
     "chapter": "chu_de_5"
   },
@@ -8241,7 +8241,7 @@ window.QUESTIONS = [
       "Tính hàn lâm kinh viện, tính lí thuyết thuần túy, tính định tính cảm tính và tính cá biệt tách rời chuẩn chung"
     ],
     "correctIndex": 1,
-    "explain": "Kiểm tra, đánh giá khoa học phải phản ánh trung thực năng lực (khách quan), bao quát các mặt phẩm chất – năng lực (toàn diện), diễn ra liên tục có kế hoạch (hệ thống) và minh bạch tiêu chí vì sự tiến bộ của học sinh (công khai – phát triển).",
+    "explain": "Kiểm tra, đánh giá hiện đại tuân thủ bốn nguyên tắc: phản ánh đúng thực chất (khách quan), bao quát phẩm chất năng lực (toàn diện), diễn ra liên tục (hệ thống) và minh bạch vì sự tiến bộ.",
     "id": 589,
     "chapter": "chu_de_5"
   },

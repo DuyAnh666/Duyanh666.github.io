@@ -24,7 +24,7 @@ window.QUESTIONS = [
       "D. Kinh tế chính trị Mác- Lênin"
     ],
     "correctIndex": 1,
-    "explain": "Ba bộ phận hợp thành của Chủ nghĩa Mác - Lênin gồm Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin và Chủ nghĩa xã hội khoa học; còn chủ nghĩa xã hội hiện thực là chế độ xã hội trong thực tiễn, không phải bộ phận lý luận cấu thành.",
+    "explain": "Chủ nghĩa Mác - Lênin gồm ba bộ phận lý luận: Triết học, Kinh tế chính trị và Chủ nghĩa xã hội khoa học. Chủ nghĩa xã hội hiện thực là chế độ trong thực tiễn, không phải bộ phận lý luận.",
     "chapter": "chuong1"
   },
   {
@@ -38,7 +38,7 @@ window.QUESTIONS = [
       "D. Học thuyết về sứ mệnh lịch sử của giai cấp công nhân"
     ],
     "correctIndex": 1,
-    "explain": "Ba phát kiến vĩ đại của chủ nghĩa Mác gồm chủ nghĩa duy vật lịch sử, học thuyết giá trị thặng dư và học thuyết sứ mệnh lịch sử của giai cấp công nhân; chủ nghĩa duy vật biện chứng là thế giới quan nền tảng nhưng không xếp trong ba phát kiến này.",
+    "explain": "Ba phát kiến vĩ đại là chủ nghĩa duy vật lịch sử, giá trị thặng dư và sứ mệnh lịch sử giai cấp công nhân. Chủ nghĩa duy vật biện chứng là nền tảng triết học, không thuộc ba phát kiến này.",
     "chapter": "chuong1"
   },
   {
@@ -164,7 +164,7 @@ window.QUESTIONS = [
       "D. Học thuyết tế bào"
     ],
     "correctIndex": 2,
-    "explain": "Triết học cổ điển Đức là tiền đề tư tưởng lý luận (không phải tiền đề khoa học tự nhiên) cho sự ra đời của Chủ nghĩa xã hội khoa học; ba phương án còn lại đều là ba phát minh lớn của khoa học tự nhiên thế kỷ XIX.",
+    "explain": "Triết học cổ điển Đức là tiền đề tư tưởng lý luận, không phải tiền đề khoa học tự nhiên. Tiền đề khoa học tự nhiên gồm thuyết tế bào, thuyết tiến hóa và định luật bảo toàn năng lượng.",
     "chapter": "chuong1"
   },
   {
@@ -206,7 +206,7 @@ window.QUESTIONS = [
       "D. Định luật bảo toàn và chuyển hóa năng lượng"
     ],
     "correctIndex": 2,
-    "explain": "Kinh tế chính trị cổ điển Anh (với đại biểu A.Smith, D.Ricardo) là một trong ba tiền đề tư tưởng lý luận cho sự ra đời của chủ nghĩa Mác, trong khi ba phương án còn lại đều thuộc tiền đề khoa học tự nhiên.",
+    "explain": "Kinh tế chính trị cổ điển Anh (với A. Smith, D. Ricardo) là một trong ba tiền đề tư tưởng lý luận của chủ nghĩa Mác, giúp phân tích bản chất kinh tế tư bản chủ nghĩa.",
     "chapter": "chuong1"
   },
   {
@@ -234,7 +234,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội không tưởng Pháp thế kỉ XIX"
     ],
     "correctIndex": 3,
-    "explain": "Chủ nghĩa xã hội không tưởng Pháp thế kỷ XIX (Xanh Ximông, S.Phuriê, R.Ô-oen) là tiền đề tư tưởng lý luận trực tiếp cho sự ra đời của Chủ nghĩa xã hội khoa học; ba phương án còn lại là tiền đề khoa học tự nhiên.",
+    "explain": "Chủ nghĩa xã hội không tưởng Pháp thế kỷ XIX (Xanh Ximông, Phuriê, Ô-oen) là tiền đề tư tưởng lý luận trực tiếp, đặt nền móng cho sự ra đời của Chủ nghĩa xã hội khoa học.",
     "chapter": "chuong1"
   },
   {
@@ -346,7 +346,7 @@ window.QUESTIONS = [
       "D. Triết học Mác-Lênin"
     ],
     "correctIndex": 1,
-    "explain": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học là những quy luật, tính quy luật chính trị - xã hội của quá trình hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa cùng con đường, phương pháp đấu tranh cách mạng của giai cấp công nhân.",
+    "explain": "Đối tượng của Chủ nghĩa xã hội khoa học là các quy luật chính trị - xã hội của quá trình chuyển lên chủ nghĩa cộng sản cùng con đường, phương pháp đấu tranh cách mạng của giai cấp công nhân.",
     "chapter": "chuong1"
   },
   {
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Phương pháp trừu tượng hóa khoa học"
     ],
     "correctIndex": 3,
-    "explain": "Phương pháp trừu tượng hóa khoa học là phương pháp nghiên cứu đặc thù của Kinh tế chính trị Mác - Lênin; còn Chủ nghĩa xã hội khoa học sử dụng các phương pháp cụ thể như logic và lịch sử, khảo sát phân tích chính trị - xã hội và liên ngành.",
+    "explain": "Trừu tượng hóa khoa học (tách yếu tố phụ để xét bản chất kinh tế) là phương pháp riêng của Kinh tế chính trị. Chủ nghĩa xã hội khoa học dùng phương pháp logic - lịch sử, khảo sát và liên ngành.",
     "chapter": "chuong1"
   },
   {
@@ -430,7 +430,7 @@ window.QUESTIONS = [
       "D. Là khoa học chỉ nghiên cứu đường lối, chính sách kinh tế trong thời kỳ quá độ lên chủ nghĩa xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình CNXHKH (Bộ GD&ĐT, 2021), theo nghĩa rộng, CNXHKH là chủ nghĩa Mác - Lênin, luận giải từ các giác độ triết học, kinh tế học chính trị và chính trị - xã hội về sự chuyển biến tất yếu từ CNTB lên CNXH và CNCS.",
+    "explain": "Hiểu theo nghĩa rộng, Chủ nghĩa xã hội khoa học chính là toàn bộ chủ nghĩa Mác - Lênin, luận giải toàn diện về quá trình tất yếu chuyển từ chủ nghĩa tư bản lên chủ nghĩa xã hội và cộng sản.",
     "chapter": "chuong1"
   },
   {
@@ -444,7 +444,7 @@ window.QUESTIONS = [
       "D. Từ đấu tranh có tổ chức của Đảng Cộng sản sang phong trào nghiệp đoàn tự phát."
     ],
     "correctIndex": 0,
-    "explain": "Năm 1831, công nhân dệt Li-ông giương khẩu hiệu kinh tế 'Sống có việc làm hay là chết trong đấu tranh'; đến năm 1834 chuyển sang khẩu hiệu chính trị 'Cộng hòa hay là chết', đánh dấu bước phát triển từ đấu tranh kinh tế sang đấu tranh chính trị.",
+    "explain": "Công nhân dệt Li-ông năm 1831 chỉ đòi việc làm, nhưng năm 1834 đã giương khẩu hiệu 'Cộng hòa hay là chết'. Đây là bước ngoặt từ đấu tranh kinh tế tự phát sang đấu tranh có mục tiêu chính trị.",
     "chapter": "chuong1"
   },
   {
@@ -486,7 +486,7 @@ window.QUESTIONS = [
       "D. Chủ trương bạo lực cách mạng cực đoan để lật đổ ngay lập tức chế độ tư bản."
     ],
     "correctIndex": 1,
-    "explain": "Mặc dù có giá trị phê phán và nhân đạo sâu sắc, CNXH không tưởng phê phán chưa phát hiện được quy luật vận động của lịch sử và CNTB, chưa thấy được sứ mệnh lịch sử của giai cấp công nhân cũng như con đường cách mạng hiện thực.",
+    "explain": "Dù giàu tính nhân đạo, chủ nghĩa xã hội không tưởng chưa tìm ra quy luật vận động của xã hội tư bản, cũng chưa thấy vai trò tiên phong của giai cấp công nhân và con đường cách mạng thực tế.",
     "chapter": "chuong1"
   },
   {
@@ -528,7 +528,7 @@ window.QUESTIONS = [
       "D. Lútvích Phoiơbắc và sự cáo chung của triết học cổ điển Đức."
     ],
     "correctIndex": 2,
-    "explain": "Từ năm 1843, với các tác phẩm 'Tình cảnh nước Anh' và 'Lược khảo khoa kinh tế - chính trị', Ph. Ăngghen đã hoàn thành bước chuyển từ thế giới quan duy tâm sang duy vật, từ lập trường dân chủ cách mạng sang cộng sản chủ nghĩa.",
+    "explain": "Từ năm 1843, 'Tình cảnh nước Anh' và 'Lược khảo khoa kinh tế - chính trị' đánh dấu bước ngoặt giúp Ph. Ăngghen chuyển sang lập trường duy vật và cộng sản chủ nghĩa.",
     "chapter": "chuong1"
   },
   {
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Duy trì chế độ đa đảng tư sản trong suốt thời kỳ quá độ lên chủ nghĩa xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Từ kinh nghiệm Công xã Pari (1871), C. Mác và Ph. Ăngghen bổ sung luận điểm quan trọng: giai cấp công nhân không thể đơn giản nắm lấy bộ máy nhà nước có sẵn mà phải đập tan bộ máy nhà nước tư sản và xây dựng nhà nước kiểu mới.",
+    "explain": "Tổng kết cách mạng 1848–1852 và Công xã Pari (1871), C. Mác và Ph. Ăngghen rút ra bài học cốt lõi: giai cấp công nhân phải đập tan bộ máy nhà nước tư sản cũ để xây dựng nhà nước kiểu mới.",
     "chapter": "chuong1"
   },
   {
@@ -626,7 +626,7 @@ window.QUESTIONS = [
       "D. Chính sách tư nhân hóa toàn bộ các ngành công nghiệp nặng và ngân hàng nhà nước."
     ],
     "correctIndex": 0,
-    "explain": "Năm 1921, V.I. Lênin đề ra Chính sách kinh tế mới (NEP), thay chế độ trưng thu lương thực bằng thuế lương thực, phát triển kinh tế nhiều thành phần, sử dụng chủ nghĩa tư bản nhà nước và quan hệ hàng hóa - tiền tệ để tiến lên CNXH.",
+    "explain": "Năm 1921, V.I. Lênin đề ra Chính sách kinh tế mới (NEP), dùng thuế lương thực và phát triển kinh tế hàng hóa nhiều thành phần dưới sự điều tiết của nhà nước để xây dựng chủ nghĩa xã hội.",
     "chapter": "chuong1"
   },
   {
@@ -668,7 +668,7 @@ window.QUESTIONS = [
       "D. Ưu tiên cải tổ thể chế chính trị đa đảng trước khi tiến hành đổi mới kinh tế."
     ],
     "correctIndex": 0,
-    "explain": "Một trong những đóng góp sáng tạo lớn của Đảng Cộng sản Việt Nam vào kho tàng lý luận Mác - Lênin là mô hình kinh tế thị trường định hướng XHCN, đổi mới toàn diện lấy đổi mới kinh tế làm trung tâm, đồng thời từng bước đổi mới chính trị.",
+    "explain": "Trong công cuộc đổi mới từ năm 1986, Đảng ta sáng tạo mô hình kinh tế thị trường định hướng xã hội chủ nghĩa, kết hợp đổi mới kinh tế là trung tâm với từng bước đổi mới chính trị vững chắc.",
     "chapter": "chuong1"
   },
   {
@@ -696,7 +696,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội khoa học không có đối tượng nghiên cứu riêng mà chỉ là phần ứng dụng của Triết học."
     ],
     "correctIndex": 2,
-    "explain": "Triết học Mác - Lênin nghiên cứu quy luật chung nhất của tự nhiên, xã hội, tư duy; KTCT Mác - Lênin nghiên cứu quy luật kinh tế; còn CNXHKH nghiên cứu quy luật và tính quy luật chính trị - xã hội của quá trình chuyển biến lên CNXH và CNCS.",
+    "explain": "Triết học nghiên cứu quy luật chung nhất, Kinh tế chính trị xét quy luật kinh tế. Chủ nghĩa xã hội khoa học tập trung vào quy luật chính trị - xã hội của quá trình đi lên chủ nghĩa cộng sản.",
     "chapter": "chuong1"
   },
   {
@@ -724,7 +724,7 @@ window.QUESTIONS = [
       "D. Phương pháp nghiên cứu khảo cổ học."
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình CNXHKH (2021), phương pháp khảo sát và phân tích về mặt chính trị - xã hội dựa trên các điều kiện kinh tế - xã hội cụ thể là phương pháp có tính đặc thù của CNXHKH.",
+    "explain": "Phương pháp khảo sát và phân tích mặt chính trị - xã hội gắn với điều kiện kinh tế - xã hội cụ thể là nét đặc thù của Chủ nghĩa xã hội khoa học, giúp bám sát thực tiễn đời sống.",
     "chapter": "chuong1"
   },
   {
@@ -752,7 +752,7 @@ window.QUESTIONS = [
       "D. Trang bị nhận thức chính trị - xã hội và phương pháp luận khoa học về quá trình tất yếu lịch sử dẫn đến sự hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa; tạo căn cứ khoa học để đấu tranh chống các quan điểm sai lệch."
     ],
     "correctIndex": 3,
-    "explain": "Về mặt lý luận, nghiên cứu CNXHKH trang bị nhận thức chính trị - xã hội, phương pháp luận khoa học về con đường tất yếu lên CNXH, định hướng hoạt động thực tiễn và là cơ sở đấu tranh phản bác các quan điểm sai trái, thù địch.",
+    "explain": "Về lý luận, môn học giúp sinh viên nắm vững phương pháp luận khoa học về con đường tất yếu lên chủ nghĩa xã hội, từ đó có cơ sở vững chắc để phản bác các quan điểm sai lệch.",
     "chapter": "chuong1"
   },
   {
@@ -779,7 +779,7 @@ window.QUESTIONS = [
       "Là phong trào đấu tranh tự phát của giai cấp công nhân Tây Âu chống lại chế độ bóc lột của giai cấp tư sản đầu thế kỷ XIX"
     ],
     "correctIndex": 0,
-    "explain": "Theo nghĩa hẹp, Chủ nghĩa xã hội khoa học là một trong ba bộ phận cấu thành chủ nghĩa Mác - Lênin, trực tiếp luận chứng các quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+    "explain": "Theo nghĩa hẹp, Chủ nghĩa xã hội khoa học là một trong ba bộ phận của chủ nghĩa Mác - Lênin, trực tiếp nghiên cứu các quy luật chính trị - xã hội của bước chuyển lên chủ nghĩa cộng sản.",
     "id": 56,
     "chapter": "chuong1"
   },
@@ -793,7 +793,7 @@ window.QUESTIONS = [
       "Khởi phát từ nước Mỹ, chuyển nền công nghiệp nhẹ sang nền công nghiệp điện khí hóa toàn diện"
     ],
     "correctIndex": 1,
-    "explain": "Cách mạng công nghiệp hoàn thành trước hết ở nước Anh rồi lan sang Pháp và Đức vào những năm 40 của thế kỷ XIX, chuyển nền sản xuất thủ công sang đại công nghiệp cơ khí và làm xuất hiện lực lượng sản xuất mang tính xã hội hóa cao.",
+    "explain": "Cách mạng công nghiệp khởi phát từ nước Anh cuối thế kỷ XVIII rồi lan sang Pháp, Đức, thay thế sản xuất thủ công bằng nền đại công nghiệp cơ khí có tính xã hội hóa cao.",
     "id": 57,
     "chapter": "chuong1"
   },
@@ -835,7 +835,7 @@ window.QUESTIONS = [
       "Cung cấp mô hình tổ chức kinh tế kế hoạch hóa tập trung cho các nhà nước xã hội chủ nghĩa sau này"
     ],
     "correctIndex": 0,
-    "explain": "Ba phát minh khoa học tự nhiên này bác bỏ quan điểm duy tâm, siêu hình về sự bất biến của tự nhiên, tạo tiền đề khoa học trực tiếp cho sự ra đời của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử — nền tảng phương pháp luận của Chủ nghĩa xã hội khoa học.",
+    "explain": "Ba phát minh khoa học tự nhiên nửa đầu thế kỷ XIX đã bác bỏ quan điểm duy tâm về tự nhiên bất biến, tạo nền tảng khoa học cho chủ nghĩa duy vật biện chứng và duy vật lịch sử ra đời.",
     "id": 60,
     "chapter": "chuong1"
   },
@@ -849,7 +849,7 @@ window.QUESTIONS = [
       "Xây dựng thành công học thuyết về chuyên chính vô sản và liên minh công - nông trong cách mạng xã hội chủ nghĩa"
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa xã hội không tưởng phê phán có giá trị lịch sử lớn ở tinh thần phê phán gay gắt chế độ áp bức, bóc lột tư bản chủ nghĩa, thức tỉnh người lao động và đưa ra nhiều dự báo nhân văn về tổ chức sản xuất, phân phối và giải phóng con người trong xã hội mới.",
+    "explain": "Chủ nghĩa xã hội không tưởng phê phán để lại giá trị tích cực khi lên án mạnh mẽ chế độ áp bức tư bản, thức tỉnh người lao động và dự báo nhiều ý tưởng nhân văn về xã hội mới.",
     "id": 61,
     "chapter": "chuong1"
   },
@@ -877,7 +877,7 @@ window.QUESTIONS = [
       "Hăngri đơ Xanh Ximông"
     ],
     "correctIndex": 3,
-    "explain": "Hăngri đơ Xanh Ximông (1760–1825) đã nhận thấy sự đối lập giai cấp trong lịch sử xã hội và dự báo xã hội tương lai là \"chế độ thực nghiệp\", nơi mọi người đều lao động và nền sản xuất được quản lý có kế hoạch bởi các nhà công nghiệp và bác học.",
+    "explain": "Xanh Ximông (1760–1825) sớm nhận ra xung đột giai cấp trong lịch sử và hình dung xã hội tương lai là 'chế độ thực nghiệp', nơi mọi người đều lao động và sản xuất được quản lý có kế hoạch.",
     "id": 63,
     "chapter": "chuong1"
   },
@@ -891,7 +891,7 @@ window.QUESTIONS = [
       "Phong trào công nhân lúc bấy giờ đã giải quyết triệt để mâu thuẫn với giai cấp tư sản bằng con đường cải lương nghị trường"
     ],
     "correctIndex": 0,
-    "explain": "Do hoàn cảnh lịch sử đầu thế kỷ XIX, nền đại công nghiệp tư bản chủ nghĩa mới trong giai đoạn phát triển ban đầu và giai cấp công nhân chưa trưởng thành thành lực lượng chính trị độc lập, nên các nhà không tưởng không thể phát hiện ra lực lượng xã hội tiên phong để cải biến xã hội.",
+    "explain": "Đầu thế kỷ XIX, nền đại công nghiệp tư bản còn non trẻ và giai cấp công nhân chưa trưởng thành. Điều kiện khách quan ấy khiến các nhà không tưởng chưa nhận ra lực lượng cải tạo xã hội.",
     "id": 64,
     "chapter": "chuong1"
   },
@@ -905,7 +905,7 @@ window.QUESTIONS = [
       "Vì các nhà không tưởng phủ nhận hoàn toàn vai trò của giáo dục, đạo đức và tiến bộ khoa học đối với xã hội tương lai"
     ],
     "correctIndex": 1,
-    "explain": "V.I. Lênin chỉ rõ chủ nghĩa xã hội không tưởng đứng trên lập trường duy tâm lịch sử, không cắt nghĩa được bản chất chế độ làm thuê tư bản chủ nghĩa, không phát hiện ra quy luật vận động kinh tế của nó và không tìm thấy lực lượng xã hội có khả năng sáng tạo xã hội mới.",
+    "explain": "V.I. Lênin chỉ ra chủ nghĩa xã hội không tưởng bị hạn chế bởi tư duy duy tâm: không giải thích được bản chất chế độ làm thuê, quy luật của chủ nghĩa tư bản và lực lượng xây dựng xã hội mới.",
     "id": 65,
     "chapter": "chuong1"
   },
@@ -919,7 +919,7 @@ window.QUESTIONS = [
       "Chủ nghĩa hiện sinh và triết học phân tích ngôn ngữ hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Trong thời kỳ đầu hoạt động học thuật, C. Mác và Ph. Ăngghen đều là thành viên tích cực của phái Hêghen trẻ và chịu ảnh hưởng từ chủ nghĩa duy vật nhân bản của L. Phơbách trước khi phê phán, cải tạo chúng để sáng lập chủ nghĩa duy vật biện chứng và duy vật lịch sử.",
+    "explain": "Trước khi trở thành những người cộng sản, C. Mác và Ph. Ăngghen từng chịu ảnh hưởng sâu từ Triết học cổ điển Đức, nhất là phái Hêghen trẻ và chủ nghĩa duy vật của L. Phơbách.",
     "id": 66,
     "chapter": "chuong1"
   },
@@ -933,7 +933,7 @@ window.QUESTIONS = [
       "Trên phương diện kinh tế"
     ],
     "correctIndex": 3,
-    "explain": "Nếu chủ nghĩa duy vật lịch sử khẳng định sự thay thế hình thái kinh tế - xã hội trên phương diện triết học, thì Học thuyết giá trị thặng dư vạch trần bản chất bóc lột tư bản chủ nghĩa, khẳng định sự diệt vong không tránh khỏi của chủ nghĩa tư bản về phương diện kinh tế.",
+    "explain": "Học thuyết giá trị thặng dư vạch rõ bản chất bóc lột lao động không công của nhà tư bản, qua đó chứng minh về mặt kinh tế rằng chủ nghĩa tư bản tất yếu sẽ bị thay thế.",
     "id": 67,
     "chapter": "chuong1"
   },
@@ -947,7 +947,7 @@ window.QUESTIONS = [
       "Trên phương diện địa lý - dân cư"
     ],
     "correctIndex": 0,
-    "explain": "Học thuyết về sứ mệnh lịch sử của giai cấp công nhân đã khắc phục triệt để hạn chế của chủ nghĩa xã hội không tưởng, luận chứng và khẳng định về phương diện chính trị - xã hội sự diệt vong không tránh khỏi của chủ nghĩa tư bản và thắng lợi tất yếu của chủ nghĩa xã hội.",
+    "explain": "Học thuyết sứ mệnh lịch sử của giai cấp công nhân đã khắc phục hạn chế của chủ nghĩa xã hội không tưởng, chứng minh về mặt chính trị - xã hội tính tất yếu của thắng lợi xã hội chủ nghĩa.",
     "id": 68,
     "chapter": "chuong1"
   },
@@ -961,7 +961,7 @@ window.QUESTIONS = [
       "Ủy ban Trung ương Công xã Pari"
     ],
     "correctIndex": 1,
-    "explain": "Được sự ủy nhiệm của Đại hội lần thứ hai Đồng minh những người Cộng sản, C. Mác và Ph. Ăngghen đã soạn thảo và công bố \"Tuyên ngôn của Đảng Cộng sản\" vào tháng 2 năm 1848, đánh dấu sự ra đời chính thức của Chủ nghĩa xã hội khoa học.",
+    "explain": "Nhận sự ủy nhiệm từ Đại hội lần thứ hai Đồng minh những người Cộng sản, C. Mác và Ph. Ăngghen viết 'Tuyên ngôn của Đảng Cộng sản' (2/1848), chính thức khai sinh Chủ nghĩa xã hội khoa học.",
     "id": 69,
     "chapter": "chuong1"
   },
@@ -975,7 +975,7 @@ window.QUESTIONS = [
       "Giai cấp nông dân là lực lượng tiên phong duy nhất có khả năng lãnh đạo cuộc cách mạng xóa bỏ chế độ tư sản"
     ],
     "correctIndex": 2,
-    "explain": "Phân tích logic nội tại của mâu thuẫn giữa lực lượng sản xuất xã hội hóa với quan hệ sản xuất tư nhân tư bản chủ nghĩa, \"Tuyên ngôn của Đảng Cộng sản\" khẳng định sự sụp đổ của giai cấp tư sản và thắng lợi của giai cấp vô sản đều tất yếu như nhau.",
+    "explain": "Khi sản xuất ngày càng mang tính xã hội rộng lớn nhưng tư liệu vẫn thuộc sở hữu tư nhân, mâu thuẫn nội tại khiến giai cấp tư sản tất yếu sụp đổ và giai cấp vô sản tất yếu thắng lợi.",
     "id": 70,
     "chapter": "chuong1"
   },
@@ -989,7 +989,7 @@ window.QUESTIONS = [
       "Tổ chức ra chính đảng cách mạng của mình — Đảng Cộng sản"
     ],
     "correctIndex": 3,
-    "explain": "Một trong những luận điểm cốt lõi của \"Tuyên ngôn của Đảng Cộng sản\" là cuộc đấu tranh của giai cấp công nhân chỉ có thể đi đến thắng lợi khi giai cấp công nhân tổ chức ra chính đảng tiên phong của mình, hình thành từ sự kết hợp giữa phong trào công nhân và lý luận khoa học.",
+    "explain": "Tuyên ngôn của Đảng Cộng sản khẳng định giai cấp công nhân chỉ có thể thắng lợi khi thành lập chính đảng tiên phong của riêng mình, kết hợp phong trào công nhân với lý luận khoa học.",
     "id": 71,
     "chapter": "chuong1"
   },
@@ -1003,7 +1003,7 @@ window.QUESTIONS = [
       "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản"
     ],
     "correctIndex": 0,
-    "explain": "Tổng kết thực tiễn cao trào cách mạng 1848–1851 ở Pháp qua các tác phẩm như \"Đấu tranh giai cấp ở Pháp\" và \"Ngày 18 tháng Sương mù của Lui Bônapáctơ\" (1852), C. Mác chỉ ra rằng tất cả các cuộc cách mạng trước đó chỉ hoàn thiện bộ máy nhà nước cũ, còn cách mạng vô sản phải đập tan nó.",
+    "explain": "Qua 'Ngày 18 tháng Sương mù của Lui Bônapáctơ' (1852), C. Mác tổng kết cách mạng Pháp 1848–1851 và kết luận: cách mạng vô sản không giữ lại mà phải đập tan bộ máy nhà nước tư sản.",
     "id": 72,
     "chapter": "chuong1"
   },
@@ -1017,7 +1017,7 @@ window.QUESTIONS = [
       "Trao quyền lãnh đạo giai đoạn đầu của cách mạng xã hội chủ nghĩa cho giai cấp tiểu tư sản trí thức"
     ],
     "correctIndex": 1,
-    "explain": "Rút kinh nghiệm từ thất bại của cách mạng 1848–1851 khi công nhân đơn độc không có sự ủng hộ của nông dân, C. Mác và Ph. Ăngghen khẳng định xây dựng khối liên minh giữa giai cấp công nhân và giai cấp nông dân là điều kiện tiên quyết bảo đảm thắng lợi của cách mạng vô sản.",
+    "explain": "Thất bại của cách mạng 1848–1851 cho thấy công nhân đấu tranh đơn độc rất khó thành công. Từ đó, C. Mác và Ph. Ăngghen nhấn mạnh liên minh công - nông là điều kiện tiên quyết của thắng lợi.",
     "id": 73,
     "chapter": "chuong1"
   },
@@ -1031,7 +1031,7 @@ window.QUESTIONS = [
       "Công xã Pari chứng minh cách mạng vô sản chỉ nên đấu tranh kinh tế, không cần giành chính quyền nhà nước"
     ],
     "correctIndex": 2,
-    "explain": "Phân tích kinh nghiệm 72 ngày tồn tại của Công xã Pari trong \"Nội chiến ở Pháp\" (1871), C. Mác khẳng định Công xã Pari chính là hình thái chính trị được tìm thấy để thực hiện sự giải phóng lao động về mặt kinh tế — nhà nước kiểu mới đầu tiên của giai cấp công nhân.",
+    "explain": "Trong 'Nội chiến ở Pháp' (1871), C. Mác đánh giá Công xã Pari là mô hình nhà nước kiểu mới đầu tiên của giai cấp công nhân, thay thế cho bộ máy nhà nước tư sản đã bị đập tan.",
     "id": 74,
     "chapter": "chuong1"
   },
@@ -1045,7 +1045,7 @@ window.QUESTIONS = [
       "Việc vận dụng những nguyên lý cơ bản bất cứ lúc nào và bất cứ ở đâu cũng phải tùy theo hoàn cảnh lịch sử đương thời"
     ],
     "correctIndex": 3,
-    "explain": "C. Mác và Ph. Ăngghen luôn chống chủ nghĩa giáo điều, nhấn mạnh trong Lời tựa năm 1872 rằng học thuyết của các ông là kim chỉ nam cho hành động nên việc vận dụng các nguyên lý cơ bản phải linh hoạt, sáng tạo tùy theo điều kiện lịch sử cụ thể.",
+    "explain": "Trong Lời tựa bản tiếng Đức năm 1872, C. Mác và Ph. Ăngghen nhắc nhở học thuyết của các ông không phải giáo điều cứng nhắc, mà cần vận dụng linh hoạt theo từng hoàn cảnh lịch sử cụ thể.",
     "id": 75,
     "chapter": "chuong1"
   },
@@ -1073,7 +1073,7 @@ window.QUESTIONS = [
       "Phương pháp phân loại các tầng lớp tiểu tư sản ở các nước thuộc địa châu Á"
     ],
     "correctIndex": 1,
-    "explain": "Viết ngay trước Cách mạng Tháng Mười Nga, \"Nhà nước và cách mạng\" (1917) bảo vệ và phát triển toàn diện học thuyết Mác về nhà nước, chuyên chính vô sản, dân chủ xã hội chủ nghĩa và bước chuyển từ chủ nghĩa xã hội lên chủ nghĩa cộng sản.",
+    "explain": "Viết trước Cách mạng Tháng Mười, 'Nhà nước và cách mạng' (1917) của V.I. Lênin phát triển toàn diện lý luận về bản chất nhà nước, chuyên chính vô sản, dân chủ và hai giai đoạn cộng sản.",
     "id": 77,
     "chapter": "chuong1"
   },
@@ -1087,7 +1087,7 @@ window.QUESTIONS = [
       "Đóng cửa hoàn toàn nền kinh tế quốc gia, tuyệt đối không giao thương với các nước tư bản chủ nghĩa"
     ],
     "correctIndex": 2,
-    "explain": "V.I. Lênin nhấn mạnh chuyên chính vô sản là hình thức nhà nước mới không chỉ thực hiện chức năng trấn áp sự phản kháng của giai cấp bóc lột, mà điều chủ yếu nhất là tính tổ chức, kỷ luật và khả năng xây dựng nền sản xuất mới đạt năng suất lao động cao hơn chủ nghĩa tư bản.",
+    "explain": "V.I. Lênin khẳng định chuyên chính vô sản không chỉ để trấn áp phản kháng; mặt căn bản nhất là tổ chức kỷ luật lao động và xây dựng nền sản xuất có năng suất cao hơn chủ nghĩa tư bản.",
     "id": 78,
     "chapter": "chuong1"
   },
@@ -1101,7 +1101,7 @@ window.QUESTIONS = [
       "Thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội trên phạm vi toàn thế giới, mở đầu bằng Cách mạng Tháng Mười Nga"
     ],
     "correctIndex": 3,
-    "explain": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế tháng 11/1957 (và tiếp tục khẳng định tại Hội nghị tháng 11/1960) đã khái quát thời đại hiện nay là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội trên phạm vi toàn thế giới, mở đầu bằng Cách mạng Tháng Mười Nga năm 1917.",
+    "explain": "Hội nghị các Đảng Cộng sản quốc tế tại Mátxcơva (11/1957) xác định đặc trưng bao trùm của thời đại hiện nay là quá độ lên chủ nghĩa xã hội trên toàn cầu, mở đầu từ Cách mạng Tháng Mười Nga.",
     "id": 79,
     "chapter": "chuong1"
   },
@@ -1115,7 +1115,7 @@ window.QUESTIONS = [
       "Ưu tiên đổi mới văn hóa và đối ngoại trước, tạm gác việc chuyển đổi cơ chế quản lý kinh tế sang giai đoạn sau"
     ],
     "correctIndex": 0,
-    "explain": "Đảng Cộng sản Việt Nam đã rút ra bài học lý luận sâu sắc từ thực tiễn đổi mới là phải kết hợp chặt chẽ ngay từ đầu đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trung tâm và từng bước đổi mới chính trị vững chắc, tránh sai lầm mất ổn định chính trị như ở Liên Xô và Đông Âu.",
+    "explain": "Bài học lớn từ công cuộc đổi mới từ 1986 ở Việt Nam là gắn chặt đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trung tâm và đổi mới chính trị vững chắc để giữ ổn định.",
     "id": 80,
     "chapter": "chuong1"
   },
@@ -1129,7 +1129,7 @@ window.QUESTIONS = [
       "Tổng hợp các nghi lễ văn hóa truyền thống nhằm bảo tồn nguyên trạng mọi phong tục của xã hội cũ"
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa xã hội khoa học có chức năng trực tiếp là giác ngộ và hướng dẫn giai cấp công nhân thực hiện sứ mệnh lịch sử qua ba thời kỳ: đấu tranh lật đổ chủ nghĩa tư bản, cải tạo xã hội cũ xây dựng chủ nghĩa xã hội, và tiến tới chủ nghĩa cộng sản.",
+    "explain": "Chức năng cốt lõi của Chủ nghĩa xã hội khoa học là giác ngộ, hướng dẫn giai cấp công nhân hoàn thành sứ mệnh lịch sử qua ba thời kỳ: giành chính quyền, xây dựng chủ nghĩa xã hội và cộng sản.",
     "id": 81,
     "chapter": "chuong1"
   },
@@ -1157,7 +1157,7 @@ window.QUESTIONS = [
       "Làm sáng tỏ những điểm tương đồng và khác biệt về chính trị - xã hội giữa phương thức sản xuất tư bản chủ nghĩa và xã hội chủ nghĩa cũng như giữa các mô hình xã hội chủ nghĩa"
     ],
     "correctIndex": 3,
-    "explain": "Phương pháp so sánh giúp đối chiếu, làm rõ những điểm giống và khác nhau trên phương diện chính trị - xã hội giữa chủ nghĩa tư bản với chủ nghĩa xã hội, giữa các mô hình và giai đoạn phát triển của chủ nghĩa xã hội hiện thực.",
+    "explain": "Phương pháp so sánh giúp đối chiếu những nét giống và khác nhau về chính trị - xã hội giữa chủ nghĩa tư bản với chủ nghĩa xã hội, cũng như giữa các mô hình xã hội chủ nghĩa trong thực tiễn.",
     "id": 83,
     "chapter": "chuong1"
   },
@@ -1171,7 +1171,7 @@ window.QUESTIONS = [
       "Áp dụng mô hình phân lập quyền lực nhà nước kiểu phương Tây"
     ],
     "correctIndex": 2,
-    "explain": "Tổng kết thực tiễn đổi mới từ năm 1986 đến Đại hội XIII, Đảng Cộng sản Việt Nam khẳng định giữ vững và tăng cường vai trò lãnh đạo của Đảng là nhân tố hàng đầu quyết định mọi thắng lợi của sự nghiệp xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa.",
+    "explain": "Qua hơn 35 năm đổi mới, Đảng ta khẳng định giữ vững và tăng cường vai trò lãnh đạo của Đảng Cộng sản Việt Nam là nhân tố hàng đầu quyết định mọi thắng lợi của sự nghiệp cách mạng.",
     "id": 84,
     "chapter": "chuong1"
   },
@@ -1298,7 +1298,7 @@ window.QUESTIONS = [
       "D. Thứ yếu, phụ thuộc vào mâu thuẫn giữa tư sản và địa chủ"
     ],
     "correctIndex": 2,
-    "explain": "Giai cấp tư sản chiếm đoạt giá trị thặng dư do giai cấp công nhân tạo ra, vì vậy mâu thuẫn giữa hai giai cấp là mâu thuẫn đối kháng trực tiếp về lợi ích kinh tế và chính trị, không thể điều hòa triệt để trong khuôn khổ tư bản chủ nghĩa.",
+    "explain": "Vì giai cấp tư sản chiếm đoạt phần giá trị thặng dư do công nhân làm ra, mâu thuẫn giữa hai giai cấp mang tính đối kháng trực tiếp về lợi ích và không thể điều hòa trong lòng chủ nghĩa tư bản.",
     "chapter": "chuong2"
   },
   {
@@ -1326,7 +1326,7 @@ window.QUESTIONS = [
       "D. Xây dựng xã hội mới - xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa"
     ],
     "correctIndex": 2,
-    "explain": "Sứ mệnh lịch sử của giai cấp công nhân không chỉ giải phóng riêng mình mà phải giải phóng đồng thời nhân dân lao động và toàn thể nhân loại; giai cấp công nhân chỉ có thể tự giải phóng khi giải phóng toàn xã hội khỏi áp bức, bóc lột.",
+    "explain": "Giai cấp công nhân không chỉ đấu tranh cho riêng mình; họ chỉ có thể tự giải phóng hoàn toàn khi đồng thời giải phóng nhân dân lao động và toàn nhân loại khỏi mọi chế độ áp bức, bóc lột.",
     "chapter": "chuong2"
   },
   {
@@ -1354,7 +1354,7 @@ window.QUESTIONS = [
       "D. Chỉ cải cách từng phần về phúc lợi xã hội trong khuôn khổ chế độ tư bản chủ nghĩa"
     ],
     "correctIndex": 0,
-    "explain": "Xóa bỏ hình thái kinh tế - xã hội tư bản chủ nghĩa là phủ định biện chứng: xóa bỏ quan hệ sản xuất chiếm hữu tư nhân bóc lột, đồng thời kế thừa có chọn lọc lực lượng sản xuất hiện đại và thành tựu khoa học kỹ thuật của nhân loại.",
+    "explain": "Xóa bỏ chủ nghĩa tư bản mang tính phủ định biện chứng: loại bỏ quan hệ sản xuất bóc lột, nhưng vẫn kế thừa có chọn lọc lực lượng sản xuất hiện đại và thành tựu khoa học - công nghệ.",
     "chapter": "chuong2"
   },
   {
@@ -1466,7 +1466,7 @@ window.QUESTIONS = [
       "D. Sự chủ động liên minh với các giai cấp, tầng lớp lao động khác"
     ],
     "correctIndex": 0,
-    "explain": "Việc giai cấp công nhân gắn liền với lực lượng sản xuất tiên tiến của nền đại công nghiệp là điều kiện khách quan quy định sứ mệnh lịch sử của họ; sự phát triển bản thân giai cấp, Đảng Cộng sản và liên minh thuộc điều kiện chủ quan.",
+    "explain": "Gắn với lực lượng sản xuất tiên tiến là điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân. Còn Đảng Cộng sản, liên minh hay sự tự lớn mạnh thuộc điều kiện chủ quan.",
     "chapter": "chuong2"
   },
   {
@@ -1480,7 +1480,7 @@ window.QUESTIONS = [
       "D. Không có tinh thần yêu nước và truyền thống đấu tranh cách mạng"
     ],
     "correctIndex": 2,
-    "explain": "Giai cấp nông dân gắn với phương thức sản xuất nhỏ, phân tán, lạc hậu chứ không đại diện cho phương thức sản xuất tiên tiến của xã hội hiện đại, nên họ không thể đảm nhận vai trò lãnh đạo và sứ mệnh lịch sử như giai cấp công nhân.",
+    "explain": "Nông dân gắn với phương thức sản xuất nhỏ lẻ, phân tán chứ không đại diện cho nền sản xuất công nghiệp tiên tiến, nên không thể giữ vai trò lãnh đạo và gánh vác sứ mệnh lịch sử toàn xã hội.",
     "chapter": "chuong2"
   },
   {
@@ -1676,7 +1676,7 @@ window.QUESTIONS = [
       "D. Tạo ra lượng giá trị thặng dư ngày càng lớn cho nhà tư bản"
     ],
     "correctIndex": 2,
-    "explain": "Công nhân tri thức có trình độ cao và tạo ra lượng giá trị thặng dư lớn hơn rất nhiều cho nhà tư bản, do đó tỷ suất và mức độ bị bóc lột giá trị thặng dư không hề ít hơn mà thậm chí còn lớn và tinh vi hơn công nhân truyền thống.",
+    "explain": "Công nhân tri thức có chuyên môn cao, tạo ra lượng giá trị thặng dư rất lớn cho chủ tư bản. Vì vậy họ không bị bóc lột ít hơn mà thực tế còn bị bóc lột với mức độ cao và tinh vi hơn.",
     "chapter": "chuong2"
   },
   {
@@ -1732,7 +1732,7 @@ window.QUESTIONS = [
       "D. Được chính quyền thực dân Pháp cho phép tự do thành lập các nghiệp đoàn chính trị"
     ],
     "correctIndex": 2,
-    "explain": "Tuy số lượng ban đầu còn ít, giai cấp công nhân Việt Nam sớm trở thành lực lượng chính trị độc lập và nắm quyền lãnh đạo cách mạng nhờ sớm tiếp thu chủ nghĩa Mác - Lênin và thành lập chính đảng cách mạng chân chính là Đảng Cộng sản Việt Nam.",
+    "explain": "Dù số lượng ban đầu ít ỏi, giai cấp công nhân Việt Nam sớm giữ vai trò lãnh đạo cách mạng nhờ kịp thời tiếp thu chủ nghĩa Mác - Lênin và xây dựng được Đảng Cộng sản Việt Nam thực sự cách mạng.",
     "chapter": "chuong2"
   },
   {
@@ -1788,7 +1788,7 @@ window.QUESTIONS = [
       "D. Dù một bộ phận công nhân có cổ phần và đời sống vật chất được nâng cao, tỷ lệ sở hữu vẫn rất nhỏ nên quyền định đoạt quá trình sản xuất và phân phối lợi nhuận vẫn thuộc về giai cấp tư sản."
     ],
     "correctIndex": 3,
-    "explain": "Theo Giáo trình CNXHKH (2021), xu hướng 'trung lưu hóa' tăng nhanh ở các nước tư bản phát triển nhưng về thực chất công nhân không nắm quyền chi phối tư liệu sản xuất chủ yếu, vẫn là người làm thuê và bị bóc lột giá trị thặng dư.",
+    "explain": "Dù một bộ phận công nhân ở nước tư bản có mua cổ phần và sống khá giả hơn, tỷ lệ sở hữu đó quá nhỏ để chi phối sản xuất. Thực chất họ vẫn là người làm thuê và bị bóc lột giá trị thặng dư.",
     "chapter": "chuong2"
   },
   {
@@ -1830,7 +1830,7 @@ window.QUESTIONS = [
       "D. Lợi nhuận tối đa, tiêu dùng cá nhân, độc quyền và biệt lập."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình CNXHKH (Bộ GD&ĐT, 2021), thực hiện sứ mệnh lịch sử trên lĩnh vực văn hóa, tư tưởng đòi hỏi giai cấp công nhân xây dựng hệ giá trị mới gồm: lao động, công bằng, dân chủ, bình đẳng và tự do.",
+    "explain": "Trên phương diện văn hóa - tư tưởng, giai cấp công nhân hướng tới xây dựng hệ giá trị mới tiến bộ gồm năm trụ cột: lao động, công bằng, dân chủ, bình đẳng và tự do.",
     "chapter": "chuong2"
   },
   {
@@ -1844,7 +1844,7 @@ window.QUESTIONS = [
       "D. Vì giai cấp công nhân chỉ đấu tranh để đòi tăng lương và giảm giờ làm."
     ],
     "correctIndex": 1,
-    "explain": "Do địa vị kinh tế - xã hội không có tư liệu sản xuất, bị bóc lột trực tiếp và có lợi ích cơ bản thống nhất với đại đa số nhân dân lao động, giai cấp công nhân chỉ có thể tự giải phóng mình nếu đồng thời giải phóng toàn xã hội khỏi mọi chế độ áp bức bóc lột.",
+    "explain": "Vì không nắm tư liệu sản xuất, bị bóc lột trực tiếp và có lợi ích thống nhất với nhân dân lao động, giai cấp công nhân đấu tranh triệt để nhất để xóa bỏ tận gốc chế độ tư hữu tư bản.",
     "chapter": "chuong2"
   },
   {
@@ -1886,7 +1886,7 @@ window.QUESTIONS = [
       "D. Sự liên minh giai cấp giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác."
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình CNXHKH (2021) chỉ rõ 3 điều kiện chủ quan: sự phát triển của bản thân GCCN; Đảng Cộng sản là nhân tố chủ quan quan trọng nhất; và sự liên minh giai cấp giữa GCCN với nông dân và các tầng lớp lao động khác.",
+    "explain": "Ba điều kiện chủ quan để hoàn thành sứ mệnh lịch sử gồm: bản thân giai cấp công nhân lớn mạnh, sự lãnh đạo của Đảng Cộng sản và khối liên minh chặt chẽ với nông dân cùng các tầng lớp lao động.",
     "chapter": "chuong2"
   },
   {
@@ -1914,7 +1914,7 @@ window.QUESTIONS = [
       "D. Thực hiện ngay lập tức công hữu hóa toàn bộ tư liệu sản xuất trong vòng một năm."
     ],
     "correctIndex": 1,
-    "explain": "Ở các nước TBCN hiện nay, mục tiêu đấu tranh trực tiếp của giai cấp công nhân và nhân dân lao động là chống bất công và bất bình đẳng xã hội; mục tiêu lâu dài là giành chính quyền về tay giai cấp công nhân và nhân dân lao động.",
+    "explain": "Ở các nước tư bản hiện nay, công nhân và người lao động đấu tranh trước mắt để chống bất công, bảo vệ quyền dân sinh, dân chủ; còn mục tiêu lâu dài là giành chính quyền về tay mình.",
     "chapter": "chuong2"
   },
   {
@@ -1942,7 +1942,7 @@ window.QUESTIONS = [
       "D. Những người lao động chân tay và trí óc, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp."
     ],
     "correctIndex": 3,
-    "explain": "Nghị quyết 20-NQ/TW (Hội nghị Trung ương 6 khóa X, 2008) định nghĩa rõ giai cấp công nhân Việt Nam bao gồm cả lao động chân tay và trí óc, làm công hưởng lương trong sản xuất kinh doanh, dịch vụ công nghiệp hoặc có tính chất công nghiệp.",
+    "explain": "Hội nghị Trung ương 6 khóa X (2008) xác định giai cấp công nhân Việt Nam gồm cả lao động chân tay và trí óc, làm công hưởng lương trong các ngành công nghiệp hoặc mang tính chất công nghiệp.",
     "chapter": "chuong2"
   },
   {
@@ -1984,7 +1984,7 @@ window.QUESTIONS = [
       "D. Đội ngũ lao động tự do chưa qua đào tạo nghề."
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình CNXHKH (2021) khẳng định: giai cấp công nhân Việt Nam hiện nay có mặt trong mọi thành phần kinh tế, trong đó đội ngũ công nhân ở khu vực kinh tế nhà nước là tiêu biểu, đóng vai trò nòng cốt, chủ đạo.",
+    "explain": "Giai cấp công nhân Việt Nam hiện nay có mặt ở mọi thành phần kinh tế, nhưng đội ngũ công nhân trong khu vực kinh tế nhà nước vẫn giữ vị trí tiêu biểu, đóng vai trò nòng cốt và chủ đạo.",
     "chapter": "chuong2"
   },
   {
@@ -1998,7 +1998,7 @@ window.QUESTIONS = [
       "D. Tách rời quá trình phát triển kinh tế trong nước khỏi tiến trình hội nhập kinh tế quốc tế."
     ],
     "correctIndex": 0,
-    "explain": "Về kinh tế, giai cấp công nhân Việt Nam là nguồn nhân lực chủ yếu phát triển kinh tế thị trường định hướng XHCN, đi đầu trong CNH, HĐH gắn với kinh tế tri thức, bảo vệ tài nguyên, môi trường và củng cố liên minh công - nông - trí thức.",
+    "explain": "Về kinh tế, công nhân Việt Nam đi đầu trong công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức, bảo vệ môi trường và giữ vai trò nòng cốt trong khối liên minh công - nông - trí thức.",
     "chapter": "chuong2"
   },
   {
@@ -2012,7 +2012,7 @@ window.QUESTIONS = [
       "D. Là trách nhiệm của cả hệ thống chính trị, của toàn xã hội và sự nỗ lực vươn lên của bản thân mỗi người công nhân, sự tham gia đóng góp tích cực của người sử dụng lao động."
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình CNXHKH (2021) nhấn mạnh một trong năm giải pháp chủ yếu: xây dựng giai cấp công nhân lớn mạnh là trách nhiệm của cả hệ thống chính trị, toàn xã hội và nỗ lực của bản thân mỗi người công nhân cùng sự tham gia của người sử dụng lao động.",
+    "explain": "Xây dựng giai cấp công nhân lớn mạnh là trách nhiệm chung của cả hệ thống chính trị, toàn xã hội, người sử dụng lao động và đòi hỏi nỗ lực tự vươn lên của chính mỗi người công nhân.",
     "chapter": "chuong2"
   },
   {
@@ -2025,7 +2025,7 @@ window.QUESTIONS = [
       "Giai cấp công dân tự do, tầng lớp trung lưu thành thị và người lao động tự do phi chính thức"
     ],
     "correctIndex": 0,
-    "explain": "C. Mác và Ph. Ăngghen sử dụng nhiều cụm từ đồng nghĩa như giai cấp vô sản, giai cấp vô sản hiện đại, giai cấp công nhân đại công nghiệp để chỉ cùng một giai cấp ra đời và phát triển gắn liền với nền đại công nghiệp tư bản chủ nghĩa.",
+    "explain": "C. Mác và Ph. Ăngghen dùng nhiều tên gọi đồng nghĩa như giai cấp vô sản, vô sản hiện đại hay công nhân đại công nghiệp để nhấn mạnh giai cấp này sinh ra và gắn bó chặt với nền đại công nghiệp.",
     "id": 145,
     "chapter": "chuong2"
   },
@@ -2039,7 +2039,7 @@ window.QUESTIONS = [
       "Vì giai cấp tư sản chủ động đào tạo giai cấp công nhân để chuyển giao quyền lãnh đạo chính trị trong tương lai"
     ],
     "correctIndex": 1,
-    "explain": "Nền đại công nghiệp cơ khí tạo ra phương thức lao động công nghiệp tập trung với máy móc hiện đại, trực tiếp sản sinh và rèn luyện giai cấp công nhân với tư cách là lực lượng sản xuất cơ bản, chủ thể của quá trình sản xuất vật chất hiện đại.",
+    "explain": "Nền đại công nghiệp cơ khí với máy móc và dây chuyền tập trung trực tiếp sản sinh, rèn luyện giai cấp công nhân, biến họ thành chủ thể của nền sản xuất vật chất hiện đại.",
     "id": 146,
     "chapter": "chuong2"
   },
@@ -2053,7 +2053,7 @@ window.QUESTIONS = [
       "Tầng lớp trí thức hành chính tư sản"
     ],
     "correctIndex": 2,
-    "explain": "C. Mác và Ph. Ăngghen chỉ ra rằng giai cấp tư sản càng mở rộng sản xuất đại công nghiệp thì càng làm tăng số lượng, sự tập trung và sức mạnh đấu tranh của giai cấp công nhân — lực lượng xã hội tất yếu sẽ xóa bỏ chủ nghĩa tư bản.",
+    "explain": "Giai cấp tư sản càng mở rộng sản xuất công nghiệp thì càng làm tăng số lượng, sự tập trung và sức mạnh đấu tranh của giai cấp công nhân — chính lực lượng sẽ chấm dứt chế độ tư bản.",
     "id": 147,
     "chapter": "chuong2"
   },
@@ -2067,7 +2067,7 @@ window.QUESTIONS = [
       "Tính tổ chức, kỷ luật lao động cao, tinh thần hợp tác và tâm lý lao động công nghiệp"
     ],
     "correctIndex": 3,
-    "explain": "Dây chuyền sản xuất công nghiệp tập trung và phân công lao động chặt chẽ tôi luyện cho giai cấp công nhân tính tổ chức, kỷ luật lao động cao, tinh thần hợp tác và tâm lý lao động công nghiệp — những phẩm chất vượt trội so với các giai cấp lao động khác.",
+    "explain": "Môi trường dây chuyền máy móc hiện đại và phân công chặt chẽ rèn luyện cho giai cấp công nhân tính tổ chức, kỷ luật cao, tinh thần hợp tác và tác phong công nghiệp vượt trội.",
     "id": 148,
     "chapter": "chuong2"
   },
@@ -2095,7 +2095,7 @@ window.QUESTIONS = [
       "Phát triển độc quyền khu vực kinh tế tư nhân tư bản chủ nghĩa làm nền tảng chi phối toàn nền kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Tại các nước quá độ gián tiếp lên chủ nghĩa xã hội, giai cấp công nhân phải đóng vai trò nòng cốt giải phóng lực lượng sản xuất, đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức để tạo tiền đề vật chất - kỹ thuật cho chủ nghĩa xã hội.",
+    "explain": "Ở các nước đi lên chủ nghĩa xã hội bỏ qua chế độ tư bản, công nhân đóng vai trò nòng cốt giải phóng lực lượng sản xuất, đẩy mạnh công nghiệp hóa, hiện đại hóa để xây dựng nền tảng vật chất.",
     "id": 150,
     "chapter": "chuong2"
   },
@@ -2109,7 +2109,7 @@ window.QUESTIONS = [
       "Tăng cường mức độ tập trung tư bản vào tay các tập đoàn tài chính độc quyền"
     ],
     "correctIndex": 2,
-    "explain": "Tính chất xã hội hóa ngày càng cao của lực lượng sản xuất hiện đại tất yếu đòi hỏi một quan hệ sản xuất mới dựa trên chế độ công hữu về những tư liệu sản xuất chủ yếu để giải quyết tận gốc mâu thuẫn cơ bản của chủ nghĩa tư bản.",
+    "explain": "Khi lực lượng sản xuất hiện đại mang tính xã hội hóa ngày càng cao, việc xây dựng chế độ công hữu về tư liệu sản xuất chủ yếu là tất yếu nhằm giải quyết mâu thuẫn cốt lõi của chủ nghĩa tư bản.",
     "id": 151,
     "chapter": "chuong2"
   },
@@ -2123,7 +2123,7 @@ window.QUESTIONS = [
       "Giai cấp công nhân không thể tự giải phóng mình nếu không đồng thời giải phóng toàn xã hội khỏi mọi áp bức, bóc lột và phân chia giai cấp"
     ],
     "correctIndex": 3,
-    "explain": "Khác với mọi giai cấp thống trị trước đó chỉ thay thế chế độ bóc lột này bằng chế độ bóc lột khác, giai cấp công nhân giải phóng chính mình gắn liền với giải phóng nhân dân lao động và toàn nhân loại khỏi mọi chế độ áp bức, bóc lột.",
+    "explain": "Các giai cấp thống trị trước đây chỉ thay kiểu bóc lột này bằng kiểu khác. Riêng giai cấp công nhân chỉ tự giải phóng trọn vẹn khi đồng thời xóa bỏ áp bức, bóc lột cho toàn nhân loại.",
     "id": 152,
     "chapter": "chuong2"
   },
@@ -2137,7 +2137,7 @@ window.QUESTIONS = [
       "Khôi phục toàn bộ hệ thống lễ giáo và chuẩn mực đạo đức phong kiến làm nền tảng tinh thần của xã hội mới"
     ],
     "correctIndex": 0,
-    "explain": "Thực hiện sứ mệnh lịch sử trên lĩnh vực văn hóa, tư tưởng đòi hỏi giai cấp công nhân kiên quyết đấu tranh xóa bỏ ý thức hệ tư sản và tàn dư tư tưởng cũ, xác lập vị trí chủ đạo của chủ nghĩa Mác - Lênin và xây dựng con người mới xã hội chủ nghĩa.",
+    "explain": "Về văn hóa - tư tưởng, nhiệm vụ cốt lõi của giai cấp công nhân là gạt bỏ tàn dư tư tưởng lạc hậu, ý thức hệ tư sản và đưa chủ nghĩa Mác - Lênin giữ vai trò chủ đạo trong đời sống tinh thần.",
     "id": 153,
     "chapter": "chuong2"
   },
@@ -2151,7 +2151,7 @@ window.QUESTIONS = [
       "Giai cấp công nhân nắm giữ quyền điều hành trực tiếp các cơ quan lập pháp và hành pháp ngay trong chế độ tư bản"
     ],
     "correctIndex": 1,
-    "explain": "Về địa vị kinh tế, giai cấp công nhân đại diện cho lực lượng sản xuất tiên tiến có trình độ xã hội hóa cao, là lực lượng trực tiếp tạo ra của cải vật chất chủ yếu cho xã hội và quyết định phá vỡ quan hệ sản xuất tư nhân tư bản chủ nghĩa.",
+    "explain": "Về địa vị kinh tế, giai cấp công nhân gắn liền với nền đại công nghiệp, đại diện cho lực lượng sản xuất tiên tiến nhất và trực tiếp làm ra phần lớn của cải vật chất cho xã hội.",
     "id": 154,
     "chapter": "chuong2"
   },
@@ -2165,7 +2165,7 @@ window.QUESTIONS = [
       "Vì giai cấp công nhân không có bất kỳ mối liên hệ nào với quá trình phân công lao động xã hội hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Do không sở hữu tư liệu sản xuất chủ yếu và có lợi ích cơ bản đối lập trực tiếp với giai cấp tư sản nhưng thống nhất với lợi ích của nhân dân lao động, giai cấp công nhân có cơ sở khách quan để quy tụ, đoàn kết và lãnh đạo đông đảo quần chúng cách mạng.",
+    "explain": "Không sở hữu tư liệu sản xuất chủ yếu và có lợi ích cơ bản hài hòa với đại đa số người lao động, giai cấp công nhân có nền tảng khách quan vững chắc để đoàn kết, lãnh đạo đông đảo quần chúng.",
     "id": 155,
     "chapter": "chuong2"
   },
@@ -2179,7 +2179,7 @@ window.QUESTIONS = [
       "Trình độ trưởng thành về ý thức chính trị của giai cấp cách mạng cùng năng lực làm chủ khoa học - kỹ thuật và công nghệ hiện đại"
     ],
     "correctIndex": 3,
-    "explain": "Chất lượng của giai cấp công nhân được đo lường trước hết bằng sự trưởng thành về giác ngộ chính trị — tự giác nhận thức vai trò lịch sử của mình — kết hợp với trình độ học vấn, chuyên môn và năng lực làm chủ khoa học - công nghệ hiện đại.",
+    "explain": "Chất lượng của giai cấp công nhân thể hiện trước hết ở sự trưởng thành về ý thức chính trị — hiểu rõ sứ mệnh của mình — đi đôi với trình độ chuyên môn và năng lực làm chủ công nghệ hiện đại.",
     "id": 156,
     "chapter": "chuong2"
   },
@@ -2193,7 +2193,7 @@ window.QUESTIONS = [
       "Tăng thời gian lao động giản đơn và giảm tỷ trọng đào tạo nghề kỹ thuật cao trong lực lượng lao động"
     ],
     "correctIndex": 0,
-    "explain": "Chủ nghĩa Mác - Lênin chỉ rõ hai biện pháp căn bản để phát triển giai cấp công nhân là đẩy mạnh phát triển công nghiệp (tiền đề thực tiễn tuyệt đối cần thiết) và xây dựng sự trưởng thành của Đảng Cộng sản (hạt nhân chính trị lãnh đạo giai cấp).",
+    "explain": "Để phát triển giai cấp công nhân cả lượng và chất, cần hai giải pháp gốc: đẩy mạnh sản xuất công nghiệp làm nền tảng thực tiễn và xây dựng Đảng Cộng sản vững mạnh làm hạt nhân lãnh đạo.",
     "id": 157,
     "chapter": "chuong2"
   },
@@ -2207,7 +2207,7 @@ window.QUESTIONS = [
       "Kết thúc hoàn toàn nhu cầu liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức"
     ],
     "correctIndex": 1,
-    "explain": "Khi thành lập được chính đảng tiên phong của mình là Đảng Cộng sản, giai cấp công nhân đạt đến sự trưởng thành vượt bậc về chính trị, tự giác nhận thức sứ mệnh lịch sử và chuyển từ đấu tranh tự phát sang đấu tranh tự giác có tổ chức.",
+    "explain": "Khi thành lập được Đảng Cộng sản, giai cấp công nhân bước sang trình độ trưởng thành mới: tự giác nhận thức vai trò lịch sử và chuyển từ đấu tranh tự phát sang đấu tranh tự giác có tổ chức.",
     "id": 158,
     "chapter": "chuong2"
   },
@@ -2221,7 +2221,7 @@ window.QUESTIONS = [
       "Giai cấp công nhân hiện nay không có sự phân hóa về ngành nghề và thu nhập giữa các lĩnh vực sản xuất"
     ],
     "correctIndex": 2,
-    "explain": "Dù có nhiều biến đổi mới, giai cấp công nhân hiện nay vẫn giữ bản chất là lực lượng sản xuất hàng đầu của xã hội hiện đại, trực tiếp sản xuất ra của cải vật chất chủ yếu và vẫn chịu sự bóc lột giá trị thặng dư trong các nước tư bản chủ nghĩa.",
+    "explain": "Dù diện mạo nghề nghiệp thay đổi nhiều so với thế kỷ XIX, công nhân ngày nay vẫn là lực lượng sản xuất hàng đầu của xã hội hiện đại và vẫn bị bóc lột giá trị thặng dư dưới chế độ tư bản.",
     "id": 159,
     "chapter": "chuong2"
   },
@@ -2249,7 +2249,7 @@ window.QUESTIONS = [
       "Xu hướng thu hẹp hệ thống giáo dục đại học và đào tạo nghề trên phạm vi toàn thế giới"
     ],
     "correctIndex": 0,
-    "explain": "Sự phát triển vũ bão của cách mạng khoa học - công nghệ hiện đại và kinh tế tri thức đòi hỏi người công nhân hiện đại phải không ngừng nâng cao học vấn, trình độ chuyên môn và kỹ năng làm chủ công nghệ cao, thúc đẩy mạnh mẽ xu hướng \"trí tuệ hóa\".",
+    "explain": "Cách mạng khoa học - công nghệ, kinh tế tri thức và tự động hóa buộc công nhân không ngừng nâng cao trình độ, kỹ năng để làm chủ máy móc hiện đại, tạo nên xu hướng 'trí tuệ hóa' rõ rệt.",
     "id": 161,
     "chapter": "chuong2"
   },
@@ -2263,7 +2263,7 @@ window.QUESTIONS = [
       "Giai cấp tư sản tự nguyện phân chia đồng đều toàn bộ giá trị thặng dư cho người lao động làm thuê"
     ],
     "correctIndex": 1,
-    "explain": "Ở các nước tư bản phát triển, một bộ phận công nhân được mua cổ phần nhỏ và cải thiện đời sống vật chất, tạo nên biểu hiện \"trung lưu hóa\", song thực chất họ không nắm quyền chi phối tư liệu sản xuất và vẫn là người làm thuê bị bóc lột.",
+    "explain": "Xu hướng 'trung lưu hóa' biểu hiện qua việc một bộ phận công nhân ở nước tư bản có mua cổ phần nhỏ và mức sống tăng lên, nhưng họ vẫn không nắm quyền chi phối tư liệu sản xuất.",
     "id": 162,
     "chapter": "chuong2"
   },
@@ -2277,7 +2277,7 @@ window.QUESTIONS = [
       "Hạn chế tiến bộ kỹ thuật nhằm giữ ổn định số lượng việc làm cho lao động thủ công truyền thống"
     ],
     "correctIndex": 2,
-    "explain": "Nếu mục tiêu đấu tranh trực tiếp ở các nước tư bản là chống bất công, bất bình đẳng xã hội và đòi quyền dân sinh, dân chủ, thì mục tiêu lâu dài được khẳng định trong cương lĩnh các Đảng Cộng sản vẫn là giành chính quyền về tay giai cấp công nhân và nhân dân lao động.",
+    "explain": "Bên cạnh mục tiêu trước mắt là đòi quyền dân sinh, chống bất công, cương lĩnh của các Đảng Cộng sản ở nước tư bản vẫn xác định mục tiêu lâu dài là giành chính quyền về tay nhân dân lao động.",
     "id": 163,
     "chapter": "chuong2"
   },
@@ -2291,7 +2291,7 @@ window.QUESTIONS = [
       "Lãnh đạo thành công sự nghiệp đổi mới, xây dựng Đảng cầm quyền trong sạch, vững mạnh và thực hiện thắng lợi công nghiệp hóa, hiện đại hóa"
     ],
     "correctIndex": 3,
-    "explain": "Tại các nước xã hội chủ nghĩa, nơi Đảng Cộng sản đã trở thành đảng cầm quyền, nhiệm vụ chính trị - xã hội cốt lõi của giai cấp công nhân là lãnh đạo thành công công cuộc đổi mới, xây dựng Đảng trong sạch, vững mạnh và hoàn thành các nhiệm vụ của thời kỳ quá độ lên chủ nghĩa xã hội.",
+    "explain": "Ở các nước xã hội chủ nghĩa nơi Đảng Cộng sản đã cầm quyền, nhiệm vụ chính trị trọng tâm của giai cấp công nhân là xây dựng Đảng trong sạch, vững mạnh và lãnh đạo thành công sự nghiệp đổi mới.",
     "id": 164,
     "chapter": "chuong2"
   },
@@ -2319,7 +2319,7 @@ window.QUESTIONS = [
       "Bị chi phối hoàn toàn bởi hệ tư tưởng cải lương của giai cấp tư sản dân tộc Việt Nam"
     ],
     "correctIndex": 1,
-    "explain": "Do ra đời trong một nước thuộc địa nửa phong kiến lạc hậu, giai cấp công nhân Việt Nam ban đầu có số lượng nhỏ, chưa được tôi luyện đầy đủ trong nền đại công nghiệp phát triển, trình độ nghề nghiệp thấp và còn chịu ảnh hưởng của tâm lý tiểu nông.",
+    "explain": "Ra đời trong xã hội thuộc địa nửa phong kiến lạc hậu, giai cấp công nhân Việt Nam ban đầu còn ít về số lượng, yếu kỹ thuật, chưa quen nền đại công nghiệp và còn mang nhiều tâm lý tiểu nông.",
     "id": 166,
     "chapter": "chuong2"
   },
@@ -2333,7 +2333,7 @@ window.QUESTIONS = [
       "Sở hữu nguồn tài chính độc lập lớn mạnh nhờ thừa kế tài sản từ giai cấp tư sản dân tộc"
     ],
     "correctIndex": 2,
-    "explain": "Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản dân tộc, trực tiếp đối kháng với tư bản thực dân Pháp, có lợi ích giai cấp thống nhất mật thiết với lợi ích dân tộc và truyền thống yêu nước, nên sớm tiếp thu chủ nghĩa Mác - Lênin và trở thành lực lượng lãnh đạo cách mạng.",
+    "explain": "Ra đời trước tư sản dân tộc, trực tiếp đối kháng với thực dân Pháp và có lợi ích gắn chặt với lợi ích dân tộc, giai cấp công nhân Việt Nam sớm nắm ngọn cờ lãnh đạo cuộc đấu tranh giải phóng.",
     "id": 167,
     "chapter": "chuong2"
   },
@@ -2347,7 +2347,7 @@ window.QUESTIONS = [
       "Tăng nhanh về số lượng và chất lượng, đa dạng về cơ cấu nghề nghiệp, hiện diện trong mọi thành phần kinh tế với đội ngũ công nhân tri thức ngày càng lớn mạnh"
     ],
     "correctIndex": 3,
-    "explain": "Trong thời kỳ đổi mới và đẩy mạnh công nghiệp hóa, hiện đại hóa, giai cấp công nhân Việt Nam phát triển nhanh về số lượng và chất lượng, cơ cấu nghề nghiệp đa dạng ở mọi thành phần kinh tế, trong đó công nhân tri thức và công nhân trẻ được đào tạo nghề ngày càng trở thành lực lượng chủ đạo.",
+    "explain": "Sau hơn 35 năm đổi mới, giai cấp công nhân Việt Nam tăng nhanh cả số lượng lẫn chất lượng, hiện diện ở mọi thành phần kinh tế với đội ngũ công nhân tri thức và công nhân trẻ ngày càng đông.",
     "id": 168,
     "chapter": "chuong2"
   },
@@ -2361,7 +2361,7 @@ window.QUESTIONS = [
       "Hạn chế sự tham gia của đội ngũ trí thức khoa học vào quá trình chuyển dịch cơ cấu nông nghiệp"
     ],
     "correctIndex": 0,
-    "explain": "Thực hiện nội dung kinh tế trong sứ mệnh lịch sử hiện nay, giai cấp công nhân Việt Nam vừa là nguồn nhân lực chủ yếu phát triển kinh tế thị trường định hướng xã hội chủ nghĩa, vừa là lực lượng nòng cốt thực hiện liên minh công - nông - trí thức phát triển nông nghiệp, nông thôn bền vững.",
+    "explain": "Trên mặt trận kinh tế, công nhân Việt Nam vừa đi đầu công nghiệp hóa, hiện đại hóa, vừa làm nòng cốt trong khối liên minh công - nông - trí thức để thúc đẩy nông nghiệp, nông thôn phát triển.",
     "id": 169,
     "chapter": "chuong2"
   },
@@ -2375,7 +2375,7 @@ window.QUESTIONS = [
       "Chuyển giao chức năng quản lý nhà nước về kinh tế cho các hiệp hội doanh nghiệp nước ngoài"
     ],
     "correctIndex": 1,
-    "explain": "Về chính trị - xã hội, giai cấp công nhân Việt Nam cùng nhân dân lao động thực hiện nhiệm vụ giữ vững và tăng cường sự lãnh đạo của Đảng, phát huy tính tiên phong gương mẫu, tích cực xây dựng, chỉnh đốn Đảng trong sạch, vững mạnh và bảo vệ vững chắc chế độ xã hội chủ nghĩa.",
+    "explain": "Về chính trị - xã hội, giai cấp công nhân Việt Nam tập trung giữ vững sự lãnh đạo và bản chất của Đảng, gương mẫu tham gia xây dựng, chỉnh đốn Đảng và bảo vệ vững chắc chế độ xã hội chủ nghĩa.",
     "id": 170,
     "chapter": "chuong2"
   },
@@ -2389,7 +2389,7 @@ window.QUESTIONS = [
       "Thay thế hoàn toàn bản sắc văn hóa dân tộc bằng các chuẩn mực văn hóa phương Tây hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Nội dung cốt lõi của xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc là xây dựng con người mới xã hội chủ nghĩa có đạo đức cách mạng, lối sống văn minh, tác phong công nghiệp, kỷ luật lao động và kiên định chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh.",
+    "explain": "Trong lĩnh vực văn hóa - tư tưởng, mục tiêu cốt lõi là xây dựng con người mới xã hội chủ nghĩa có đạo đức cách mạng, lối sống văn minh, tác phong công nghiệp và kỷ luật lao động vững vàng.",
     "id": 171,
     "chapter": "chuong2"
   },
@@ -2403,7 +2403,7 @@ window.QUESTIONS = [
       "Xây dựng giai cấp công nhân hiện đại, lớn mạnh, có bản lĩnh chính trị, trình độ chuyên môn, kỹ năng nghề nghiệp, tác phong công nghiệp và kỷ luật lao động thích ứng với cuộc Cách mạng công nghiệp lần thứ tư"
     ],
     "correctIndex": 3,
-    "explain": "Đại hội XIII của Đảng đề ra định hướng xây dựng giai cấp công nhân Việt Nam hiện đại, lớn mạnh toàn diện về bản lĩnh chính trị, học vấn, chuyên môn, tay nghề, tác phong công nghiệp và kỷ luật lao động nhằm thích ứng hiệu quả với cuộc Cách mạng công nghiệp lần thứ tư.",
+    "explain": "Đại hội XIII (2021) đặt mục tiêu xây dựng giai cấp công nhân Việt Nam hiện đại, giàu bản lĩnh, giỏi tay nghề và có tác phong kỷ luật để thích ứng hiệu quả với Cách mạng công nghiệp lần thứ tư.",
     "id": 172,
     "chapter": "chuong2"
   },
@@ -2417,7 +2417,7 @@ window.QUESTIONS = [
       "Cố định cơ cấu nghề nghiệp của công nhân theo các ngành công nghiệp nhẹ truyền thống"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình nhấn mạnh đào tạo, bồi dưỡng, nâng cao trình độ học vấn, chuyên môn, tay nghề và bản lĩnh chính trị — không ngừng trí thức hóa giai cấp công nhân — là nhiệm vụ chiến lược đặc biệt quan trọng trong bối cảnh kinh tế tri thức.",
+    "explain": "Trong năm giải pháp xây dựng giai cấp công nhân Việt Nam, đào tạo, bồi dưỡng nâng cao trình độ mọi mặt và không ngừng trí thức hóa đội ngũ công nhân là nhiệm vụ chiến lược đặc biệt quan trọng.",
     "id": 173,
     "chapter": "chuong2"
   },
@@ -2431,7 +2431,7 @@ window.QUESTIONS = [
       "Công đoàn Việt Nam"
     ],
     "correctIndex": 3,
-    "explain": "Công đoàn Việt Nam là tổ chức chính trị - xã hội rộng lớn của giai cấp công nhân và người lao động, giữ vai trò nòng cốt trong đại diện, chăm lo đời sống vật chất, tinh thần và bảo vệ quyền, lợi ích hợp pháp, chính đáng của công nhân.",
+    "explain": "Công đoàn Việt Nam là tổ chức chính trị - xã hội rộng lớn của người lao động, trực tiếp đại diện chăm lo đời sống vật chất, tinh thần và bảo vệ quyền, lợi ích hợp pháp cho công nhân.",
     "id": 174,
     "chapter": "chuong2"
   },
@@ -2446,7 +2446,7 @@ window.QUESTIONS = [
       "D. Là một phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống các giai cấp thống trị"
     ],
     "correctIndex": 2,
-    "explain": "Chủ nghĩa xã hội gồm bốn nghĩa: phong trào thực tiễn, trào lưu tư tưởng, chế độ xã hội hiện thực và khoa học về sứ mệnh lịch sử giai cấp công nhân; còn khoa học về quy luật chung nhất của tự nhiên, xã hội và tư duy là Triết học Mác - Lênin.",
+    "explain": "Chủ nghĩa xã hội được hiểu theo bốn nghĩa: phong trào thực tiễn, trào lưu tư tưởng, chế độ xã hội và khoa học về sứ mệnh giai cấp công nhân. Còn khoa học về quy luật chung nhất là Triết học.",
     "chapter": "chuong3"
   },
   {
@@ -2526,7 +2526,7 @@ window.QUESTIONS = [
       "D. Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất"
     ],
     "correctIndex": 2,
-    "explain": "Đặc trưng kinh tế của chủ nghĩa xã hội theo chủ nghĩa Mác - Lênin là có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu (chứ không phải toàn bộ tư liệu sản xuất).",
+    "explain": "Đặc trưng kinh tế của chủ nghĩa xã hội là nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu, chứ không xóa bỏ mọi sở hữu cá nhân.",
     "chapter": "chuong3"
   },
   {
@@ -2540,7 +2540,7 @@ window.QUESTIONS = [
       "D. Có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại"
     ],
     "correctIndex": 2,
-    "explain": "Đặc trưng giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người và tạo điều kiện cho con người phát triển toàn diện thể hiện sự khác biệt về chất, nhân văn sâu sắc của CNXH so với mọi chế độ có áp bức trước đó.",
+    "explain": "Sự khác biệt về chất của chủ nghĩa xã hội so với mọi chế độ áp bức trước đó nằm ở mục tiêu nhân văn: giải phóng giai cấp, dân tộc, xã hội và tạo điều kiện cho con người phát triển toàn diện.",
     "chapter": "chuong3"
   },
   {
@@ -2732,7 +2732,7 @@ window.QUESTIONS = [
       "D. Chính cương của Đảng Lao động 2/1951"
     ],
     "correctIndex": 2,
-    "explain": "Ngay từ Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) do Nguyễn Ái Quốc soạn thảo, Đảng đã xác định con đường làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản, bỏ qua chế độ tư bản chủ nghĩa.",
+    "explain": "Ngay từ Cương lĩnh chính trị đầu tiên (2/1930), Nguyễn Ái Quốc và Đảng ta đã xác định con đường giải phóng dân tộc tiến thẳng lên xã hội cộng sản, bỏ qua chế độ tư bản chủ nghĩa.",
     "chapter": "chuong3"
   },
   {
@@ -2746,7 +2746,7 @@ window.QUESTIONS = [
       "D. Sự phát triển của lực lượng sản xuất"
     ],
     "correctIndex": 1,
-    "explain": "Con đường quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là tất yếu khách quan vì phù hợp với điều kiện lịch sử cụ thể của đất nước (một nước thuộc địa nửa phong kiến) và xu thế phát triển của thời đại mới.",
+    "explain": "Đi lên chủ nghĩa xã hội bỏ qua chế độ tư bản ở Việt Nam là lựa chọn tất yếu vì vừa hợp với hoàn cảnh đất nước thuộc địa nửa phong kiến, vừa thuận theo xu thế tiến bộ của thời đại.",
     "chapter": "chuong3"
   },
   {
@@ -2760,7 +2760,7 @@ window.QUESTIONS = [
       "D. Đại hội VI (1986)"
     ],
     "correctIndex": 0,
-    "explain": "Tại Đại hội đại biểu toàn quốc lần thứ IX (năm 2001), Đảng Cộng sản Việt Nam lần đầu tiên làm rõ nội hàm khoa học của việc “quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa”.",
+    "explain": "Đại hội IX (2001) là dấu mốc quan trọng khi Đảng ta lần đầu giải thích rõ ý nghĩa khoa học của việc 'quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa' ở nước ta.",
     "chapter": "chuong3"
   },
   {
@@ -2802,7 +2802,7 @@ window.QUESTIONS = [
       "D. Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư tưởng tư bản chủ nghĩa"
     ],
     "correctIndex": 3,
-    "explain": "Đại hội IX khẳng định quá độ bỏ qua chế độ tư bản chủ nghĩa là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, chứ không xóa bỏ sạch trơn mọi yếu tố kinh tế hay thành tựu nhân loại.",
+    "explain": "Bỏ qua chế độ tư bản nghĩa là không xác lập sự thống trị của quan hệ sản xuất và thể chế tư bản, chứ không phủ nhận hay xóa bỏ sạch trơn mọi thành tựu tiến bộ của nhân loại.",
     "chapter": "chuong3"
   },
   {
@@ -2816,7 +2816,7 @@ window.QUESTIONS = [
       "D. Tiếp thu mô hình quản lý kinh tế xã hội và thành tựu khoa học công nghệ"
     ],
     "correctIndex": 0,
-    "explain": "Văn kiện Đại hội IX nêu rõ phải tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất và xây dựng nền kinh tế hiện đại.",
+    "explain": "Văn kiện Đại hội IX khẳng định Việt Nam cần kế thừa thành tựu nhân loại đạt được dưới chủ nghĩa tư bản, nhất là khoa học - công nghệ, để phát triển nhanh lực lượng sản xuất và kinh tế hiện đại.",
     "chapter": "chuong3"
   },
   {
@@ -2872,7 +2872,7 @@ window.QUESTIONS = [
       "D. Theo nhu cầu"
     ],
     "correctIndex": 2,
-    "explain": "Trong thời kỳ quá độ và giai đoạn đầu của chủ nghĩa xã hội, nguyên tắc phân phối cơ bản, giữ vai trò chủ đạo là phân phối theo lao động (làm nhiều hưởng nhiều, làm ít hưởng ít), bên cạnh các hình thức phân phối theo vốn và phúc lợi xã hội.",
+    "explain": "Trong thời kỳ quá độ, phân phối theo lao động (làm nhiều hưởng nhiều, làm ít hưởng ít) giữ vai trò cơ bản, chủ đạo, song song với phân phối theo vốn đóng góp và phúc lợi xã hội.",
     "chapter": "chuong3"
   },
   {
@@ -2900,7 +2900,7 @@ window.QUESTIONS = [
       "D. Thời đại ngày nay vẫn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Ba đặc điểm của thời kỳ quá độ ở Việt Nam gồm: xuất phát từ nước thuộc địa nửa phong kiến lực lượng sản xuất thấp, cách mạng khoa học - công nghệ phát triển mạnh và bối cảnh thời đại quá độ lên CNXH; giao thoa văn hóa không thuộc nhóm này.",
+    "explain": "Ba đặc điểm lớn của thời kỳ quá độ ở Việt Nam gồm: xuất phát điểm kinh tế thấp, cách mạng khoa học - công nghệ phát triển mạnh và bối cảnh thời đại mới. Giao thoa văn hóa không thuộc nhóm này.",
     "chapter": "chuong3"
   },
   {
@@ -2942,7 +2942,7 @@ window.QUESTIONS = [
       "D. Xây dựng Đảng trong sạch, vững mạnh"
     ],
     "correctIndex": 1,
-    "explain": "Tám phương hướng trong Cương lĩnh 2011 tập trung vào công nghiệp hóa - hiện đại hóa, kinh tế thị trường định hướng XHCN, văn hóa, quốc phòng - an ninh, đối ngoại, dân chủ, nhà nước pháp quyền và xây dựng Đảng; đổi mới giáo dục không phải một trong tám phương hướng gốc.",
+    "explain": "Tám phương hướng trong Cương lĩnh 2011 tập trung vào kinh tế, văn hóa, quốc phòng, đối ngoại, dân chủ, nhà nước pháp quyền và xây dựng Đảng; đổi mới giáo dục không nằm trong tám mục gốc này.",
     "chapter": "chuong3"
   },
   {
@@ -2956,7 +2956,7 @@ window.QUESTIONS = [
       "D. Giữa đổi mới kinh tế và đổi mới chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Trong 9 mối quan hệ lớn Đại hội XII xác định (như đổi mới - ổn định - phát triển; đổi mới kinh tế - chính trị; Đảng lãnh đạo - Nhà nước quản lý - nhân dân làm chủ), không có mối quan hệ giữa văn hóa truyền thống và tinh hoa nhân loại.",
+    "explain": "Chín mối quan hệ lớn tại Đại hội XII bàn về đổi mới - ổn định, kinh tế - chính trị, thị trường - nhà nước hay Đảng - nhân dân, không gồm cặp văn hóa truyền thống và tinh hoa nhân loại.",
     "chapter": "chuong3"
   },
   {
@@ -2970,7 +2970,7 @@ window.QUESTIONS = [
       "D. Sự phát triển mạnh mẽ của lực lượng sản xuất dưới chủ nghĩa tư bản."
     ],
     "correctIndex": 0,
-    "explain": "Sự ra đời của chủ nghĩa xã hội xuất phát từ các điều kiện khách quan về kinh tế - xã hội (sự phát triển của lực lượng sản xuất, quan hệ sản xuất TBCN lỗi thời và sự trưởng thành của giai cấp công nhân), không phải do mong muốn chủ quan đơn thuần (phương án A).",
+    "explain": "Chủ nghĩa xã hội ra đời do những điều kiện kinh tế - xã hội khách quan như mâu thuẫn sản xuất tư bản và sự lớn mạnh của giai cấp công nhân, chứ không phải từ mong muốn chủ quan đơn thuần.",
     "chapter": "chuong3"
   },
   {
@@ -2984,7 +2984,7 @@ window.QUESTIONS = [
       "D. Tồn tại sự khác biệt giữa lao động trí óc và lao động chân tay."
     ],
     "correctIndex": 0,
-    "explain": "Việc tồn tại nhiều tư tưởng khác nhau (vô sản và tư sản) thuộc đặc điểm trên lĩnh vực tư tưởng - văn hóa, còn sự khác biệt giữa thành thị - nông thôn, lao động trí óc - chân tay và các tệ nạn xã hội thuộc lĩnh vực xã hội (phương án A).",
+    "explain": "Sự cùng tồn tại giữa tư tưởng vô sản và tư tưởng tư sản là đặc điểm của lĩnh vực tư tưởng - văn hóa. Lĩnh vực xã hội tập trung vào cơ cấu giai cấp và khác biệt giữa thành thị với nông thôn.",
     "chapter": "chuong3"
   },
   {
@@ -3012,7 +3012,7 @@ window.QUESTIONS = [
       "D. Cả hai giai đoạn đều chỉ phân phối theo sở hữu tư nhân về tư liệu sản xuất."
     ],
     "correctIndex": 2,
-    "explain": "Trong CNXH (giai đoạn thấp), của cải chưa thật dồi dào và lao động chưa trở thành nhu cầu bậc nhất của đời sống nên thực hiện nguyên tắc phân phối theo lao động; đến giai đoạn cao (CNCS) mới thực hiện nguyên tắc 'làm theo năng lực, hưởng theo nhu cầu'.",
+    "explain": "Ở giai đoạn thấp (chủ nghĩa xã hội), của cải chưa thật dồi dào nên phân phối theo lao động. Đến giai đoạn cao (chủ nghĩa cộng sản), năng suất cực cao mới thực hiện 'hưởng theo nhu cầu'.",
     "chapter": "chuong3"
   },
   {
@@ -3110,7 +3110,7 @@ window.QUESTIONS = [
       "D. Quá độ trực tiếp từ chế độ chiếm hữu nô lệ lên chủ nghĩa cộng sản."
     ],
     "correctIndex": 0,
-    "explain": "Chủ nghĩa Mác - Lênin nêu hai kiểu quá độ là trực tiếp và gián tiếp; trên thực tế lịch sử đến nay, quá độ trực tiếp chưa từng diễn ra, mà các nước XHCN (Liên Xô trước đây, Trung Quốc, Việt Nam...) đều đi theo con đường quá độ gián tiếp.",
+    "explain": "Lý luận nêu hai kiểu quá độ là trực tiếp và gián tiếp. Thực tế lịch sử đến nay, mọi nước đi lên chủ nghĩa xã hội như Liên Xô trước đây, Trung Quốc hay Việt Nam đều theo con đường gián tiếp.",
     "chapter": "chuong3"
   },
   {
@@ -3124,7 +3124,7 @@ window.QUESTIONS = [
       "D. Vì các nước tư bản chủ nghĩa không cho phép chuyển trực tiếp sang chủ nghĩa cộng sản."
     ],
     "correctIndex": 1,
-    "explain": "Tính tất yếu của thời kỳ quá độ bắt nguồn từ sự khác biệt về bản chất giữa CNXH và CNTB, yêu cầu xây dựng cơ sở vật chất - kỹ thuật đại công nghiệp, sự không thể tự phát nảy sinh của QHSX XHCN trong lòng CNTB và tính mới mẻ, phức tạp của công cuộc xây dựng CNXH.",
+    "explain": "Thời kỳ quá độ là tất yếu vì chủ nghĩa xã hội khác về chất so với chủ nghĩa tư bản, cần thời gian xây dựng nền tảng vật chất hiện đại và từng bước thiết lập các quan hệ xã hội mới.",
     "chapter": "chuong3"
   },
   {
@@ -3166,7 +3166,7 @@ window.QUESTIONS = [
       "D. Là con đường đốt cháy giai đoạn, bỏ qua hoàn toàn việc phát triển lực lượng sản xuất."
     ],
     "correctIndex": 0,
-    "explain": "Đại hội IX (2001) khẳng định nhận thức mới gồm 4 nội dung, trong đó thứ nhất là: quá độ lên CNXH bỏ qua chế độ TBCN là con đường cách mạng tất yếu khách quan, con đường xây dựng đất nước trong thời kỳ quá độ lên CNXH ở nước ta.",
+    "explain": "Tại Đại hội IX (2001), điểm nhận thức đầu tiên của Đảng khẳng định quá độ bỏ qua chế độ tư bản là con đường cách mạng tất yếu khách quan để xây dựng đất nước tiến lên chủ nghĩa xã hội.",
     "chapter": "chuong3"
   },
   {
@@ -3194,7 +3194,7 @@ window.QUESTIONS = [
       "D. Là quá trình phát triển tuần tự không cần có sự quản lý của Nhà nước."
     ],
     "correctIndex": 2,
-    "explain": "Nội dung thứ tư trong nhận thức của Đại hội IX khẳng định: quá độ lên CNXH bỏ qua chế độ TBCN tạo ra sự biến đổi về chất trên tất cả các lĩnh vực, là sự nghiệp rất khó khăn, phức tạp, lâu dài với nhiều chặng đường và hình thức quá độ.",
+    "explain": "Đại hội IX đánh giá quá độ bỏ qua chế độ tư bản làm biến đổi về chất trên mọi lĩnh vực, do đó là quá trình lâu dài, rất khó khăn, phức tạp với nhiều chặng đường và hình thức tổ chức quá độ.",
     "chapter": "chuong3"
   },
   {
@@ -3222,7 +3222,7 @@ window.QUESTIONS = [
       "D. Có nền kinh tế thị trường tự do dựa trên sở hữu tư nhân giữ vai trò chủ đạo."
     ],
     "correctIndex": 0,
-    "explain": "Cương lĩnh 2011 phát triển nhận thức mới, xác định đặc trưng kinh tế là 'Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp' (thay cho cách diễn đạt 'chế độ công hữu về các tư liệu sản xuất chủ yếu' năm 1991).",
+    "explain": "Cương lĩnh năm 2011 thể hiện bước phát triển tư duy khi xác định đặc trưng kinh tế là dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp, thay vì chỉ nêu chế độ công hữu.",
     "chapter": "chuong3"
   },
   {
@@ -3250,7 +3250,7 @@ window.QUESTIONS = [
       "D. Hoàn thành toàn bộ quá trình tiến lên giai đoạn cao của chủ nghĩa cộng sản."
     ],
     "correctIndex": 2,
-    "explain": "Đại hội XIII xác định 3 mốc chiến lược: 2025 (đang phát triển, công nghiệp theo hướng hiện đại, vượt thu nhập trung bình thấp); 2030 (đang phát triển, công nghiệp hiện đại, thu nhập trung bình cao); 2045 (trở thành nước phát triển, thu nhập cao).",
+    "explain": "Đại hội XIII đặt ba mốc chiến lược: năm 2025 vượt thu nhập trung bình thấp, năm 2030 đạt thu nhập trung bình cao và đến năm 2045 trở thành nước phát triển, có thu nhập cao.",
     "chapter": "chuong3"
   },
   {
@@ -3264,7 +3264,7 @@ window.QUESTIONS = [
       "D. 10 mối quan hệ lớn."
     ],
     "correctIndex": 3,
-    "explain": "Từ 8 mối quan hệ lớn ở Đại hội XI và 9 mối quan hệ lớn ở Đại hội XII, đến Đại hội XIII (2021), Đảng ta đã bổ sung phát triển thành 10 mối quan hệ lớn (bổ sung mối quan hệ giữa thực hành dân chủ và tăng cường pháp chế, bảo đảm kỷ cương xã hội).",
+    "explain": "Từ 8 mối quan hệ ở Đại hội XI và 9 ở Đại hội XII, Đại hội XIII nâng lên 10 mối quan hệ lớn sau khi bổ sung thêm cặp thực hành dân chủ gắn với tăng cường pháp chế, bảo đảm kỷ cương.",
     "chapter": "chuong3"
   },
   {
@@ -3291,7 +3291,7 @@ window.QUESTIONS = [
       "Thời kỳ công trường thủ công, thời kỳ đại công nghiệp cơ khí và thời kỳ kinh tế hậu công nghiệp"
     ],
     "correctIndex": 1,
-    "explain": "Phát triển quan điểm của C. Mác, V.I. Lênin chỉ rõ ở những nước chưa qua chủ nghĩa tư bản phát triển, bước chuyển lên chủ nghĩa cộng sản phải trải qua thời kỳ quá độ lâu dài (\"những cơn đau đẻ kéo dài\"), tiếp đến là giai đoạn đầu (chủ nghĩa xã hội) và giai đoạn cao (chủ nghĩa cộng sản).",
+    "explain": "V.I. Lênin ví thời kỳ quá độ ở các nước chưa qua chủ nghĩa tư bản phát triển là 'những cơn đau đẻ kéo dài', sau đó mới bước sang giai đoạn đầu (chủ nghĩa xã hội) và giai đoạn cao (cộng sản).",
     "id": 236,
     "chapter": "chuong3"
   },
@@ -3347,7 +3347,7 @@ window.QUESTIONS = [
       "Đóng cửa giao lưu thương mại với thế giới để bảo vệ nền sản xuất trong nước"
     ],
     "correctIndex": 1,
-    "explain": "V.I. Lênin chỉ rõ năng suất lao động xét đến cùng là cái quan trọng nhất, căn bản nhất cho thắng lợi của trật tự xã hội mới; chủ nghĩa xã hội phải tổ chức lao động theo trình độ cao hơn và đạt năng suất lao động cao hơn chủ nghĩa tư bản.",
+    "explain": "V.I. Lênin chỉ rõ yếu tố quyết định cuối cùng giúp chủ nghĩa xã hội chiến thắng chủ nghĩa tư bản là tổ chức lao động khoa học hơn và đạt năng suất lao động xã hội cao hơn hẳn.",
     "id": 240,
     "chapter": "chuong3"
   },
@@ -3361,7 +3361,7 @@ window.QUESTIONS = [
       "Bảo vệ đặc quyền kinh tế của một nhóm lợi ích thiểu số nắm giữ tư liệu sản xuất tư nhân"
     ],
     "correctIndex": 2,
-    "explain": "Nhà nước kiểu mới trong chủ nghĩa xã hội vừa đại biểu cho ý chí, quyền lực của nhân dân lao động, vừa đóng vai trò công cụ tập hợp, lôi cuốn đông đảo nhân dân tham gia quản lý nhà nước và tổ chức đời sống xã hội vì con người.",
+    "explain": "Nhà nước kiểu mới mang bản chất giai cấp công nhân không chỉ bảo vệ lợi ích người lao động mà còn đóng vai trò tổ chức, lôi cuốn đông đảo nhân dân tham gia quản lý xã hội vì con người.",
     "id": 241,
     "chapter": "chuong3"
   },
@@ -3375,7 +3375,7 @@ window.QUESTIONS = [
       "Kế thừa và phát huy những giá trị của văn hóa dân tộc, tiếp thu tinh hoa văn hóa nhân loại, đồng thời chống lại các tư tưởng, văn hóa phi vô sản"
     ],
     "correctIndex": 3,
-    "explain": "Nền văn hóa xã hội chủ nghĩa phát triển cao dựa trên sự kế thừa có chọn lọc, phát huy giá trị tốt đẹp của văn hóa dân tộc và tinh hoa văn hóa nhân loại, đồng thời kiên quyết đấu tranh chống các biểu hiện văn hóa phản tiến bộ, phi vô sản.",
+    "explain": "Nền văn hóa xã hội chủ nghĩa vừa kế thừa giá trị tốt đẹp của dân tộc, tiếp thu tinh hoa nhân loại, vừa kiên quyết đấu tranh chống lại các tư tưởng, văn hóa lạc hậu, phi vô sản.",
     "id": 242,
     "chapter": "chuong3"
   },
@@ -3431,7 +3431,7 @@ window.QUESTIONS = [
       "Thiết lập, tăng cường chuyên chính vô sản và tiếp tục cuộc đấu tranh giai cấp trong điều kiện mới, nội dung mới, hình thức mới"
     ],
     "correctIndex": 3,
-    "explain": "Về chính trị, thời kỳ quá độ lên chủ nghĩa xã hội là việc thiết lập và tăng cường chuyên chính vô sản; cuộc đấu tranh giai cấp giữa giai cấp công nhân đã trở thành giai cấp cầm quyền với giai cấp tư sản đã bị đánh bại nhưng chưa bị tiêu diệt hoàn toàn vẫn tiếp diễn trong điều kiện mới.",
+    "explain": "Trên lĩnh vực chính trị, thời kỳ quá độ là giai đoạn củng cố chuyên chính vô sản; cuộc đấu tranh giai cấp giữa công nhân cầm quyền với thế lực bóc lột cũ vẫn tiếp diễn dưới hình thức mới.",
     "id": 246,
     "chapter": "chuong3"
   },
@@ -3445,7 +3445,7 @@ window.QUESTIONS = [
       "Nội dung mới là hòa giải tư tưởng giữa vô sản và tư sản; hình thức mới cơ bản là nhượng bộ chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Khi giai cấp công nhân đã nắm chính quyền nhà nước, cuộc đấu tranh giai cấp chuyển sang nội dung mới là xây dựng toàn diện xã hội mới (trọng tâm là phát triển kinh tế, nhà nước có tính kinh tế) bằng hình thức cơ bản là hòa bình tổ chức xây dựng.",
+    "explain": "Khi giai cấp công nhân đã nắm chính quyền, đấu tranh giai cấp chuyển trọng tâm sang xây dựng toàn diện xã hội mới — nhất là phát triển kinh tế — bằng con đường hòa bình tổ chức xây dựng.",
     "id": 247,
     "chapter": "chuong3"
   },
@@ -3459,7 +3459,7 @@ window.QUESTIONS = [
       "Các giai cấp, tầng lớp đều có lợi ích hoàn toàn đồng nhất nên không phát sinh bất kỳ mâu thuẫn nào"
     ],
     "correctIndex": 1,
-    "explain": "Do nền kinh tế nhiều thành phần quy định, xã hội thời kỳ quá độ còn tồn tại nhiều giai cấp, tầng lớp có lợi ích vừa thống nhất vừa khác biệt, vừa hợp tác vừa đấu tranh, đồng thời còn khác biệt giữa thành thị - nông thôn và lao động trí óc - chân tay.",
+    "explain": "Do kinh tế nhiều thành phần, xã hội thời kỳ quá độ có nhiều giai tầng vừa hợp tác vừa đấu tranh, vẫn còn khác biệt giữa thành thị với nông thôn và giữa lao động trí óc với chân tay.",
     "id": 248,
     "chapter": "chuong3"
   },
@@ -3501,7 +3501,7 @@ window.QUESTIONS = [
       "Từ một nền kinh tế dịch vụ hiện đại có cơ sở hạ tầng đồng bộ và đội ngũ công nhân tri thức chiếm đa số"
     ],
     "correctIndex": 0,
-    "explain": "Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội với xuất phát điểm rất thấp: từ xã hội thuộc địa nửa phong kiến, lực lượng sản xuất lạc hậu, hậu quả chiến tranh kéo dài nặng nề, tàn dư thực dân phong kiến lớn và sự chống phá liên tục của các thế lực thù địch.",
+    "explain": "Việt Nam bước vào thời kỳ quá độ từ xuất phát điểm rất thấp: xã hội thuộc địa nửa phong kiến, kinh tế lạc hậu, chịu hậu quả chiến tranh nặng nề và thường xuyên bị thế lực thù địch chống phá.",
     "id": 251,
     "chapter": "chuong3"
   },
@@ -3515,7 +3515,7 @@ window.QUESTIONS = [
       "Làm mất hoàn toàn tính tất yếu khách quan của con đường đi lên chủ nghĩa xã hội ở Việt Nam"
     ],
     "correctIndex": 1,
-    "explain": "Bối cảnh cách mạng khoa học - công nghệ hiện đại và toàn cầu hóa đang diễn ra mạnh mẽ vừa tạo cơ hội để Việt Nam đi tắt đón đầu phát triển nhanh, vừa đặt ra nhiều thách thức gay gắt về cạnh tranh, tụt hậu và giữ vững định hướng xã hội chủ nghĩa.",
+    "explain": "Cách mạng khoa học - công nghệ và toàn cầu hóa vừa mở ra thời cơ giúp Việt Nam đi tắt đón đầu phát triển nhanh, vừa đặt ra thách thức lớn về cạnh tranh và giữ vững định hướng xã hội chủ nghĩa.",
     "id": 252,
     "chapter": "chuong3"
   },
@@ -3529,7 +3529,7 @@ window.QUESTIONS = [
       "Chủ nghĩa tư bản hiện đại đã khắc phục triệt để mọi mâu thuẫn nội tại và trở thành mô hình duy nhất của tương lai nhân loại"
     ],
     "correctIndex": 2,
-    "explain": "Dù chủ nghĩa xã hội hiện thực tạm thời lâm vào thoái trào sau biến cố 1989–1991, Đảng ta khẳng định thời đại ngày nay vẫn là thời đại quá độ lên chủ nghĩa xã hội theo quy luật tiến hóa của lịch sử; các nước có chế độ khác nhau cùng tồn tại, vừa hợp tác vừa đấu tranh vì lợi ích quốc gia, dân tộc.",
+    "explain": "Dù chủ nghĩa xã hội tạm thoái trào sau biến cố Liên Xô, Đông Âu, Đảng ta khẳng định loài người vẫn tất yếu tiến lên chủ nghĩa xã hội; các nước cùng tồn tại, vừa hợp tác vừa đấu tranh.",
     "id": 253,
     "chapter": "chuong3"
   },
@@ -3543,7 +3543,7 @@ window.QUESTIONS = [
       "Phân phối theo mức đóng góp vốn cùng các nguồn lực khác và phân phối thông qua hệ thống an sinh xã hội, phúc lợi xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Do còn nhiều hình thức sở hữu và thành phần kinh tế, trong thời kỳ quá độ ở Việt Nam thực hiện nhiều hình thức phân phối: lấy phân phối theo lao động làm chủ đạo, đồng thời phân phối theo mức đóng góp vốn, các nguồn lực khác và thông qua hệ thống an sinh, phúc lợi xã hội.",
+    "explain": "Vì tồn tại nhiều thành phần kinh tế, thời kỳ quá độ ở Việt Nam áp dụng nhiều hình thức phân phối: lấy kết quả lao động làm chính, kết hợp phân phối theo vốn, nguồn lực khác và phúc lợi xã hội.",
     "id": 254,
     "chapter": "chuong3"
   },
@@ -3557,7 +3557,7 @@ window.QUESTIONS = [
       "Chuyển toàn bộ doanh nghiệp nhà nước sang sở hữu của các tập đoàn nước ngoài"
     ],
     "correctIndex": 0,
-    "explain": "Đại hội IX của Đảng khẳng định bỏ qua chế độ tư bản chủ nghĩa nhưng phải tiếp thu, kế thừa thành tựu nhân loại đã đạt được dưới chủ nghĩa tư bản, đặc biệt về khoa học - công nghệ và quản lý, nhằm phát triển nhanh lực lượng sản xuất, xây dựng nền kinh tế hiện đại.",
+    "explain": "Kế thừa thành tựu nhân loại dưới chủ nghĩa tư bản — nhất là khoa học, công nghệ và quản lý — giúp Việt Nam đẩy nhanh tốc độ phát triển lực lượng sản xuất và xây dựng nền kinh tế hiện đại.",
     "id": 255,
     "chapter": "chuong3"
   },
@@ -3599,7 +3599,7 @@ window.QUESTIONS = [
       "Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo"
     ],
     "correctIndex": 3,
-    "explain": "Đặc trưng thứ bảy được bổ sung mới trong Cương lĩnh năm 2011 khẳng định mô hình nhà nước của chế độ xã hội chủ nghĩa Việt Nam là: \"Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo\".",
+    "explain": "Cương lĩnh năm 2011 bổ sung đặc trưng thứ bảy, khẳng định rõ mô hình quyền lực ở nước ta là Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng lãnh đạo.",
     "id": 258,
     "chapter": "chuong3"
   },
@@ -3655,7 +3655,7 @@ window.QUESTIONS = [
       "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên, môi trường"
     ],
     "correctIndex": 3,
-    "explain": "Phương hướng đầu tiên trong tám phương hướng của Cương lĩnh năm 2011 là: \"Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên, môi trường\" nhằm xây dựng cơ sở vật chất - kỹ thuật cho chủ nghĩa xã hội.",
+    "explain": "Trong tám phương hướng của Cương lĩnh 2011, nhiệm vụ đầu tiên là đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức và bảo vệ môi trường nhằm tạo nền tảng vật chất cho xã hội mới.",
     "id": 262,
     "chapter": "chuong3"
   },
@@ -3683,7 +3683,7 @@ window.QUESTIONS = [
       "Giữa đổi mới kinh tế và đổi mới chính trị"
     ],
     "correctIndex": 1,
-    "explain": "Đại hội XIII (2021) nâng tổng số lên 10 mối quan hệ lớn cần nắm vững và xử lý tốt, trong đó bổ sung mới hoàn toàn mối quan hệ \"giữa thực hành dân chủ và tăng cường pháp chế, bảo đảm kỷ cương xã hội\".",
+    "explain": "So với Đại hội XII, Đại hội XIII (2021) nâng lên 10 mối quan hệ lớn khi bổ sung mới cặp quan hệ giữa thực hành dân chủ rộng rãi với tăng cường pháp chế và bảo đảm kỷ cương xã hội.",
     "id": 264,
     "chapter": "chuong3"
   },
@@ -3726,7 +3726,7 @@ window.QUESTIONS = [
       "D. Phong kiến và phân chia giai cấp"
     ],
     "correctIndex": 0,
-    "explain": "Theo học thuyết Mác - Lênin, nhà nước không tồn tại vĩnh viễn mà chỉ xuất hiện khi chế độ tư hữu ra đời, làm phân hóa xã hội thành các giai cấp có lợi ích đối kháng không thể điều hòa.",
+    "explain": "Nhà nước không có sẵn từ đầu lịch sử mà chỉ xuất hiện khi chế độ tư hữu nảy sinh, làm xã hội phân hóa thành các giai cấp có lợi ích đối kháng không thể tự điều hòa.",
     "chapter": "chuong4"
   },
   {
@@ -3908,7 +3908,7 @@ window.QUESTIONS = [
       "D. Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực"
     ],
     "correctIndex": 2,
-    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam (còn nhân dân là chủ thể thực hiện quyền làm chủ), do đó nêu “đặt dưới sự lãnh đạo của nhân dân” là không chính xác về cơ chế vận hành.",
+    "explain": "Ở Việt Nam, nhân dân là chủ thể làm chủ, còn Đảng Cộng sản Việt Nam mới là lực lượng lãnh đạo Nhà nước pháp quyền xã hội chủ nghĩa. Vì vậy nói 'dưới sự lãnh đạo của nhân dân' là sai cơ chế.",
     "chapter": "chuong4"
   },
   {
@@ -3936,7 +3936,7 @@ window.QUESTIONS = [
       "D. Không thống nhất nhưng có sự phân công và phối hợp giữa 3 cơ quan: lập pháp, hành pháp và tư pháp"
     ],
     "correctIndex": 2,
-    "explain": "Khác với nguyên tắc “tam quyền phân lập” tách rời của nhà nước tư sản, quyền lực nhà nước Việt Nam là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp.",
+    "explain": "Khác với kiểu 'tam quyền phân lập' tách rời ở các nước tư sản, quyền lực nhà nước Việt Nam là thống nhất, nhưng có sự phân công, phối hợp và kiểm soát giữa lập pháp, hành pháp và tư pháp.",
     "chapter": "chuong4"
   },
   {
@@ -4132,7 +4132,7 @@ window.QUESTIONS = [
       "D. Là một học thuyết tôn giáo điều chỉnh đời sống tâm linh."
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa Mác - Lênin xem xét dân chủ trên 3 phương diện: quyền lực (quyền lực thuộc về nhân dân), chế độ xã hội/chính trị (hình thái nhà nước), và tổ chức quản lý xã hội (nguyên tắc dân chủ kết hợp với tập trung thành nguyên tắc tập trung dân chủ).",
+    "explain": "Ở góc độ tổ chức quản lý xã hội, dân chủ là một nguyên tắc vận hành, khi kết hợp chặt chẽ với nguyên tắc tập trung sẽ tạo thành nguyên tắc tập trung dân chủ trong bộ máy nhà nước và xã hội.",
     "chapter": "chuong4"
   },
   {
@@ -4146,7 +4146,7 @@ window.QUESTIONS = [
       "D. Cả hai đều không có bất kỳ mối liên hệ nào với nhau trong quá trình phát triển xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Dân chủ với tư cách giá trị xã hội chung (quyền làm chủ của con người) là phạm trù vĩnh viễn; còn với tư cách phạm trù chính trị gắn với nhà nước thì có quá trình ra đời, phát triển và sẽ mất đi khi không còn giai cấp và nhà nước.",
+    "explain": "Là một giá trị xã hội về quyền làm chủ của con người, dân chủ tồn tại vĩnh viễn. Nhưng với tư cách chế độ chính trị gắn với nhà nước, dân chủ mang tính giai cấp và sẽ mất đi khi hết giai cấp.",
     "chapter": "chuong4"
   },
   {
@@ -4244,7 +4244,7 @@ window.QUESTIONS = [
       "D. Chiến tranh giành độc lập ở Bắc Mỹ năm 1776."
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình CNXHKH (2021) khẳng định: dân chủ XHCN được phôi thai từ thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871, sau đó chính thức được xác lập khi Cách mạng Tháng Mười Nga năm 1917 thành công.",
+    "explain": "Nền dân chủ xã hội chủ nghĩa nảy mầm từ thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871, rồi chính thức được xác lập sau thắng lợi của Cách mạng Tháng Mười Nga năm 1917.",
     "chapter": "chuong4"
   },
   {
@@ -4300,7 +4300,7 @@ window.QUESTIONS = [
       "D. Chuyển giao quyền lãnh đạo chính trị cho các tập đoàn kinh tế tư nhân."
     ],
     "correctIndex": 1,
-    "explain": "Khác với chế độ đa nguyên chính trị, đa đảng đối lập ở các nước tư sản, nền dân chủ XHCN đặt dưới sự lãnh đạo duy nhất của một đảng của giai cấp công nhân — Đảng Cộng sản — để thực hiện quyền lực và lợi ích của toàn thể nhân dân.",
+    "explain": "Khác với chế độ đa đảng của dân chủ tư sản, dân chủ xã hội chủ nghĩa đặt dưới sự lãnh đạo duy nhất của Đảng Cộng sản nhằm bảo đảm quyền lực thực sự thuộc về đại đa số nhân dân.",
     "chapter": "chuong4"
   },
   {
@@ -4314,7 +4314,7 @@ window.QUESTIONS = [
       "D. Dựa trên chế độ phong kiến ruộng đất và coi địa tô là động lực cơ bản nhất."
     ],
     "correctIndex": 2,
-    "explain": "Bản chất kinh tế của dân chủ XHCN dựa trên chế độ công hữu về các tư liệu sản xuất chủ yếu, bảo đảm quyền làm chủ kinh tế của nhân dân, phân phối theo lao động là chủ yếu và coi lợi ích kinh tế của người lao động là động lực cơ bản nhất.",
+    "explain": "Về kinh tế, dân chủ xã hội chủ nghĩa dựa trên sở hữu xã hội về tư liệu sản xuất chủ yếu, giúp nhân dân làm chủ phân phối và coi lợi ích kinh tế của người lao động là động lực lớn nhất.",
     "chapter": "chuong4"
   },
   {
@@ -4328,7 +4328,7 @@ window.QUESTIONS = [
       "D. Kết hợp hài hòa về lợi ích giữa cá nhân, lợi ích tập thể và lợi ích của toàn xã hội, động viên thu hút mọi tiềm năng sáng tạo của nhân dân."
     ],
     "correctIndex": 3,
-    "explain": "Trong bản chất tư tưởng - văn hóa - xã hội, nền dân chủ XHCN lấy hệ tư tưởng Mác - Lênin làm chủ đạo, kế thừa tinh hoa văn hóa dân tộc và nhân loại, đồng thời kết hợp hài hòa lợi ích cá nhân, lợi ích tập thể và lợi ích của toàn xã hội.",
+    "explain": "Về tư tưởng - văn hóa - xã hội, nền dân chủ xã hội chủ nghĩa kết hợp hài hòa lợi ích cá nhân, tập thể và toàn xã hội để khơi dậy, thu hút tối đa sức sáng tạo của nhân dân.",
     "chapter": "chuong4"
   },
   {
@@ -4342,7 +4342,7 @@ window.QUESTIONS = [
       "D. Sau khi Hiến pháp năm 2013 được Quốc hội thông qua."
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình CNXHKH (2021), chế độ dân chủ nhân dân ở nước ta được xác lập sau Cách mạng Tháng Tám năm 1945; đến năm 1976 tên nước đổi thành Cộng hòa xã hội chủ nghĩa Việt Nam và từ năm 1986 nhận thức về dân chủ XHCN ngày càng đầy đủ hơn.",
+    "explain": "Cách mạng Tháng Tám năm 1945 chính thức xác lập chế độ dân chủ nhân dân ở Việt Nam, tạo tiền đề phát triển thành nền dân chủ xã hội chủ nghĩa ngày càng hoàn thiện từ công cuộc Đổi mới năm 1986.",
     "chapter": "chuong4"
   },
   {
@@ -4356,7 +4356,7 @@ window.QUESTIONS = [
       "D. Dân chủ tự phát và dân chủ cưỡng bức."
     ],
     "correctIndex": 1,
-    "explain": "Ở Việt Nam, bản chất dân chủ XHCN được thực hiện thông qua hai hình thức cơ bản là dân chủ trực tiếp (nhân dân trực tiếp thực hiện quyền làm chủ) và dân chủ gián tiếp (thông qua cơ quan đại diện do nhân dân bầu ra như Quốc hội, HĐND các cấp).",
+    "explain": "Ở Việt Nam, dân chủ thực hiện qua hai kênh: dân chủ trực tiếp (người dân tự tham gia bàn bạc, quyết định) và dân chủ gián tiếp (ủy quyền qua cơ quan đại diện như Quốc hội, Hội đồng nhân dân).",
     "chapter": "chuong4"
   },
   {
@@ -4370,7 +4370,7 @@ window.QUESTIONS = [
       "D. 'Dân bầu, dân giao khoán, dân không can thiệp, dân chờ đợi'."
     ],
     "correctIndex": 2,
-    "explain": "Trên cơ sở phương châm truyền thống 'Dân biết, dân bàn, dân làm, dân kiểm tra', Đại hội XIII của Đảng (2021) đã bổ sung thêm 'dân giám sát, dân thụ hưởng', hoàn thiện thành 6 nội dung thực hành dân chủ rộng rãi.",
+    "explain": "Từ phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra', Đại hội XIII (2021) thêm 'dân giám sát, dân thụ hưởng' để khẳng định người dân vừa kiểm soát quyền lực vừa hưởng thành quả phát triển.",
     "chapter": "chuong4"
   },
   {
@@ -4398,7 +4398,7 @@ window.QUESTIONS = [
       "D. Truyền thống văn hóa phong kiến phương Đông được hiện đại hóa theo mô hình nhà nước phúc lợi"
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình CNXHKH (2021), về văn hóa - xã hội, Nhà nước XHCN được xây dựng trên nền tảng tinh thần là lý luận của chủ nghĩa Mác - Lênin và những giá trị văn hóa tiên tiến, tiến bộ của nhân loại, đồng thời mang bản sắc riêng của dân tộc.",
+    "explain": "Về văn hóa - xã hội, Nhà nước xã hội chủ nghĩa lấy chủ nghĩa Mác - Lênin làm nền tảng tinh thần, đồng thời tiếp thu các giá trị tiến bộ của nhân loại và giữ gìn bản sắc riêng của dân tộc.",
     "chapter": "chuong4"
   },
   {
@@ -4412,7 +4412,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và chức năng văn hóa - xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, chức năng của Nhà nước XHCN được chia thành chức năng đối nội và chức năng đối ngoại (còn căn cứ vào tính chất quyền lực mới chia thành chức năng giai cấp/trấn áp và chức năng xã hội/tổ chức xây dựng).",
+    "explain": "Xét theo phạm vi tác động của quyền lực, Nhà nước xã hội chủ nghĩa có chức năng đối nội và đối ngoại. Còn chức năng trấn áp hay tổ chức xây dựng là cách chia theo tính chất quyền lực.",
     "chapter": "chuong4"
   },
   {
@@ -4440,7 +4440,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đa nguyên chính trị, đa đảng đối lập để kiểm soát quyền lực nhà nước"
     ],
     "correctIndex": 2,
-    "explain": "Đặc trưng thứ 6 của Nhà nước pháp quyền XHCN Việt Nam khẳng định tổ chức và hoạt động của bộ máy nhà nước theo nguyên tắc tập trung dân chủ, có sự phân công, phân cấp, phối hợp và kiểm soát lẫn nhau, bảo đảm quyền lực thống nhất và sự chỉ đạo thống nhất của Trung ương.",
+    "explain": "Bộ máy Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam vận hành theo nguyên tắc tập trung dân chủ: vừa phân công, phối hợp, kiểm soát lẫn nhau, vừa bảo đảm sự chỉ đạo thống nhất từ Trung ương.",
     "chapter": "chuong4"
   },
   {
@@ -4454,7 +4454,7 @@ window.QUESTIONS = [
       "D. Con người là chủ thể, là trung tâm của sự phát triển; quyền dân chủ của nhân dân được thực hành rộng rãi đi đôi với tăng cường sự nghiêm minh của pháp luật"
     ],
     "correctIndex": 3,
-    "explain": "Đặc trưng thứ 5 của Nhà nước pháp quyền XHCN Việt Nam nêu rõ: tôn trọng quyền con người, coi con người là chủ thể, là trung tâm của sự phát triển; nhân dân có quyền bầu và bãi miễn đại biểu không xứng đáng, đồng thời tăng cường thực hiện sự nghiêm minh của pháp luật.",
+    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam đặt con người ở vị trí trung tâm của sự phát triển, mở rộng quyền dân chủ của nhân dân song song với việc giữ vững sự nghiêm minh của pháp luật.",
     "chapter": "chuong4"
   },
   {
@@ -4481,7 +4481,7 @@ window.QUESTIONS = [
       "Là phương thức sinh hoạt tự quản của cộng đồng thị tộc thời cộng sản nguyên thủy"
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa Mác - Lênin tiếp cận dân chủ trên ba phương diện: về quyền lực (quyền lực thuộc về nhân dân), về chế độ xã hội và lĩnh vực chính trị (là một hình thức hay hình thái nhà nước, chính thể dân chủ), và về tổ chức quản lý xã hội (nguyên tắc dân chủ kết hợp tập trung).",
+    "explain": "Xét trên phương diện chế độ xã hội và chính trị, dân chủ là một hình thái nhà nước hay chính thể dân chủ, mang đậm dấu ấn của giai cấp cầm quyền trong từng giai đoạn lịch sử.",
     "id": 321,
     "chapter": "chuong4"
   },
@@ -4495,7 +4495,7 @@ window.QUESTIONS = [
       "\"Dân là chủ\" chỉ lĩnh vực kinh tế; \"dân làm chủ\" chỉ lĩnh vực văn hóa và tín ngưỡng"
     ],
     "correctIndex": 2,
-    "explain": "Tư tưởng Hồ Chí Minh phân biệt sâu sắc và thống nhất hai phương diện: \"dân là chủ\" xác định vị thế tối cao của nhân dân trong nhà nước, còn \"dân làm chủ\" nhấn mạnh quyền hạn, trách nhiệm và năng lực thực tế của nhân dân trong việc thực thi địa vị làm chủ đó.",
+    "explain": "Bác Hồ diễn đạt rất dễ hiểu: 'dân là chủ' khẳng định địa vị tối cao của nhân dân, còn 'dân làm chủ' nhấn mạnh quyền hạn, nghĩa vụ và năng lực thực tế của dân khi tham gia quản lý đất nước.",
     "id": 322,
     "chapter": "chuong4"
   },
@@ -4509,7 +4509,7 @@ window.QUESTIONS = [
       "Do lực lượng sản xuất phát triển dẫn đến sự ra đời của chế độ tư hữu, phân hóa giai cấp và sự xuất hiện của nhà nước chủ nô"
     ],
     "correctIndex": 3,
-    "explain": "Khi trình độ lực lượng sản xuất phát triển làm xuất hiện của cải dư thừa, chế độ tư hữu hình thành, xã hội phân chia thành các giai cấp đối kháng và nhà nước đầu tiên ra đời, thay thế \"dân chủ nguyên thủy\" bằng nền dân chủ chủ nô.",
+    "explain": "Khi sức sản xuất phát triển tạo ra của cải dư thừa, chế độ tư hữu và sự phân chia giai cấp xuất hiện. Điều đó làm tan rã dân chủ nguyên thủy và dẫn đến sự ra đời của nhà nước, dân chủ chủ nô.",
     "id": 323,
     "chapter": "chuong4"
   },
@@ -4537,7 +4537,7 @@ window.QUESTIONS = [
       "Từ việc áp dụng chế độ phổ thông đầu phiếu trong bầu cử nghị viện"
     ],
     "correctIndex": 1,
-    "explain": "Dù là bước tiến lớn của lịch sử nhân loại, nhưng vì được xây dựng trên nền tảng chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất, nền dân chủ tư sản thực chất vẫn là nền dân chủ của thiểu số những người nắm giữ tư liệu sản xuất đối với đại đa số nhân dân lao động.",
+    "explain": "Dù tiến bộ hơn phong kiến, dân chủ tư sản vẫn xây trên chế độ tư hữu về tư liệu sản xuất chủ yếu. Vì vậy thực chất nó vẫn là nền dân chủ của thiểu số tư sản đối với số đông người lao động.",
     "id": 325,
     "chapter": "chuong4"
   },
@@ -4551,7 +4551,7 @@ window.QUESTIONS = [
       "Dần chuyển hóa ngược trở lại mô hình dân chủ đại nghị tư sản khi nền kinh tế hội nhập quốc tế"
     ],
     "correctIndex": 2,
-    "explain": "Nền dân chủ xã hội chủ nghĩa không hình thành hoàn chỉnh ngay lập tức mà phát triển dần từ thấp đến cao, từ chưa hoàn thiện đến ngày càng hoàn thiện, vừa kế thừa có chọn lọc thành tựu dân chủ trước đó vừa sáng tạo những giá trị dân chủ mới cao hơn về chất.",
+    "explain": "Dân chủ xã hội chủ nghĩa không tự dưng hoàn hảo ngay từ đầu mà phát triển dần từ thấp lên cao, vừa kế thừa có chọn lọc thành tựu dân chủ trước đây, vừa sáng tạo nên những giá trị mới cao hơn.",
     "id": 326,
     "chapter": "chuong4"
   },
@@ -4565,7 +4565,7 @@ window.QUESTIONS = [
       "Dân chủ xã hội chủ nghĩa thực sự mang lại và bảo đảm quyền làm chủ rộng rãi nhất cho tuyệt đại đa số nhân dân lao động"
     ],
     "correctIndex": 3,
-    "explain": "Nhận định của V.I. Lênin nhấn mạnh sự hơn hẳn về chất của nền dân chủ xã hội chủ nghĩa so với dân chủ tư sản: lần đầu tiên trong lịch sử, quyền làm chủ thực sự thuộc về đại đa số nhân dân lao động thay vì thiểu số giai cấp bóc lột.",
+    "explain": "Nhận định của V.I. Lênin khẳng định bước tiến vượt bậc: lần đầu tiên trong lịch sử, quyền làm chủ thực sự thuộc về đại đa số người lao động chứ không nằm trong tay thiểu số giai cấp bóc lột.",
     "id": 327,
     "chapter": "chuong4"
   },
@@ -4579,7 +4579,7 @@ window.QUESTIONS = [
       "Vì mọi quyết định chính trị đều được quyết định trực tiếp bằng trưng cầu dân ý toàn quốc mỗi ngày"
     ],
     "correctIndex": 0,
-    "explain": "Trong nền dân chủ xã hội chủ nghĩa, sự lãnh đạo duy nhất của Đảng Cộng sản — đội tiền phong của giai cấp công nhân có lợi ích thống nhất với nhân dân lao động và dân tộc — là điều kiện bảo đảm toàn bộ quyền lực thực sự thuộc về nhân dân.",
+    "explain": "Vì lợi ích của giai cấp công nhân thống nhất với lợi ích nhân dân và dân tộc, sự lãnh đạo duy nhất của Đảng Cộng sản chính là bảo đảm để quyền lực thực sự thuộc về đại đa số nhân dân.",
     "id": 328,
     "chapter": "chuong4"
   },
@@ -4593,7 +4593,7 @@ window.QUESTIONS = [
       "Chỉ tập trung phát triển lợi ích kinh tế của khu vực sản xuất nông nghiệp truyền thống"
     ],
     "correctIndex": 1,
-    "explain": "Khác về chất so với các nền dân chủ trước đây dựa trên tư hữu, bản chất kinh tế của dân chủ xã hội chủ nghĩa thể hiện ở việc thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và phân phối lợi ích chủ yếu theo kết quả lao động, bảo đảm quyền làm chủ kinh tế của nhân dân.",
+    "explain": "Khác hẳn các nền dân chủ cũ vốn dựa trên tư hữu, nền dân chủ xã hội chủ nghĩa thực hiện công hữu về tư liệu sản xuất chủ yếu và phân phối theo lao động, giúp người dân làm chủ cả về kinh tế.",
     "id": 329,
     "chapter": "chuong4"
   },
@@ -4621,7 +4621,7 @@ window.QUESTIONS = [
       "Nhà nước chỉ bảo vệ quyền sở hữu tư nhân và hạn chế tối đa sự can thiệp vào lĩnh vực an sinh xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Nhà nước pháp quyền được hiểu là nhà nước thượng tôn pháp luật, hướng tới phúc lợi cho mọi người, tạo điều kiện cho cá nhân được tự do, bình đẳng phát huy hết năng lực của mình. Trong hoạt động, các cơ quan nhà nước có sự phân công quyền lực rõ ràng trên cơ sở pháp luật.",
+    "explain": "Cốt lõi của nhà nước pháp quyền là đề cao vị thế tối thượng của pháp luật, hướng tới phúc lợi chung và tạo môi trường để mọi công dân tự do, bình đẳng phát huy tối đa năng lực bản thân.",
     "id": 331,
     "chapter": "chuong4"
   },
@@ -4635,7 +4635,7 @@ window.QUESTIONS = [
       "Cơ chế đa nguyên chính trị, đa đảng đối lập để cân bằng quyền lực giữa các cơ quan nhà nước"
     ],
     "correctIndex": 1,
-    "explain": "Hiến pháp năm 2013 thể chế hóa quan điểm của Đại hội XI khi khẳng định quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và bổ sung cơ chế kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp. Cơ chế kiểm soát nhằm ngăn ngừa lạm quyền, tham nhũng và bảo đảm quyền làm chủ của nhân dân.",
+    "explain": "Cương lĩnh 2011 và Hiến pháp 2013 bổ sung cơ chế kiểm soát bên cạnh phân công, phối hợp giữa lập pháp, hành pháp và tư pháp nhằm ngăn ngừa lạm quyền, tham nhũng và bảo vệ quyền làm chủ của dân.",
     "id": 332,
     "chapter": "chuong4"
   },
@@ -4649,7 +4649,7 @@ window.QUESTIONS = [
       "Chỉ điều chỉnh lĩnh vực kinh tế và hình sự, không điều chỉnh các quan hệ dân sự và hành chính"
     ],
     "correctIndex": 2,
-    "explain": "Đặc trưng thứ hai của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam khẳng định Nhà nước được tổ chức và hoạt động dựa trên cơ sở Hiến pháp và pháp luật. Trong mọi hoạt động của xã hội, pháp luật giữ vị trí tối thượng để điều chỉnh các quan hệ xã hội một cách công bằng, thống nhất.",
+    "explain": "Ở Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, Hiến pháp và pháp luật giữ vị trí tối thượng, là khuôn khổ cao nhất để tổ chức bộ máy nhà nước và điều chỉnh công bằng các quan hệ xã hội.",
     "id": 333,
     "chapter": "chuong4"
   },
@@ -4663,7 +4663,7 @@ window.QUESTIONS = [
       "Phù hợp với Điều 4 Hiến pháp năm 2013 và hoạt động của Nhà nước được giám sát bởi nhân dân thông qua các tổ chức, cá nhân được ủy nhiệm"
     ],
     "correctIndex": 3,
-    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam do Đảng Cộng sản Việt Nam lãnh đạo phù hợp với Điều 4 Hiến pháp năm 2013. Hoạt động của Nhà nước luôn đặt dưới sự giám sát của nhân dân với phương châm dân biết, dân bàn, dân làm, dân kiểm tra thông qua các tổ chức và cá nhân được nhân dân ủy nhiệm.",
+    "explain": "Sự lãnh đạo của Đảng Cộng sản Việt Nam đối với Nhà nước được hiến định rõ tại Điều 4 Hiến pháp 2013, đồng thời mọi hoạt động của Nhà nước luôn đặt dưới sự giám sát thường xuyên của nhân dân.",
     "id": 334,
     "chapter": "chuong4"
   },
@@ -4677,7 +4677,7 @@ window.QUESTIONS = [
       "Chức năng lập pháp, chức năng hành pháp và chức năng tư pháp"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình Chủ nghĩa xã hội khoa học phân loại chức năng Nhà nước xã hội chủ nghĩa theo ba căn cứ: phạm vi tác động (đối nội, đối ngoại), lĩnh vực tác động (chính trị, kinh tế, văn hóa, xã hội) và tính chất quyền lực nhà nước (chức năng giai cấp và chức năng xã hội).",
+    "explain": "Nếu chia theo lĩnh vực tác động của quyền lực, chức năng của Nhà nước xã hội chủ nghĩa gồm bốn mảng: chính trị, kinh tế, văn hóa và xã hội — khác với cách chia đối nội, đối ngoại theo phạm vi.",
     "id": 335,
     "chapter": "chuong4"
   },
@@ -4691,7 +4691,7 @@ window.QUESTIONS = [
       "Dân chủ xã hội chủ nghĩa giúp các cơ quan nhà nước hoạt động độc lập mà không cần tiếp thu ý kiến nhân dân"
     ],
     "correctIndex": 1,
-    "explain": "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của Nhà nước xã hội chủ nghĩa. Chỉ trong nền dân chủ đó, nhân dân mới có đầy đủ điều kiện thực hiện ý chí của mình, bầu chọn người đại diện xứng đáng, phát huy trí tuệ vào quản lý nhà nước và kiểm soát hiệu quả quyền lực nhà nước.",
+    "explain": "Dân chủ xã hội chủ nghĩa là nền tảng của Nhà nước vì nó mở ra môi trường để nhân dân bầu chọn người đại diện xứng đáng, tham gia quản lý xã hội và kiểm soát quyền lực tránh bị tha hóa.",
     "id": 336,
     "chapter": "chuong4"
   },
@@ -4705,7 +4705,7 @@ window.QUESTIONS = [
       "Vì Nhà nước chỉ sử dụng biện pháp cưỡng chế hành chính để buộc người dân tuân thủ các chỉ tiêu kinh tế"
     ],
     "correctIndex": 2,
-    "explain": "Nhà nước xã hội chủ nghĩa là công cụ quan trọng thực thi quyền làm chủ của nhân dân bằng cách thể chế hóa ý chí nhân dân thành pháp luật, quy định rõ quyền và nghĩa vụ công dân. Đồng thời, Nhà nước dùng sức mạnh pháp lý để bảo vệ quyền làm chủ và xử lý mọi hành vi xâm phạm lợi ích chính đáng của nhân dân.",
+    "explain": "Nhà nước xã hội chủ nghĩa là công cụ hiện thực hóa dân chủ khi biến ý chí nhân dân thành pháp luật, phân định rõ quyền và nghĩa vụ công dân, đồng thời xử lý các hành vi xâm phạm quyền làm chủ.",
     "id": 337,
     "chapter": "chuong4"
   },
@@ -4719,7 +4719,7 @@ window.QUESTIONS = [
       "Nhân dân ủy quyền, giao quyền lực của mình cho các cơ quan đại diện do nhân dân trực tiếp bầu ra như Quốc hội và Hội đồng nhân dân các cấp"
     ],
     "correctIndex": 3,
-    "explain": "Dân chủ gián tiếp là hình thức dân chủ đại diện, được thực hiện do nhân dân ủy quyền, giao quyền lực cho tổ chức mà nhân dân trực tiếp bầu ra. Những cơ quan này (như Quốc hội hoạt động theo nhiệm kỳ 5 năm là cơ quan quyền lực nhà nước cao nhất) đại diện cho nhân dân thực hiện quyền làm chủ.",
+    "explain": "Dân chủ gián tiếp (dân chủ đại diện) là việc nhân dân bỏ phiếu ủy quyền cho các cơ quan đại diện như Quốc hội và Hội đồng nhân dân các cấp thay mặt mình quyết định các công việc chung.",
     "id": 338,
     "chapter": "chuong4"
   },
@@ -4733,7 +4733,7 @@ window.QUESTIONS = [
       "Tòa án nhân dân các cấp thực hiện chức năng xét xử các vụ án theo quy định pháp luật"
     ],
     "correctIndex": 0,
-    "explain": "Dân chủ trực tiếp là hình thức nhân dân bằng hành động trực tiếp của mình thực hiện quyền làm chủ nhà nước và xã hội. Hình thức này thể hiện qua quyền được thông tin, trực tiếp bàn bạc công việc nhà nước và cộng đồng, quyết định vấn đề dân chủ cơ sở và kiểm tra, giám sát hoạt động cơ quan nhà nước.",
+    "explain": "Dân chủ trực tiếp thể hiện khi người dân tự mình tiếp nhận thông tin, trực tiếp bàn bạc việc cộng đồng, quyết định các vấn đề ở cơ sở và kiểm tra, giám sát hoạt động của cơ quan nhà nước.",
     "id": 339,
     "chapter": "chuong4"
   },
@@ -4747,7 +4747,7 @@ window.QUESTIONS = [
       "Việt Nam không thiết lập các thiết chế dân chủ ở cấp cơ sở và các tổ chức chính trị - xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Thực tiễn xây dựng nền dân chủ xã hội chủ nghĩa ở nước ta còn gặp khó khăn do điểm xuất phát thấp từ nền kinh tế nông nghiệp lạc hậu, hậu quả nặng nề của chiến tranh, những biểu hiện quan liêu, tham nhũng, lãng phí và sự chống phá bằng chiến lược diễn biến hòa bình của các thế lực thù địch.",
+    "explain": "Việc phát huy dân chủ ở nước ta còn khó khăn do kinh tế xuất phát thấp, hậu quả chiến tranh, tệ quan liêu tham nhũng và sự chống phá lợi dụng chiêu bài dân chủ, nhân quyền từ bên ngoài.",
     "id": 340,
     "chapter": "chuong4"
   },
@@ -4761,7 +4761,7 @@ window.QUESTIONS = [
       "Tập trung đầu tư duy nhất vào lĩnh vực nông nghiệp tự cấp tự túc nhằm giữ ổn định xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Xây dựng, hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa là giải pháp kinh tế căn bản để tạo cơ sở vật chất vững chắc cho dân chủ xã hội chủ nghĩa. Giải pháp này bảo đảm đa dạng hóa sở hữu, thành phần kinh tế, bảo vệ lợi ích hợp pháp của người dân và nâng cao đời sống xã hội.",
+    "explain": "Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa giúp bảo vệ quyền sở hữu hợp pháp và nâng cao đời sống, qua đó tạo nền tảng vật chất vững chắc cho thực hành dân chủ.",
     "id": 341,
     "chapter": "chuong4"
   },
@@ -4775,7 +4775,7 @@ window.QUESTIONS = [
       "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh, thực hiện nghiêm nguyên tắc tập trung dân chủ, tự phê bình và phê bình"
     ],
     "correctIndex": 3,
-    "explain": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh được xác định là điều kiện tiên quyết để xây dựng nền dân chủ xã hội chủ nghĩa ở Việt Nam. Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn, thực hành dân chủ trong nội bộ Đảng để làm hạt nhân phát huy dân chủ trong toàn xã hội.",
+    "explain": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh là điều kiện tiên quyết của nền dân chủ. Đảng phải giữ nghiêm tập trung dân chủ và tự phê bình để làm hạt nhân thúc đẩy dân chủ xã hội.",
     "id": 342,
     "chapter": "chuong4"
   },
@@ -4789,7 +4789,7 @@ window.QUESTIONS = [
       "Chỉ tập trung thực hiện công tác từ thiện nhân đạo, không tham gia góp ý các chủ trương, chính sách"
     ],
     "correctIndex": 2,
-    "explain": "Nâng cao vai trò của các tổ chức chính trị - xã hội trong xây dựng nền dân chủ xã hội chủ nghĩa thể hiện rõ nhất ở việc phát huy vai trò giám sát, phản biện xã hội đối với chủ trương của Đảng và chính sách, pháp luật của Nhà nước, qua đó đại diện và bảo vệ quyền, lợi ích hợp pháp của nhân dân.",
+    "explain": "Mặt trận Tổ quốc và các đoàn thể phát huy dân chủ rõ nhất qua việc giám sát, phản biện xã hội đối với chủ trương của Đảng, chính sách của Nhà nước, góp phần bảo vệ lợi ích chính đáng của dân.",
     "id": 343,
     "chapter": "chuong4"
   },
@@ -4803,7 +4803,7 @@ window.QUESTIONS = [
       "Đình chỉ hoạt động tiếp xúc cử tri định kỳ để tập trung vào điều hành hành chính"
     ],
     "correctIndex": 1,
-    "explain": "Giải pháp thứ năm về phát huy dân chủ xã hội chủ nghĩa yêu cầu xây dựng, hoàn thiện các thiết chế giám sát, phản biện xã hội đi đôi với công khai, minh bạch thông tin và nâng cao dân trí, văn hóa pháp luật cho cán bộ, đảng viên, công chức, viên chức và toàn thể nhân dân.",
+    "explain": "Để cơ chế giám sát và phản biện xã hội phát huy hiệu quả, Nhà nước phải công khai, minh bạch thông tin hoạt động, đi đôi với việc nâng cao dân trí và hiểu biết pháp luật của toàn xã hội.",
     "id": 344,
     "chapter": "chuong4"
   },
@@ -4817,7 +4817,7 @@ window.QUESTIONS = [
       "Các tổ chức phi chính phủ hoạt động trong lĩnh vực bảo trợ xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Cải cách thể chế và phương thức hoạt động của Nhà nước nhấn mạnh kiện toàn tổ chức, đổi mới phương thức và nâng cao hiệu quả hoạt động của Quốc hội để Quốc hội thực sự là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất, đồng thời xây dựng nền hành chính dân chủ, chuyên nghiệp, hiện đại.",
+    "explain": "Cải cách bộ máy nhà nước tập trung đổi mới hoạt động Quốc hội để xứng đáng là cơ quan quyền lực cao nhất của nhân dân, đồng thời xây dựng nền hành chính dân chủ, chuyên nghiệp và hiện đại.",
     "id": 345,
     "chapter": "chuong4"
   },
@@ -4831,7 +4831,7 @@ window.QUESTIONS = [
       "Là nhiệm vụ cấp bách, lâu dài của toàn bộ quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa ở nước ta"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình Chủ nghĩa xã hội khoa học khẳng định đấu tranh phòng, chống tham nhũng, lãng phí, thực hành tiết kiệm là nhiệm vụ cấp bách, lâu dài của quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa, đòi hỏi hoàn thiện thể chế, đẩy mạnh cải cách hành chính và phát huy sức mạnh giám sát của nhân dân.",
+    "explain": "Phòng, chống tham nhũng, lãng phí và thực hành tiết kiệm được xem là nhiệm vụ vừa cấp bách vừa lâu dài, xuyên suốt quá trình xây dựng Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam.",
     "id": 346,
     "chapter": "chuong4"
   },
@@ -4845,7 +4845,7 @@ window.QUESTIONS = [
       "Ưu tiên tuyển dụng theo quan hệ thân quen tại địa phương nhằm bảo đảm sự ổn định bộ máy"
     ],
     "correctIndex": 0,
-    "explain": "Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực là giải pháp then chốt để hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam. Đội ngũ này phải có bản lĩnh chính trị, phẩm chất đạo đức trong sáng, năng lực chuyên môn và trình độ quản lý đáp ứng yêu cầu phát triển đất nước.",
+    "explain": "Con người là yếu tố quyết định hiệu quả bộ máy, nên xây dựng đội ngũ cán bộ, công chức phải toàn diện cả về bản lĩnh chính trị, đạo đức trong sáng lẫn năng lực chuyên môn và quản lý đất nước.",
     "id": 347,
     "chapter": "chuong4"
   },
@@ -4859,7 +4859,7 @@ window.QUESTIONS = [
       "Xây dựng nhà nước liên bang phân quyền tuyệt đối theo từng vùng kinh tế trọng điểm"
     ],
     "correctIndex": 1,
-    "explain": "Đặc trưng thứ nhất trong sáu đặc trưng cơ bản của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là xây dựng nhà nước do nhân dân lao động làm chủ, thể hiện bản chất Nhà nước của dân, do dân, vì dân, mọi quyền lực nhà nước thuộc về nhân dân.",
+    "explain": "Đặc trưng đầu tiên của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam khẳng định chủ thể làm chủ là nhân dân lao động — xây dựng một Nhà nước thực sự của dân, do dân và vì dân.",
     "id": 348,
     "chapter": "chuong4"
   },
@@ -4916,7 +4916,7 @@ window.QUESTIONS = [
       "D. Tăng cường các hình thức giao lưu hợp tác liên kết giữa công nghiệp-nông nghiệp-khoa học công nghệ"
     ],
     "correctIndex": 3,
-    "explain": "Tăng cường hợp tác liên kết giữa công nghiệp, nông nghiệp và khoa học - công nghệ thuộc nội dung kinh tế của khối liên minh; còn giữ vững vai trò lãnh đạo của Đảng, bảo vệ chế độ và hoàn thiện nền dân chủ XHCN thuộc nội dung chính trị.",
+    "explain": "Hợp tác liên kết giữa công nghiệp, nông nghiệp và khoa học - công nghệ thuộc nội dung kinh tế của liên minh. Nội dung chính trị tập trung giữ vững lãnh đạo của Đảng, bảo vệ chế độ và dân chủ.",
     "chapter": "chuong5"
   },
   {
@@ -5042,7 +5042,7 @@ window.QUESTIONS = [
       "D. Tầng lớp doanh nhân"
     ],
     "correctIndex": 1,
-    "explain": "Giai cấp nông dân là lực lượng lao động đông đảo có lợi ích cơ bản gắn bó mật thiết với giai cấp công nhân trong cả đấu tranh giành chính quyền lẫn xây dựng CNXH, nên được coi là “người bạn đồng minh tự nhiên” của giai cấp công nhân.",
+    "explain": "Nông dân là lực lượng lao động đông đảo có lợi ích gắn bó mật thiết với công nhân trong cả đấu tranh giành chính quyền lẫn xây dựng đất nước, nên được ví là 'người bạn đồng minh tự nhiên'.",
     "chapter": "chuong5"
   },
   {
@@ -5056,7 +5056,7 @@ window.QUESTIONS = [
       "D. Nhu cầu lợi ích kinh tế của giai cấp, tầng lớp"
     ],
     "correctIndex": 1,
-    "explain": "Yêu cầu khách quan của đấu tranh giành chính quyền thuộc nguyên nhân chính trị của liên minh giai cấp; còn yêu cầu công nghiệp hóa - hiện đại hóa, chuyển dịch cơ cấu kinh tế và lợi ích kinh tế của các giai tầng thuộc góc độ kinh tế.",
+    "explain": "Đấu tranh giành chính quyền thuộc nguyên nhân chính trị của liên minh giai cấp. Còn nguyên nhân kinh tế bắt nguồn từ nhu cầu công nghiệp hóa, chuyển dịch cơ cấu và gắn kết lợi ích sản xuất.",
     "chapter": "chuong5"
   },
   {
@@ -5112,7 +5112,7 @@ window.QUESTIONS = [
       "D. Sự đa dạng về tộc người"
     ],
     "correctIndex": 2,
-    "explain": "Quá trình chuyển đổi từ cơ chế kế hoạch hóa tập trung sang kinh tế thị trường nhiều thành phần đã làm xuất hiện thêm nhiều chủ thể kinh tế và tầng lớp mới, khiến cơ cấu xã hội - giai cấp ở Việt Nam biến đổi đa dạng, phức tạp.",
+    "explain": "Chuyển từ kinh tế bao cấp sang kinh tế thị trường nhiều thành phần làm xuất hiện nhiều chủ thể và tầng lớp mới, nên cơ cấu xã hội - giai cấp ở Việt Nam trở nên đa dạng, phức tạp hơn.",
     "chapter": "chuong5"
   },
   {
@@ -5140,7 +5140,7 @@ window.QUESTIONS = [
       "D. Tư tưởng"
     ],
     "correctIndex": 1,
-    "explain": "Khi bước vào thời kỳ xây dựng chủ nghĩa xã hội, nội dung kinh tế giữ vai trò cơ bản và quyết định nhất trong khối liên minh công - nông - trí thức, vì nó trực tiếp đáp ứng lợi ích vật chất và tạo nền tảng vững chắc cho chế độ mới.",
+    "explain": "Trong xây dựng chủ nghĩa xã hội, kinh tế là nội dung quyết định nhất của liên minh công - nông - trí thức vì trực tiếp đáp ứng lợi ích vật chất và tạo nền tảng cho chế độ mới.",
     "chapter": "chuong5"
   },
   {
@@ -5224,7 +5224,7 @@ window.QUESTIONS = [
       "D. Chuyển dịch cơ cấu kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Liên minh giai cấp, tầng lớp là sự liên kết, hợp tác, hỗ trợ nhau giữa các giai cấp, tầng lớp có lợi ích cơ bản thống nhất và thậm chí có thể liên kết tạm thời với các lực lượng có lợi ích khác biệt trong những điều kiện cụ thể.",
+    "explain": "Liên minh giai cấp, tầng lớp là sự liên kết, hợp tác giữa các nhóm có lợi ích cơ bản thống nhất, và đôi khi có thể liên kết tạm thời với lực lượng khác lợi ích trong hoàn cảnh cụ thể.",
     "chapter": "chuong5"
   },
   {
@@ -5238,7 +5238,7 @@ window.QUESTIONS = [
       "D. Hệ thống chính trị"
     ],
     "correctIndex": 0,
-    "explain": "Cơ cấu xã hội là tổng thể những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau giữa các cộng đồng ấy tạo nên (như cơ cấu giai cấp, dân tộc, nghề nghiệp, tôn giáo...).",
+    "explain": "Cơ cấu xã hội chỉ toàn bộ các cộng đồng người như giai cấp, dân tộc, nghề nghiệp hay tôn giáo cùng những mối quan hệ xã hội hình thành từ sự tác động qua lại giữa họ.",
     "chapter": "chuong5"
   },
   {
@@ -5294,7 +5294,7 @@ window.QUESTIONS = [
       "D. Vì nó có tính ổn định tuyệt đối, không bao giờ biến đổi khi cơ cấu kinh tế thay đổi"
     ],
     "correctIndex": 0,
-    "explain": "Cơ cấu xã hội - giai cấp giữ vị trí quan trọng hàng đầu vì liên quan trực tiếp đến các đảng phái chính trị và nhà nước, quyền sở hữu TLSX, quản lý tổ chức lao động, vấn đề phân phối thu nhập; sự biến đổi của nó tất yếu ảnh hưởng đến các cơ cấu xã hội khác.",
+    "explain": "Cơ cấu xã hội - giai cấp giữ vị trí hàng đầu vì gắn trực tiếp với quyền lực nhà nước, đảng phái, sở hữu tư liệu sản xuất, phân phối thu nhập và chi phối các cơ cấu xã hội khác.",
     "chapter": "chuong5"
   },
   {
@@ -5308,7 +5308,7 @@ window.QUESTIONS = [
       "D. Kết hợp giải quyết vấn đề giai cấp với vấn đề dân tộc, tôn giáo và nghề nghiệp"
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình CNXHKH (2021) nhấn mạnh: khẳng định vị trí quan trọng hàng đầu của cơ cấu xã hội - giai cấp không có nghĩa là tuyệt đối hóa nó, xem nhẹ các loại hình cơ cấu xã hội khác, tránh tư tưởng tùy tiện, chủ quan muốn xóa bỏ nhanh chóng các giai cấp, tầng lớp.",
+    "explain": "Coi trọng cơ cấu xã hội - giai cấp nhưng không được tuyệt đối hóa hay xem nhẹ các cơ cấu khác, tránh tư tưởng chủ quan, nóng vội muốn xóa bỏ giai cấp ngay lập tức.",
     "chapter": "chuong5"
   },
   {
@@ -5322,7 +5322,7 @@ window.QUESTIONS = [
       "D. Do Nhà nước xã hội chủ nghĩa chủ động khôi phục chế độ chiếm hữu tư nhân tư bản chủ nghĩa"
     ],
     "correctIndex": 2,
-    "explain": "Trong thời kỳ quá độ lên CNXH, chính kết cấu kinh tế nhiều thành phần đã dẫn đến sự biến đổi phức tạp, đa dạng của cơ cấu xã hội - giai cấp, làm xuất hiện các tầng lớp xã hội mới như doanh nhân, tiểu chủ, những người giàu có và trung lưu.",
+    "explain": "Vì nền kinh tế thời kỳ quá độ tồn tại nhiều thành phần kinh tế đan xen, nên tất yếu hình thành thêm nhiều tầng lớp mới như doanh nhân, tiểu chủ và tầng lớp trung lưu.",
     "chapter": "chuong5"
   },
   {
@@ -5336,7 +5336,7 @@ window.QUESTIONS = [
       "D. Vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau"
     ],
     "correctIndex": 3,
-    "explain": "Quy luật biến đổi thứ ba của cơ cấu xã hội - giai cấp trong TKQĐ lên CNXH là biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau giữa các giai cấp, tầng lớp cơ bản.",
+    "explain": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, các giai cấp, tầng lớp vừa đấu tranh vừa liên minh, dần xóa bỏ bất bình đẳng và từng bước xích lại gần nhau hơn.",
     "chapter": "chuong5"
   },
   {
@@ -5364,7 +5364,7 @@ window.QUESTIONS = [
       "D. Vừa tách rời sự lãnh đạo của Đảng, vừa vận động độc lập với chuyển dịch cơ cấu kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình CNXHKH (2021) chỉ rõ đặc điểm nổi bật của cơ cấu xã hội - giai cấp ở Việt Nam là sự biến đổi vừa đảm bảo tính quy luật phổ biến, vừa mang tính đặc thù của xã hội Việt Nam (gắn với chuyển đổi sang kinh tế thị trường định hướng XHCN từ Đại hội VI).",
+    "explain": "Cơ cấu xã hội - giai cấp ở Việt Nam vừa tuân theo quy luật chung của thời kỳ quá độ, vừa mang nét đặc thù gắn với kinh tế thị trường định hướng xã hội chủ nghĩa từ sau Đổi mới.",
     "chapter": "chuong5"
   },
   {
@@ -5378,7 +5378,7 @@ window.QUESTIONS = [
       "D. Việc thông qua Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa năm 1946"
     ],
     "correctIndex": 2,
-    "explain": "Từ Đại hội VI (1986), Việt Nam chuyển đổi từ cơ chế kinh tế tập trung quan liêu bao cấp sang phát triển nền kinh tế nhiều thành phần vận hành theo cơ chế thị trường định hướng XHCN, làm biến đổi sâu sắc, đa dạng cơ cấu xã hội - giai cấp.",
+    "explain": "Đại hội VI năm 1986 mở đầu công cuộc Đổi mới, chuyển sang kinh tế thị trường nhiều thành phần định hướng xã hội chủ nghĩa, tạo bước ngoặt làm đa dạng cơ cấu xã hội - giai cấp.",
     "chapter": "chuong5"
   },
   {
@@ -5434,7 +5434,7 @@ window.QUESTIONS = [
       "D. Vì Nhà nước chỉ đầu tư ngân sách cho một ngành duy nhất trong mỗi kế hoạch 5 năm"
     ],
     "correctIndex": 2,
-    "explain": "Trong nền sản xuất hiện đại và quá trình CNH, HĐH, công nghiệp, nông nghiệp, dịch vụ và khoa học - công nghệ gắn bó chặt chẽ, làm tiền đề và thị trường cho nhau; không có liên minh công - nông - trí thức thì mỗi lĩnh vực đều không thể phát triển vững chắc.",
+    "explain": "Công nghiệp, nông nghiệp và khoa học - công nghệ luôn gắn bó hữu cơ, vừa là thị trường vừa là điều kiện phát triển của nhau, nên công nhân, nông dân và trí thức tất yếu phải liên minh.",
     "chapter": "chuong5"
   },
   {
@@ -5448,7 +5448,7 @@ window.QUESTIONS = [
       "D. Bên cạnh sự thống nhất lợi ích cơ bản, vẫn có thể nảy sinh những mâu thuẫn lợi ích ở mức độ khác nhau cần phát hiện kịp thời và giải quyết thỏa đáng"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình CNXHKH (2021) chỉ rõ: quá trình thực hiện liên minh cũng là quá trình liên tục phát hiện ra mâu thuẫn và có giải pháp kịp thời, phù hợp để giải quyết mâu thuẫn lợi ích, tạo sự đồng thuận và động lực phát triển.",
+    "explain": "Dù thống nhất về lợi ích lâu dài, các lực lượng trong khối liên minh vẫn có thể nảy sinh mâu thuẫn lợi ích cục bộ, nên cần phát hiện sớm và giải quyết hài hòa để tạo đồng thuận.",
     "chapter": "chuong5"
   },
   {
@@ -5490,7 +5490,7 @@ window.QUESTIONS = [
       "D. Chuyển giao quyền lãnh đạo cách mạng từ giai cấp công nhân sang tầng lớp doanh nhân tư nhân"
     ],
     "correctIndex": 2,
-    "explain": "Nội dung chính trị của liên minh ở Việt Nam nhằm tạo cơ sở chính trị - xã hội vững chắc cho khối đại đoàn kết toàn dân tộc, giữ vững lập trường tư tưởng của GCCN, vai trò lãnh đạo của Đảng Cộng sản Việt Nam, bảo vệ vững chắc chế độ XHCN.",
+    "explain": "Về chính trị, liên minh giai cấp, tầng lớp hướng tới củng cố khối đại đoàn kết toàn dân tộc, giữ vững vai trò lãnh đạo của Đảng và bảo vệ vững chắc chế độ xã hội chủ nghĩa.",
     "chapter": "chuong5"
   },
   {
@@ -5504,7 +5504,7 @@ window.QUESTIONS = [
       "D. Âm mưu 'diễn biến hòa bình', chia rẽ khối đại đoàn kết toàn dân tộc và mọi biểu hiện tiêu cực"
     ],
     "correctIndex": 3,
-    "explain": "Một nội dung chính trị quan trọng của liên minh ở Việt Nam là động viên các lực lượng gương mẫu chấp hành đường lối của Đảng, pháp luật Nhà nước, kiên quyết đấu tranh chống mọi biểu hiện tiêu cực và âm mưu 'diễn biến hòa bình' của các thế lực thù địch.",
+    "explain": "Liên minh về chính trị đòi hỏi các tầng lớp nhân dân chấp hành nghiêm đường lối của Đảng, pháp luật Nhà nước và kiên quyết chống tiêu cực cùng âm mưu 'diễn biến hòa bình'.",
     "chapter": "chuong5"
   },
   {
@@ -5518,7 +5518,7 @@ window.QUESTIONS = [
       "D. Tập trung phát triển văn hóa tinh hoa ở đô thị trước rồi mới mở rộng về nông thôn và miền núi"
     ],
     "correctIndex": 0,
-    "explain": "Nội dung văn hóa - xã hội của liên minh ở Việt Nam nhằm tổ chức các lực lượng dưới sự lãnh đạo của Đảng cùng xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng thời tiếp thu tinh hoa văn hóa nhân loại và thời đại.",
+    "explain": "Về văn hóa - xã hội, khối liên minh hướng tới mục tiêu chung là xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng thời tiếp thu tinh hoa văn hóa nhân loại.",
     "chapter": "chuong5"
   },
   {
@@ -5532,7 +5532,7 @@ window.QUESTIONS = [
       "D. Điều chỉnh quy hoạch khu công nghiệp và khu chế xuất giữa các vùng kinh tế trọng điểm"
     ],
     "correctIndex": 1,
-    "explain": "Nội dung văn hóa - xã hội của liên minh ở Việt Nam bao gồm gắn tăng trưởng kinh tế với phát triển văn hóa, tiến bộ và công bằng xã hội, xóa đói giảm nghèo, thực hiện tốt các chính sách xã hội, an sinh xã hội, nâng cao dân trí và chất lượng nguồn nhân lực.",
+    "explain": "Nội dung văn hóa - xã hội của liên minh là gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội, xóa đói giảm nghèo, bảo đảm an sinh và nâng cao dân trí, chất lượng nhân lực.",
     "chapter": "chuong5"
   },
   {
@@ -5546,7 +5546,7 @@ window.QUESTIONS = [
       "D. Duy trì tỷ trọng lao động nông nghiệp ở mức cao nhằm bảo đảm ổn định xã hội nông thôn"
     ],
     "correctIndex": 2,
-    "explain": "Phương hướng đầu tiên trong Giáo trình CNXHKH (2021) là đẩy mạnh CNH, HĐH; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội, tạo môi trường và điều kiện thúc đẩy biến đổi cơ cấu xã hội - giai cấp theo hướng tích cực.",
+    "explain": "Đẩy mạnh công nghiệp hóa, hiện đại hóa gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội sẽ tạo nền tảng vật chất trực tiếp giúp cơ cấu xã hội - giai cấp chuyển dịch tích cực.",
     "chapter": "chuong5"
   },
   {
@@ -5560,7 +5560,7 @@ window.QUESTIONS = [
       "D. Sự nghiệp công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn gắn với xây dựng nông thôn mới, phát triển kinh tế - xã hội bền vững và giữ vững an ninh, quốc phòng"
     ],
     "correctIndex": 3,
-    "explain": "Giai cấp nông dân có vị trí chiến lược trong sự nghiệp CNH, HĐH nông nghiệp, nông thôn gắn với xây dựng nông thôn mới; là cơ sở và lực lượng quan trọng để phát triển kinh tế - xã hội bền vững, giữ vững ổn định chính trị, bảo đảm an ninh, quốc phòng.",
+    "explain": "Nông dân giữ vị trí chiến lược trong công nghiệp hóa, hiện đại hóa nông nghiệp, xây dựng nông thôn mới, đồng thời góp phần phát triển bền vững và giữ vững an ninh, quốc phòng.",
     "chapter": "chuong5"
   },
   {
@@ -5574,7 +5574,7 @@ window.QUESTIONS = [
       "D. Tầng lớp thợ thủ công truyền thống"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình CNXHKH (2021) xác định đội ngũ doanh nhân ở Việt Nam hiện nay là tầng lớp xã hội đặc biệt được Đảng chủ trương xây dựng thành một đội ngũ vững mạnh, đóng góp tích cực vào chiến lược phát triển kinh tế - xã hội, giải quyết việc làm và an sinh xã hội.",
+    "explain": "Đội ngũ doanh nhân Việt Nam là tầng lớp xã hội đặc biệt, tăng trưởng nhanh về quy mô, đóng góp lớn vào phát triển kinh tế, tạo việc làm và chăm lo an sinh xã hội.",
     "chapter": "chuong5"
   },
   {
@@ -5602,7 +5602,7 @@ window.QUESTIONS = [
       "D. Việc thực hiện bình đẳng giới chỉ là nhiệm vụ riêng của Hội Liên hiệp Phụ nữ Việt Nam"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình CNXHKH (2021) khẳng định phụ nữ là lực lượng quan trọng và đông đảo trong đội ngũ những người lao động tạo dựng xã hội, đóng góp to lớn vào xây dựng CNXH; cần nâng cao trình độ mọi mặt, đời sống vật chất, tinh thần và thực hiện tốt bình đẳng giới.",
+    "explain": "Phụ nữ là lực lượng lao động đông đảo, đóng góp to lớn vào sự nghiệp xây dựng đất nước; vì vậy cần nâng cao trình độ, đời sống mọi mặt cho phụ nữ và thực hiện tốt bình đẳng giới.",
     "chapter": "chuong5"
   },
   {
@@ -5616,7 +5616,7 @@ window.QUESTIONS = [
       "D. Vừa là mục tiêu, vừa là động lực bảo đảm cho sự ổn định và phát triển vững bền của đất nước"
     ],
     "correctIndex": 3,
-    "explain": "Thanh niên là rường cột nước nhà, chủ nhân tương lai của đất nước, lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc; chăm lo, phát triển thanh niên vừa là mục tiêu, vừa là động lực bảo đảm cho sự ổn định và phát triển vững bền của đất nước.",
+    "explain": "Thanh niên là rường cột và lực lượng xung kích của đất nước, nên chăm lo, phát triển thanh niên vừa là mục tiêu, vừa là động lực cho sự ổn định và phát triển bền vững.",
     "chapter": "chuong5"
   },
   {
@@ -5643,7 +5643,7 @@ window.QUESTIONS = [
       "Vì cơ cấu xã hội - giai cấp là loại hình cơ cấu duy nhất phản ánh sự phân bố địa lý của dân cư"
     ],
     "correctIndex": 0,
-    "explain": "Trong hệ thống nhiều loại hình cơ cấu xã hội, môn Chủ nghĩa xã hội khoa học tập trung nghiên cứu cơ cấu xã hội - giai cấp dưới góc độ chính trị - xã hội vì đây là nền tảng cốt lõi để luận giải vấn đề liên minh giai cấp, tầng lớp và tập hợp lực lượng cách mạng.",
+    "explain": "Chủ nghĩa xã hội khoa học tập trung vào cơ cấu xã hội - giai cấp vì đây là cơ sở cốt lõi để phân tích quan hệ lực lượng và xây dựng khối liên minh giai cấp, tầng lớp.",
     "id": 404,
     "chapter": "chuong5"
   },
@@ -5657,7 +5657,7 @@ window.QUESTIONS = [
       "Trong thời kỳ quá độ lên chủ nghĩa xã hội, cơ cấu xã hội - giai cấp bị hòa tan hoàn toàn vào cơ cấu xã hội - dân cư"
     ],
     "correctIndex": 1,
-    "explain": "Do giữ vị trí quan trọng hàng đầu và chi phối các loại hình cơ cấu xã hội khác, mọi sự biến đổi của cơ cấu xã hội - giai cấp tất yếu kéo theo sự biến đổi của các cơ cấu xã hội khác như nghề nghiệp, dân cư, dân tộc và tác động mạnh mẽ đến toàn bộ cơ cấu xã hội.",
+    "explain": "Vì cơ cấu xã hội - giai cấp giữ vai trò chi phối, mọi thay đổi của nó sẽ kéo theo sự biến đổi của cơ cấu nghề nghiệp, dân cư, dân tộc và tác động tới toàn xã hội.",
     "id": 405,
     "chapter": "chuong5"
   },
@@ -5671,7 +5671,7 @@ window.QUESTIONS = [
       "Làm xóa bỏ ngay lập tức mọi khác biệt về nghề nghiệp và thu nhập giữa các nhóm lao động"
     ],
     "correctIndex": 2,
-    "explain": "Sự chuyển dịch cơ cấu ngành, vùng và thành phần kinh tế trong thời kỳ quá độ không chỉ làm thay đổi cơ cấu tổng thể của xã hội mà còn tạo ra những biến đổi sâu sắc trong nội bộ từng giai cấp, tầng lớp, đồng thời thúc đẩy sự chuyển hóa giữa các tầng lớp xã hội cũ và mới.",
+    "explain": "Chuyển dịch cơ cấu ngành, vùng và thành phần kinh tế không chỉ đổi mới bức tranh chung của các giai cấp, tầng lớp mà còn làm thay đổi sâu sắc ngay trong nội bộ từng nhóm xã hội.",
     "id": 406,
     "chapter": "chuong5"
   },
@@ -5685,7 +5685,7 @@ window.QUESTIONS = [
       "Sự quản lý, định hướng của Nhà nước pháp quyền xã hội chủ nghĩa dưới sự lãnh đạo của Đảng Cộng sản"
     ],
     "correctIndex": 3,
-    "explain": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, cơ cấu kinh tế tuy vận động theo cơ chế thị trường nhưng luôn đặt dưới sự quản lý của Nhà nước pháp quyền xã hội chủ nghĩa nhằm định hướng sự phát triển kinh tế và biến đổi cơ cấu xã hội - giai cấp theo mục tiêu xây dựng thành công chủ nghĩa xã hội.",
+    "explain": "Dù kinh tế vận hành theo cơ chế thị trường, sự quản lý của Nhà nước pháp quyền xã hội chủ nghĩa dưới sự lãnh đạo của Đảng giúp cơ cấu xã hội biến đổi đúng định hướng xã hội chủ nghĩa.",
     "id": 407,
     "chapter": "chuong5"
   },
@@ -5699,7 +5699,7 @@ window.QUESTIONS = [
       "Xu hướng đồng nhất hóa cơ học mọi nghề nghiệp và mức hưởng thụ bằng mệnh lệnh hành chính"
     ],
     "correctIndex": 0,
-    "explain": "Mối quan hệ giữa các giai cấp, tầng lớp trong thời kỳ quá độ vừa có đấu tranh vừa có liên minh, trong đó liên minh, hợp tác và từng bước xóa bỏ bất bình đẳng xã hội dưới vai trò chủ đạo của giai cấp công nhân là xu hướng cơ bản tạo động lực phát triển xã hội mới.",
+    "explain": "Trong quan hệ vừa đấu tranh vừa liên minh, xu hướng liên minh, hợp tác và từng bước xóa bỏ bất bình đẳng dưới sự dẫn dắt của giai cấp công nhân giữ vai trò chủ đạo.",
     "id": 408,
     "chapter": "chuong5"
   },
@@ -5727,7 +5727,7 @@ window.QUESTIONS = [
       "Một sự thỏa hiệp làm mất đi hoàn toàn lập trường chính trị của giai cấp lãnh đạo"
     ],
     "correctIndex": 2,
-    "explain": "Dưới góc độ chính trị, nhu cầu liên minh giữa giai cấp trung tâm với các giai cấp, tầng lớp có lợi ích phù hợp để tập hợp lực lượng thực hiện mục tiêu chung là quy luật phổ biến và là động lực quan trọng thúc đẩy sự phát triển của các xã hội có giai cấp.",
+    "explain": "Trong mọi xã hội có giai cấp, giai cấp trung tâm đều cần liên minh với các tầng lớp có lợi ích phù hợp để tạo sức mạnh chung; đó là quy luật phổ biến và động lực phát triển xã hội.",
     "id": 410,
     "chapter": "chuong5"
   },
@@ -5741,7 +5741,7 @@ window.QUESTIONS = [
       "Bảo đảm sức mạnh tổng hợp cho thắng lợi của cách mạng cả trong giai đoạn giành chính quyền lẫn giai đoạn xây dựng chế độ xã hội mới"
     ],
     "correctIndex": 3,
-    "explain": "Dưới sự lãnh đạo của Đảng Cộng sản, liên minh giữa giai cấp công nhân với nông dân và các tầng lớp lao động là nhân tố tạo nên sức mạnh tổng hợp quyết định thắng lợi của cách mạng xã hội chủ nghĩa cả trong cuộc đấu tranh giành chính quyền lẫn trong công cuộc xây dựng xã hội mới.",
+    "explain": "Dưới sự lãnh đạo của Đảng, liên minh công - nông và nhân dân lao động tạo sức mạnh tổng hợp quyết định thắng lợi từ lúc giành chính quyền cho tới giai đoạn xây dựng chế độ mới.",
     "id": 411,
     "chapter": "chuong5"
   },
@@ -5755,7 +5755,7 @@ window.QUESTIONS = [
       "Thay thế liên minh công - nông bằng liên minh giữa giai cấp tư sản công nghiệp và địa chủ phong kiến"
     ],
     "correctIndex": 0,
-    "explain": "Trong giai đoạn xây dựng chủ nghĩa xã hội, V.I. Lênin nhấn mạnh liên minh công - nông và các tầng lớp lao động không chỉ là yêu cầu chính trị giữ vững chính quyền Xô viết mà còn mang tính tất yếu kinh tế cấp bách để phát triển đại công nghiệp, khoa học kỹ thuật và hợp tác hóa nông nghiệp.",
+    "explain": "Khi nước Nga Xô viết bước vào xây dựng chủ nghĩa xã hội, Lênin chỉ rõ liên minh công - nông phải đặt trọng tâm kinh tế lên hàng đầu để phát triển đại công nghiệp và nông nghiệp.",
     "id": 412,
     "chapter": "chuong5"
   },
@@ -5769,7 +5769,7 @@ window.QUESTIONS = [
       "Chỉ mang ý nghĩa đối với kinh tế hộ nông dân, không liên quan đến lĩnh vực công nghiệp và dịch vụ"
     ],
     "correctIndex": 1,
-    "explain": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, tính tất yếu kinh tế của liên minh giai cấp, tầng lớp nổi lên như nhân tố quyết định nhất cho sự thắng lợi hoàn toàn của chủ nghĩa xã hội, xuất phát trực tiếp từ yêu cầu khách quan của công nghiệp hóa, hiện đại hóa và chuyển dịch cơ cấu kinh tế.",
+    "explain": "Trong thời kỳ quá độ, yêu cầu kinh tế của công nghiệp hóa và chuyển dịch cơ cấu kinh tế làm cho tính tất yếu kinh tế của khối liên minh trở thành nhân tố quyết định nhất.",
     "id": 413,
     "chapter": "chuong5"
   },
@@ -5783,7 +5783,7 @@ window.QUESTIONS = [
       "Tách rời lợi ích của đội ngũ trí thức và doanh nhân khỏi khối liên minh công - nông"
     ],
     "correctIndex": 2,
-    "explain": "Trong khối liên minh, bên cạnh lợi ích cơ bản thống nhất vẫn tồn tại những mâu thuẫn cục bộ về lợi ích kinh tế giữa các nhóm xã hội. Việc phát hiện sớm và điều hòa thỏa đáng các mâu thuẫn này đòi hỏi sự lãnh đạo đúng đắn của Đảng Cộng sản và cơ chế chính sách, pháp luật công bằng của Nhà nước xã hội chủ nghĩa.",
+    "explain": "Để phát hiện sớm và hòa giải thỏa đáng các mâu thuẫn lợi ích cục bộ trong khối liên minh, cần sự lãnh đạo đúng đắn của Đảng và chính sách, pháp luật công bằng của Nhà nước.",
     "id": 414,
     "chapter": "chuong5"
   },
@@ -5797,7 +5797,7 @@ window.QUESTIONS = [
       "Chuyển từ kinh tế tập trung bao cấp sang kinh tế thị trường định hướng xã hội chủ nghĩa nhiều thành phần, gắn với công nghiệp hóa, hiện đại hóa và hội nhập quốc tế"
     ],
     "correctIndex": 3,
-    "explain": "Từ Đại hội VI (1986), Việt Nam chuyển đổi cơ chế quản lý sang phát triển kinh tế thị trường định hướng xã hội chủ nghĩa nhiều thành phần, đẩy mạnh công nghiệp hóa, hiện đại hóa và hội nhập quốc tế sâu rộng, tạo nên bối cảnh đặc thù làm biến đổi đa dạng cơ cấu xã hội - giai cấp.",
+    "explain": "Từ sau Đổi mới năm 1986, kinh tế thị trường định hướng xã hội chủ nghĩa nhiều thành phần cùng công nghiệp hóa và hội nhập quốc tế đã tạo bối cảnh làm biến đổi mạnh cơ cấu xã hội.",
     "id": 415,
     "chapter": "chuong5"
   },
@@ -5811,7 +5811,7 @@ window.QUESTIONS = [
       "Mỗi giai cấp, tầng lớp theo đuổi một mục tiêu chính trị độc lập, đối lập nhau về lợi ích căn bản"
     ],
     "correctIndex": 0,
-    "explain": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, các giai cấp, tầng lớp cơ bản có lợi ích căn bản lâu dài thống nhất dưới mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh. Tuy nhiên, sự khác biệt về trình độ phát triển và lợi ích cục bộ vẫn tồn tại và cần được giải quyết bằng chính sách phù hợp.",
+    "explain": "Các giai cấp, tầng lớp ở Việt Nam gắn bó vì lợi ích chung lâu dài, không còn đối kháng gay gắt, song vẫn có khác biệt về lợi ích cục bộ cần được điều hòa bằng chính sách phù hợp.",
     "id": 416,
     "chapter": "chuong5"
   },
@@ -5825,7 +5825,7 @@ window.QUESTIONS = [
       "Đồng nhất hoàn toàn về thu nhập và điều kiện làm việc ở tất cả các khu công nghiệp và vùng miền"
     ],
     "correctIndex": 1,
-    "explain": "Giai cấp công nhân Việt Nam hiện nay phát triển nhanh về số lượng, đa dạng về cơ cấu gắn với mọi thành phần kinh tế và ngày càng có xu hướng trí thức hóa. Bên cạnh đó, tác động của kinh tế thị trường cũng tạo ra sự phân hóa nhất định về thu nhập và đời sống trong nội bộ giai cấp công nhân.",
+    "explain": "Giai cấp công nhân Việt Nam hiện nay ngày càng đa dạng ngành nghề, có mặt ở mọi thành phần kinh tế, gia tăng xu hướng trí thức hóa nhưng cũng xuất hiện phân hóa giàu - nghèo nội bộ.",
     "id": 417,
     "chapter": "chuong5"
   },
@@ -5839,7 +5839,7 @@ window.QUESTIONS = [
       "Là lực lượng có tỷ lệ ngày càng giảm mạnh và dần nhường vai trò lãnh đạo cho tầng lớp tiểu chủ"
     ],
     "correctIndex": 2,
-    "explain": "Giai cấp công nhân Việt Nam là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam, đại diện cho phương thức sản xuất tiên tiến, giữ vị trí tiên phong trong công nghiệp hóa, hiện đại hóa và là lực lượng nòng cốt trong liên minh công - nông - trí thức.",
+    "explain": "Thông qua Đảng Cộng sản Việt Nam, giai cấp công nhân đại diện cho phương thức sản xuất tiên tiến, đi đầu trong công nghiệp hóa, hiện đại hóa và làm nòng cốt cho khối liên minh.",
     "id": 418,
     "chapter": "chuong5"
   },
@@ -5853,7 +5853,7 @@ window.QUESTIONS = [
       "Một bộ phận nông dân chuyển sang lao động công nghiệp, dịch vụ trở thành công nhân; xuất hiện chủ trang trại lớn đồng thời còn một bộ phận mất đất trở thành người làm thuê"
     ],
     "correctIndex": 3,
-    "explain": "Quá trình công nghiệp hóa và đô thị hóa khiến tỷ lệ nông dân giảm dần, một bộ phận chuyển sang làm công nhân ở các khu công nghiệp, dịch vụ. Trong nội bộ nông dân cũng diễn ra sự phân hóa rõ rệt với sự hình thành các chủ trang trại quy mô lớn bên cạnh một bộ phận thiếu đất sản xuất đi làm thuê.",
+    "explain": "Công nghiệp hóa và đô thị hóa làm tỷ lệ nông dân giảm dần, một bộ phận thành công nhân; nội bộ nông dân cũng phân hóa giữa các chủ trang trại lớn và người thiếu đất đi làm thuê.",
     "id": 419,
     "chapter": "chuong5"
   },
@@ -5867,7 +5867,7 @@ window.QUESTIONS = [
       "Thay thế hoàn toàn vai trò của nông dân bằng các tập đoàn nông nghiệp nước ngoài"
     ],
     "correctIndex": 0,
-    "explain": "Đảng Cộng sản Việt Nam khẳng định giai cấp nông dân có vị trí chiến lược trong sự nghiệp công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn. Do đó cần nâng cao trình độ, năng lực sản xuất hàng hóa và phát huy vai trò chủ thể của nông dân trong phát triển nông nghiệp, xây dựng nông thôn mới gắn với đô thị hóa hợp lý.",
+    "explain": "Với vị trí chiến lược của nông dân, Đảng chủ trương nâng cao năng lực sản xuất hàng hóa và phát huy vai trò chủ thể của họ trong phát triển nông nghiệp, xây dựng nông thôn mới.",
     "id": 420,
     "chapter": "chuong5"
   },
@@ -5881,7 +5881,7 @@ window.QUESTIONS = [
       "Độc quyền sở hữu các tư liệu sản xuất chủ yếu trong khu vực kinh tế nhà nước"
     ],
     "correctIndex": 1,
-    "explain": "Đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình công nghiệp hóa, hiện đại hóa và hội nhập quốc tế. Trong bối cảnh kinh tế tri thức và Cách mạng công nghiệp 4.0, trí thức đóng vai trò trực tiếp sáng tạo, ứng dụng, truyền bá tri thức khoa học - công nghệ và phát triển văn hóa dân tộc.",
+    "explain": "Trong nền kinh tế tri thức và Cách mạng công nghiệp lần thứ tư, đội ngũ trí thức là lực lượng trực tiếp sáng tạo, ứng dụng, truyền bá khoa học - công nghệ và xây dựng văn hóa.",
     "id": 421,
     "chapter": "chuong5"
   },
@@ -5895,7 +5895,7 @@ window.QUESTIONS = [
       "Xóa bỏ hoàn toàn sự phân hóa thu nhập giữa các vùng miền thông qua cạnh tranh thị trường"
     ],
     "correctIndex": 2,
-    "explain": "Đội ngũ doanh nhân Việt Nam phát triển nhanh về số lượng và quy mô, đóng vai trò quan trọng trong thực hiện chiến lược phát triển kinh tế - xã hội. Họ trực tiếp tạo ra của cải vật chất, giải quyết việc làm cho hàng triệu lao động và tích cực tham gia công tác an sinh xã hội, xóa đói giảm nghèo.",
+    "explain": "Đội ngũ doanh nhân Việt Nam phát triển nhanh, trực tiếp tạo ra của cải vật chất, giải quyết việc làm cho hàng triệu lao động và đóng góp tích cực vào xóa đói giảm nghèo, an sinh xã hội.",
     "id": 422,
     "chapter": "chuong5"
   },
@@ -5909,7 +5909,7 @@ window.QUESTIONS = [
       "Bao gồm các doanh nhân có tiềm lực kinh tế lớn và các doanh nhân vừa và nhỏ thuộc các thành phần kinh tế khác nhau"
     ],
     "correctIndex": 3,
-    "explain": "Đội ngũ doanh nhân Việt Nam hiện nay có cơ cấu đa dạng, gồm cả những doanh nhân có tiềm lực kinh tế lớn lẫn đông đảo doanh nhân vừa và nhỏ hoạt động trong mọi thành phần kinh tế, cùng góp phần tạo động lực phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+    "explain": "Đội ngũ doanh nhân nước ta có cơ cấu rất đa dạng, gồm cả những doanh nhân có tiềm lực kinh tế lớn lẫn đông đảo doanh nhân vừa và nhỏ hoạt động trong nhiều thành phần kinh tế.",
     "id": 423,
     "chapter": "chuong5"
   },
@@ -5923,7 +5923,7 @@ window.QUESTIONS = [
       "Đưa phụ nữ ra khỏi cơ cấu lực lượng lao động xã hội để bảo vệ sức khỏe sinh sản"
     ],
     "correctIndex": 0,
-    "explain": "Phụ nữ là lực lượng lao động đông đảo, giữ vai trò quan trọng trên mọi lĩnh vực đời sống xã hội và gia đình. Đảng và Nhà nước chủ trương nâng cao trình độ mọi mặt, cải thiện đời sống, thực hiện bình đẳng giới thực chất và tạo điều kiện để phụ nữ phát huy tài năng, đóng góp cho đất nước.",
+    "explain": "Phát huy vai trò phụ nữ hướng tới nâng cao trình độ, cải thiện đời sống vật chất và tinh thần, thực hiện bình đẳng giới thực chất để phụ nữ phát triển tài năng trong gia đình, xã hội.",
     "id": 424,
     "chapter": "chuong5"
   },
@@ -5937,7 +5937,7 @@ window.QUESTIONS = [
       "Hạn chế thanh niên tham gia các lĩnh vực khoa học - công nghệ mới và hội nhập quốc tế"
     ],
     "correctIndex": 1,
-    "explain": "Chăm lo, phát triển thanh niên vừa là mục tiêu vừa là động lực bảo đảm sự ổn định và phát triển vững bền của đất nước. Do đó cần đổi mới giáo dục chính trị, tư tưởng, lý tưởng cách mạng, đạo đức, lối sống văn hóa, đồng thời phát huy tinh thần xung kích, sáng tạo của thế hệ trẻ.",
+    "explain": "Để thanh niên xứng đáng là rường cột nước nhà, cần đổi mới giáo dục chính trị, lý tưởng cách mạng, đạo đức, lối sống và phát huy tinh thần xung kích, tình nguyện, sáng tạo của tuổi trẻ.",
     "id": 425,
     "chapter": "chuong5"
   },
@@ -5951,7 +5951,7 @@ window.QUESTIONS = [
       "Hạn chế liên kết kinh tế giữa các thành phần kinh tế nhằm bảo vệ tính độc lập tuyệt đối của từng khu vực"
     ],
     "correctIndex": 2,
-    "explain": "Nội dung kinh tế của liên minh ở Việt Nam đòi hỏi phải xác định đúng tiềm lực và nhu cầu kinh tế của công nhân, nông dân, trí thức và toàn xã hội. Trên cơ sở đó xây dựng kế hoạch đầu tư hợp lý, tổ chức triển khai hiệu quả trên tinh thần bảo đảm lợi ích hài hòa của các bên và chống lãng phí.",
+    "explain": "Trong liên minh kinh tế, cần nắm rõ tiềm lực và nhu cầu của công nhân, nông dân, trí thức để đầu tư đúng trọng tâm, hài hòa lợi ích giữa các bên và tránh đầu tư dàn trải, lãng phí.",
     "id": 426,
     "chapter": "chuong5"
   },
@@ -5965,7 +5965,7 @@ window.QUESTIONS = [
       "Đẩy mạnh nghiên cứu, ứng dụng và chuyển giao khoa học - kỹ thuật, công nghệ mới vào sản xuất nông nghiệp, công nghiệp và dịch vụ"
     ],
     "correctIndex": 3,
-    "explain": "Việc tăng cường nghiên cứu, ứng dụng và chuyển giao khoa học - kỹ thuật, công nghệ hiện đại vào sản xuất nông nghiệp, công nghiệp và dịch vụ là cầu nối trực tiếp gắn kết trí thức với công nhân và nông dân, qua đó nâng cao năng suất lao động, chất lượng sản phẩm và thu nhập của các chủ thể.",
+    "explain": "Nghiên cứu, ứng dụng và chuyển giao khoa học - công nghệ mới vào sản xuất chính là cầu nối trực tiếp gắn kết trí thức với công nhân, nông dân, giúp tăng năng suất và thu nhập.",
     "id": 427,
     "chapter": "chuong5"
   },
@@ -5979,7 +5979,7 @@ window.QUESTIONS = [
       "Thu hẹp phạm vi quyền làm chủ của nhân dân ở cơ sở để tập trung quyền lực hành chính"
     ],
     "correctIndex": 0,
-    "explain": "Nội dung chính trị của liên minh ở Việt Nam không chỉ bảo đảm vai trò lãnh đạo của Đảng và giữ vững định hướng xã hội chủ nghĩa mà còn đòi hỏi hoàn thiện, phát huy dân chủ xã hội chủ nghĩa, củng cố khối đại đoàn kết toàn dân tộc và xây dựng hệ thống chính trị trong sạch, vững mạnh.",
+    "explain": "Về chính trị, khối liên minh không chỉ giữ vững sự lãnh đạo của Đảng mà còn phải phát huy dân chủ xã hội chủ nghĩa, củng cố đồng thuận và xây dựng hệ thống chính trị trong sạch.",
     "id": 428,
     "chapter": "chuong5"
   },
@@ -5993,7 +5993,7 @@ window.QUESTIONS = [
       "Tách biệt hoàn toàn chính sách phát triển kinh tế với các chương trình bảo đảm an sinh xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Nội dung văn hóa - xã hội của liên minh ở Việt Nam đòi hỏi phải kết hợp chặt chẽ giữa tăng trưởng kinh tế với phát triển văn hóa, phát triển con người và thực hiện tiến bộ, công bằng xã hội ngay trong từng bước, từng chính sách phát triển, không đánh đổi tiến bộ xã hội lấy tăng trưởng đơn thuần.",
+    "explain": "Nguyên tắc văn hóa - xã hội của liên minh là gắn tăng trưởng kinh tế với phát triển văn hóa, con người và công bằng xã hội ngay trong từng bước, không hy sinh tiến bộ vì tăng trưởng.",
     "id": 429,
     "chapter": "chuong5"
   },
@@ -6007,7 +6007,7 @@ window.QUESTIONS = [
       "Để các giai cấp, tầng lớp tự thích nghi theo cơ chế thị trường mà không cần chính sách xã hội của Nhà nước"
     ],
     "correctIndex": 2,
-    "explain": "Phương hướng thứ hai về xây dựng cơ cấu xã hội - giai cấp và tăng cường liên minh yêu cầu xây dựng và thực hiện hệ thống chính sách xã hội tổng thể nhằm tác động đồng bộ, tạo chuyển biến tích cực cho công nhân, nông dân, trí thức, doanh nhân, phụ nữ và thanh niên.",
+    "explain": "Để mọi giai cấp, tầng lớp cùng phát triển tích cực, cần xây dựng hệ thống chính sách xã hội tổng thể, đồng bộ nhưng vẫn sát với đặc điểm riêng của từng nhóm xã hội.",
     "id": 430,
     "chapter": "chuong5"
   },
@@ -6021,7 +6021,7 @@ window.QUESTIONS = [
       "Tạo sự đồng thuận và phát huy tinh thần đoàn kết thống nhất giữa các lực lượng trong khối liên minh và toàn xã hội, giải quyết tốt các mâu thuẫn, khác biệt"
     ],
     "correctIndex": 3,
-    "explain": "Phương hướng thứ ba nhấn mạnh việc nâng cao nhận thức về tầm quan trọng của khối liên minh, tạo sự đồng thuận xã hội và phát huy tinh thần đoàn kết thống nhất giữa các giai cấp, tầng lớp trên cơ sở giải quyết thỏa đáng những khác biệt và mâu thuẫn nảy sinh.",
+    "explain": "Về mặt tư tưởng - xã hội, cần củng cố sự đồng thuận, phát huy tinh thần đoàn kết thống nhất trong khối liên minh và toàn xã hội trên cơ sở giải quyết thấu đáo các mâu thuẫn, khác biệt.",
     "id": 431,
     "chapter": "chuong5"
   },
@@ -6035,7 +6035,7 @@ window.QUESTIONS = [
       "Tách hoạt động của Mặt trận Tổ quốc khỏi nhiệm vụ củng cố khối liên minh công - nông - trí thức"
     ],
     "correctIndex": 0,
-    "explain": "Phương hướng thứ năm đòi hỏi không ngừng nâng cao vai trò lãnh đạo của Đảng, xây dựng Nhà nước phục vụ và kiến tạo phát triển, đồng thời đổi mới nội dung, phương thức hoạt động của Mặt trận Tổ quốc và các đoàn thể nhân dân để tăng cường khối liên minh và đại đoàn kết toàn dân tộc.",
+    "explain": "Để tăng cường đại đoàn kết toàn dân, cần đổi mới hoạt động của Đảng, Nhà nước và Mặt trận Tổ quốc nhằm nâng cao năng lực lãnh đạo, quản lý và hiệu quả tập hợp các tầng lớp nhân dân.",
     "id": 432,
     "chapter": "chuong5"
   },
@@ -6148,7 +6148,7 @@ window.QUESTIONS = [
       "D. Các dân tộc có truyền thống yêu nước và tự hào dân tộc"
     ],
     "correctIndex": 1,
-    "explain": "Ở Việt Nam, mọi dân tộc đều có bản sắc văn hóa, tinh thần đoàn kết và truyền thống yêu nước, nhưng không phải dân tộc nào trong 54 dân tộc cũng đều có chữ viết riêng (nhiều dân tộc thiểu số chỉ có tiếng nói riêng mà chưa có chữ viết riêng).",
+    "explain": "Các dân tộc Việt Nam đều có bản sắc văn hóa và truyền thống đoàn kết, nhưng không phải cả 54 dân tộc đều có chữ viết riêng; nhiều dân tộc thiểu số hiện chỉ có tiếng nói riêng.",
     "chapter": "chuong6"
   },
   {
@@ -6162,7 +6162,7 @@ window.QUESTIONS = [
       "D. Ý thức tự giác tộc người E. Có ngôn ngữ chung F. Có nét văn hóa chung"
     ],
     "correctIndex": 3,
-    "explain": "Dân tộc theo nghĩa tộc người gồm ba đặc điểm: ý thức tự giác tộc người, ngôn ngữ chung và nét văn hóa chung; còn nhà nước chung, lãnh thổ ổn định không bị chia cắt và phương thức sinh hoạt kinh tế chung là đặc trưng của dân tộc - quốc gia.",
+    "explain": "Dân tộc theo nghĩa tộc người có 3 đặc điểm: ý thức tự giác tộc người, ngôn ngữ chung và nét văn hóa chung. Lãnh thổ, kinh tế và nhà nước chung thuộc về dân tộc - quốc gia.",
     "chapter": "chuong6"
   },
   {
@@ -6174,7 +6174,7 @@ window.QUESTIONS = [
       "B. Dân tộc-quốc gia"
     ],
     "correctIndex": 0,
-    "explain": "Kinh, Thái, Tày, Nùng... là các cộng đồng tộc người cùng sinh sống trong quốc gia Việt Nam thống nhất, nên cách gọi này chỉ dân tộc theo nghĩa hẹp là dân tộc - tộc người.",
+    "explain": "Kinh, Thái, Tày hay Nùng là các cộng đồng tộc người cùng sinh sống trong quốc gia Việt Nam thống nhất, nên đây là cách gọi dân tộc theo nghĩa hẹp là dân tộc - tộc người.",
     "chapter": "chuong6"
   },
   {
@@ -6244,7 +6244,7 @@ window.QUESTIONS = [
       "D. Nguồn gốc tự nhiên, kinh tế-xã hội của tôn giáo"
     ],
     "correctIndex": 3,
-    "explain": "Khi trình độ lực lượng sản xuất còn thấp kém và bị áp bức giai cấp, con người cảm thấy bất lực trước thiên nhiên và bất công xã hội nên tìm đến sự che chở của thần linh — đó là nguồn gốc tự nhiên, kinh tế - xã hội của tôn giáo.",
+    "explain": "Khi sản xuất còn thấp kém và bị áp bức bất công, con người bất lực trước tự nhiên và xã hội nên tìm đến sự che chở của thần linh; đó là nguồn gốc tự nhiên, kinh tế - xã hội của tôn giáo.",
     "chapter": "chuong6"
   },
   {
@@ -6286,7 +6286,7 @@ window.QUESTIONS = [
       "D. Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới, phát huy những mặt tích cực của tôn giáo."
     ],
     "correctIndex": 1,
-    "explain": "Bốn nguyên tắc giải quyết vấn đề tôn giáo gồm: tôn trọng tự do tín ngưỡng/không tín ngưỡng; khắc phục tiêu cực gắn với xây dựng xã hội mới; phân biệt mặt chính trị và tư tưởng; quan điểm lịch sử cụ thể. Đấu tranh chống lợi dụng tôn giáo là biện pháp cụ thể.",
+    "explain": "Bốn nguyên tắc giải quyết vấn đề tôn giáo gồm: tôn trọng tự do tín ngưỡng; gắn khắc phục tiêu cực với xây dựng xã hội mới; phân biệt mặt chính trị và tư tưởng; quan điểm lịch sử cụ thể.",
     "chapter": "chuong6"
   },
   {
@@ -6300,7 +6300,7 @@ window.QUESTIONS = [
       "D. Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới"
     ],
     "correctIndex": 1,
-    "explain": "Việc mỗi công dân tự do lựa chọn theo đạo, đổi đạo hoặc không theo đạo mà không ai được quyền ép buộc hay cản trở thể hiện trực tiếp nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng, tôn giáo và không tín ngưỡng, tôn giáo.",
+    "explain": "Mỗi người dân đều có quyền tự do theo đạo, đổi đạo hay không theo đạo mà không ai được ép buộc, can thiệp; đó là nội dung nguyên tắc tôn trọng và bảo đảm tự do tín ngưỡng, tôn giáo.",
     "chapter": "chuong6"
   },
   {
@@ -6342,7 +6342,7 @@ window.QUESTIONS = [
       "D. Các dân tộc hoàn toàn bình đẳng; các dân tộc được quyền hợp tác; liên hiệp tất cả các giai cấp lại."
     ],
     "correctIndex": 0,
-    "explain": "Theo V.I.Lênin, Cương lĩnh dân tộc của Chủ nghĩa Mác - Lênin gồm 3 nội dung cơ bản: Các dân tộc hoàn toàn bình đẳng; Các dân tộc được quyền tự quyết; Liên hiệp công nhân tất cả các dân tộc (phương án A).",
+    "explain": "Cương lĩnh dân tộc của V.I. Lênin gồm ba nội dung cốt lõi: các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết và liên hiệp công nhân tất cả các dân tộc.",
     "chapter": "chuong6"
   },
   {
@@ -6356,7 +6356,7 @@ window.QUESTIONS = [
       "D. Các dân tộc cư trú xen kẽ, có truyền thống đoàn kết gắn bó lâu đời và có sự chênh lệch về số dân giữa các tộc người."
     ],
     "correctIndex": 2,
-    "explain": "Các dân tộc ở Việt Nam cư trú xen kẽ nhau (không tách biệt) và có trình độ phát triển không đồng đều giữa các dân tộc, các vùng miền. Do đó phương án C là nhận định sai.",
+    "explain": "Ở Việt Nam, các dân tộc cư trú xen kẽ nhau chứ không sống tách biệt, và trình độ phát triển giữa các vùng, các dân tộc vẫn còn chênh lệch, chưa thật sự đồng đều.",
     "chapter": "chuong6"
   },
   {
@@ -6370,7 +6370,7 @@ window.QUESTIONS = [
       "D. Ý thức tự giác tộc người."
     ],
     "correctIndex": 3,
-    "explain": "Dân tộc - quốc gia có 5 đặc trưng: có lãnh thổ chung ổn định, có phương thức sinh hoạt kinh tế chung, có ngôn ngữ chung, có nét tâm lý/văn hóa chung và có sự quản lý của một nhà nước. \"Ý thức tự giác tộc người\" là đặc trưng tiêu biểu của dân tộc - tộc người (phương án D).",
+    "explain": "Dân tộc - quốc gia có 5 đặc trưng về lãnh thổ, kinh tế, ngôn ngữ, văn hóa và nhà nước chung. Còn ý thức tự giác tộc người là đặc trưng tiêu biểu của dân tộc - tộc người.",
     "chapter": "chuong6"
   },
   {
@@ -6440,7 +6440,7 @@ window.QUESTIONS = [
       "D. Sáp nhập — phân hóa"
     ],
     "correctIndex": 2,
-    "explain": "V.I.Lênin chỉ ra hai xu hướng khách quan trong sự phát triển quan hệ dân tộc: cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập, đồng thời các dân tộc trong từng quốc gia và giữa các quốc gia muốn liên hiệp lại với nhau.",
+    "explain": "V.I. Lênin chỉ ra hai xu hướng khách quan trong quan hệ dân tộc: cộng đồng dân cư muốn tách ra lập dân tộc độc lập, đồng thời các dân tộc lại muốn liên hiệp lại với nhau.",
     "chapter": "chuong6"
   },
   {
@@ -6468,7 +6468,7 @@ window.QUESTIONS = [
       "D. Ở phương Đông, dân tộc không cần có lãnh thổ chung và không gắn với nhà nước"
     ],
     "correctIndex": 2,
-    "explain": "Ở phương Tây, dân tộc xuất hiện gắn với sự xác lập phương thức sản xuất TBCN; còn ở phương Đông, dân tộc được hình thành sớm hơn trên cơ sở nền văn hóa, tâm lý dân tộc tương đối chín muồi và cộng đồng kinh tế dù còn kém phát triển, phân tán.",
+    "explain": "Khác với phương Tây nơi dân tộc gắn với chủ nghĩa tư bản, dân tộc phương Đông hình thành sớm hơn trên nền văn hóa, tâm lý chín muồi cùng nhu cầu trị thủy và chống ngoại xâm.",
     "chapter": "chuong6"
   },
   {
@@ -6482,7 +6482,7 @@ window.QUESTIONS = [
       "D. Có chung một phương thức sinh hoạt kinh tế"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình CNXHKH (2021) khẳng định: trong 5 đặc trưng của dân tộc - quốc gia, 'có chung một phương thức sinh hoạt kinh tế' là đặc trưng quan trọng nhất của dân tộc và là cơ sở để gắn kết các bộ phận, thành viên trong dân tộc.",
+    "explain": "Trong 5 đặc trưng của dân tộc - quốc gia, có chung phương thức sinh hoạt kinh tế là quan trọng nhất vì nó tạo ra mối liên kết vật chất chặt chẽ, gắn kết mọi thành viên bền vững.",
     "chapter": "chuong6"
   },
   {
@@ -6496,7 +6496,7 @@ window.QUESTIONS = [
       "D. Ngôn ngữ không có vai trò gì trong việc phân biệt đặc trưng văn hóa giữa các tộc người"
     ],
     "correctIndex": 0,
-    "explain": "Cộng đồng về ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người, nhưng trong thực tế phát triển, vì nhiều nguyên nhân một tộc người có thể không còn ngôn ngữ mẹ đẻ mà sử dụng ngôn ngữ khác nên phải kết hợp cả 3 tiêu chí (trong đó ý thức tự giác tộc người là quan trọng nhất).",
+    "explain": "Ngôn ngữ là tiêu chí cơ bản để nhận diện tộc người nhưng không phải duy nhất, vì thực tế nhiều tộc người có thể dùng nhiều ngôn ngữ hoặc dùng chung ngôn ngữ với tộc người khác.",
     "chapter": "chuong6"
   },
   {
@@ -6510,7 +6510,7 @@ window.QUESTIONS = [
       "D. Do chủ trương xóa bỏ hoàn toàn biên giới quốc gia trong thời kỳ chủ nghĩa đế quốc"
     ],
     "correctIndex": 1,
-    "explain": "Xu hướng thứ nhất hình thành do sự thức tỉnh, sự trưởng thành về ý thức dân tộc, ý thức về quyền sống của mình khiến các cộng đồng dân cư muốn tách ra để thành lập các dân tộc độc lập (rõ nét trong phong trào đấu tranh giành độc lập của các dân tộc thuộc địa, phụ thuộc).",
+    "explain": "Xu hướng tách ra lập dân tộc độc lập bắt nguồn trực tiếp từ sự thức tỉnh, trưởng thành về ý thức dân tộc và khát vọng tự chủ, thấy rõ nhất ở phong trào giải phóng dân tộc thuộc địa.",
     "chapter": "chuong6"
   },
   {
@@ -6524,7 +6524,7 @@ window.QUESTIONS = [
       "D. Do các quốc gia lớn tự nguyện từ bỏ chủ quyền lãnh thổ để sáp nhập vào các nước thuộc địa"
     ],
     "correctIndex": 2,
-    "explain": "Xu hướng thứ hai nổi lên trong giai đoạn chủ nghĩa tư bản phát triển thành chủ nghĩa đế quốc, bắt nguồn từ sự phát triển của lực lượng sản xuất, khoa học - công nghệ, giao lưu kinh tế và văn hóa tạo nhu cầu xóa bỏ hàng rào ngăn cách, thúc đẩy các dân tộc xích lại gần nhau.",
+    "explain": "Khi lực lượng sản xuất, khoa học - công nghệ và giao lưu kinh tế, văn hóa phát triển mạnh, nhu cầu xóa bỏ rào cản ngăn cách tất yếu thúc đẩy các dân tộc xích lại gần nhau, liên hiệp lại.",
     "chapter": "chuong6"
   },
   {
@@ -6538,7 +6538,7 @@ window.QUESTIONS = [
       "D. Xu hướng thứ nhất thể hiện ở sự nỗ lực của từng dân tộc đi tới tự do, bình đẳng, phồn vinh; xu hướng thứ hai thể hiện ở động lực thúc đẩy các dân tộc xích lại gần nhau, hòa hợp trên mọi lĩnh vực"
     ],
     "correctIndex": 3,
-    "explain": "Trong phạm vi một quốc gia đa dân tộc hiện nay, hai xu hướng tác động qua lại, hỗ trợ nhau: vừa phát huy sự phát triển tự do, bình đẳng, bản sắc của từng dân tộc, vừa thúc đẩy sự gắn kết, hòa hợp giữa các dân tộc trong cộng đồng quốc gia thống nhất.",
+    "explain": "Trong một quốc gia đa dân tộc ngày nay, hai xu hướng bổ trợ nhau: từng dân tộc nỗ lực phát triển tự do, bình đẳng và giữ bản sắc, đồng thời cùng hòa hợp, gắn kết trên mọi lĩnh vực.",
     "chapter": "chuong6"
   },
   {
@@ -6552,7 +6552,7 @@ window.QUESTIONS = [
       "D. Thực tiễn lịch sử riêng biệt của các nước tư bản phát triển Tây Âu mà không xét đến các dân tộc thuộc địa"
     ],
     "correctIndex": 0,
-    "explain": "V.I. Lênin xây dựng Cương lĩnh dân tộc dựa trên quan điểm chủ nghĩa Mác về quan hệ dân tộc - giai cấp, kết hợp phân tích hai xu hướng khách quan trong phát triển dân tộc cùng kinh nghiệm phong trào cách mạng thế giới và thực tiễn cách mạng Nga.",
+    "explain": "V.I. Lênin xây dựng Cương lĩnh dân tộc từ quan điểm của chủ nghĩa Mác về quan hệ dân tộc - giai cấp, kết hợp phân tích hai xu hướng dân tộc và thực tiễn cách mạng Nga, thế giới.",
     "chapter": "chuong6"
   },
   {
@@ -6580,7 +6580,7 @@ window.QUESTIONS = [
       "D. Lập trường của các cường quốc kinh tế nhằm duy trì trật tự khu vực hiện hành"
     ],
     "correctIndex": 2,
-    "explain": "V.I. Lênin nhấn mạnh việc xem xét, giải quyết quyền dân tộc tự quyết phải đứng vững trên lập trường của giai cấp công nhân, bảo đảm thống nhất lợi ích dân tộc và lợi ích GCCN, kiên quyết đấu tranh chống các thế lực lợi dụng chiêu bài 'dân tộc tự quyết' để can thiệp, kích động ly khai.",
+    "explain": "Giải quyết quyền dân tộc tự quyết phải đứng trên lập trường giai cấp công nhân, gắn lợi ích dân tộc với giai cấp và kiên quyết chống lợi dụng chiêu bài này để chia rẽ, can thiệp.",
     "chapter": "chuong6"
   },
   {
@@ -6594,7 +6594,7 @@ window.QUESTIONS = [
       "D. Là nội dung chủ yếu và giải pháp quan trọng liên kết các nội dung của Cương lĩnh thành một chỉnh thể, phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp"
     ],
     "correctIndex": 3,
-    "explain": "'Liên hiệp công nhân tất cả các dân tộc' phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp, giữa chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính; là cơ sở đoàn kết nhân dân lao động các dân tộc và là nội dung chủ yếu liên kết toàn bộ Cương lĩnh thành một chỉnh thể.",
+    "explain": "Liên hiệp công nhân tất cả các dân tộc là nội dung chủ yếu kết nối toàn bộ Cương lĩnh thành một chỉnh thể, thể hiện sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp.",
     "chapter": "chuong6"
   },
   {
@@ -6608,7 +6608,7 @@ window.QUESTIONS = [
       "D. Sự chênh lệch số dân giữa các dân tộc ở Việt Nam không đáng kể nhờ địa hình đồng bằng rộng lớn"
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình CNXHKH (2021) dẫn Tổng điều tra dân số 2019, Việt Nam có 54 dân tộc, trong đó dân tộc Kinh chiếm 85,3%, 53 dân tộc thiểu số chiếm 14,7%; giữa các dân tộc thiểu số cũng chênh lệch lớn (có dân tộc trên 1 triệu người như Tày, Thái, Mường, Khmer, Mông..., có dân tộc chỉ vài trăm người như Si La, Pu Péo, Rơ Măm, Brâu, Ơ Đu).",
+    "explain": "Theo Tổng điều tra dân số năm 2019, Việt Nam có 54 dân tộc: người Kinh chiếm khoảng 85,3%, 53 dân tộc thiểu số chiếm 14,7% với quy mô rất chênh lệch, từ trên một triệu đến vài trăm người.",
     "chapter": "chuong6"
   },
   {
@@ -6622,7 +6622,7 @@ window.QUESTIONS = [
       "D. Chỉ đầu tư phát triển kinh tế ở vùng đồng bằng trước khi triển khai chính sách ở miền núi"
     ],
     "correctIndex": 1,
-    "explain": "Vì trình độ phát triển kinh tế, văn hóa, xã hội giữa các dân tộc không đều nhau nên muốn thực hiện bình đẳng dân tộc thực chất, Đảng và Nhà nước chủ trương từng bước giảm và tiến tới xóa bỏ khoảng cách phát triển giữa các dân tộc.",
+    "explain": "Do trình độ kinh tế, văn hóa và xã hội giữa các dân tộc còn chênh lệch, Đảng và Nhà nước tập trung thu hẹp rồi tiến tới xóa bỏ khoảng cách phát triển để bảo đảm bình đẳng thực chất.",
     "chapter": "chuong6"
   },
   {
@@ -6650,7 +6650,7 @@ window.QUESTIONS = [
       "D. Là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam; công tác dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân và toàn bộ hệ thống chính trị"
     ],
     "correctIndex": 3,
-    "explain": "Đảng ta khẳng định: vấn đề dân tộc và đoàn kết dân tộc là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay; công tác dân tộc và thực hiện chính sách dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân, của các cấp, các ngành và toàn bộ hệ thống chính trị.",
+    "explain": "Đảng xác định vấn đề dân tộc và đoàn kết dân tộc vừa mang tầm chiến lược lâu dài vừa cấp bách hiện nay; thực hiện công tác dân tộc là trách nhiệm của cả hệ thống chính trị và toàn dân.",
     "chapter": "chuong6"
   },
   {
@@ -6664,7 +6664,7 @@ window.QUESTIONS = [
       "D. Hạn chế giao lưu hàng hóa giữa miền núi với đồng bằng để bảo vệ thị trường nội vùng"
     ],
     "correctIndex": 0,
-    "explain": "Chính sách dân tộc về kinh tế bao gồm các chủ trương, chính sách phát triển KT-XH miền núi, vùng đồng bào DTTS nhằm phát huy tiềm năng phát triển, từng bước khắc phục khoảng cách chênh lệch giữa các vùng, các dân tộc, gắn với phát triển vùng sâu, vùng xa, biên giới, căn cứ địa cách mạng.",
+    "explain": "Chính sách dân tộc về kinh tế tập trung phát triển kinh tế - xã hội vùng miền núi, đồng bào dân tộc thiểu số nhằm phát huy tiềm năng địa phương và thu hẹp khoảng cách giữa các vùng.",
     "chapter": "chuong6"
   },
   {
@@ -6678,7 +6678,7 @@ window.QUESTIONS = [
       "D. Tôn giáo là kết quả trực tiếp của sự phát triển khoa học tự nhiên hiện đại"
     ],
     "correctIndex": 1,
-    "explain": "Theo chủ nghĩa Mác - Lênin, tôn giáo là một hiện tượng xã hội - văn hóa do con người sáng tạo ra (chứ không phải tôn giáo sáng tạo ra con người), phản ánh ước mơ, nguyện vọng của họ, nhưng chính con người lại bị lệ thuộc vào tôn giáo, tuyệt đối hóa và phục tùng nó.",
+    "explain": "Tôn giáo là hiện tượng xã hội - văn hóa do chính con người sáng tạo ra vì nhu cầu, ước mơ của mình, nhưng sau đó con người lại bị lệ thuộc, tuyệt đối hóa và phục tùng nó.",
     "chapter": "chuong6"
   },
   {
@@ -6692,7 +6692,7 @@ window.QUESTIONS = [
       "D. Có tổ chức đảng phái chính trị riêng, lực lượng vũ trang riêng và hiến pháp riêng"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình CNXHKH (2021) nêu 5 tiêu chí nhận diện một tôn giáo với tư cách thực thể xã hội: niềm tin sâu sắc vào đấng siêu nhiên; hệ thống giáo thuyết; hệ thống cơ sở thờ tự; tổ chức nhân sự quản lý việc đạo; hệ thống tín đồ đông đảo tự nguyện tin theo và được tôn giáo thừa nhận.",
+    "explain": "Một tôn giáo với tư cách thực thể xã hội được nhận diện qua 5 yếu tố: niềm tin vào đấng siêu nhiên, hệ thống giáo thuyết, cơ sở thờ tự, tổ chức nhân sự quản lý và tín đồ tự nguyện theo.",
     "chapter": "chuong6"
   },
   {
@@ -6706,7 +6706,7 @@ window.QUESTIONS = [
       "D. Phân biệt rõ sự khác nhau về thế giới quan (duy vật khoa học với duy tâm), nhưng không bao giờ xem thường hay trấn áp mà luôn tôn trọng nhu cầu tín ngưỡng, tôn giáo của nhân dân"
     ],
     "correctIndex": 3,
-    "explain": "Các tôn giáo mang thế giới quan duy tâm, khác với thế giới quan duy vật biện chứng của chủ nghĩa Mác - Lênin; song những người cộng sản không bao giờ xem thường hoặc trấn áp nhu cầu tín ngưỡng, tôn giáo của nhân dân mà luôn tôn trọng quyền tự do tín ngưỡng, tôn giáo.",
+    "explain": "Tuy khác nhau về thế giới quan duy vật và duy tâm, những người cộng sản không bao giờ xem nhẹ hay trấn áp mà luôn tôn trọng nhu cầu tín ngưỡng, tôn giáo chính đáng của nhân dân.",
     "chapter": "chuong6"
   },
   {
@@ -6720,7 +6720,7 @@ window.QUESTIONS = [
       "D. Lòng biết ơn và sự kính trọng của con người đối với ông bà, tổ tiên và anh hùng dân tộc"
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình CNXHKH (2021), thực chất nguồn gốc nhận thức của tôn giáo chính là sự tuyệt đối hóa, sự cường điệu mặt chủ thể của nhận thức con người, biến cái nội dung khách quan thành cái siêu nhiên, thần thánh khi nhận thức còn có giới hạn.",
+    "explain": "Khi nhận thức con người còn giới hạn, việc tuyệt đối hóa và thổi phồng mặt chủ quan đã biến những hiện tượng khách quan thành lực lượng siêu nhiên; đó là nguồn gốc nhận thức của tôn giáo.",
     "chapter": "chuong6"
   },
   {
@@ -6734,7 +6734,7 @@ window.QUESTIONS = [
       "D. Mọi tôn giáo trên thế giới đều có chung một thời điểm ra đời và cùng một giáo lý bất biến"
     ],
     "correctIndex": 1,
-    "explain": "Tôn giáo có tính lịch sử: nó hình thành, tồn tại, phát triển và biến đổi để thích nghi khi điều kiện kinh tế - xã hội, lịch sử thay đổi; đến một giai đoạn lịch sử nhất định khi khoa học và giáo dục phát triển cao giúp đại đa số nhân dân nhận thức bản chất tự nhiên, xã hội, tôn giáo sẽ dần mất đi vị trí của nó.",
+    "explain": "Tôn giáo mang tính lịch sử vì nó ra đời và biến đổi theo điều kiện xã hội; khi khoa học, giáo dục phát triển giúp đa số người dân hiểu rõ bản chất tự nhiên và xã hội, nó sẽ dần thu hẹp.",
     "chapter": "chuong6"
   },
   {
@@ -6748,7 +6748,7 @@ window.QUESTIONS = [
       "D. Xuất hiện ở mọi tôn giáo bất kể hoàn cảnh lịch sử và luôn mang tính phản tiến bộ tuyệt đối"
     ],
     "correctIndex": 2,
-    "explain": "Tính chính trị của tôn giáo chỉ xuất hiện khi xã hội đã phân chia giai cấp, có sự khác biệt, đối kháng về lợi ích giai cấp; khi giai cấp thống trị, bóc lột sử dụng tôn giáo để phục vụ lợi ích giai cấp mình, chống lại lực lượng tiến bộ thì tôn giáo mang tính chính trị tiêu cực.",
+    "explain": "Tính chính trị của tôn giáo chỉ nảy sinh khi xã hội phân chia giai cấp, và mang mặt tiêu cực khi giai cấp thống trị lợi dụng tôn giáo để bảo vệ đặc quyền, chống lại tiến bộ xã hội.",
     "chapter": "chuong6"
   },
   {
@@ -6762,7 +6762,7 @@ window.QUESTIONS = [
       "D. Vì muốn thay đổi ý thức xã hội và xóa bỏ ảo tưởng nảy sinh trong tư tưởng con người thì trước hết phải thay đổi tồn tại xã hội, xóa bỏ nguồn gốc sinh ra ảo tưởng như áp bức, bất công, nghèo đói, thất học"
     ],
     "correctIndex": 3,
-    "explain": "Chủ nghĩa Mác - Lênin chỉ ra muốn thay đổi ý thức xã hội phải thay đổi tồn tại xã hội; muốn khắc phục ảnh hưởng tiêu cực của tôn giáo phải gắn với cải tạo xã hội cũ, xây dựng xã hội mới không còn áp bức, bất công, nghèo đói, thất học, chứ không can thiệp vào công việc nội bộ tôn giáo.",
+    "explain": "Muốn thay đổi ý thức xã hội phải đổi mới điều kiện sống thực tế; do đó khắc phục mặt tiêu cực của tôn giáo phải gắn với xây dựng xã hội mới hết áp bức, nghèo đói, thất học.",
     "chapter": "chuong6"
   },
   {
@@ -6776,7 +6776,7 @@ window.QUESTIONS = [
       "D. Là lĩnh vực cần giải quyết chủ yếu bằng biện pháp cưỡng chế hành chính và pháp lý hình sự"
     ],
     "correctIndex": 0,
-    "explain": "Mặt tư tưởng của tôn giáo biểu hiện sự khác nhau về niềm tin, mức độ tin giữa những người có tín ngưỡng, tôn giáo và người không theo hoặc theo tôn giáo khác nhau — phản ánh mâu thuẫn không mang tính đối kháng (khác với mặt chính trị phản ánh mâu thuẫn đối kháng).",
+    "explain": "Mặt tư tưởng của tôn giáo chỉ sự khác nhau về niềm tin giữa người có đạo, khác đạo và không theo đạo; đây là mâu thuẫn không mang tính đối kháng, khác với mặt chính trị đối kháng.",
     "chapter": "chuong6"
   },
   {
@@ -6804,7 +6804,7 @@ window.QUESTIONS = [
       "D. Vì tôn giáo chỉ cần được nghiên cứu dưới góc độ lịch sử cổ đại, không cần đánh giá tác động hiện tại"
     ],
     "correctIndex": 2,
-    "explain": "Tôn giáo luôn vận động, biến đổi theo điều kiện kinh tế - xã hội - lịch sử cụ thể; ở những thời kỳ lịch sử khác nhau, vai trò và thái độ của từng tôn giáo, từng giáo hội và tín đồ đối với xã hội không giống nhau nên cần quan điểm lịch sử cụ thể khi xem xét, ứng xử.",
+    "explain": "Tôn giáo không bất biến mà luôn thay đổi theo bối cảnh lịch sử; vai trò của từng tôn giáo và từng bộ phận tín đồ ở mỗi giai đoạn cũng khác nhau nên cần nhìn nhận lịch sử cụ thể.",
     "chapter": "chuong6"
   },
   {
@@ -6832,7 +6832,7 @@ window.QUESTIONS = [
       "D. Tín đồ các tôn giáo ở Việt Nam không tham gia vào các cuộc đấu tranh giải phóng dân tộc trong lịch sử"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình CNXHKH (2021) chỉ rõ: tín đồ các tôn giáo Việt Nam phần lớn là nhân dân lao động, có lòng yêu nước, tinh thần dân tộc; hàng ngũ chức sắc có vai trò, vị trí quan trọng trong giáo hội, có uy tín với tín đồ và nhìn chung có xu hướng tiến bộ.",
+    "explain": "Đa số tín đồ tôn giáo ở Việt Nam là nhân dân lao động giàu lòng yêu nước; hàng ngũ chức sắc có uy tín trong giáo hội và nhìn chung có xu hướng tiến bộ, đồng hành cùng dân tộc.",
     "chapter": "chuong6"
   },
   {
@@ -6846,7 +6846,7 @@ window.QUESTIONS = [
       "D. Tách rời hoàn toàn chính sách tôn giáo với chính sách đối ngoại và bảo vệ chủ quyền quốc gia"
     ],
     "correctIndex": 1,
-    "explain": "Vì các tôn giáo ở Việt Nam đều có quan hệ với tổ chức, cá nhân tôn giáo ở nước ngoài, việc giải quyết vấn đề tôn giáo phải kết hợp mở rộng giao lưu hợp tác quốc tế với bảo đảm độc lập, chủ quyền, chống lợi dụng tự do tôn giáo để can thiệp công việc nội bộ.",
+    "explain": "Vì các tôn giáo ở nước ta đều có liên hệ quốc tế, cần kết hợp mở rộng giao lưu, hợp tác với giữ vững độc lập, chủ quyền, không để kẻ xấu lợi dụng tự do tôn giáo can thiệp nội bộ.",
     "chapter": "chuong6"
   },
   {
@@ -6860,7 +6860,7 @@ window.QUESTIONS = [
       "D. Cốt lõi là tuyên truyền xóa bỏ tín ngưỡng; trách nhiệm thuộc riêng Ban Tôn giáo Chính phủ"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình CNXHKH (2021) nhấn mạnh: nội dung cốt lõi của công tác tôn giáo là công tác vận động quần chúng, và công tác tôn giáo là trách nhiệm của cả hệ thống chính trị (tổ chức Đảng, chính quyền, Mặt trận Tổ quốc và các đoàn thể chính trị dưới sự lãnh đạo của Đảng).",
+    "explain": "Trong chính sách tôn giáo của Việt Nam hiện nay, nội dung cốt lõi là công tác vận động quần chúng, và việc thực hiện công tác tôn giáo là trách nhiệm chung của cả hệ thống chính trị.",
     "chapter": "chuong6"
   },
   {
@@ -6874,7 +6874,7 @@ window.QUESTIONS = [
       "D. Mọi tín đồ có quyền tự do hành đạo tại gia đình và cơ sở thờ tự hợp pháp; việc theo đạo, truyền đạo và mọi hoạt động tôn giáo phải tuân thủ Hiến pháp và pháp luật, nghiêm cấm truyền đạo trái phép và lợi dụng tôn giáo tuyên truyền tà đạo, mê tín dị đoan"
     ],
     "correctIndex": 3,
-    "explain": "Chính sách tôn giáo của Đảng và Nhà nước Việt Nam bảo đảm quyền tự do hành đạo hợp pháp tại gia đình và cơ sở thờ tự, đồng thời yêu cầu mọi hoạt động theo đạo, truyền đạo tuân thủ Hiến pháp và pháp luật, nghiêm cấm ép buộc theo đạo, truyền đạo trái phép, tà đạo, mê tín dị đoan.",
+    "explain": "Nhà nước bảo đảm quyền hành đạo hợp pháp tại gia đình và cơ sở thờ tự, đồng thời yêu cầu theo đạo, truyền đạo phải đúng pháp luật, nghiêm cấm ép buộc, truyền đạo trái phép và tà đạo.",
     "chapter": "chuong6"
   },
   {
@@ -6887,7 +6887,7 @@ window.QUESTIONS = [
       "Là đặc trưng chỉ xuất hiện ở các quốc gia đơn tộc người, không có ở quốc gia đa tộc người"
     ],
     "correctIndex": 0,
-    "explain": "Vùng lãnh thổ ổn định xác định không gian sinh tồn gồm vùng đất, vùng trời, vùng biển thuộc chủ quyền của mỗi quốc gia - dân tộc. Lãnh thổ là dấu hiệu thiêng liêng, bất khả xâm phạm khẳng định chủ quyền của một dân tộc trong quan hệ với các quốc gia - dân tộc khác.",
+    "explain": "Lãnh thổ ổn định gồm vùng đất, vùng trời và vùng biển xác định không gian sinh tồn của quốc gia; đây là yếu tố thiêng liêng khẳng định chủ quyền của mỗi dân tộc trước quốc tế.",
     "id": 493,
     "chapter": "chuong6"
   },
@@ -6901,7 +6901,7 @@ window.QUESTIONS = [
       "Chỉ tồn tại trong nghệ thuật bác học ở đô thị, không biểu hiện trong đời sống sinh hoạt cộng đồng"
     ],
     "correctIndex": 1,
-    "explain": "Văn hóa dân tộc thể hiện qua tâm lý, tính cách, phong tục, tập quán, lối sống làm nên bản sắc riêng của dân tộc. Nền văn hóa quốc gia - dân tộc gắn bó hữu cơ với văn hóa của các tộc người trong nước, đồng thời không ngừng giao lưu, tiếp thu tinh hoa văn hóa nhân loại.",
+    "explain": "Nền văn hóa và tâm lý chung thể hiện qua tính cách, phong tục, tập quán, lối sống làm nên bản sắc dân tộc, gắn bó mật thiết với văn hóa các tộc người trong nước và giao lưu quốc tế.",
     "id": 494,
     "chapter": "chuong6"
   },
@@ -6915,7 +6915,7 @@ window.QUESTIONS = [
       "Là đặc trưng chỉ hình thành trong giai đoạn cộng sản nguyên thủy và dần biến mất ở thời kỳ hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Có chung một nhà nước là dấu hiệu cơ bản phân biệt dân tộc - quốc gia với dân tộc - tộc người. Nhà nước dân tộc quản lý mọi thành viên và cộng đồng tộc người trong quốc gia, đặc trưng cho thể chế chính trị và đại diện cho dân tộc trong quan hệ với các quốc gia khác.",
+    "explain": "Có chung một nhà nước là dấu hiệu then chốt phân biệt dân tộc - quốc gia với tộc người; nhà nước quản lý toàn bộ cộng đồng, biểu hiện thể chế chính trị và đại diện quốc gia đối ngoại.",
     "id": 495,
     "chapter": "chuong6"
   },
@@ -6929,7 +6929,7 @@ window.QUESTIONS = [
       "Xu hướng thứ nhất thể hiện ở phong trào đấu tranh giành, giữ độc lập chủ quyền dân tộc; xu hướng thứ hai thể hiện ở xu thế các dân tộc xích lại gần nhau, hợp tác, liên minh trên nhiều lĩnh vực"
     ],
     "correctIndex": 3,
-    "explain": "Trên phạm vi thế giới hiện nay, xu hướng thứ nhất biểu hiện trong cuộc đấu tranh bảo vệ độc lập, chủ quyền và quyền tự quyết của các dân tộc, còn xu hướng thứ hai biểu hiện rõ qua quá trình toàn cầu hóa, khu vực hóa, liên kết hợp tác kinh tế, khoa học - công nghệ giữa các quốc gia.",
+    "explain": "Trên thế giới hiện nay, xu hướng thứ nhất thể hiện ở cuộc đấu tranh giữ độc lập, chủ quyền; còn xu hướng thứ hai thể hiện rõ qua toàn cầu hóa và liên kết hợp tác giữa các quốc gia.",
     "id": 496,
     "chapter": "chuong6"
   },
@@ -6943,7 +6943,7 @@ window.QUESTIONS = [
       "Quyền tự trị tuyệt đối của các nhóm vũ trang ly khai không phụ thuộc vào lập trường của giai cấp công nhân"
     ],
     "correctIndex": 0,
-    "explain": "Quyền dân tộc tự quyết là quyền các dân tộc tự quyết định vận mệnh, chế độ chính trị và con đường phát triển của mình, gồm cả quyền phân lập thành quốc gia độc lập và quyền tự nguyện liên hiệp bình đẳng. Đồng thời phải kiên quyết chống âm mưu lợi dụng chiêu bài tự quyết để kích động ly khai, can thiệp nội bộ.",
+    "explain": "Quyền dân tộc tự quyết là quyền tự chọn vận mệnh, chế độ chính trị, gồm cả tách ra lập nước riêng lẫn tự nguyện liên hiệp bình đẳng, nhưng phải chống lợi dụng để kích động ly khai.",
     "id": 497,
     "chapter": "chuong6"
   },
@@ -6957,7 +6957,7 @@ window.QUESTIONS = [
       "Làm xóa bỏ nhanh chóng mọi sự chênh lệch về trình độ phát triển kinh tế giữa miền núi và đồng bằng"
     ],
     "correctIndex": 1,
-    "explain": "Ở Việt Nam không có dân tộc nào cư trú tập trung và duy nhất trên một địa bàn. Sự cư trú xen kẽ vừa thuận lợi cho giao lưu, đoàn kết, học hỏi lẫn nhau, vừa tiềm ẩn nguy cơ phát sinh mâu thuẫn trong sinh hoạt mà các thế lực thù địch thường tìm cách kích động, chia rẽ.",
+    "explain": "Việc 54 dân tộc cư trú xen kẽ nhau giúp tăng cường giao lưu, hiểu biết và tương trợ, nhưng cũng dễ phát sinh mâu thuẫn cục bộ mà các thế lực thù địch có thể lợi dụng chia rẽ.",
     "id": 498,
     "chapter": "chuong6"
   },
@@ -6971,7 +6971,7 @@ window.QUESTIONS = [
       "Giữ nguyên cả các hủ tục lạc hậu nhằm tránh làm thay đổi lối sống cổ truyền ở vùng sâu, vùng xa"
     ],
     "correctIndex": 2,
-    "explain": "Nền văn hóa Việt Nam thống nhất trong đa dạng được tạo nên từ bản sắc độc đáo của 54 dân tộc anh em. Chính sách văn hóa dân tộc yêu cầu tôn trọng, bảo tồn và phát huy những giá trị truyền thống tốt đẹp, tiếng nói, chữ viết của các tộc người, đồng thời từng bước xóa bỏ hủ tục lạc hậu.",
+    "explain": "Nền văn hóa Việt Nam thống nhất trong đa dạng được dệt nên từ bản sắc của 54 dân tộc, nên cần bảo tồn giá trị truyền thống tốt đẹp, tiếng nói, chữ viết của các tộc người và bỏ hủ tục.",
     "id": 499,
     "chapter": "chuong6"
   },
@@ -6985,7 +6985,7 @@ window.QUESTIONS = [
       "Thực hiện chính sách an sinh xã hội, xóa đói giảm nghèo, y tế, giáo dục phù hợp đặc thù từng vùng, từng dân tộc và phát huy vai trò người có uy tín trong cộng đồng"
     ],
     "correctIndex": 3,
-    "explain": "Chính sách dân tộc về xã hội hướng tới bảo đảm an sinh xã hội, thực hiện công bằng và bình đẳng xã hội thông qua xóa đói giảm nghèo, phát triển y tế, giáo dục, dân số phù hợp đặc thù mỗi vùng, mỗi dân tộc, đồng thời phát huy vai trò của hệ thống chính trị cơ sở và người có uy tín.",
+    "explain": "Chính sách dân tộc về xã hội tập trung bảo đảm an sinh, xóa đói giảm nghèo, chăm lo y tế và giáo dục sát với đặc thù từng vùng, đồng thời phát huy vai trò người có uy tín ở cộng đồng.",
     "id": 500,
     "chapter": "chuong6"
   },
@@ -6999,7 +6999,7 @@ window.QUESTIONS = [
       "Giao hoàn toàn nhiệm vụ bảo vệ an ninh biên giới cho các tổ chức tự quản phi nhà nước"
     ],
     "correctIndex": 0,
-    "explain": "Địa bàn cư trú của đồng bào dân tộc thiểu số có vị trí chiến lược đặc biệt quan trọng về quốc phòng, an ninh. Chính sách dân tộc về an ninh - quốc phòng yêu cầu giữ vững ổn định chính trị, trật tự xã hội, gắn kết chặt chẽ quân - dân và củng cố thế trận quốc phòng toàn dân, an ninh nhân dân.",
+    "explain": "Đồng bào dân tộc thiểu số cư trú chủ yếu ở miền núi, biên giới trọng yếu, nên cần giữ vững ổn định chính trị, tăng cường đoàn kết quân - dân và xây dựng thế trận quốc phòng toàn dân.",
     "id": 501,
     "chapter": "chuong6"
   },
@@ -7013,7 +7013,7 @@ window.QUESTIONS = [
       "Tín ngưỡng bắt buộc phải có hệ thống chức sắc chuyên nghiệp và cơ sở thờ tự tập trung quy mô quốc tế"
     ],
     "correctIndex": 1,
-    "explain": "Tín ngưỡng thể hiện niềm tin, sự ngưỡng mộ của con người trước các lực lượng linh thiêng (như thờ cúng tổ tiên, thờ anh hùng dân tộc, thờ Mẫu) nhằm cầu mong sự che chở, bình an. Khác với tôn giáo, tín ngưỡng không đòi hỏi đầy đủ cấu trúc chặt chẽ về giáo lý, giáo luật, giáo hội và đội ngũ chức sắc chuyên nghiệp.",
+    "explain": "Tín ngưỡng là niềm tin, sự tôn kính các lực lượng linh thiêng để cầu bình an như thờ cúng tổ tiên; khác với tôn giáo, tín ngưỡng không đòi hỏi giáo lý, giáo luật hay giáo hội chặt chẽ.",
     "id": 502,
     "chapter": "chuong6"
   },
@@ -7027,7 +7027,7 @@ window.QUESTIONS = [
       "Tất cả các tôn giáo đều cổ vũ thái độ thụ động hoàn toàn trước các vấn đề đạo đức xã hội"
     ],
     "correctIndex": 2,
-    "explain": "Tính quần chúng của tôn giáo không chỉ thể hiện ở số lượng tín đồ đông đảo mà còn ở chỗ nhiều tôn giáo chứa đựng giá trị nhân văn, nhân đạo, hướng thiện (như từ bi, bác ái, vị tha), đáp ứng phần nào nhu cầu tinh thần và sinh hoạt văn hóa của quần chúng nhân dân.",
+    "explain": "Nhiều tôn giáo hướng tới giá trị nhân văn như từ bi, bác ái, vị tha và khát vọng sống công bằng, hướng thiện, nhờ vậy đáp ứng nhu cầu tinh thần và tạo sức hút với đông đảo quần chúng.",
     "id": 503,
     "chapter": "chuong6"
   },
@@ -7041,7 +7041,7 @@ window.QUESTIONS = [
       "Vì những nguồn gốc kinh tế - xã hội, nhận thức và tâm lý sản sinh ra tôn giáo chưa thể mất đi ngay lập tức nên tôn giáo vẫn là nhu cầu tinh thần của một bộ phận nhân dân"
     ],
     "correctIndex": 3,
-    "explain": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, trình độ phát triển kinh tế - xã hội và khoa học còn hạn chế, rủi ro tự nhiên - xã hội vẫn tồn tại, cùng với tâm lý tín ngưỡng lâu đời khiến các nguồn gốc của tôn giáo chưa mất đi ngay. Do đó tôn giáo vẫn là nhu cầu tinh thần chính đáng của một bộ phận nhân dân.",
+    "explain": "Trong thời kỳ quá độ, nguồn gốc kinh tế - xã hội, nhận thức và tâm lý tạo ra tôn giáo chưa mất đi ngay, nên tôn giáo vẫn tiếp tục tồn tại lâu dài như nhu cầu tinh thần của một bộ phận dân cư.",
     "id": 504,
     "chapter": "chuong6"
   },
@@ -7055,7 +7055,7 @@ window.QUESTIONS = [
       "Phản ánh những mâu thuẫn không mang tính đối kháng trong nội bộ nhân dân lao động"
     ],
     "correctIndex": 0,
-    "explain": "Khi phân biệt hai mặt của tôn giáo, mặt tư tưởng phản ánh sự khác biệt niềm tin (mâu thuẫn không đối kháng), còn mặt chính trị phản ánh mối quan hệ tiến bộ - phản tiến bộ, mâu thuẫn đối kháng giai cấp và âm mưu lợi dụng tôn giáo của các thế lực thù địch chống lại lợi ích nhân dân lao động.",
+    "explain": "Mặt chính trị của tôn giáo phản ánh xung đột giữa lực lượng tiến bộ với phản tiến bộ, mâu thuẫn đối kháng giai cấp và âm mưu lợi dụng tôn giáo của các thế lực thù địch chống phá cách mạng.",
     "id": 505,
     "chapter": "chuong6"
   },
@@ -7069,7 +7069,7 @@ window.QUESTIONS = [
       "Tất cả các tôn giáo ở Việt Nam đều mới xuất hiện sau năm 1986 và không có lịch sử gắn bó với dân tộc"
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình Chủ nghĩa xã hội khoa học (2021) nêu rõ Việt Nam là quốc gia đa tôn giáo với 13 tôn giáo đã được công nhận tư cách pháp nhân, hơn 24 triệu tín đồ (khoảng 27% dân số), gồm cả các tôn giáo ngoại nhập (Phật giáo, Công giáo, Tin Lành, Hồi giáo...) và tôn giáo nội sinh (Cao Đài, Phật giáo Hòa Hảo...).",
+    "explain": "Việt Nam là quốc gia đa tôn giáo với 13 tôn giáo được công nhận pháp nhân và hơn 24 triệu tín đồ, gồm cả tôn giáo du nhập như Phật giáo, Công giáo lẫn nội sinh như Cao Đài, Hòa Hảo.",
     "id": 506,
     "chapter": "chuong6"
   },
@@ -7083,7 +7083,7 @@ window.QUESTIONS = [
       "Khuyến khích các tổ chức tôn giáo đứng ngoài các phong trào thi đua yêu nước ở địa phương"
     ],
     "correctIndex": 2,
-    "explain": "Đảng và Nhà nước ta thực hiện nhất quán chính sách đại đoàn kết toàn dân tộc: đoàn kết đồng bào theo các tôn giáo khác nhau, đoàn kết đồng bào theo tôn giáo với đồng bào không theo tôn giáo, nghiêm cấm mọi hành vi chia rẽ, phân biệt đối xử với công dân vì lý do tín ngưỡng, tôn giáo.",
+    "explain": "Chính sách đại đoàn kết toàn dân tộc đòi hỏi gắn kết đồng bào giữa các tôn giáo, giữa người có đạo và không có đạo, đồng thời nghiêm cấm mọi hành vi chia rẽ hay phân biệt đối xử.",
     "id": 507,
     "chapter": "chuong6"
   },
@@ -7097,7 +7097,7 @@ window.QUESTIONS = [
       "Tốt đời, đẹp đạo; đạo pháp - dân tộc - chủ nghĩa xã hội; sống phúc âm giữa lòng dân tộc"
     ],
     "correctIndex": 3,
-    "explain": "Đồng bào các tôn giáo ở Việt Nam giàu lòng yêu nước và luôn đồng hành cùng dân tộc. Xu hướng hành đạo gắn bó với dân tộc được khẳng định qua những phương châm tiêu biểu như \"tốt đời, đẹp đạo\", \"đạo pháp - dân tộc - chủ nghĩa xã hội\" hay \"sống phúc âm giữa lòng dân tộc\".",
+    "explain": "Đồng bào các tôn giáo Việt Nam giàu lòng yêu nước và luôn gắn bó với dân tộc, thể hiện rõ qua các phương châm hành đạo như 'tốt đời, đẹp đạo' hay 'sống phúc âm giữa lòng dân tộc'.",
     "id": 508,
     "chapter": "chuong6"
   },
@@ -7111,7 +7111,7 @@ window.QUESTIONS = [
       "Sự đối lập tất yếu giữa bản sắc văn hóa dân tộc với mọi hình thức tín ngưỡng, tôn giáo"
     ],
     "correctIndex": 0,
-    "explain": "Quan hệ dân tộc và tôn giáo là sự liên kết, tác động qua lại, chi phối lẫn nhau giữa dân tộc với tôn giáo trong phạm vi một quốc gia hoặc giữa các quốc gia trên mọi lĩnh vực xã hội. Việc giải quyết đúng đắn mối quan hệ này có ý nghĩa sống còn đối với ổn định chính trị và phát triển bền vững.",
+    "explain": "Quan hệ dân tộc và tôn giáo là sự gắn kết, tác động qua lại và chi phối lẫn nhau giữa hai yếu tố này trong nội bộ quốc gia hay giữa các nước trên mọi lĩnh vực đời sống xã hội.",
     "id": 509,
     "chapter": "chuong6"
   },
@@ -7125,7 +7125,7 @@ window.QUESTIONS = [
       "Trên cơ sở xóa bỏ hoàn toàn các tín ngưỡng dân gian truyền thống của các dân tộc"
     ],
     "correctIndex": 1,
-    "explain": "Đặc điểm thứ nhất khẳng định Việt Nam là quốc gia đa dân tộc, đa tôn giáo nhưng quan hệ dân tộc và tôn giáo luôn được thiết lập và củng cố trên nền tảng cộng đồng quốc gia - dân tộc thống nhất; các tôn giáo ở Việt Nam đều gắn bó, đồng hành cùng sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+    "explain": "Dù có nhiều dân tộc và tôn giáo khác nhau, quan hệ dân tộc và tôn giáo ở Việt Nam luôn đặt trên nền tảng cộng đồng quốc gia thống nhất, nơi mọi tôn giáo đều đồng hành cùng dân tộc.",
     "id": 510,
     "chapter": "chuong6"
   },
@@ -7139,7 +7139,7 @@ window.QUESTIONS = [
       "Các học thuyết triết học siêu hình hoàn toàn xa lạ với đời sống cộng đồng làng xã"
     ],
     "correctIndex": 2,
-    "explain": "Ở Việt Nam, tín ngưỡng truyền thống (thờ cúng tổ tiên, thờ anh hùng dân tộc, thờ cúng Hùng Vương ở cả cấp gia đình, làng xã và quốc gia) chi phối sâu sắc quan hệ dân tộc và tôn giáo, tạo nên bản sắc văn hóa chung dung hòa các tôn giáo du nhập với truyền thống dân tộc.",
+    "explain": "Ở Việt Nam, tín ngưỡng truyền thống như thờ cúng tổ tiên, thờ anh hùng dân tộc và Hùng Vương chi phối sâu sắc quan hệ dân tộc - tôn giáo, giúp dung hòa các tôn giáo du nhập với bản sắc Việt.",
     "id": 511,
     "chapter": "chuong6"
   },
@@ -7153,7 +7153,7 @@ window.QUESTIONS = [
       "Một số nhóm mang tính tự phát, mê tín dị đoan, trái thuần phong mỹ tục hoặc bị thế lực xấu lợi dụng tuyên truyền ly khai, gây ảnh hưởng xấu tới khối đại đoàn kết toàn dân tộc"
     ],
     "correctIndex": 3,
-    "explain": "Từ sau Đổi mới, nhiều hiện tượng tôn giáo mới xuất hiện tự phát tại Việt Nam. Bên cạnh nhu cầu tâm linh nhất định, không ít hiện tượng mang tính mê tín dị đoan, bài bác truyền thống thờ cúng tổ tiên hoặc bị thế lực thù địch lợi dụng kích động chia rẽ, ly khai, đe dọa an ninh và đại đoàn kết dân tộc.",
+    "explain": "Nhiều hiện tượng tôn giáo mới mọc lên tự phát mang tính mê tín, trái thuần phong mỹ tục hoặc bị kẻ xấu lợi dụng kích động ly khai, gây ảnh hưởng xấu tới an ninh và đại đoàn kết dân tộc.",
     "id": 512,
     "chapter": "chuong6"
   },
@@ -7167,7 +7167,7 @@ window.QUESTIONS = [
       "Là công việc chỉ cần triển khai tại các tỉnh biên giới phía Bắc và Tây Nguyên"
     ],
     "correctIndex": 0,
-    "explain": "Định hướng thứ nhất khẳng định tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo, củng cố khối đại đoàn kết toàn dân tộc và đoàn kết tôn giáo là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam nhằm tạo động lực xây dựng và bảo vệ Tổ quốc.",
+    "explain": "Tăng cường quan hệ tốt đẹp giữa dân tộc và tôn giáo, củng cố khối đại đoàn kết toàn dân tộc và đoàn kết tôn giáo là nhiệm vụ chiến lược, cơ bản, lâu dài và cấp bách của cách mạng.",
     "id": 513,
     "chapter": "chuong6"
   },
@@ -7181,7 +7181,7 @@ window.QUESTIONS = [
       "Trong phạm vi tự quản tuyệt đối của từng địa phương không cần sự lãnh đạo thống nhất của Trung ương"
     ],
     "correctIndex": 1,
-    "explain": "Định hướng thứ hai yêu cầu giải quyết mối quan hệ dân tộc và tôn giáo phải luôn đặt trong mối quan hệ với cộng đồng quốc gia - dân tộc thống nhất theo định hướng xã hội chủ nghĩa, bảo đảm sự hài hòa giữa lợi ích của từng dân tộc, tôn giáo với lợi ích tối cao của quốc gia - dân tộc.",
+    "explain": "Việc giải quyết quan hệ dân tộc và tôn giáo phải luôn đặt trong khuôn khổ cộng đồng quốc gia - dân tộc thống nhất theo định hướng xã hội chủ nghĩa, hài hòa lợi ích riêng với lợi ích quốc gia.",
     "id": 514,
     "chapter": "chuong6"
   },
@@ -7195,7 +7195,7 @@ window.QUESTIONS = [
       "Chỉ giải quyết các vụ việc vi phạm bằng biện pháp vận động thuyết phục, không áp dụng chế tài pháp luật"
     ],
     "correctIndex": 2,
-    "explain": "Định hướng thứ ba đòi hỏi vừa tôn trọng, bảo đảm đầy đủ quyền tự do tín ngưỡng, tôn giáo và quyền lợi chính đáng của các dân tộc thiểu số, vừa nâng cao cảnh giác và kiên quyết đấu tranh làm thất bại mọi âm mưu lợi dụng dân tộc, tôn giáo nhằm kích động ly khai, bạo loạn, chống phá chế độ.",
+    "explain": "Giải quyết vấn đề dân tộc, tôn giáo cần kết hợp chặt chẽ hai mặt: vừa bảo đảm tự do tín ngưỡng và quyền lợi dân tộc thiểu số, vừa kiên quyết đấu tranh chống lợi dụng vào mục đích chính trị.",
     "id": 515,
     "chapter": "chuong6"
   },
@@ -7209,7 +7209,7 @@ window.QUESTIONS = [
       "Đẩy mạnh phát triển kinh tế - xã hội nâng cao đời sống đồng bào, phát huy vai trò cán bộ cơ sở, già làng, chức sắc tiến bộ, đồng thời xử lý nghiêm theo pháp luật hành vi xâm phạm an ninh quốc gia"
     ],
     "correctIndex": 3,
-    "explain": "Giải quyết tận gốc các điểm nóng dân tộc, tôn giáo đòi hỏi kết hợp phát triển kinh tế - xã hội, chăm lo đời sống vật chất và tinh thần của đồng bào, phát huy vai trò cốt cán ở cơ sở cùng với việc kiên quyết xử lý nghiêm minh theo pháp luật mọi hành vi lợi dụng dân tộc, tôn giáo phá hoại an ninh quốc gia.",
+    "explain": "Để phòng ngừa và xử lý tận gốc điểm nóng dân tộc, tôn giáo, cần phát triển kinh tế - xã hội nâng cao đời sống, phát huy vai trò già làng, chức sắc tiến bộ và xử lý nghiêm hành vi vi phạm.",
     "id": 516,
     "chapter": "chuong6"
   },
@@ -7252,7 +7252,7 @@ window.QUESTIONS = [
       "D. Quan hệ hôn nhân"
     ],
     "correctIndex": 2,
-    "explain": "Quan hệ huyết thống (giữa cha mẹ và con cái, ông bà và cháu...) là mối quan hệ tự nhiên, thiêng liêng và là sợi dây gắn kết bền chặt, mạnh mẽ nhất giữa các thành viên trong gia đình.",
+    "explain": "Quan hệ huyết thống giữa cha mẹ, con cái hay ông bà, cháu chắt là mối liên kết tự nhiên, thiêng liêng và là sợi dây bền chặt, mạnh mẽ nhất gắn kết các thành viên gia đình.",
     "chapter": "chuong7"
   },
   {
@@ -7294,7 +7294,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 1,
-    "explain": "Bốn chức năng cơ bản của gia đình gồm: tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý và duy trì tình cảm gia đình. Xây dựng chuẩn mực xã hội không phải chức năng cơ bản của gia đình.",
+    "explain": "Gia đình có 4 chức năng cơ bản: tái sản xuất con người; nuôi dưỡng, giáo dục; kinh tế, tiêu dùng; thỏa mãn tâm sinh lý, tình cảm. Xây dựng chuẩn mực xã hội không nằm trong số đó.",
     "chapter": "chuong7"
   },
   {
@@ -7364,7 +7364,7 @@ window.QUESTIONS = [
       "D. Cơ chế quản lí còn nhiều bất cập"
     ],
     "correctIndex": 2,
-    "explain": "Kinh tế gia đình ở Việt Nam phần lớn vẫn có quy mô nhỏ lẻ, ít lao động và nặng tính tự sản xuất là nguyên nhân cơ bản khiến hộ gia đình gặp nhiều khó khăn khi chuyển sang sản xuất hàng hóa chuyên sâu trong kinh tế thị trường hiện đại.",
+    "explain": "Phần lớn kinh tế hộ gia đình ở nước ta vẫn có quy mô nhỏ, ít lao động và nặng tính tự sản xuất, nên gặp nhiều trở ngại khi chuyển sang sản xuất hàng hóa chuyên sâu theo kinh tế thị trường.",
     "chapter": "chuong7"
   },
   {
@@ -7448,7 +7448,7 @@ window.QUESTIONS = [
       "D. Việc phát triển kinh tế"
     ],
     "correctIndex": 1,
-    "explain": "Nhà nước xã hội chủ nghĩa bảo đảm lợi ích các thành viên gia đình, bình đẳng giới và chính sách dân số rõ nét nhất thông qua việc ban hành, thực thi hệ thống pháp luật (như Luật Hôn nhân và Gia đình) và hệ thống chính sách xã hội.",
+    "explain": "Nhà nước xã hội chủ nghĩa bảo vệ quyền lợi các thành viên gia đình, thúc đẩy bình đẳng giới và thực hiện chính sách dân số rõ nét nhất qua hệ thống pháp luật và chính sách xã hội.",
     "chapter": "chuong7"
   },
   {
@@ -7462,7 +7462,7 @@ window.QUESTIONS = [
       "D. Chức năng kinh tế và tổ chức tiêu dùng"
     ],
     "correctIndex": 1,
-    "explain": "Chức năng tái sản xuất ra con người (duy trì nòi giống và bổ sung sức lao động cho xã hội) là chức năng đặc thù riêng có của gia đình mà không một cộng đồng hay thiết chế xã hội nào có thể thay thế được.",
+    "explain": "Tái sản xuất ra con người giúp duy trì nòi giống và bổ sung nguồn lao động cho xã hội; đây là chức năng đặc thù riêng có của gia đình mà không một tổ chức cộng đồng nào thay thế được.",
     "chapter": "chuong7"
   },
   {
@@ -7546,7 +7546,7 @@ window.QUESTIONS = [
       "D. Người thừa kế"
     ],
     "correctIndex": 1,
-    "explain": "Trong tác phẩm “Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước”, Ph.Ăngghen chỉ ra gia đình một vợ một chồng ban đầu ra đời cùng chế độ tư hữu nhằm xác định rõ cha đẻ để con cái hưởng tài sản với tư cách “người thừa kế trực tiếp”.",
+    "explain": "Ph. Ăngghen chỉ ra gia đình một vợ một chồng ban đầu ra đời cùng chế độ tư hữu, nhằm xác định rõ cha đẻ để con cái được hưởng tài sản của cha với tư cách người thừa kế trực tiếp.",
     "chapter": "chuong7"
   },
   {
@@ -7574,7 +7574,7 @@ window.QUESTIONS = [
       "D. Quan hệ đồng hương"
     ],
     "correctIndex": 0,
-    "explain": "Quan hệ huyết thống là mối quan hệ giữa những người có cùng dòng máu (cha mẹ, con cái, anh chị em...), nảy sinh trực tiếp từ quan hệ hôn nhân.",
+    "explain": "Quan hệ huyết thống là mối liên hệ giữa những người có chung dòng máu như cha mẹ, con cái và anh chị em ruột, nảy sinh trực tiếp từ quan hệ hôn nhân.",
     "chapter": "chuong7"
   },
   {
@@ -7644,7 +7644,7 @@ window.QUESTIONS = [
       "D. Quan hệ cùng tín ngưỡng, tôn giáo trong một cộng đồng dân cư"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình CNXHKH (2021) định nghĩa: Gia đình là một hình thức cộng đồng xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình.",
+    "explain": "Ngoài quan hệ hôn nhân và huyết thống, gia đình còn được hình thành và củng cố dựa trên quan hệ nuôi dưỡng cùng những quy định về quyền và nghĩa vụ giữa các thành viên.",
     "chapter": "chuong7"
   },
   {
@@ -7658,7 +7658,7 @@ window.QUESTIONS = [
       "D. Vì gia đình chỉ thực hiện chức năng duy nhất là tổ chức tiêu dùng hàng hóa cho thị trường"
     ],
     "correctIndex": 1,
-    "explain": "Gia đình là tế bào của xã hội vì với việc sản xuất ra tư liệu tiêu dùng, tư liệu sản xuất và đặc biệt là tái sản xuất ra con người, gia đình là đơn vị cơ sở tạo nên cơ thể xã hội; không có gia đình tái tạo con người thì xã hội không thể tồn tại và phát triển.",
+    "explain": "Gia đình là tế bào của xã hội vì trực tiếp sản xuất tư liệu sinh hoạt và tái sản xuất con người; nếu không có gia đình tái tạo các thế hệ, xã hội không thể tồn tại và phát triển.",
     "chapter": "chuong7"
   },
   {
@@ -7672,7 +7672,7 @@ window.QUESTIONS = [
       "D. Gia đình nên khép kín để tránh mọi tác động từ các mối quan hệ xã hội hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Câu nói của Chủ tịch Hồ Chí Minh thể hiện rõ mối quan hệ biện chứng, tác động qua lại giữa gia đình và xã hội: muốn xây dựng xã hội tốt đẹp phải chăm lo xây dựng 'hạt nhân' là gia đình, và ngược lại xã hội tốt tạo điều kiện cho gia đình ngày càng tốt đẹp hơn.",
+    "explain": "Lời dạy của Chủ tịch Hồ Chí Minh khẳng định mối quan hệ tác động qua lại mật thiết: gia đình tốt là hạt nhân giúp xã hội lành mạnh, còn xã hội tốt lại tạo điều kiện cho gia đình hạnh phúc.",
     "chapter": "chuong7"
   },
   {
@@ -7686,7 +7686,7 @@ window.QUESTIONS = [
       "D. Là môi trường tốt nhất để mỗi cá nhân được yêu thương, nuôi dưỡng, chăm sóc, trưởng thành; là tiền đề quan trọng hình thành, phát triển nhân cách, thể lực, trí lực để trở thành công dân tốt"
     ],
     "correctIndex": 3,
-    "explain": "Gia đình là tổ ấm gắn bó suốt cuộc đời mỗi cá nhân, là môi trường tốt nhất để cá nhân được yêu thương, chăm sóc, phát triển; sự yên ổn, hạnh phúc gia đình là tiền đề quan trọng hình thành nhân cách, thể lực, trí lực để trở thành công dân tốt.",
+    "explain": "Là tổ ấm suốt đời của mỗi người, gia đình mang lại tình yêu thương, sự chăm sóc và bình yên, tạo tiền đề hình thành nhân cách, thể lực, trí lực để mỗi cá nhân thành công dân tốt.",
     "chapter": "chuong7"
   },
   {
@@ -7700,7 +7700,7 @@ window.QUESTIONS = [
       "D. Mọi tác động của xã hội đến cá nhân đều hoàn toàn trực tiếp, không qua trung gian gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Gia đình là cầu nối hai chiều: vừa là môi trường đầu tiên cá nhân tiếp nhận tác động xã hội qua lăng kính gia đình, vừa là nơi xã hội nhận thức đầy đủ hơn về cá nhân và tác động đến cá nhân thông qua thiết chế gia đình.",
+    "explain": "Gia đình là cầu nối hai chiều: cá nhân tiếp nhận tác động xã hội qua lăng kính gia đình, đồng thời xã hội cũng hiểu rõ và tác động hiệu quả hơn tới mỗi người thông qua gia đình của họ.",
     "chapter": "chuong7"
   },
   {
@@ -7714,7 +7714,7 @@ window.QUESTIONS = [
       "D. Chức năng tín dụng và chức năng bảo hiểm thương mại"
     ],
     "correctIndex": 1,
-    "explain": "Ngoài 4 chức năng cơ bản, gia đình còn có chức năng văn hóa (lưu giữ truyền thống văn hóa dân tộc, tộc người; nơi sáng tạo và thụ hưởng giá trị văn hóa) và chức năng chính trị (nơi tổ chức thực hiện chính sách, pháp luật của Nhà nước và quy chế cộng đồng).",
+    "explain": "Bên cạnh 4 chức năng cơ bản, gia đình còn có chức năng văn hóa là lưu giữ, sáng tạo giá trị văn hóa và chức năng chính trị là tổ chức thực hiện pháp luật, chính sách của Nhà nước.",
     "chapter": "chuong7"
   },
   {
@@ -7728,7 +7728,7 @@ window.QUESTIONS = [
       "D. Xóa bỏ mọi hoạt động kinh tế hộ gia đình ngay từ giai đoạn đầu thời kỳ quá độ"
     ],
     "correctIndex": 2,
-    "explain": "Cơ sở kinh tế - xã hội để xây dựng gia đình trong TKQĐ lên CNXH là sự phát triển của LLSX và QHSX mới XHCN, mà cốt lõi là chế độ sở hữu XHCN đối với TLSX từng bước hình thành và củng cố thay thế chế độ sở hữu tư nhân về TLSX.",
+    "explain": "Cơ sở kinh tế - xã hội xây dựng gia đình mới là lực lượng sản xuất và quan hệ sản xuất xã hội chủ nghĩa, cốt lõi là sở hữu xã hội chủ nghĩa dần thay thế sở hữu tư nhân về tư liệu sản xuất.",
     "chapter": "chuong7"
   },
   {
@@ -7742,7 +7742,7 @@ window.QUESTIONS = [
       "D. Xóa bỏ nguồn gốc gây nên sự thống trị của người đàn ông trong gia đình, xóa bỏ bất bình đẳng nam nữ và sự nô dịch phụ nữ, làm cơ sở giải phóng phụ nữ"
     ],
     "correctIndex": 3,
-    "explain": "Xóa bỏ chế độ tư hữu về TLSX là xóa bỏ nguồn gốc gây nên tình trạng thống trị của người đàn ông trong gia đình, sự bất bình đẳng giữa nam và nữ, giữa vợ và chồng, sự nô dịch đối với phụ nữ; là cơ sở biến lao động tư nhân gia đình thành lao động xã hội trực tiếp, giải phóng phụ nữ.",
+    "explain": "Xóa bỏ tư hữu về tư liệu sản xuất giúp xóa tận gốc quyền thống trị gia trưởng của đàn ông và sự bất bình đẳng vợ chồng, mở đường giải phóng phụ nữ trong gia đình lẫn ngoài xã hội.",
     "chapter": "chuong7"
   },
   {
@@ -7756,7 +7756,7 @@ window.QUESTIONS = [
       "D. Chỉ dựa vào niềm tin tôn giáo để điều chỉnh đạo đức và ứng xử giữa các thành viên gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Cơ sở văn hóa để xây dựng gia đình trong TKQĐ lên CNXH là những giá trị văn hóa xây dựng trên nền tảng hệ tư tưởng chính trị của GCCN từng bước hình thành và giữ vai trò chi phối, đi đôi với loại bỏ hủ tục lạc hậu và phát triển giáo dục, đào tạo, KH-CN nâng cao dân trí.",
+    "explain": "Cơ sở văn hóa xây dựng gia đình mới là những giá trị tiến bộ mang hệ tư tưởng giai cấp công nhân dần giữ vai trò chi phối, đi đôi với xóa bỏ hủ tục cũ và phát triển giáo dục, khoa học.",
     "chapter": "chuong7"
   },
   {
@@ -7770,7 +7770,7 @@ window.QUESTIONS = [
       "D. Quyền ly hôn chỉ thuộc về người chồng hoặc do cha mẹ hai bên quyết định thay cho vợ chồng"
     ],
     "correctIndex": 1,
-    "explain": "Hôn nhân tự nguyện xuất phát từ tình yêu chân chính nên tất yếu bao hàm quyền tự do ly hôn khi tình yêu không còn; tuy nhiên chế độ hôn nhân tiến bộ không khuyến khích việc ly hôn vì những hệ lụy đối với xã hội, vợ chồng và đặc biệt là trẻ em.",
+    "explain": "Hôn nhân tự nguyện xuất phát từ tình yêu nên bao hàm quyền tự do ly hôn khi tình yêu không còn, nhưng xã hội không khuyến khích ly hôn vì gây nhiều tổn thương cho vợ chồng và con cái.",
     "chapter": "chuong7"
   },
   {
@@ -7784,7 +7784,7 @@ window.QUESTIONS = [
       "D. Trong thời kỳ quá độ lên chủ nghĩa xã hội, hôn nhân một vợ một chồng không cần có sự công nhận của pháp luật"
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình CNXHKH (2021), trong các xã hội có giai cấp trước đây, hôn nhân một vợ một chồng thực chất chỉ đối với người phụ nữ (để đảm bảo con cái thừa kế tài sản người cha); còn trong TKQĐ lên CNXH, nó là kết quả tất yếu của tình yêu chân chính và bình đẳng vợ chồng.",
+    "explain": "Trước đây, hôn nhân một vợ một chồng thực chất chỉ ràng buộc người phụ nữ để giữ tài sản thừa kế; còn trong chế độ mới, nó xuất phát từ bản chất tình yêu và bình đẳng thực sự giữa vợ chồng.",
     "chapter": "chuong7"
   },
   {
@@ -7812,7 +7812,7 @@ window.QUESTIONS = [
       "D. Thay thế hoàn toàn vai trò của tình yêu và đạo đức trong việc duy trì hạnh phúc gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Thủ tục pháp lý trong hôn nhân thể hiện sự tôn trọng tình yêu và trách nhiệm giữa cá nhân, gia đình và xã hội; nó không ngăn cản quyền tự do kết hôn và tự do ly hôn chính đáng mà là cơ sở bảo đảm các quyền ấy được thực hiện đầy đủ.",
+    "explain": "Đăng ký kết hôn không cản trở quyền tự do kết hôn hay ly hôn chính đáng; ngược lại, thủ tục pháp lý này tạo cơ sở bảo vệ đầy đủ nhất quyền lợi hợp pháp của cả hai bên.",
     "chapter": "chuong7"
   },
   {
@@ -7826,7 +7826,7 @@ window.QUESTIONS = [
       "D. Loại bỏ hoàn toàn áp lực kinh tế và chi phí nuôi dưỡng, giáo dục con cái ở đô thị"
     ],
     "correctIndex": 1,
-    "explain": "Gia đình Việt Nam hiện nay là 'gia đình quá độ' với quy mô thu nhỏ (phổ biến 2 thế hệ): tích cực là bình đẳng nam nữ và sự riêng tư được tôn trọng hơn, nhưng mặt trái là tạo ngăn cách không gian, khó khăn trong gìn giữ tình cảm và các giá trị văn hóa truyền thống.",
+    "explain": "Gia đình thu nhỏ còn hai thế hệ giúp đề cao bình đẳng nam nữ và sự riêng tư hơn, nhưng mặt trái là tạo khoảng cách giữa các thành viên và làm khó việc giữ gìn tình cảm, nếp nhà truyền thống.",
     "chapter": "chuong7"
   },
   {
@@ -7868,7 +7868,7 @@ window.QUESTIONS = [
       "D. Đầu tư tài chính của gia đình cho học tập của con cái giảm mạnh do sự phát triển của internet"
     ],
     "correctIndex": 0,
-    "explain": "Giáo dục gia đình Việt Nam hiện nay có xu hướng tăng đầu tư tài chính và hướng tới tri thức khoa học hiện đại giúp con cái hội nhập, nhưng đồng thời vai trò giáo dục trực tiếp của gia đình có xu hướng suy giảm, kéo theo nguy cơ gia tăng tiêu cực ở thanh thiếu niên.",
+    "explain": "Gia đình ngày nay đầu tư tài chính nhiều hơn để con học tri thức hiện đại, nhưng vai trò giáo dục trực tiếp của cha mẹ lại có xu hướng giảm, dễ làm gia tăng hiện tượng tiêu cực ở giới trẻ.",
     "chapter": "chuong7"
   },
   {
@@ -7882,7 +7882,7 @@ window.QUESTIONS = [
       "D. Số lượng con trai sinh ra trong gia đình để nối dõi tông đường"
     ],
     "correctIndex": 1,
-    "explain": "Trong xã hội hiện đại, độ bền vững của gia đình không chỉ phụ thuộc vào trách nhiệm, nghĩa vụ và sự hy sinh lợi ích cá nhân mà còn bị chi phối rất lớn bởi sự hòa hợp tình cảm, sự bảo đảm hạnh phúc cá nhân và tự do chính đáng của mỗi thành viên.",
+    "explain": "Trong xã hội hiện đại, độ bền vững của gia đình không chỉ dựa vào nghĩa vụ mà ngày càng phụ thuộc mạnh vào sự hòa hợp tình cảm, hạnh phúc cá nhân và tự do chính đáng của mỗi thành viên.",
     "chapter": "chuong7"
   },
   {
@@ -7910,7 +7910,7 @@ window.QUESTIONS = [
       "D. Mâu thuẫn giữa các thế hệ do khác biệt tuổi tác và định hướng giá trị (giữa truyền thống và hiện đại), cùng với nguy cơ người cao tuổi cô đơn, thiếu thốn tình cảm khi quy mô gia đình thu nhỏ"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình CNXHKH (2021) chỉ rõ thách thức lớn nhất đặt ra cho gia đình hiện nay là mâu thuẫn giữa các thế hệ do khác biệt tuổi tác, quan niệm sống (truyền thống vs hiện đại) và tình trạng người cao tuổi dễ đối mặt với cô đơn, thiếu thốn tình cảm.",
+    "explain": "Thách thức lớn nhất của gia đình Việt Nam hiện nay là mâu thuẫn thế hệ do khác biệt quan niệm sống truyền thống với hiện đại, cùng nguy cơ người cao tuổi cô đơn khi gia đình thu nhỏ.",
     "chapter": "chuong7"
   },
   {
@@ -7924,7 +7924,7 @@ window.QUESTIONS = [
       "D. Là lĩnh vực thuộc trách nhiệm riêng của ngành văn hóa mà không cần phối hợp liên ngành"
     ],
     "correctIndex": 0,
-    "explain": "Phương hướng thứ nhất yêu cầu tăng cường tuyên truyền để các cấp ủy, chính quyền, đoàn thể nhận thức sâu sắc vai trò của gia đình, coi công tác xây dựng và phát triển gia đình là một trong những động lực quan trọng quyết định thành công sự phát triển bền vững KT-XH.",
+    "explain": "Xây dựng và phát triển gia đình được xác định là một động lực quan trọng quyết định sự phát triển bền vững kinh tế - xã hội, đòi hỏi cấp ủy, chính quyền và toàn xã hội nâng cao nhận thức.",
     "chapter": "chuong7"
   },
   {
@@ -7938,7 +7938,7 @@ window.QUESTIONS = [
       "D. Chỉ hỗ trợ các hộ gia đình hoạt động trong lĩnh vực xuất nhập khẩu trực tiếp"
     ],
     "correctIndex": 1,
-    "explain": "Phương hướng thứ hai nhấn mạnh việc xây dựng chính sách ưu tiên hỗ trợ phát triển kinh tế gia đình cho gia đình liệt sĩ, thương binh, bệnh binh, gia đình các dân tộc ít người, gia đình nghèo, gia đình ở vùng sâu, vùng xa, vùng khó khăn; tạo điều kiện vay vốn xóa đói giảm nghèo.",
+    "explain": "Nhà nước cần ưu tiên hỗ trợ phát triển kinh tế hộ gia đình cho gia đình liệt sĩ, thương bệnh binh, đồng bào dân tộc thiểu số, hộ nghèo và các gia đình ở vùng sâu, vùng xa khó khăn.",
     "chapter": "chuong7"
   },
   {
@@ -7952,7 +7952,7 @@ window.QUESTIONS = [
       "D. Áp dụng mô hình gia đình truyền thống ở nông thôn và mô hình gia đình phương Tây hoàn toàn ở thành thị"
     ],
     "correctIndex": 2,
-    "explain": "Xây dựng gia đình Việt Nam hiện nay phải vừa kế thừa, phát huy giá trị tốt đẹp của gia đình truyền thống (hiếu thảo, thủy chung, yêu thương...), vừa loại bỏ hủ tục lạc hậu, đồng thời tiếp thu có chọn lọc những giá trị tiến bộ của nhân loại (bình đẳng giới, dân chủ, tôn trọng quyền trẻ em).",
+    "explain": "Xây dựng gia đình hiện đại cần cách tiếp cận hài hòa: giữ gìn nét đẹp truyền thống như hiếu thảo, thủy chung, bỏ hủ tục lạc hậu và tiếp thu chọn lọc giá trị tiến bộ như bình đẳng giới.",
     "chapter": "chuong7"
   },
   {
@@ -7980,7 +7980,7 @@ window.QUESTIONS = [
       "D. Bình xét danh hiệu gia đình văn hóa theo tiêu chí cụ thể trên nguyên tắc công bằng, dân chủ"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình CNXHKH (2021) lưu ý để phát triển bền vững phong trào xây dựng gia đình văn hóa, cần tránh xu hướng chạy theo thành tích, phản ánh không thực chất chất lượng gia đình văn hóa; phải xây dựng tiêu chí thiết thực và bình xét công bằng, dân chủ.",
+    "explain": "Để phong trào xây dựng gia đình văn hóa thực sự bền vững, phải kiên quyết tránh bệnh thành tích và bình xét hình thức, thay vào đó cần tiêu chí thiết thực và đánh giá công bằng, dân chủ.",
     "chapter": "chuong7"
   },
   {
@@ -7993,7 +7993,7 @@ window.QUESTIONS = [
       "Hoàn toàn không được pháp luật điều chỉnh và không tạo ra quyền, nghĩa vụ giữa các thành viên"
     ],
     "correctIndex": 0,
-    "explain": "Bên cạnh quan hệ hôn nhân và quan hệ huyết thống, quan hệ nuôi dưỡng (như cha mẹ nuôi - con nuôi, chăm sóc người già, trẻ em) thể hiện đạo lý nhân văn sâu sắc của gia đình và được pháp luật quy định, bảo vệ nhằm gắn kết trách nhiệm, tình cảm giữa các thành viên.",
+    "explain": "Quan hệ nuôi dưỡng như nhận con nuôi hay chăm sóc người già, trẻ nhỏ vừa chứa đựng đạo lý nhân văn sâu sắc, vừa được pháp luật công nhận và bảo vệ để gắn kết trách nhiệm giữa các thành viên.",
     "id": 572,
     "chapter": "chuong7"
   },
@@ -8007,7 +8007,7 @@ window.QUESTIONS = [
       "Quan hệ phân chia lãnh thổ hành chính giữa trung ương và địa phương"
     ],
     "correctIndex": 1,
-    "explain": "C. Mác và Ph. Ăngghen chỉ rõ ngoài việc sản xuất tư liệu sinh hoạt, con người còn tái sản xuất ra chính bản thân con người thông qua quan hệ vợ chồng, cha mẹ và con cái — đó là gia đình, yếu tố cấu thành tế bào không thể thiếu của sự tồn tại và phát triển xã hội.",
+    "explain": "Trong tác phẩm 'Hệ tư tưởng Đức', C. Mác và Ph. Ăngghen chỉ ra quan hệ vợ chồng, cha mẹ và con cái tức gia đình là quan hệ thứ ba tạo nên sự sinh sôi và duy trì đời sống xã hội.",
     "id": 573,
     "chapter": "chuong7"
   },
@@ -8021,7 +8021,7 @@ window.QUESTIONS = [
       "Chỉ phụ thuộc vào điều kiện địa lý tự nhiên và khí hậu nơi gia đình cư trú"
     ],
     "correctIndex": 2,
-    "explain": "Sự tác động giữa gia đình và xã hội mang tính lịch sử cụ thể, phụ thuộc vào bản chất chế độ xã hội, đường lối của giai cấp cầm quyền và kết cấu từng mô hình gia đình. Trong xã hội có áp bức bóc lột, bất bình đẳng xã hội phản ánh trực tiếp vào gia đình nên giải phóng xã hội phải gắn liền với giải phóng gia đình.",
+    "explain": "Mức độ tác động của gia đình lên xã hội mang tính lịch sử, phụ thuộc vào bản chất chế độ xã hội, đường lối giai cấp cầm quyền và kết cấu riêng của từng mô hình gia đình.",
     "id": 574,
     "chapter": "chuong7"
   },
@@ -8035,7 +8035,7 @@ window.QUESTIONS = [
       "Thông qua lăng kính của gia đình mà tác động tích cực hoặc tiêu cực đến tư tưởng, đạo đức, lối sống và nhân cách của mỗi cá nhân"
     ],
     "correctIndex": 3,
-    "explain": "Gia đình là môi trường xã hội đầu tiên mà mỗi cá nhân sinh sống. Mọi hiện tượng kinh tế, chính trị, văn hóa, pháp luật của xã hội đều đi qua lăng kính tiếp nhận, định hướng của gia đình để tác động theo chiều hướng tích cực hoặc tiêu cực đến sự phát triển nhân cách từng thành viên.",
+    "explain": "Là môi trường đầu tiên của mỗi người, gia đình giống như một lăng kính lọc và định hướng mọi tác động kinh tế, văn hóa, pháp luật từ xã hội, ảnh hưởng trực tiếp tới nhân cách cá nhân.",
     "id": 575,
     "chapter": "chuong7"
   },
@@ -8049,7 +8049,7 @@ window.QUESTIONS = [
       "Vì trình độ phát triển kinh tế - văn hóa của xã hội không hề ảnh hưởng tới chất lượng nguồn nhân lực từ gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Chức năng tái sản xuất ra con người quyết định quy mô dân số và chất lượng nguồn lực lao động của xã hội. Tùy vào điều kiện kinh tế - xã hội từng thời kỳ, mỗi quốc gia có chính sách khuyến khích hay kiểm soát mức sinh phù hợp, khiến chức năng này mang ý nghĩa xã hội sâu sắc.",
+    "explain": "Tái sản xuất con người trực tiếp quyết định mật độ dân số và nguồn lao động quốc gia; tùy từng giai đoạn phát triển mà Nhà nước khuyến khích hay hạn chế mức sinh, nên đây còn là việc xã hội.",
     "id": 576,
     "chapter": "chuong7"
   },
@@ -8063,7 +8063,7 @@ window.QUESTIONS = [
       "Giáo dục xã hội đạt hiệu quả tối đa ngay cả khi tách rời hoàn toàn sự phối hợp của gia đình"
     ],
     "correctIndex": 1,
-    "explain": "Trong gia đình, mỗi thành viên đều vừa là chủ thể vừa là khách thể giáo dục (cha mẹ giáo dục con cái đồng thời cũng tự hoàn thiện mình qua quá trình làm gương). Giáo dục gia đình và giáo dục xã hội phải gắn kết hữu cơ để cá nhân phát triển toàn diện và hòa nhập tốt với cộng đồng.",
+    "explain": "Trong gia đình, mỗi người vừa giáo dục người khác vừa tự hoàn thiện mình; đồng thời giáo dục gia đình phải phối hợp chặt chẽ với nhà trường và xã hội để cá nhân phát triển toàn diện.",
     "id": 577,
     "chapter": "chuong7"
   },
@@ -8077,7 +8077,7 @@ window.QUESTIONS = [
       "Để trẻ em phát triển hoàn toàn tự phát theo sở thích mà không có định hướng giá trị đạo đức"
     ],
     "correctIndex": 2,
-    "explain": "Thực hiện tốt chức năng nuôi dưỡng, giáo dục đòi hỏi cha mẹ có kiến thức cơ bản toàn diện về văn hóa, tâm lý và nhất là phương pháp giáo dục khoa học. Cần tránh thái độ quá nuông chiều dễ sinh ích kỷ hoặc quá áp đặt, bạo lực làm tổn thương nhân cách con trẻ.",
+    "explain": "Cha mẹ cần có kiến thức toàn diện và phương pháp giáo dục khoa học, tránh rơi vào hai cực đoan là quá nuông chiều dễ sinh ích kỷ hoặc quá áp đặt, khắt khe làm tổn thương con trẻ.",
     "id": 578,
     "chapter": "chuong7"
   },
@@ -8091,7 +8091,7 @@ window.QUESTIONS = [
       "Sử dụng hợp lý các khoản thu nhập để bảo đảm đời sống vật chất, tinh thần và sử dụng hợp lý thời gian nhàn rỗi tạo môi trường văn hóa lành mạnh, nâng cao sức khỏe"
     ],
     "correctIndex": 3,
-    "explain": "Tổ chức tiêu dùng của gia đình không chỉ là chi tiêu hợp lý nguồn thu nhập nhằm đáp ứng nhu cầu vật chất, tinh thần mà còn bao gồm việc tổ chức hợp lý thời gian nhàn rỗi để xây dựng môi trường văn hóa lành mạnh, nâng cao sức khỏe và duy trì bản sắc riêng của mỗi thành viên.",
+    "explain": "Tổ chức tiêu dùng trong gia đình không chỉ là chi tiêu thu nhập hợp lý cho đời sống vật chất, tinh thần mà còn biết sắp xếp thời gian nhàn rỗi để nâng cao sức khỏe và lối sống văn hóa.",
     "id": 579,
     "chapter": "chuong7"
   },
@@ -8105,7 +8105,7 @@ window.QUESTIONS = [
       "Kinh tế gia đình hoàn toàn tách biệt với quá trình xã hội hóa sản xuất của nền kinh tế quốc dân"
     ],
     "correctIndex": 0,
-    "explain": "Tùy theo từng giai đoạn lịch sử, chức năng kinh tế của gia đình có sự biến đổi rõ rệt về quy mô sản xuất, quan hệ sở hữu tư liệu sản xuất, cách thức phân phối và mức độ liên kết với các chủ thể kinh tế khác trong nền sản xuất xã hội.",
+    "explain": "Qua từng giai đoạn lịch sử, chức năng kinh tế gia đình luôn thay đổi về quy mô sản xuất, quyền sở hữu tư liệu sản xuất, cách phân phối và mối liên hệ với các đơn vị kinh tế khác.",
     "id": 580,
     "chapter": "chuong7"
   },
@@ -8119,7 +8119,7 @@ window.QUESTIONS = [
       "Vì chức năng này chỉ có tác dụng đối với cặp vợ chồng trẻ mà không cần thiết đối với người cao tuổi"
     ],
     "correctIndex": 1,
-    "explain": "Thỏa mãn nhu cầu tâm sinh lý và duy trì tình cảm là chức năng thường xuyên giúp các thành viên cân bằng tâm lý, cảm nhận hạnh phúc và sự che chở. Khi nền tảng tình cảm gia đình suy yếu, rạn nứt, sự ổn định đạo đức và tình cảm cộng đồng của toàn xã hội cũng đứng trước nguy cơ đổ vỡ.",
+    "explain": "Chức năng tình cảm giúp các thành viên cân bằng tâm lý và cảm nhận hạnh phúc mỗi ngày; nếu tình cảm gia đình rạn nứt thì nền tảng đạo đức và sự ổn định của xã hội cũng dễ bị lung lay.",
     "id": 581,
     "chapter": "chuong7"
   },
@@ -8133,7 +8133,7 @@ window.QUESTIONS = [
       "Chỉ nhằm bảo tồn các nghi lễ cổ truyền mà không tiếp thu những giá trị văn hóa tiến bộ của thời đại"
     ],
     "correctIndex": 2,
-    "explain": "Với chức năng văn hóa, gia đình vừa là nơi lưu giữ, trao truyền các giá trị văn hóa truyền thống, phong tục tập quán tốt đẹp của dân tộc và tộc người qua các thế hệ, vừa là chủ thể sáng tạo và thụ hưởng các giá trị văn hóa mới của xã hội.",
+    "explain": "Với chức năng văn hóa, gia đình vừa là nơi gìn giữ, truyền lại phong tục và truyền thống tốt đẹp của dân tộc qua các thế hệ, vừa là nơi sáng tạo và thụ hưởng giá trị văn hóa mới.",
     "id": 582,
     "chapter": "chuong7"
   },
@@ -8147,7 +8147,7 @@ window.QUESTIONS = [
       "Gia đình là nơi tổ chức thực hiện chính sách, pháp luật của Nhà nước và quy chế làng xã, hưởng lợi từ hệ thống đó và là cầu nối quan hệ giữa Nhà nước với công dân"
     ],
     "correctIndex": 3,
-    "explain": "Chức năng chính trị của gia đình thể hiện ở việc gia đình là đơn vị trực tiếp tổ chức thực hiện chủ trương, chính sách, pháp luật của Nhà nước và hương ước cộng đồng, đồng thời thụ hưởng quyền lợi từ chính sách đó và làm cầu nối giữa Nhà nước với mỗi công dân.",
+    "explain": "Chức năng chính trị thể hiện ở việc gia đình tổ chức thực hiện pháp luật, chính sách Nhà nước và quy ước cộng đồng, đồng thời hưởng lợi từ đó và làm cầu nối giữa Nhà nước với công dân.",
     "id": 583,
     "chapter": "chuong7"
   },
@@ -8161,7 +8161,7 @@ window.QUESTIONS = [
       "Chỉ tuyên truyền bình đẳng giới trên lời nói mà không cần thay đổi địa vị kinh tế của phụ nữ"
     ],
     "correctIndex": 0,
-    "explain": "Chủ nghĩa Mác - Lênin khẳng định xóa bỏ chế độ tư hữu là xóa bỏ gốc rễ sự thống trị gia trưởng; đồng thời đưa phụ nữ tham gia nền sản xuất xã hội và giảm nhẹ gánh nặng công việc nội trợ là điều kiện tiền đề thiết thực để giải phóng phụ nữ và giải phóng toàn xã hội.",
+    "explain": "Để giải phóng phụ nữ trên thực tế, cần xóa bỏ chế độ tư hữu tư liệu sản xuất, tạo điều kiện cho phụ nữ tham gia sản xuất xã hội và từng bước xã hội hóa công việc nội trợ.",
     "id": 584,
     "chapter": "chuong7"
   },
@@ -8175,7 +8175,7 @@ window.QUESTIONS = [
       "Chỉ áp dụng để giải quyết tranh chấp tài sản khi ly hôn chứ không bảo vệ quyền lợi phụ nữ và trẻ em"
     ],
     "correctIndex": 1,
-    "explain": "Thông qua hệ thống pháp luật (đặc biệt là Luật Hôn nhân và Gia đình) và các chính sách xã hội về dân số, việc làm, y tế, bảo hiểm xã hội, Nhà nước xã hội chủ nghĩa vừa bảo vệ quyền lợi hợp pháp và bình đẳng giới trong gia đình, vừa định hướng xây dựng mô hình gia đình mới tiến bộ.",
+    "explain": "Thông qua Luật Hôn nhân và Gia đình cùng các chính sách về dân số, việc làm, y tế và bảo hiểm, Nhà nước bảo vệ quyền lợi các thành viên, thúc đẩy bình đẳng giới và định hướng gia đình mới.",
     "id": 585,
     "chapter": "chuong7"
   },
@@ -8189,7 +8189,7 @@ window.QUESTIONS = [
       "Quan hệ hôn nhân một vợ một chồng sẽ được củng cố vững chắc hơn nhờ kinh tế thị trường"
     ],
     "correctIndex": 2,
-    "explain": "Trong thời kỳ quá độ, giá trị văn hóa mới đang hình thành nhưng tâm lý, hủ tục cũ chưa mất đi ngay. Vì vậy, nếu thiếu cơ sở văn hóa hoặc tách rời cơ sở văn hóa khỏi cơ sở kinh tế và chính trị thì công cuộc xây dựng gia đình mới sẽ bị lệch lạc, thiếu bền vững và không đạt hiệu quả cao.",
+    "explain": "Trong thời kỳ quá độ, nếp nghĩ cũ chưa mất ngay nên nếu thiếu cơ sở văn hóa hoặc tách rời văn hóa khỏi kinh tế và chính trị, việc xây dựng gia đình mới sẽ lệch lạc và kém hiệu quả.",
     "id": 586,
     "chapter": "chuong7"
   },
@@ -8203,7 +8203,7 @@ window.QUESTIONS = [
       "Nâng cao dân trí, cung cấp kiến thức và nhận thức mới làm nền tảng hình thành các giá trị, chuẩn mực mới điều chỉnh các mối quan hệ gia đình"
     ],
     "correctIndex": 3,
-    "explain": "Phát triển giáo dục, đào tạo và khoa học - công nghệ không chỉ nâng cao trình độ dân trí của xã hội mà còn trang bị cho các thành viên gia đình tri thức, nhận thức mới, làm cơ sở hình thành hệ giá trị và chuẩn mực ứng xử văn minh, bình đẳng trong gia đình xã hội chủ nghĩa.",
+    "explain": "Giáo dục, đào tạo và khoa học - công nghệ giúp nâng cao dân trí và trang bị nhận thức mới, tạo nền tảng hình thành những giá trị, chuẩn mực ứng xử văn minh, bình đẳng trong gia đình.",
     "id": 587,
     "chapter": "chuong7"
   },
@@ -8217,7 +8217,7 @@ window.QUESTIONS = [
       "Hôn nhân chỉ dựa trên thỏa thuận lợi ích kinh tế song phương giữa hai cá nhân"
     ],
     "correctIndex": 0,
-    "explain": "Hôn nhân tiến bộ phải xuất phát từ tình yêu tự nguyện giữa nam và nữ, bảo đảm quyền tự do kết hôn không bị cưỡng ép hay áp đặt. Tuy nhiên, nguyên tắc này không phủ nhận sự quan tâm, định hướng tích cực của cha mẹ nhằm giúp con cái có quyết định chín chắn, trách nhiệm.",
+    "explain": "Hôn nhân tự nguyện bắt nguồn từ tình yêu chân chính và quyền tự do chọn bạn đời không bị ép buộc, nhưng vẫn trân trọng sự quan tâm, góp ý và định hướng đúng đắn từ cha mẹ.",
     "id": 588,
     "chapter": "chuong7"
   },
@@ -8231,7 +8231,7 @@ window.QUESTIONS = [
       "Vì số lượng nam và nữ trong mọi cộng đồng dân cư luôn chênh lệch rất lớn"
     ],
     "correctIndex": 1,
-    "explain": "Ph. Ăngghen chỉ ra rằng bản chất của tình yêu đích thực mang tính duy nhất và không thể chia sẻ. Do đó, khi hôn nhân được xây dựng trên nền tảng tình yêu chân chính, hôn nhân một vợ một chồng trở thành tất yếu tự nhiên, phù hợp với tâm lý, tình cảm, đạo đức và bảo đảm hạnh phúc gia đình.",
+    "explain": "Ph. Ăngghen khẳng định tình yêu đích thực có bản chất duy nhất, không thể chia sẻ; vì vậy hôn nhân một vợ một chồng là kết quả tất yếu phù hợp với tâm lý, tình cảm và đạo đức con người.",
     "id": 589,
     "chapter": "chuong7"
   },
@@ -8245,7 +8245,7 @@ window.QUESTIONS = [
       "Biến quan hệ tình cảm vợ chồng thành quan hệ hợp đồng kinh tế thuần túy không cần yếu tố đạo đức"
     ],
     "correctIndex": 2,
-    "explain": "Đăng ký kết hôn là sự thừa nhận của xã hội đối với tình yêu và cuộc hôn nhân hợp pháp, thể hiện trách nhiệm của nam nữ đối với nhau, với gia đình và cộng đồng. Đây đồng thời là lá chắn pháp lý bảo vệ hạnh phúc gia đình, ngăn ngừa sự lợi dụng quyền tự do kết hôn hoặc ly hôn thiếu trách nhiệm.",
+    "explain": "Đăng ký kết hôn thể hiện sự tôn trọng tình yêu và trách nhiệm giữa vợ chồng với gia đình, xã hội, đồng thời là cơ sở pháp lý ngăn chặn hành vi lợi dụng tự do kết hôn hay ly hôn.",
     "id": 590,
     "chapter": "chuong7"
   },
@@ -8259,7 +8259,7 @@ window.QUESTIONS = [
       "Là \"gia đình quá độ\" với sự giải thể dần cấu trúc gia đình truyền thống nhiều thế hệ và sự phổ biến ngày càng rộng của gia đình hạt nhân"
     ],
     "correctIndex": 3,
-    "explain": "Gia đình Việt Nam hiện nay được nhận diện là \"gia đình quá độ\" trong bước chuyển từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại. Quá trình này kéo theo sự thu hẹp cấu trúc đại gia đình nhiều thế hệ và làm phổ biến loại hình gia đình hạt nhân ở cả đô thị lẫn nông thôn.",
+    "explain": "Chuyển từ xã hội nông nghiệp sang công nghiệp hiện đại, gia đình Việt Nam mang tính quá độ: mô hình đại gia đình nhiều thế hệ dần thu hẹp, nhường chỗ cho gia đình hạt nhân phổ biến hơn.",
     "id": 591,
     "chapter": "chuong7"
   },
@@ -8273,7 +8273,7 @@ window.QUESTIONS = [
       "Làm tăng mạnh tỷ lệ sinh con đông để đáp ứng nhu cầu lao động thủ công trong gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Quy mô gia đình thu nhỏ (phổ biến hai thế hệ với 1–2 con) tạo điều kiện đề cao bình đẳng giới, tôn trọng không gian riêng tư của từng thành viên và hạn chế những va chạm, mâu thuẫn phức tạp thường nảy sinh trong mô hình đại gia đình nhiều thế hệ trước đây.",
+    "explain": "Gia đình thu nhỏ còn khoảng hai thế hệ giúp bình đẳng giới và đời sống riêng tư được tôn trọng hơn, đồng thời giảm bớt nhiều va chạm, mâu thuẫn vốn dễ xảy ra ở đại gia đình đông người.",
     "id": 592,
     "chapter": "chuong7"
   },
@@ -8287,7 +8287,7 @@ window.QUESTIONS = [
       "Hoàn toàn không còn coi trọng yếu tố tâm lý, tình cảm mà chỉ xem trọng địa vị hành chính"
     ],
     "correctIndex": 1,
-    "explain": "Trong gia đình Việt Nam hiện đại, tâm lý bắt buộc phải sinh nhiều con và phải có con trai đã giảm đáng kể. Độ bền vững của hôn nhân ngày nay chịu sự chi phối mạnh mẽ của sự hòa hợp về tâm lý, tình cảm và nền tảng kinh tế hơn là tiêu chí con trai nối dõi như truyền thống.",
+    "explain": "Quan niệm bắt buộc sinh đông con hay phải có con trai nối dõi đang giảm dần; độ bền vững hôn nhân ngày nay phụ thuộc nhiều hơn vào sự hòa hợp tâm lý, tình cảm và điều kiện kinh tế.",
     "id": 593,
     "chapter": "chuong7"
   },
@@ -8301,7 +8301,7 @@ window.QUESTIONS = [
       "Chuyển toàn bộ hộ kinh doanh gia đình thành các hợp tác xã kiểu cũ thời kỳ bao cấp"
     ],
     "correctIndex": 2,
-    "explain": "Kinh tế gia đình Việt Nam trải qua hai bước chuyển mang tính bước ngoặt: thứ nhất từ kinh tế tự cấp tự túc sang kinh tế hàng hóa đáp ứng nhu cầu xã hội; thứ hai từ sản xuất hàng hóa đáp ứng thị trường quốc gia tiến lên trở thành tổ chức kinh tế tham gia đáp ứng nhu cầu thị trường toàn cầu.",
+    "explain": "Kinh tế gia đình Việt Nam qua hai bước ngoặt: từ tự cấp tự túc lên sản xuất hàng hóa trong nước, rồi tiếp tục vươn lên thành đơn vị kinh tế hiện đại đáp ứng nhu cầu thị trường toàn cầu.",
     "id": 594,
     "chapter": "chuong7"
   },
@@ -8315,7 +8315,7 @@ window.QUESTIONS = [
       "Đầu tư tài chính của gia đình cho giáo dục con cái tăng lên; nội dung không chỉ nặng về đạo đức, ứng xử gia đình - làng xã mà hướng tới tri thức khoa học hiện đại để hội nhập thế giới"
     ],
     "correctIndex": 3,
-    "explain": "Gia đình Việt Nam hiện nay ngày càng tăng cường đầu tư tài chính cho việc học tập của con cái. Nội dung giáo dục gia đình cũng mở rộng từ đạo đức, lễ giáo ứng xử truyền thống sang trang bị tri thức khoa học hiện đại, ngoại ngữ và kỹ năng hội nhập quốc tế.",
+    "explain": "Các gia đình hiện nay đầu tư tài chính mạnh hơn cho việc học của con, mở rộng giáo dục từ lễ giáo truyền thống sang trang bị tri thức khoa học hiện đại và kỹ năng hội nhập quốc tế.",
     "id": 595,
     "chapter": "chuong7"
   },
@@ -8329,7 +8329,7 @@ window.QUESTIONS = [
       "Việc các cặp vợ chồng từ chối hoàn toàn quyền tự do kết hôn theo luật định"
     ],
     "correctIndex": 0,
-    "explain": "Bên cạnh những tiến bộ, mặt trái của kinh tế thị trường và lối sống thực dụng khiến không ít gia đình Việt Nam đối mặt với tình trạng lỏng lẻo quan hệ vợ chồng, gia tăng ly hôn, ly thân, ngoại tình, sống thử, bạo lực gia đình và các hành vi xâm hại trẻ em, phụ nữ.",
+    "explain": "Mặt trái của kinh tế thị trường và lối sống thực dụng khiến nhiều gia đình đối mặt với tình trạng vợ chồng lỏng lẻo, tăng ly hôn, ngoại tình, sống thử, bạo lực gia đình và xâm hại trẻ em.",
     "id": 596,
     "chapter": "chuong7"
   },
@@ -8343,7 +8343,7 @@ window.QUESTIONS = [
       "Mâu thuẫn về quan niệm sống giữa thế hệ trẻ và thế hệ cao tuổi đã hoàn toàn biến mất"
     ],
     "correctIndex": 1,
-    "explain": "Khi mô hình gia đình hạt nhân phổ biến và cha mẹ bận rộn với công việc mưu sinh, người cao tuổi có nguy cơ rơi vào cô đơn, thiếu chăm sóc tinh thần, còn trẻ em dễ bị thiếu vắng sự đồng hành gần gũi của cha mẹ; đồng thời sự khác biệt lối sống giữa các thế hệ cũng gia tăng.",
+    "explain": "Mô hình gia đình hạt nhân và nhịp sống công nghiệp bận rộn dễ khiến người già cô đơn, trẻ em thiếu sự quan tâm sát sao của cha mẹ và khoảng cách quan niệm giữa các thế hệ ngày càng rộng.",
     "id": 597,
     "chapter": "chuong7"
   },
@@ -8357,7 +8357,7 @@ window.QUESTIONS = [
       "Chỉ áp dụng biện pháp xử phạt hành chính mà không cần thay đổi nhận thức văn hóa trong nhân dân"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình nhấn mạnh cần thay đổi tận gốc tâm lý truyền thống trọng nam khinh nữ, xây dựng quan niệm bình đẳng thực chất giữa con trai và con gái trong cả nghĩa vụ phụng dưỡng cha mẹ lúc tuổi già lẫn trách nhiệm thờ phụng tổ tiên nhằm giảm thiểu mất cân bằng giới tính khi sinh.",
+    "explain": "Để giảm mất cân bằng giới tính khi sinh, cần xóa bỏ tâm lý trọng nam khinh nữ, xây dựng quan niệm bình đẳng giữa con trai và con gái trong phụng dưỡng cha mẹ già và thờ cúng tổ tiên.",
     "id": 598,
     "chapter": "chuong7"
   },
@@ -8371,7 +8371,7 @@ window.QUESTIONS = [
       "Tạo điều kiện cho hộ gia đình vay vốn ngắn hạn và dài hạn để xóa đói giảm nghèo, chuyển dịch cơ cấu sản xuất, phát triển kinh tế trang trại, nghề truyền thống và sản xuất hàng hóa"
     ],
     "correctIndex": 3,
-    "explain": "Phương hướng thứ hai yêu cầu Nhà nước tạo điều kiện thuận lợi để các hộ gia đình tiếp cận nguồn vốn vay ngắn hạn và dài hạn nhằm xóa đói giảm nghèo, chuyển đổi cơ cấu sản xuất, mở rộng kinh tế trang trại, bảo tồn phát triển nghề truyền thống và vươn lên làm giàu chính đáng.",
+    "explain": "Nhà nước cần giúp hộ gia đình vay vốn ngắn hạn và dài hạn để xóa đói giảm nghèo, chuyển đổi cơ cấu sản xuất, phát triển kinh tế trang trại, nghề truyền thống và làm giàu chính đáng.",
     "id": 599,
     "chapter": "chuong7"
   },
@@ -8385,7 +8385,7 @@ window.QUESTIONS = [
       "Nhân rộng các mô hình gia đình văn hóa trong thời kỳ công nghiệp hóa, hiện đại hóa gắn với tiếp thu giá trị tiên tiến, dự báo biến đổi mới của gia đình và kịp thời biểu dương các điển hình tiên tiến"
     ],
     "correctIndex": 3,
-    "explain": "Phương hướng thứ tư yêu cầu nghiên cứu, nhân rộng các mô hình gia đình văn hóa phù hợp thời kỳ công nghiệp hóa, hiện đại hóa với các giá trị mới tiên tiến, chủ động dự báo những thách thức mới về gia đình và kịp thời phát hiện, nhân rộng các điển hình tiên tiến một cách thực chất.",
+    "explain": "Cần nghiên cứu, nhân rộng các mô hình gia đình văn hóa giàu giá trị tiến bộ trong thời kỳ mới, chủ động dự báo biến đổi về gia đình và kịp thời biểu dương những điển hình tiên tiến.",
     "id": 600,
     "chapter": "chuong7"
   }

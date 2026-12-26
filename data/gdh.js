@@ -10,7 +10,7 @@ window.QUESTIONS = [
       "D. bắt buộc"
     ],
     "correctIndex": 2,
-    "explain": "Giáo dục là sự nghiệp chung của toàn xã hội, đòi hỏi sự chung tay và trách nhiệm của mọi cá nhân, gia đình và tổ chức. Điều này phản ánh tư tưởng xã hội hóa giáo dục, không chỉ là nghĩa vụ riêng lẻ hay sự bắt buộc hành chính.",
+    "explain": "Giáo dục là sự nghiệp chung cần sự chung tay của gia đình, nhà trường và cộng đồng. Vì vậy, đây là trách nhiệm của toàn xã hội chứ không của riêng ai.",
     "chapter": "chu_de_1"
   },
   {
@@ -52,7 +52,7 @@ window.QUESTIONS = [
       "D. Tính phổ biến"
     ],
     "correctIndex": 2,
-    "explain": "Tính lịch sử của giáo dục thể hiện ở sự biến đổi về mục đích, nội dung, phương pháp và tổ chức giáo dục qua từng giai đoạn phát triển xã hội. Khác với tính vĩnh hằng hay phổ biến, mỗi thời kỳ lịch sử đều có nền giáo dục mang dấu ấn riêng.",
+    "explain": "Tính lịch sử thể hiện ở việc mục đích, nội dung và cách tổ chức giáo dục luôn thay đổi theo từng giai đoạn phát triển xã hội. Mỗi thời kỳ đều mang dấu ấn riêng.",
     "chapter": "chu_de_1"
   },
   {
@@ -80,7 +80,7 @@ window.QUESTIONS = [
       "D. mối quan hệ qua lại với"
     ],
     "correctIndex": 3,
-    "explain": "Là một hiện tượng xã hội, giáo dục không tồn tại biệt lập mà có mối quan hệ tác động qua lại với kinh tế, chính trị, văn hóa và khoa học. Xã hội quy định sự phát triển giáo dục, đồng thời giáo dục tác động trở lại các lĩnh vực đó.",
+    "explain": "Giáo dục không đứng tách rời mà luôn tác động hai chiều với kinh tế, chính trị, văn hóa và khoa học. Xã hội định hướng giáo dục, còn giáo dục thúc đẩy xã hội phát triển.",
     "chapter": "chu_de_1"
   },
   {
@@ -122,7 +122,7 @@ window.QUESTIONS = [
       "D. thế giới tự nhiên"
     ],
     "correctIndex": 1,
-    "explain": "Giáo dục là một bộ phận hữu cơ của đời sống xã hội nên luôn gắn bó mật thiết và tương tác hai chiều với xã hội. Sự phát triển của xã hội quy định yêu cầu giáo dục, ngược lại giáo dục tạo ra nguồn lực thúc đẩy xã hội tiến lên.",
+    "explain": "Là một bộ phận gắn bó mật thiết với đời sống, giáo dục và xã hội luôn tác động qua lại. Xã hội đặt ra yêu cầu đào tạo, còn giáo dục tạo nguồn nhân lực đưa xã hội đi lên.",
     "chapter": "chu_de_1"
   },
   {
@@ -396,7 +396,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Đối tượng nghiên cứu của Giáo dục học là quá trình giáo dục có tổ chức, có mục đích, không chỉ diễn ra ở nhà trường mà còn tại các thiết chế giáo dục ngoài nhà trường như cung thiếu nhi và câu lạc bộ văn hóa.",
+    "explain": "Giáo dục học nghiên cứu mọi quá trình giáo dục có mục đích và có tổ chức. Phạm vi này gồm cả nhà trường lẫn các hoạt động ngoài nhà trường như cung thiếu nhi, câu lạc bộ.",
     "chapter": "chu_de_1"
   },
   {
@@ -437,7 +437,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Giáo dục học đảm nhiệm nghiên cứu toàn diện từ bản chất, cấu trúc, quy luật đến đặc điểm của quá trình giáo dục trên nhiều đối tượng, thể chế khác nhau, qua đó xác lập mục tiêu, nội dung, phương pháp và hình thức tổ chức tối ưu.",
+    "explain": "Giáo dục học nghiên cứu từ bản chất, quy luật đến đặc điểm của quá trình giáo dục ở nhiều lứa tuổi, mô hình khác nhau. Từ đó, ngành đề xuất mục tiêu, nội dung và phương pháp phù hợp.",
     "chapter": "chu_de_1"
   },
   {
@@ -450,7 +450,7 @@ window.QUESTIONS = [
       "C. Cả a và b."
     ],
     "correctIndex": 2,
-    "explain": "Trong quá trình dạy học, vai trò chủ đạo của người giáo viên thể hiện ở cả việc định hướng và tổ chức quá trình truyền thụ tri thức, kĩ năng, kĩ xảo một cách hợp lý, khoa học (phương án C).",
+    "explain": "Vai trò chủ đạo của giáo viên thể hiện ở việc vừa định hướng mục tiêu, vừa tổ chức quá trình học tập khoa học. Nhờ đó, học sinh tiếp thu tri thức và rèn kỹ năng hiệu quả.",
     "chapter": "chu_de_1"
   },
   {
@@ -534,7 +534,7 @@ window.QUESTIONS = [
       "D. Hoạt động tự phát diễn ra ngoài mục đích sư phạm."
     ],
     "correctIndex": 1,
-    "explain": "Dạy học là hoạt động chung của người dạy và người học, trong đó hai hoạt động tồn tại song song và phát triển trong cùng một quá trình thống nhất (phương án B).",
+    "explain": "Dạy học là hoạt động phối hợp chặt chẽ giữa người dạy và người học. Hai hoạt động này diễn ra song song, gắn kết và cùng phát triển trong một quá trình thống nhất.",
     "chapter": "chu_de_1"
   },
   {
@@ -548,7 +548,7 @@ window.QUESTIONS = [
       "D. K.Đ.U-sin-xki (K.D.Ushinsky)"
     ],
     "correctIndex": 1,
-    "explain": "Nhà giáo dục học vĩ đại người Séc J.A.Comenxki là tác giả tác phẩm \"Lý luận dạy học vĩ đại\" (thế kỷ XVII), tác phẩm đặt nền móng đưa Giáo dục học trở thành khoa học độc lập (phương án B).",
+    "explain": "Nhà giáo dục người Séc J.A. Comenius là tác giả cuốn Lý luận dạy học vĩ đại ra đời vào thế kỷ XVII. Tác phẩm này đã đặt nền móng đưa Giáo dục học thành khoa học độc lập.",
     "chapter": "chu_de_1"
   },
   {
@@ -772,7 +772,7 @@ window.QUESTIONS = [
       "D. Nằm đan xen trong các học thuyết triết học, đạo đức, chính trị và hệ thống kinh nghiệm dân gian"
     ],
     "correctIndex": 3,
-    "explain": "Từ thời cổ đại đến trước thế kỷ XVII, những tư tưởng giáo dục sâu sắc của Khổng Tử, Socrates, Plato, Aristotle... đều được trình bày trong các tác phẩm triết học, đạo đức và chính trị.",
+    "explain": "Trước thế kỷ XVII, các tư tưởng giáo dục của Khổng Tử, Socrates, Plato hay Aristotle chưa tách riêng mà nằm lồng ghép trong triết học, đạo đức, chính trị và kinh nghiệm dân gian.",
     "chapter": "chu_de_1"
   },
   {
@@ -856,7 +856,7 @@ window.QUESTIONS = [
       "D. Quan điểm bi quan phủ nhận khả năng cảm hóa và giáo dục lại những thanh thiếu niên từng phạm lỗi"
     ],
     "correctIndex": 0,
-    "explain": "Từ thực tiễn cảm hóa thành công hàng nghìn trẻ em lang thang, phạm lỗi ở trại Gorky và Dzerzhinsky, A.S. Makarenko đã xây dựng lý luận kinh điển về giáo dục trong tập thể, hệ thống viễn cảnh và tôn trọng nhân cách kết hợp yêu cầu cao.",
+    "explain": "Từ thực tiễn cảm hóa trẻ em ở trại Gorky và Dzerzhinsky, A.S. Makarenko xây dựng lý luận giáo dục trong và bằng tập thể. Ông luôn kết hợp tôn trọng nhân cách với yêu cầu cao.",
     "chapter": "chu_de_1"
   },
   {
@@ -898,7 +898,7 @@ window.QUESTIONS = [
       "D. Đối tượng của giáo dục là các quy luật kinh tế; đối tượng của Giáo dục học là từng cá thể học sinh"
     ],
     "correctIndex": 1,
-    "explain": "Trong hoạt động thực tiễn, đối tượng tác động của giáo dục là con người (người học); còn với tư cách một khoa học, Giáo dục học nghiên cứu quá trình giáo dục tổng thể (quá trình sư phạm toàn vẹn) có mục đích, có tổ chức nhằm phát hiện bản chất và quy luật của nó.",
+    "explain": "Hoạt động giáo dục thực tiễn tác động trực tiếp vào con người đang phát triển. Còn Giáo dục học với tư cách một khoa học lại nghiên cứu quá trình sư phạm toàn vẹn để tìm ra quy luật của nó.",
     "chapter": "chu_de_1"
   },
   {
@@ -940,7 +940,7 @@ window.QUESTIONS = [
       "D. Thực nghiệm sư phạm không bao giờ sử dụng nhóm đối chứng hay đo đạc so sánh kết quả học tập"
     ],
     "correctIndex": 1,
-    "explain": "Nếu quan sát sư phạm ghi nhận hiện tượng trong trạng thái tự nhiên không can thiệp, thì thực nghiệm sư phạm chủ động đưa vào tác động sư phạm mới (biến độc lập) và kiểm soát điều kiện (nhóm thực nghiệm - nhóm đối chứng) để khẳng định quan hệ nhân quả.",
+    "explain": "Quan sát sư phạm chỉ ghi nhận hiện tượng diễn ra tự nhiên mà không can thiệp. Ngược lại, thực nghiệm sư phạm chủ động thay đổi có kiểm soát một yếu tố tác động để kiểm chứng giả thuyết.",
     "chapter": "chu_de_1"
   },
   {
@@ -1010,7 +1010,7 @@ window.QUESTIONS = [
       "D. Nghĩa xã hội là toàn bộ tác động xã hội; nghĩa sư phạm gồm dạy học và giáo dục nghĩa hẹp; nghĩa hẹp tập trung hình thành phẩm chất, đạo đức"
     ],
     "correctIndex": 3,
-    "explain": "Trong Giáo dục học, thuật ngữ \"giáo dục\" được dùng ở ba cấp độ phạm vi từ rộng đến hẹp: nghĩa xã hội (mọi tác động xã hội), nghĩa rộng/sư phạm (quá trình sư phạm tổng thể) và nghĩa hẹp (bộ phận hình thành phẩm chất, thái độ, hành vi).",
+    "explain": "Khái niệm giáo dục có ba cấp độ: nghĩa xã hội là mọi tác động của đời sống; nghĩa sư phạm gồm cả dạy học và giáo dục; còn nghĩa hẹp tập trung hình thành phẩm chất, đạo đức.",
     "chapter": "chu_de_1"
   },
   {
@@ -1094,7 +1094,7 @@ window.QUESTIONS = [
       "D. Hệ thống chuẩn mực pháp luật về quản lý tài chính, đấu thầu và ngân sách đầu tư cho trường học"
     ],
     "correctIndex": 1,
-    "explain": "Hiểu biết về giải phẫu và sinh lý lứa tuổi (sự phát triển hệ xương, cơ, tim mạch, thần kinh cấp cao, sức làm việc trí óc) giúp Giáo dục học thiết kế thời khóa biểu, khối lượng học tập, tư thế ngồi học và giáo dục thể chất khoa học.",
+    "explain": "Hiểu rõ quy luật phát triển thể chất và thần kinh theo từng lứa tuổi giúp nhà trường sắp xếp thời khóa biểu, khối lượng học, tư thế ngồi và rèn luyện thể lực hợp lý, bảo vệ sức khỏe học sinh.",
     "chapter": "chu_de_1"
   },
   {
@@ -1108,7 +1108,7 @@ window.QUESTIONS = [
       "D. Quan hệ giữa giáo dục với cơ cấu xã hội, gia đình, cộng đồng, bất bình đẳng và xã hội hóa cá nhân"
     ],
     "correctIndex": 3,
-    "explain": "Xã hội học cung cấp góc nhìn và phương pháp nghiên cứu về ảnh hưởng của môi trường xã hội, thiết chế gia đình, phân tầng xã hội và xu thế xã hội đối với hệ thống giáo dục và sự xã hội hóa người học.",
+    "explain": "Xã hội học giáo dục giúp phân tích ảnh hưởng của gia đình, cộng đồng và cơ cấu xã hội đến nhà trường. Nhờ đó, giáo dục giải quyết tốt hơn vấn đề bình đẳng và sự hòa nhập của người học.",
     "chapter": "chu_de_1"
   },
   {
@@ -1191,7 +1191,7 @@ window.QUESTIONS = [
       "Nền giáo dục phong kiến hoàn toàn phi tôn giáo, còn nền giáo dục tư bản đặt toàn bộ trường học dưới quyền nhà thờ"
     ],
     "correctIndex": 0,
-    "explain": "Mỗi hình thái kinh tế - xã hội quy định một nền giáo dục tương ứng: xã hội phong kiến gắn với lối học kinh viện, đẳng cấp phục vụ vương quyền - thần quyền, còn xã hội tư bản mở rộng trường lớp cho sản xuất công nghiệp nhưng phân tầng giữa trường bình dân và trường tinh hoa.",
+    "explain": "Giáo dục phong kiến mang nặng tính đẳng cấp, kinh viện để phục vụ quan lại và thần quyền. Sang thời tư bản, trường lớp mở rộng phục vụ công nghiệp nhưng vẫn phân hóa sâu sắc giữa các tầng lớp.",
     "id": 86,
     "chapter": "chu_de_1"
   },
@@ -1639,7 +1639,7 @@ window.QUESTIONS = [
       "Xử lý định lượng dữ liệu thu thập được từ điều tra, thực nghiệm để kiểm định độ tin cậy của giả thuyết và rút ra kết luận khoa học khách quan"
     ],
     "correctIndex": 3,
-    "explain": "Thống kê toán học giúp lượng hóa, phân tích mối tương quan và kiểm định ý nghĩa thống kê của dữ liệu giáo dục, nâng cao tính khách quan và độ chính xác của kết quả nghiên cứu.",
+    "explain": "Thống kê toán học giúp xử lý các số liệu thu được từ điều tra và thực nghiệm một cách chính xác. Nhờ đó, nhà nghiên cứu kiểm chứng được giả thuyết và rút ra kết luận khách quan.",
     "id": 118,
     "chapter": "chu_de_1"
   },
@@ -1836,7 +1836,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Tri thức và phẩm chất không thể được áp đặt thụ động từ bên ngoài mà phải qua hoạt động tự giác của chủ thể. Do đó, tính tích cực, năng động của người học quyết định trực tiếp đến lĩnh hội kiến thức, phát triển trí tuệ và hoàn thiện nhân cách.",
+    "explain": "Kiến thức và phẩm chất không thể áp đặt thụ động mà cần sự tự giác của người học. Tính chủ động, tích cực quyết định trực tiếp đến tiếp thu tri thức, phát triển trí tuệ và nhân cách.",
     "chapter": "chu_de_2"
   },
   {
@@ -1850,7 +1850,7 @@ window.QUESTIONS = [
       "D. Xác định quy luật của việc giảng dạy và học tập từng môn học để từ đó xây dựng nội dung, phương pháp, phương tiện, hình thức tổ chức dạy và học bộ môn cho phù hợp."
     ],
     "correctIndex": 1,
-    "explain": "Giáo dục học đại cương là phân ngành nền tảng nghiên cứu những vấn đề lý luận chung, nguyên tắc phương pháp luận và phương pháp nghiên cứu của khoa học giáo dục, làm cơ sở cho lý luận dạy học, lý luận giáo dục hay quản lý nhà trường.",
+    "explain": "Giáo dục học đại cương nghiên cứu những vấn đề lý luận chung, phương pháp luận và phương pháp nghiên cứu của ngành. Đây là nền tảng cho các phân ngành như lý luận dạy học hay quản lý giáo dục.",
     "chapter": "chu_de_2"
   },
   {
@@ -1961,7 +1961,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Môi trường xã hội tạo nên không gian sống của nhân cách, bao gồm toàn bộ hệ thống các quan hệ xã hội, nền văn hóa vật chất và tinh thần đã tích lũy cùng các thiết chế xã hội như gia đình, nhà trường và tổ chức đoàn thể.",
+    "explain": "Môi trường xã hội tạo nên không gian sống và phát triển của mỗi người. Nó bao gồm các mối quan hệ xã hội, giá trị văn hóa vật chất - tinh thần cùng gia đình, nhà trường và các đoàn thể.",
     "chapter": "chu_de_2"
   },
   {
@@ -1975,7 +1975,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Vai trò chủ đạo của giáo dục thể hiện ở ba khía cạnh: định hướng mục đích phát triển nhân cách, trực tiếp tổ chức quá trình hình thành nhân cách theo định hướng đó, đồng thời điều chỉnh, phát huy hoặc hạn chế tác động của các yếu tố khác.",
+    "explain": "Vai trò chủ đạo của giáo dục thể hiện ở việc định hướng mục tiêu, trực tiếp tổ chức quá trình hình thành nhân cách, đồng thời phát huy mặt tốt và hạn chế ảnh hưởng tiêu cực từ các yếu tố khác.",
     "chapter": "chu_de_2"
   },
   {
@@ -2018,7 +2018,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Cuộc cách mạng khoa học - công nghệ hiện đại làm biến đổi sâu sắc phương thức sản xuất và kinh tế - xã hội, đặt ra chuẩn mực mới cho chất lượng giáo dục đào tạo, đồng thời tác động mạnh mẽ đến sự hình thành nhân cách thế hệ trẻ.",
+    "explain": "Cách mạng khoa học - công nghệ làm thay đổi sâu sắc nền kinh tế - xã hội, đặt ra yêu cầu đổi mới chất lượng đào tạo và tác động mạnh đến sự hình thành nhân cách thế hệ trẻ.",
     "chapter": "chu_de_2"
   },
   {
@@ -2033,7 +2033,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 4,
-    "explain": "Cơ chế thị trường khuyến khích cạnh tranh lành mạnh nên khơi dậy tính năng động, sáng tạo, thúc đẩy ứng dụng nhanh tiến bộ khoa học kỹ thuật và đặt ra những tiêu chuẩn khách quan giúp thế hệ trẻ, sinh viên rèn luyện nhân cách phù hợp.",
+    "explain": "Cơ chế thị trường tạo cạnh tranh lành mạnh, khơi dậy tính năng động và sức sáng tạo. Nó còn thúc đẩy ứng dụng nhanh tiến bộ kỹ thuật, tạo tiêu chuẩn thực tế để người trẻ rèn luyện nhân cách.",
     "chapter": "chu_de_2"
   },
   {
@@ -2131,7 +2131,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Chăm sóc, nuôi dạy thế hệ trẻ đòi hỏi sự toàn diện và bình đẳng: vừa đảm bảo mọi trẻ em hoàn thành phổ thông và chuẩn bị nghề nghiệp, vừa quan tâm đặc thù tới học sinh năng khiếu cũng như học sinh khuyết tật, chậm phát triển.",
+    "explain": "Chăm sóc thế hệ trẻ cần đảm bảo toàn diện và công bằng: giúp mọi em hoàn thành phổ thông, chuẩn bị nghề nghiệp, đồng thời quan tâm đặc biệt đến cả học sinh năng khiếu lẫn trẻ khuyết tật.",
     "chapter": "chu_de_2"
   },
   {
@@ -2159,7 +2159,7 @@ window.QUESTIONS = [
       "D. (1) Ảnh hưởng quan trọng; (2) Quyết định trực tiếp; (3) Tiền đề vật chất."
     ],
     "correctIndex": 0,
-    "explain": "Trong Giáo dục học: Bẩm sinh - di truyền là tiền đề vật chất; Môi trường có ảnh hưởng quan trọng; Giáo dục giữ vai trò chủ đạo đối với sự phát triển nhân cách (phương án A).",
+    "explain": "Trong sự phát triển nhân cách, bẩm sinh - di truyền tạo tiền đề vật chất ban đầu, môi trường có ảnh hưởng quan trọng, còn giáo dục giữ vai trò chủ đạo định hướng và tổ chức quá trình đó.",
     "chapter": "chu_de_2"
   },
   {
@@ -2173,7 +2173,7 @@ window.QUESTIONS = [
       "D. Hoàn cảnh ngẫu nhiên"
     ],
     "correctIndex": 2,
-    "explain": "Hai câu thơ nổi tiếng của Chủ tịch Hồ Chí Minh khẳng định vai trò chủ đạo của yếu tố Giáo dục trong việc hình thành và phát triển nhân cách con người (phương án C).",
+    "explain": "Hai câu thơ nổi tiếng của Chủ tịch Hồ Chí Minh nhấn mạnh rằng tính cách không cố định từ khi sinh ra. Chính giáo dục giữ vai trò chủ đạo trong việc uốn nắn và bồi dưỡng nhân cách con người.",
     "chapter": "chu_de_2"
   },
   {
@@ -2187,7 +2187,7 @@ window.QUESTIONS = [
       "D. Thiên tài"
     ],
     "correctIndex": 3,
-    "explain": "Thiên tài là mức độ phát triển cao nhất của năng lực, cho phép cá nhân tạo ra những thành tựu sáng tạo kiệt xuất mang tầm vóc lịch sử (phương án D).",
+    "explain": "Thiên tài là bậc phát triển cao nhất của năng lực con người. Người đạt đến mức này có thể tạo ra những thành tựu sáng tạo kiệt xuất, mở ra bước ngoặt mới trong lịch sử.",
     "chapter": "chu_de_2"
   },
   {
@@ -2201,7 +2201,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c"
     ],
     "correctIndex": 3,
-    "explain": "Thông qua giáo dục đặc biệt với phương pháp và phương tiện phù hợp (như chữ nổi Braille, ngôn ngữ ký hiệu), giáo dục giúp trẻ khiếm thị, khiếm thính hoặc câm khắc phục khiếm khuyết sinh học, phát triển trí tuệ và hòa nhập xã hội.",
+    "explain": "Nhờ phương pháp và phương tiện giáo dục đặc biệt như chữ nổi Braille hay ngôn ngữ ký hiệu, giáo dục giúp trẻ khiếm khuyết vượt qua rào cản sinh học để phát triển trí tuệ và hòa nhập xã hội.",
     "chapter": "chu_de_2"
   },
   {
@@ -2341,7 +2341,7 @@ window.QUESTIONS = [
       "D. Khái niệm bẩm sinh có phạm vi hẹp hơn di truyền và hoàn toàn không liên quan đến quá trình thai nghén"
     ],
     "correctIndex": 1,
-    "explain": "Bẩm sinh rộng hơn di truyền ở chỗ ngoài những đặc điểm di truyền qua gen từ bố mẹ, nó còn bao gồm các đặc điểm hình thành trong quá trình thai nghén (do dinh dưỡng, sức khỏe người mẹ, tác nhân môi trường bào thai...).",
+    "explain": "Di truyền chỉ gồm những đặc điểm cha mẹ truyền sang con qua gen. Bẩm sinh rộng hơn, bao gồm mọi đặc điểm có sẵn khi chào đời, kể cả những yếu tố hình thành trong thời kỳ mang thai.",
     "chapter": "chu_de_2"
   },
   {
@@ -2425,7 +2425,7 @@ window.QUESTIONS = [
       "D. Tiền đề sinh học là chưa đủ; thiếu môi trường xã hội, giao tiếp và giáo dục thì không thể có nhân cách người"
     ],
     "correctIndex": 3,
-    "explain": "Hai bé gái tuy có cơ thể sinh học bình thường nhưng vì sống tách biệt khỏi xã hội loài người trong giai đoạn phát triển quan trọng nên mang tập tính động vật, không có ngôn ngữ và nhân cách người — chứng tỏ vai trò thiết yếu của xã hội và giáo dục.",
+    "explain": "Amala và Kamala có cơ thể bình thường nhưng sống tách khỏi loài người nên không có ngôn ngữ và nhân cách người. Điều này khẳng định thiếu xã hội và giáo dục thì tiền đề sinh học là chưa đủ.",
     "chapter": "chu_de_2"
   },
   {
@@ -2621,7 +2621,7 @@ window.QUESTIONS = [
       "D. Chỉ duy nhất các hoạt động vui chơi giải trí tự do mới tạo ra sự biến đổi trong đời sống tâm lý"
     ],
     "correctIndex": 1,
-    "explain": "Nhân cách được hình thành và bộc lộ trong hoạt động. Chỉ khi cá nhân tích cực tham gia các dạng hoạt động (học tập, lao động, xã hội, vui chơi...), những tác động giáo dục mới thực sự nội tâm hóa thành nhân cách.",
+    "explain": "Nhân cách hình thành và bộc lộ qua các hoạt động học tập, lao động, giao tiếp. Chỉ khi tự mình tham gia, cá nhân mới biến kinh nghiệm xã hội và tác động giáo dục thành phẩm chất riêng.",
     "chapter": "chu_de_2"
   },
   {
@@ -2691,7 +2691,7 @@ window.QUESTIONS = [
       "D. Toàn bộ chuẩn mực đạo đức, phong tục tập quán mà cá nhân tiếp thu từ truyền thống gia đình, dòng họ"
     ],
     "correctIndex": 2,
-    "explain": "Tư chất là nền tảng vật chất tự nhiên (đặc điểm cấu tạo và hoạt động của não bộ, hệ thần kinh, cơ quan cảm giác, vận động...) mang tính tiền đề cho sự hình thành năng lực.",
+    "explain": "Tư chất là những đặc điểm riêng về giải phẫu - sinh lý của não bộ, hệ thần kinh và các giác quan. Đây là cơ sở tự nhiên ban đầu giúp con người hình thành và phát triển năng lực.",
     "chapter": "chu_de_2"
   },
   {
@@ -2705,7 +2705,7 @@ window.QUESTIONS = [
       "D. Năng lực → Tài năng → Thiên tài"
     ],
     "correctIndex": 3,
-    "explain": "Xét theo mức độ phát triển, năng lực là mức độ thực hiện có kết quả một hoạt động; tài năng là mức độ phát triển cao, sáng tạo nổi bật trong một lĩnh vực; thiên tài là đỉnh cao kiệt xuất tạo ra thành tựu mở ra bước ngoặt lịch sử.",
+    "explain": "Mức độ phát triển năng lực đi từ thấp đến cao: năng lực là làm tốt một hoạt động, tài năng là đạt trình độ sáng tạo nổi bật, còn thiên tài là đỉnh cao kiệt xuất mang tầm vóc lịch sử.",
     "chapter": "chu_de_2"
   },
   {
@@ -2775,7 +2775,7 @@ window.QUESTIONS = [
       "D. Giáo dục bằng phương pháp áp đặt mệnh lệnh một chiều không cần luận giải cơ sở khoa học"
     ],
     "correctIndex": 2,
-    "explain": "Học sinh THPT có sự phát triển mạnh về tư duy lý luận - trừu tượng, ý thức \"cái tôi\", thế giới quan, lý tưởng sống và nhu cầu bức thiết về chọn nghề; đây là điều kiện rất thuận lợi để đẩy mạnh tự học, tự giáo dục và hướng nghiệp.",
+    "explain": "Ở lứa tuổi THPT, tư duy lý luận, ý thức về bản thân, lý tưởng sống và nhu cầu chọn nghề phát triển rõ nét. Đây là thời điểm rất thuận lợi để đẩy mạnh tự giáo dục và hướng nghiệp cho các em.",
     "chapter": "chu_de_2"
   },
   {
@@ -2789,7 +2789,7 @@ window.QUESTIONS = [
       "D. Duy trì nguyên cách chăm sóc, dỗ dành và giao nhiệm vụ của học sinh lớp 1 áp dụng cho học sinh lớp 12"
     ],
     "correctIndex": 0,
-    "explain": "Phù hợp đặc điểm lứa tuổi THCS và THPT đòi hỏi nhà giáo dục tôn trọng nhân cách và nhu cầu tự khẳng định của học sinh, xây dựng quan hệ hợp tác dân chủ, phát huy năng lực tự quản, tự rèn luyện đi đôi với định hướng sư phạm tinh tế.",
+    "explain": "Học sinh THCS và THPT có nhu cầu lớn về tự khẳng định mình nên cần cách ứng xử tôn trọng, dân chủ và cởi mở. Giáo viên nên khuyến khích các em tự quản, tự rèn luyện gắn với hướng nghiệp.",
     "chapter": "chu_de_2"
   },
   {
@@ -2886,7 +2886,7 @@ window.QUESTIONS = [
       "Là bệnh lý di truyền không thể khắc phục và luôn phá hủy nhân cách trẻ em"
     ],
     "correctIndex": 2,
-    "explain": "Khủng hoảng lứa tuổi phản ánh mâu thuẫn phát triển giữa năng lực, nhu cầu mới của trẻ và quan hệ giáo dục cũ; nếu người lớn kịp thời điều chỉnh thái độ tôn trọng và định hướng phù hợp, trẻ sẽ bước sang trình độ phát triển mới.",
+    "explain": "Khủng hoảng lứa tuổi xuất hiện khi nhu cầu tự chủ của trẻ mâu thuẫn với cách đối xử cũ của người lớn. Nếu được lắng nghe và dẫn dắt phù hợp, đây sẽ là bước đệm giúp trẻ trưởng thành.",
     "id": 207,
     "chapter": "chu_de_2"
   },
@@ -3348,7 +3348,7 @@ window.QUESTIONS = [
       "Nhu cầu học tập hoàn toàn phụ thuộc vào sự kèm cặp sát sao hằng ngày của gia đình"
     ],
     "correctIndex": 0,
-    "explain": "Sinh viên có độ chín cao về tư duy lý luận, tính tự chủ và định hướng nghề nghiệp rõ nét — đó là cơ sở tâm lý quan trọng để tổ chức đào tạo theo tín chỉ, đề cao tự học, tự nghiên cứu và tự giáo dục.",
+    "explain": "Sinh viên có tư duy lý luận - phê phán vững, tính độc lập cao và động cơ học gắn với nghề tương lai. Đây là nền tảng để đại học đổi mới theo hướng đề cao tự học và nghiên cứu.",
     "id": 240,
     "chapter": "chu_de_2"
   },
@@ -3363,7 +3363,7 @@ window.QUESTIONS = [
       "D. Tri thức đóng vai trò tiền đề cho sự phát triển kinh tế - xã hội"
     ],
     "correctIndex": 1,
-    "explain": "Khác với kinh tế công nghiệp hay nông nghiệp dựa vào tài nguyên và lao động giản đơn, nền kinh tế tri thức có đặc trưng cốt lõi là sự sản sinh, phổ cập và sử dụng tri thức giữ vai trò quyết định, then chốt đối với tăng trưởng kinh tế - xã hội.",
+    "explain": "Khác với kinh tế truyền thống dựa chủ yếu vào tài nguyên và lao động chân tay, nền kinh tế tri thức lấy việc sáng tạo, phổ biến và ứng dụng tri thức làm động lực then chốt cho sự phát triển.",
     "chapter": "chu_de_3"
   },
   {
@@ -3419,7 +3419,7 @@ window.QUESTIONS = [
       "D. Khóa IX"
     ],
     "correctIndex": 1,
-    "explain": "Quan điểm chiến lược 'Giáo dục là quốc sách hàng đầu' lần đầu được khẳng định trong Cương lĩnh và văn kiện Đại hội đại biểu toàn quốc lần thứ VII của Đảng Cộng sản Việt Nam (1991), sau đó cụ thể hóa tại Nghị quyết Trung ương 4 khóa VII.",
+    "explain": "Quan điểm Giáo dục là quốc sách hàng đầu lần đầu được khẳng định tại Đại hội VII của Đảng Cộng sản Việt Nam (1991), rồi cụ thể hóa ở Nghị quyết Trung ương 4 khóa VII.",
     "chapter": "chu_de_3"
   },
   {
@@ -3461,7 +3461,7 @@ window.QUESTIONS = [
       "D. xu hướng"
     ],
     "correctIndex": 3,
-    "explain": "Xã hội hóa giáo dục là một xu hướng / xu thế phát triển phổ biến của giáo dục hiện đại trên thế giới (đáp án theo đề ôn tập HNUE là phương án D).",
+    "explain": "Xã hội hóa giáo dục là một xu hướng phát triển phổ biến trên toàn thế giới hiện nay. Cách làm này huy động nguồn lực của cả cộng đồng cùng tham gia xây dựng và phát triển sự nghiệp giáo dục.",
     "chapter": "chu_de_3"
   },
   {
@@ -3604,7 +3604,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Khóa họp lần thứ 27 của UNESCO (1993) nhấn mạnh tầm vóc nhân văn toàn diện của giáo dục: vừa khai phóng tiềm năng con người, vừa là điều kiện tiên quyết bảo đảm nhân quyền và thúc đẩy hợp tác trí tuệ, bình đẳng, tôn trọng lẫn nhau.",
+    "explain": "Khóa họp thứ 27 của UNESCO (1993) khẳng định vai trò toàn diện của giáo dục: khai phóng tiềm năng con người, bảo đảm quyền con người và thúc đẩy hợp tác trí tuệ, bình đẳng, tôn trọng lẫn nhau.",
     "chapter": "chu_de_3"
   },
   {
@@ -3632,7 +3632,7 @@ window.QUESTIONS = [
       "D. Hình thức tổ chức GD."
     ],
     "correctIndex": 0,
-    "explain": "Mỗi giai cấp cầm quyền đều định hướng giáo dục phục vụ lợi ích và hệ tư tưởng của mình thông qua việc xác định kiểu mẫu nhân cách cần đào tạo. Vì thế, tính giai cấp của giáo dục bộc lộ tập trung và trực tiếp nhất ở mục đích giáo dục.",
+    "explain": "Mỗi giai cấp cầm quyền đều định hướng giáo dục đào tạo kiểu mẫu con người phù hợp với lợi ích và tư tưởng của mình. Do đó, tính giai cấp của giáo dục bộc lộ rõ nét nhất ở mục đích giáo dục.",
     "chapter": "chu_de_3"
   },
   {
@@ -3804,7 +3804,7 @@ window.QUESTIONS = [
       "D. Giai đoạn Đổi mới, công nghiệp hóa - hiện đại hóa (từ 1986 đến nay)"
     ],
     "correctIndex": 3,
-    "explain": "Mục tiêu nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài là mục tiêu giáo dục của Việt Nam trong giai đoạn Đổi mới, công nghiệp hóa - hiện đại hóa từ năm 1986 đến nay (phương án D).",
+    "explain": "Ba nhiệm vụ nâng cao dân trí, đào tạo nhân lực và bồi dưỡng nhân tài là mục tiêu xuyên suốt của giáo dục Việt Nam trong giai đoạn Đổi mới, công nghiệp hóa - hiện đại hóa từ năm 1986 đến nay.",
     "chapter": "chu_de_3"
   },
   {
@@ -3832,7 +3832,7 @@ window.QUESTIONS = [
       "D. Mục đích giáo dục và mục tiêu giáo dục hoàn toàn đồng nhất về phạm vi, mức độ khái quát cũng như cách thức kiểm tra, đánh giá."
     ],
     "correctIndex": 0,
-    "explain": "Trong Giáo dục học, mục đích giáo dục là cái chung, mang tính định hướng chiến lược vĩ mô về mô hình con người cần đào tạo; mục tiêu giáo dục là những bước cụ thể hóa mục đích theo từng cấp độ, bậc học, môn học, bài học và có thể quan sát, đo lường được.",
+    "explain": "Mục đích giáo dục là định hướng vĩ mô về mẫu người cần đào tạo. Mục tiêu giáo dục cụ thể hóa định hướng đó cho từng cấp học, môn học hay bài học để dễ đo lường và đánh giá.",
     "chapter": "chu_de_3"
   },
   {
@@ -3846,7 +3846,7 @@ window.QUESTIONS = [
       "D. Cấp độ kiến thức, cấp độ kỹ năng và cấp độ thái độ của người học."
     ],
     "correctIndex": 1,
-    "explain": "Mục tiêu giáo dục được phân tầng theo 3 cấp độ: cấp độ tổng quát (mục tiêu phát triển giáo dục quốc gia), cấp độ trung gian/nhà trường (mục tiêu từng cấp học, ngành đào tạo) và cấp độ chuyên biệt (mục tiêu môn học, chủ đề, bài học).",
+    "explain": "Mục tiêu giáo dục được chia theo 3 cấp độ từ rộng đến hẹp: tổng quát ở tầm hệ thống quốc gia, trung gian ở từng cấp học - ngành đào tạo, và chuyên biệt ở từng môn học, bài học.",
     "chapter": "chu_de_3"
   },
   {
@@ -3902,7 +3902,7 @@ window.QUESTIONS = [
       "D. 3 năng lực nhận thức và 7 năng lực thể chất."
     ],
     "correctIndex": 1,
-    "explain": "CT GDPT 2018 xác định 10 năng lực cốt lõi chia làm 2 nhóm: 3 năng lực chung (tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo) và 7 năng lực đặc thù (ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mỹ, thể chất).",
+    "explain": "CT GDPT 2018 xác định 10 năng lực cốt lõi gồm 3 năng lực chung (tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo) và 7 năng lực đặc thù gắn với các môn học.",
     "chapter": "chu_de_3"
   },
   {
@@ -3916,7 +3916,7 @@ window.QUESTIONS = [
       "D. Chỉ thực hiện ở các trường trung cấp nghề sau khi học sinh tốt nghiệp trung học phổ thông."
     ],
     "correctIndex": 2,
-    "explain": "CT GDPT 2018 chia làm 2 giai đoạn: giai đoạn giáo dục cơ bản (lớp 1–9) và giai đoạn giáo dục định hướng nghề nghiệp (lớp 10–12, cấp THPT) với các môn học lựa chọn và chuyên đề học tập giúp phân hóa sâu theo định hướng nghề nghiệp.",
+    "explain": "CT GDPT 2018 chia thành giáo dục cơ bản (lớp 1–9) và định hướng nghề nghiệp ở cấp THPT (lớp 10–12). Học sinh THPT được chọn môn học lựa chọn và chuyên đề theo nguyện vọng nghề.",
     "chapter": "chu_de_3"
   },
   {
@@ -3930,7 +3930,7 @@ window.QUESTIONS = [
       "D. Đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp."
     ],
     "correctIndex": 3,
-    "explain": "Điều 2 Luật Giáo dục 2019 quy định: “Mục tiêu giáo dục nhằm phát triển toàn diện con người Việt Nam có đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp; có phẩm chất, năng lực và ý thức công dân...”.",
+    "explain": "Điều 2 Luật Giáo dục 2019 xác định mục tiêu phát triển toàn diện con người Việt Nam trên 6 mặt: đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp.",
     "chapter": "chu_de_3"
   },
   {
@@ -3972,7 +3972,7 @@ window.QUESTIONS = [
       "D. Áp dụng nguyên bản chương trình giáo dục của một quốc gia phát triển mà không cần điều chỉnh theo bối cảnh văn hóa Việt Nam."
     ],
     "correctIndex": 2,
-    "explain": "Tính dân tộc thể hiện ở việc giữ gìn bản sắc văn hóa, truyền thống yêu nước, nhân ái, sử dụng tiếng Việt là ngôn ngữ chính thức và bảo đảm quyền học tiếng nói, chữ viết dân tộc thiểu số (Điều 11 Luật GD 2019), kết hợp tiếp thu có chọn lọc tinh hoa nhân loại.",
+    "explain": "Tính dân tộc thể hiện ở việc giữ gìn bản sắc văn hóa, dùng tiếng Việt làm ngôn ngữ chính thức và bảo đảm quyền học tiếng nói, chữ viết của các dân tộc thiểu số theo Luật Giáo dục 2019.",
     "chapter": "chu_de_3"
   },
   {
@@ -4056,7 +4056,7 @@ window.QUESTIONS = [
       "D. Học để biết, Học để làm giàu, Học để thích nghi, Học để phục vụ cộng đồng."
     ],
     "correctIndex": 0,
-    "explain": "Bốn trụ cột giáo dục của UNESCO (Báo cáo Delors, 1996) gồm: Learning to know (Học để biết), Learning to do (Học để làm), Learning to live together (Học để chung sống) và Learning to be (Học để tự khẳng định mình / Học để làm người).",
+    "explain": "Báo cáo của UNESCO năm 1996 do Jacques Delors chủ trì đề xuất 4 trụ cột giáo dục cho thế kỷ XXI: Học để biết, Học để làm, Học để chung sống và Học để tự khẳng định mình.",
     "chapter": "chu_de_3"
   },
   {
@@ -4140,7 +4140,7 @@ window.QUESTIONS = [
       "D. Khi đã xây dựng được xã hội học tập thì cá nhân không còn cần ý thức tự học suốt đời nữa."
     ],
     "correctIndex": 2,
-    "explain": "Học tập suốt đời nhấn mạnh bình diện chủ thể người học (học liên tục từ nhỏ đến suốt đời), còn xã hội học tập nhấn mạnh bình diện môi trường, cơ chế, thiết chế xã hội tạo cơ hội cho việc học suốt đời.",
+    "explain": "Học tập suốt đời là nhu cầu và cách phát triển liên tục của mỗi cá nhân. Còn xã hội học tập là môi trường, cơ chế và mạng lưới hỗ trợ giúp mọi người thực hiện tốt việc học suốt đời.",
     "chapter": "chu_de_3"
   },
   {
@@ -4224,7 +4224,7 @@ window.QUESTIONS = [
       "D. Giáo dục lao động nhằm tạo ra lợi nhuận kinh tế cho nhà trường; còn giáo dục hướng nghiệp là việc sắp xếp biên chế việc làm cho học sinh."
     ],
     "correctIndex": 0,
-    "explain": "Giáo dục lao động và hướng nghiệp gắn bó chặt chẽ nhưng có trọng tâm riêng: giáo dục lao động chú trọng thái độ, kỷ luật và kỹ năng lao động cơ bản; hướng nghiệp chú trọng định hướng, tư vấn chọn nghề phù hợp bản thân và thị trường lao động.",
+    "explain": "Giáo dục lao động rèn thái độ tôn trọng lao động, tính kỷ luật và kỹ năng cơ bản. Còn hướng nghiệp giúp học sinh hiểu bản thân và thế giới nghề để chọn nghề phù hợp với xã hội.",
     "chapter": "chu_de_3"
   },
   {
@@ -4238,7 +4238,7 @@ window.QUESTIONS = [
       "D. Mang tính ngẫu nhiên, chỉ cần phối hợp khi nhà trường tổ chức hoạt động ngoại khóa."
     ],
     "correctIndex": 1,
-    "explain": "Năm mặt giáo dục toàn diện tạo thành một chỉnh thể thống nhất biện chứng: Trí dục cung cấp cơ sở khoa học cho Đức dục và Mỹ dục; Đức dục định hướng việc sử dụng tri thức; Thể dục là nền tảng sức khỏe; Lao động - hướng nghiệp hiện thực hóa nhân cách trong đời sống.",
+    "explain": "Năm mặt giáo dục toàn diện gắn bó chặt chẽ, hỗ trợ và thúc đẩy lẫn nhau trong một chỉnh thể thống nhất. Nếu xem nhẹ bất kỳ mặt nào, sự phát triển hài hòa của người học cũng sẽ bị ảnh hưởng.",
     "chapter": "chu_de_3"
   },
   {
@@ -4378,7 +4378,7 @@ window.QUESTIONS = [
       "D. Trình độ đại học, trình độ thạc sĩ và trình độ tiến sĩ."
     ],
     "correctIndex": 3,
-    "explain": "Điểm d Khoản 2 Điều 6 Luật Giáo dục 2019 quy định giáo dục đại học đào tạo trình độ đại học, trình độ thạc sĩ và trình độ tiến sĩ (trình độ cao đẳng thuộc giáo dục nghề nghiệp, riêng cao đẳng sư phạm thuộc thẩm quyền quản lý nhà nước của Bộ GD&ĐT theo quy định chuyển tiếp và Luật GD).",
+    "explain": "Theo Điều 6 Luật Giáo dục 2019, giáo dục đại học đào tạo ba trình độ: đại học, thạc sĩ và tiến sĩ. Trình độ cao đẳng được xếp vào bậc giáo dục nghề nghiệp.",
     "chapter": "chu_de_3"
   },
   {
@@ -4406,7 +4406,7 @@ window.QUESTIONS = [
       "D. Chỉ cho phép chuyển từ giáo dục chính quy sang giáo dục thường xuyên chứ không cho phép chiều ngược lại."
     ],
     "correctIndex": 1,
-    "explain": "Điều 10 Luật Giáo dục 2019 quy định liên thông tạo điều kiện công nhận, sử dụng kết quả học tập đã tích lũy giữa các trình độ, ngành nghề và giữa giáo dục chính quy với giáo dục thường xuyên khi đáp ứng điều kiện chương trình.",
+    "explain": "Theo Điều 10 Luật Giáo dục 2019, liên thông cho phép dùng kết quả đã tích lũy để học tiếp cấp cao hơn hoặc chuyển ngành, chuyển hình thức học, giúp mở rộng cơ hội học tập suốt đời.",
     "chapter": "chu_de_3"
   },
   {
@@ -4448,7 +4448,7 @@ window.QUESTIONS = [
       "D. Từ tự chủ của nhà trường sang quản lý hành chính mệnh lệnh tuyệt đối."
     ],
     "correctIndex": 0,
-    "explain": "Nghị quyết 29-NQ/TW nhấn mạnh: “Chuyển mạnh quá trình giáo dục từ chủ yếu trang bị kiến thức sang phát triển toàn diện năng lực và phẩm chất người học. Học đi đôi với hành; lý luận gắn với thực tiễn...”.",
+    "explain": "Nghị quyết 29-NQ/TW xác định bước ngoặt là chuyển mạnh giáo dục từ chủ yếu trang bị kiến thức sang phát triển toàn diện phẩm chất và năng lực người học, gắn học với hành và thực tiễn.",
     "chapter": "chu_de_3"
   },
   {
@@ -4462,7 +4462,7 @@ window.QUESTIONS = [
       "D. Chỉ đổi mới ở bậc giáo dục đại học và giữ nguyên các bậc học còn lại."
     ],
     "correctIndex": 1,
-    "explain": "Quan điểm chỉ đạo thứ hai của Nghị quyết 29-NQ/TW định nghĩa đổi mới căn bản, toàn diện là đổi mới những vấn đề lớn, cốt lõi, cấp thiết từ tư tưởng chỉ đạo đến mục tiêu, nội dung, phương pháp, cơ chế, chính sách, điều kiện bảo đảm trên toàn hệ thống.",
+    "explain": "Nghị quyết 29-NQ/TW nêu rõ đổi mới căn bản, toàn diện là đổi mới những vấn đề cốt lõi từ tư tưởng chỉ đạo đến mục tiêu, nội dung, phương pháp và chính sách trên toàn hệ thống giáo dục.",
     "chapter": "chu_de_3"
   },
   {
@@ -4503,7 +4503,7 @@ window.QUESTIONS = [
       "Chỉ nêu nội dung giáo viên dự định trình bày trên bảng mà không cần đề cập tới người học"
     ],
     "correctIndex": 0,
-    "explain": "Mục tiêu bài học (cấp vi mô) phải lượng hóa và quan sát được qua các động từ hành động cụ thể của người học (như phân tích, giải thích, vận dụng, thiết kế) để làm căn cứ kiểm tra, đánh giá chính xác.",
+    "explain": "Mục tiêu bài học cần viết bằng các động từ hành động cụ thể như phân tích, giải thích hay vận dụng. Nhờ mô tả rõ kết quả đầu ra, giáo viên có thể quan sát và đánh giá học sinh khách quan.",
     "id": 322,
     "chapter": "chu_de_3"
   },
@@ -4559,7 +4559,7 @@ window.QUESTIONS = [
       "Hoạt động thực hành kinh nghiệm tự phát có thể thay thế hoàn toàn tri thức lý luận"
     ],
     "correctIndex": 1,
-    "explain": "Theo nhận thức luận duy vật biện chứng, thực tiễn vừa là nguồn gốc, động lực, vừa là thước đo chân lý của nhận thức — đây là nền tảng lý luận vững chắc cho nguyên lý học đi đôi với hành, lý luận gắn liền với thực tiễn.",
+    "explain": "Theo nhận thức luận Mác - Lênin, thực tiễn là cơ sở, động lực, mục đích của nhận thức và là thước đo kiểm chứng chân lý. Đây là nền tảng triết học cho nguyên lý học đi đôi với hành.",
     "id": 326,
     "chapter": "chu_de_3"
   },
@@ -4769,7 +4769,7 @@ window.QUESTIONS = [
       "Chỉ xoay quanh mối quan hệ ứng xử giữa các thành viên trong phạm vi gia đình"
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Giáo dục học ĐHSP Hà Nội, nội dung Đức dục bao quát bốn nhóm quan hệ chuẩn mực: với Tổ quốc - xã hội, với lao động, với người khác và với bản thân. Hệ thống này giúp hình thành phẩm chất công dân toàn diện và nhân cách đạo đức bền vững.",
+    "explain": "Giáo dục đạo đức xoay quanh bốn mối quan hệ cơ bản: với Tổ quốc - xã hội, với lao động, với mọi người và với chính mình. Nhờ đó, học sinh hình thành phẩm chất công dân bền vững.",
     "id": 341,
     "chapter": "chu_de_3"
   },
@@ -4783,7 +4783,7 @@ window.QUESTIONS = [
       "Giao cho học sinh tự tìm hiểu kiến thức trên mạng xã hội mà không cần định hướng sư phạm"
     ],
     "correctIndex": 2,
-    "explain": "Quá trình dạy học các môn học là con đường cơ bản nhất để thực hiện Trí dục vì nó truyền thụ hệ thống tri thức khoa học chọn lọc, có lôgic và rèn luyện năng lực tư duy dưới vai trò chủ đạo của giáo viên. Sự kết hợp với tự học và hoạt động sáng tạo giúp củng cố và phát triển trí tuệ sâu sắc hơn.",
+    "explain": "Dạy học các môn khoa học là con đường cơ bản, có hệ thống nhất để trang bị tri thức và rèn tư duy. Kết hợp thêm tự học và hoạt động trải nghiệm sẽ giúp phát triển trí tuệ sâu sắc hơn.",
     "id": 342,
     "chapter": "chu_de_3"
   },
@@ -4797,7 +4797,7 @@ window.QUESTIONS = [
       "Tập trung duy nhất vào việc ghi nhớ luật thi đấu của các môn thể thao quốc tế"
     ],
     "correctIndex": 0,
-    "explain": "Giáo dục thể chất trong nhà trường mang tính toàn diện, kết hợp phát triển tố chất thể lực (sức nhanh, sức mạnh, sức bền, sự khéo léo) với giáo dục vệ sinh cá nhân, dinh dưỡng hợp lý, phòng tránh bệnh tật và thói quen rèn luyện suốt đời.",
+    "explain": "Giáo dục thể chất trong nhà trường không chỉ là tập thể thao mà còn kết hợp rèn sức nhanh, sức bền, kỹ năng vận động với giáo dục vệ sinh, dinh dưỡng, phòng bệnh và lối sống lành mạnh.",
     "id": 343,
     "chapter": "chu_de_3"
   },
@@ -4839,7 +4839,7 @@ window.QUESTIONS = [
       "Chỉ giới hạn trong việc làm bài tập trên lớp và thi viết học kỳ"
     ],
     "correctIndex": 0,
-    "explain": "Trong nhà trường phổ thông, giáo dục lao động được triển khai linh hoạt qua bốn loại hình chính: lao động học tập - kỹ thuật, lao động tự phục vụ bản thân và tập thể, lao động công ích vì cộng đồng và lao động sản xuất vừa sức.",
+    "explain": "Nhà trường phổ thông tổ chức giáo dục lao động qua bốn hình thức phù hợp lứa tuổi: lao động học tập - kỹ thuật, lao động tự phục vụ, lao động công ích xã hội và lao động sản xuất.",
     "id": 346,
     "chapter": "chu_de_3"
   },
@@ -4853,7 +4853,7 @@ window.QUESTIONS = [
       "Chỉ phân công lao động chân tay nặng nhọc cho những học sinh có học lực yếu"
     ],
     "correctIndex": 2,
-    "explain": "Lao động trong nhà trường trước hết phục vụ mục tiêu hình thành thái độ tôn trọng lao động, tính kỷ luật và kỹ năng thực hành; do đó phải vừa sức, bảo đảm an toàn tuyệt đối và kết hợp vận dụng tri thức khoa học vào thao tác thực tiễn.",
+    "explain": "Lao động học đường hướng tới rèn thái độ tích cực, kỷ luật và kỹ năng chứ không đặt nặng kinh tế. Do đó, hoạt động phải bảo đảm tính giáo dục, vừa sức, an toàn và gắn tay chân với trí óc.",
     "id": 347,
     "chapter": "chu_de_3"
   },
@@ -4909,7 +4909,7 @@ window.QUESTIONS = [
       "Giáo dục theo khóa học trong cơ sở giáo dục để thực hiện một chương trình nhất định, thiết lập theo mục tiêu cấp học, trình độ đào tạo và được cấp văn bằng của hệ thống giáo dục quốc dân"
     ],
     "correctIndex": 3,
-    "explain": "Điều 4 Luật Giáo dục 2019 định nghĩa giáo dục chính quy là giáo dục theo khóa học trong cơ sở giáo dục nhằm thực hiện chương trình theo mục tiêu từng cấp học, trình độ đào tạo và được cấp văn bằng của hệ thống giáo dục quốc dân.",
+    "explain": "Theo Điều 4 Luật Giáo dục 2019, giáo dục chính quy là hình thức học theo khóa tại cơ sở giáo dục để hoàn thành chương trình theo mục tiêu từng cấp học, trình độ và được cấp văn bằng quốc dân.",
     "id": 351,
     "chapter": "chu_de_3"
   },
@@ -4937,7 +4937,7 @@ window.QUESTIONS = [
       "Chỉ gồm chương trình bổ túc trung học phổ thông tại các trung tâm cấp huyện"
     ],
     "correctIndex": 0,
-    "explain": "Khoản 1 Điều 43 Luật Giáo dục 2019 quy định bốn nhóm chương trình giáo dục thường xuyên: xóa mù chữ; đáp ứng yêu cầu người học, cập nhật kiến thức - chuyển giao công nghệ; đào tạo, bồi dưỡng nâng cao năng lực nghề nghiệp; và chương trình để cấp văn bằng.",
+    "explain": "Điều 43 Luật Giáo dục 2019 quy định 4 nhóm chương trình giáo dục thường xuyên: xóa mù chữ; cập nhật kiến thức - kỹ năng; bồi dưỡng nâng cao năng lực nghề nghiệp; và chương trình cấp văn bằng.",
     "id": 353,
     "chapter": "chu_de_3"
   },
@@ -4979,7 +4979,7 @@ window.QUESTIONS = [
       "Nhà trẻ thuộc ngành y tế quản lý, còn trường mẫu giáo mới thuộc hệ thống giáo dục quốc dân"
     ],
     "correctIndex": 1,
-    "explain": "Điều 26 Luật Giáo dục 2019 quy định ba loại cơ sở giáo dục mầm non: nhà trẻ/nhóm trẻ độc lập (03 tháng đến 03 tuổi), trường/lớp mẫu giáo độc lập (03 đến 06 tuổi) và trường/lớp mầm non độc lập kết hợp cả hai (03 tháng đến 06 tuổi).",
+    "explain": "Điều 26 Luật Giáo dục 2019 phân chia 3 loại cơ sở mầm non theo độ tuổi: nhà trẻ/nhóm trẻ (3 tháng–3 tuổi), trường/lớp mẫu giáo (3–6 tuổi) và trường/lớp mầm non kết hợp cả hai (3 tháng–6 tuổi).",
     "id": 356,
     "chapter": "chu_de_3"
   },
@@ -4993,7 +4993,7 @@ window.QUESTIONS = [
       "Tập trung chuyên biệt vào các môn khoa học tự nhiên nhằm thi tuyển vào đại học"
     ],
     "correctIndex": 2,
-    "explain": "Khoản 3 Điều 29 Luật Giáo dục 2019 quy định giáo dục THCS củng cố kết quả tiểu học, bảo đảm học vấn phổ thông nền tảng cùng hiểu biết cần thiết tối thiểu về kỹ thuật và hướng nghiệp để học sinh học tiếp THPT hoặc theo học giáo dục nghề nghiệp.",
+    "explain": "Theo Điều 29 Luật Giáo dục 2019, giáo dục THCS củng cố kết quả tiểu học, tạo nền tảng học vấn phổ thông cùng hiểu biết cơ bản về kỹ thuật, hướng nghiệp để học sinh học tiếp THPT hoặc học nghề.",
     "id": 357,
     "chapter": "chu_de_3"
   },
@@ -5021,7 +5021,7 @@ window.QUESTIONS = [
       "Là loại hình trường chỉ đào tạo năng khiếu nghệ thuật và thể dục thể thao đỉnh cao"
     ],
     "correctIndex": 1,
-    "explain": "Khoản 1 Điều 62 Luật Giáo dục 2019 quy định trường chuyên chỉ được thành lập ở cấp THPT dành cho học sinh xuất sắc, phát triển năng khiếu một số môn học trên nền tảng bảo đảm giáo dục phổ thông toàn diện để tạo nguồn nhân tài.",
+    "explain": "Theo Điều 62 Luật Giáo dục 2019, trường chuyên chỉ mở ở cấp THPT dành cho học sinh xuất sắc. Mục tiêu là bồi dưỡng năng khiếu một số môn trên nền tảng bảo đảm giáo dục phổ thông toàn diện.",
     "id": 359,
     "chapter": "chu_de_3"
   },
@@ -5035,7 +5035,7 @@ window.QUESTIONS = [
       "Tiếng Việt là ngôn ngữ chính thức; Nhà nước tạo điều kiện để người dân tộc thiểu số học tiếng nói, chữ viết của dân tộc mình và quy định việc dạy học bằng tiếng nước ngoài"
     ],
     "correctIndex": 3,
-    "explain": "Điều 11 Luật Giáo dục 2019 khẳng định tiếng Việt là ngôn ngữ chính thức trong cơ sở giáo dục, đồng thời Nhà nước bảo đảm quyền học tiếng nói, chữ viết của người dân tộc thiểu số và quy định điều kiện giảng dạy bằng tiếng nước ngoài.",
+    "explain": "Điều 11 Luật Giáo dục 2019 quy định tiếng Việt là ngôn ngữ chính thức trong nhà trường, tạo điều kiện cho dân tộc thiểu số học tiếng của mình và quy định việc dạy học bằng tiếng nước ngoài.",
     "id": 360,
     "chapter": "chu_de_3"
   },
@@ -5064,7 +5064,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đảm bảo tính hệ thống, kế tiếp, liên tục trong công tác giáo dục"
     ],
     "correctIndex": 0,
-    "explain": "Dù đề cao tính tích cực, tự giáo dục của học sinh, nhà giáo dục vẫn phải giữ vững vai trò tổ chức, định hướng sư phạm để quá trình giáo dục đi đúng mục đích; đây chính là nội dung cốt lõi của nguyên tắc thống nhất giữa hai vai trò này.",
+    "explain": "Dù luôn đề cao tính tự giác, sáng tạo của học sinh, thầy cô vẫn cần giữ vững vai trò tổ chức và định hướng. Đó là cốt lõi của nguyên tắc thống nhất giữa vai trò nhà giáo dục và tự giáo dục.",
     "chapter": "chu_de_4"
   },
   {
@@ -5190,7 +5190,7 @@ window.QUESTIONS = [
       "D. Hợp tác"
     ],
     "correctIndex": 1,
-    "explain": "Các tác động sư phạm bên ngoài chỉ chuyển hóa thành phẩm chất bền vững khi kích thích được hoạt động tự giáo dục của người học. Vì vậy, quá trình giáo dục thực chất là quá trình tổ chức để người được giáo dục tự giác tự giáo dục.",
+    "explain": "Tác động bên ngoài chỉ tạo phẩm chất bền vững khi khơi dậy nhu cầu tự rèn luyện của người học. Vì vậy, quá trình giáo dục luôn hướng tới giúp học sinh chủ động tự giáo dục.",
     "chapter": "chu_de_4"
   },
   {
@@ -5302,7 +5302,7 @@ window.QUESTIONS = [
       "D. Quá trình giáo dục thống nhất biện chứng với quá trình dạy học"
     ],
     "correctIndex": 0,
-    "explain": "Người được giáo dục cùng lúc chịu ảnh hưởng đan xen của gia đình, nhà trường, bạn bè, truyền thông và môi trường xã hội (cả tích cực lẫn tiêu cực). Do đó, quá trình giáo dục mang tính phức hợp, đòi hỏi sự phối hợp đồng bộ các lực lượng.",
+    "explain": "Học sinh chịu ảnh hưởng đan xen từ gia đình, nhà trường, bạn bè và mạng xã hội với cả mặt tốt lẫn mặt xấu. Do tính phức hợp đó, thầy cô cần khéo léo phối hợp các lực lượng giáo dục.",
     "chapter": "chu_de_4"
   },
   {
@@ -5414,7 +5414,7 @@ window.QUESTIONS = [
       "D. Cả A và C"
     ],
     "correctIndex": 1,
-    "explain": "Nếu người học chỉ tiếp nhận thụ động các tác động bên ngoài thì hiệu quả giáo dục chỉ mang tính hình thức. Quá trình giáo dục chỉ thực sự thành công khi chuyển hóa thành nhu cầu tự giác, tích cực tự giáo dục của chính người học.",
+    "explain": "Nếu học sinh chỉ nghe theo một cách thụ động, kết quả giáo dục thường chỉ dừng ở hình thức. Quá trình này chỉ thực sự thành công khi người học tự giác, tích cực rèn luyện và tự giáo dục.",
     "chapter": "chu_de_4"
   },
   {
@@ -5457,7 +5457,7 @@ window.QUESTIONS = [
       "E. Cả a, b, c, d."
     ],
     "correctIndex": 3,
-    "explain": "Quá trình giáo dục theo nghĩa hẹp là bộ phận của quá trình sư phạm chuyên biệt hướng vào hình thành thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ, rèn luyện thể lực và các phẩm chất nhân cách ngoài nhiệm vụ truyền thụ học vấn thuần túy.",
+    "explain": "Đây là quá trình giáo dục theo nghĩa hẹp. Trong khi dạy học chú trọng tri thức học vấn, quá trình này tập trung hình thành thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ và thể lực.",
     "chapter": "chu_de_4"
   },
   {
@@ -5470,7 +5470,7 @@ window.QUESTIONS = [
       "C. Cách thức tổ chức hoạt động GD dựa trên những hoạt động cụ thể."
     ],
     "correctIndex": 2,
-    "explain": "Con đường giáo dục được hiểu là cách thức tổ chức quá trình giáo dục dựa trên các loại hình hoạt động cơ bản cụ thể của người học (như dạy học, lao động, hoạt động tập thể, vui chơi, nghiên cứu khoa học) để thực hiện mục tiêu đề ra.",
+    "explain": "Con đường giáo dục là cách tổ chức quá trình giáo dục thông qua các hoạt động quen thuộc của học sinh như học tập, lao động, sinh hoạt tập thể hay vui chơi để đạt mục tiêu đề ra.",
     "chapter": "chu_de_4"
   },
   {
@@ -5484,7 +5484,7 @@ window.QUESTIONS = [
       "D. Cả a, b, c."
     ],
     "correctIndex": 3,
-    "explain": "Tự giáo dục giúp người học tích cực tự giác rèn luyện, biến yêu cầu khách quan của xã hội thành yêu cầu chủ quan và trở thành chủ thể tích cực của quá trình giáo dục (phương án D: Cả a, b, c).",
+    "explain": "Tự giáo dục giúp học sinh biến yêu cầu của xã hội thành nhu cầu tự phấn đấu. Nhờ tự giác rèn luyện, các em thực sự làm chủ quá trình hoàn thiện nhân cách của mình.",
     "chapter": "chu_de_4"
   },
   {
@@ -5511,7 +5511,7 @@ window.QUESTIONS = [
       "C. Cả a, b"
     ],
     "correctIndex": 2,
-    "explain": "Chức năng trội của quá trình giáo dục theo nghĩa hẹp bao gồm việc hình thành các phẩm chất thế giới quan, chính trị, đạo đức, thẩm mỹ song song với việc xây dựng hệ thống niềm tin, lý tưởng, động cơ, thái độ, tính cách và thói quen hành vi.",
+    "explain": "Chức năng nổi bật của quá trình giáo dục nghĩa hẹp là hình thành thế giới quan, đạo đức, thẩm mỹ, đồng thời bồi đắp niềm tin, lý tưởng, thái độ tích cực và thói quen hành vi đúng chuẩn mực.",
     "chapter": "chu_de_4"
   },
   {
@@ -5525,7 +5525,7 @@ window.QUESTIONS = [
       "D. Nhà giáo dục (chủ thể tác động chủ đạo) và người được giáo dục (vừa là đối tượng vừa là chủ thể tự giáo dục)."
     ],
     "correctIndex": 3,
-    "explain": "Quá trình giáo dục là quá trình tương tác xã hội giữa con người với con người; do đó nhà giáo dục và người được giáo dục là hai thành tố trung tâm, năng động nhất chi phối việc hiện thực hóa mục tiêu, nội dung và phương pháp.",
+    "explain": "Vì giáo dục là quá trình tương tác giữa người với người, nhà giáo dục và người được giáo dục là hai thành tố trung tâm, năng động nhất, quyết định việc thực hiện mục tiêu và phương pháp.",
     "chapter": "chu_de_4"
   },
   {
@@ -5567,7 +5567,7 @@ window.QUESTIONS = [
       "D. Quá trình để các phẩm chất đạo đức tự nảy sinh theo quy luật sinh học thuần túy."
     ],
     "correctIndex": 2,
-    "explain": "Bản chất quá trình giáo dục (nghĩa hẹp) là quá trình tổ chức hoạt động và giao tiếp phong phú, có mục đích cho người được giáo dục để chuyển hóa tự giác các yêu cầu, chuẩn mực xã hội thành nhận thức, tình cảm, niềm tin và hành vi - thói quen cá nhân.",
+    "explain": "Bản chất quá trình giáo dục nghĩa hẹp là tổ chức hoạt động và giao tiếp có mục đích cho người học. Nhờ đó, các em tự giác biến chuẩn mực xã hội thành tình cảm, niềm tin và thói quen tốt.",
     "chapter": "chu_de_4"
   },
   {
@@ -5581,7 +5581,7 @@ window.QUESTIONS = [
       "D. Vì chuẩn mực xã hội chỉ thực sự nội tâm hóa thành thái độ, niềm tin và thói quen khi người học trực tiếp trải nghiệm, ứng xử và tự kiểm nghiệm qua hoạt động và giao tiếp thực tế."
     ],
     "correctIndex": 3,
-    "explain": "Nhân cách hình thành và phát triển thông qua hoạt động và giao tiếp. Thuyết giảng giúp hiểu lý lẽ nhưng cần tổ chức hoạt động, giao tiếp thực tiễn để chuyển hóa tri thức đạo đức thành trải nghiệm, niềm tin và hành vi bền vững.",
+    "explain": "Thuyết giảng chỉ giúp học sinh hiểu lý lẽ trên bề mặt. Chuẩn mực đạo đức chỉ thực sự trở thành niềm tin và thói quen bền vững khi các em được trực tiếp trải nghiệm qua hoạt động và giao tiếp.",
     "chapter": "chu_de_4"
   },
   {
@@ -5595,7 +5595,7 @@ window.QUESTIONS = [
       "D. Mỗi lớp học chỉ có một giáo viên chủ nhiệm phụ trách duy nhất."
     ],
     "correctIndex": 0,
-    "explain": "Quá trình giáo dục phức tạp vì diễn ra trong mạng lưới đa tác động (nhà trường, gia đình, bạn bè, truyền thông, môi trường sống, tâm lý chủ quan) có thể hỗ trợ hoặc triệt tiêu nhau, và kết quả biểu hiện kín đáo, cần thời gian mới bộc lộ rõ.",
+    "explain": "Quá trình giáo dục phức tạp vì chịu nhiều tác động đan xen, thuận - nghịch từ môi trường và tâm lý cá nhân. Đồng thời, sự thay đổi phẩm chất nhân cách khó đo đếm ngay tức thì.",
     "chapter": "chu_de_4"
   },
   {
@@ -5651,7 +5651,7 @@ window.QUESTIONS = [
       "D. Dạy học hướng tới mục tiêu phát triển nhân cách; còn giáo dục nghĩa hẹp không liên quan đến nhân cách."
     ],
     "correctIndex": 0,
-    "explain": "Trong quá trình sư phạm toàn vẹn, dạy học có chức năng trội là trang bị tri thức khoa học, kỹ năng và phát triển trí tuệ; giáo dục (nghĩa hẹp) có chức năng trội là hình thành phẩm chất đạo đức, niềm tin, thái độ và hành vi ứng xử xã hội.",
+    "explain": "Trong nhà trường, dạy học tập trung trang bị tri thức khoa học, kỹ năng và phát triển trí tuệ. Còn giáo dục nghĩa hẹp chú trọng hình thành giá trị đạo đức, thái độ, niềm tin và hành vi ứng xử.",
     "chapter": "chu_de_4"
   },
   {
@@ -5665,7 +5665,7 @@ window.QUESTIONS = [
       "D. Giáo dục nghĩa hẹp chỉ là một khâu nhỏ nằm bên trong quy trình giảng dạy môn Giáo dục công dân."
     ],
     "correctIndex": 1,
-    "explain": "Dạy học cung cấp cơ sở khoa học cho nhận thức đạo đức và thế giới quan; ngược lại, giáo dục hình thành động cơ, thái độ học tập đúng đắn và ý chí rèn luyện thúc đẩy dạy học. Hai quá trình thống nhất nhưng không thay thế nhau.",
+    "explain": "Dạy học cung cấp nền tảng tri thức giúp nhận thức đạo đức đúng đắn; ngược lại, giáo dục tạo động cơ, thái độ học tập tích cực. Hai quá trình hỗ trợ nhau nhưng không thể thay thế nhau.",
     "chapter": "chu_de_4"
   },
   {
@@ -5707,7 +5707,7 @@ window.QUESTIONS = [
       "D. Nhà giáo dục chỉ cần áp đặt hình phạt thật nặng mà không cần học sinh hiểu ý nghĩa yêu cầu."
     ],
     "correctIndex": 0,
-    "explain": "Mâu thuẫn chỉ trở thành động lực khi mang tính vừa sức (nằm trong vùng phát triển gần) và được nội tâm hóa thành nhu cầu, mong muốn tự vươn lên của chính người được giáo dục.",
+    "explain": "Mâu thuẫn chỉ trở thành động lực khi yêu cầu đặt ra vừa sức với người học và được chính các em tiếp nhận, biến thành mong muốn tự vươn lên hoàn thiện bản thân.",
     "chapter": "chu_de_4"
   },
   {
@@ -5847,7 +5847,7 @@ window.QUESTIONS = [
       "D. Giáo viên chủ nhiệm không còn liên hệ hay theo dõi hoạt động của tập thể lớp."
     ],
     "correctIndex": 2,
-    "explain": "Ba giai đoạn phát triển tập thể: Giai đoạn 1 (giáo viên trực tiếp đặt yêu cầu), Giai đoạn 2 (đội ngũ cốt cán hình thành và ủng hộ yêu cầu), Giai đoạn 3 (cả tập thể có ý thức tự quản, dư luận lành mạnh và mỗi cá nhân tự yêu cầu mình).",
+    "explain": "Nếu giai đoạn 1 thầy cô trực tiếp đặt yêu cầu và giai đoạn 2 có nhóm cốt cán hỗ trợ, thì ở giai đoạn 3, cả tập thể biết tự quản, có dư luận lành mạnh và mỗi em tự đặt yêu cầu cho mình.",
     "chapter": "chu_de_4"
   },
   {
@@ -5959,7 +5959,7 @@ window.QUESTIONS = [
       "D. Nhóm phương pháp dùng lời; Nhóm phương pháp trực quan; Nhóm phương pháp sử dụng trí tuệ nhân tạo."
     ],
     "correctIndex": 2,
-    "explain": "Tương ứng với lôgic và bản chất quá trình giáo dục, hệ thống phương pháp giáo dục gồm 3 nhóm: hình thành ý thức cá nhân (nhận thức - thái độ), tổ chức hoạt động & hình thành kinh nghiệm ứng xử (hành vi - thói quen), và kích thích hoạt động & điều chỉnh hành vi.",
+    "explain": "Phù hợp với tiến trình hình thành nhân cách, phương pháp giáo dục gồm 3 nhóm: hình thành ý thức cá nhân, tổ chức hoạt động tạo kinh nghiệm ứng xử, và kích thích hoạt động - điều chỉnh hành vi.",
     "chapter": "chu_de_4"
   },
   {
@@ -5987,7 +5987,7 @@ window.QUESTIONS = [
       "D. Giảng giải chỉ áp dụng cho học sinh tiểu học; còn đàm thoại chỉ áp dụng cho sinh viên đại học."
     ],
     "correctIndex": 0,
-    "explain": "Cả hai đều thuộc nhóm hình thành ý thức cá nhân, nhưng giảng giải thiên về sự giải thích, chứng minh lôgic từ nhà giáo dục, còn đàm thoại phát huy tương tác hỏi - đáp, trao đổi dân chủ để học sinh tự nhận thức và khẳng định giá trị.",
+    "explain": "Giảng giải thiên về việc thầy cô trình bày, chứng minh có hệ thống bằng lời. Đàm thoại lại đối thoại hai chiều qua câu hỏi, giúp học sinh cùng trao đổi và tự rút ra kết luận đạo đức.",
     "chapter": "chu_de_4"
   },
   {
@@ -6099,7 +6099,7 @@ window.QUESTIONS = [
       "D. Giảng giải, yêu cầu sư phạm và tự kiểm điểm."
     ],
     "correctIndex": 0,
-    "explain": "Nhóm phương pháp kích thích hoạt động và điều chỉnh hành vi ứng xử gồm ba phương pháp cơ bản: khen thưởng (củng cố hành vi tích cực), trách phạt (ngăn chặn, điều chỉnh hành vi sai lệch) và thi đua (thúc đẩy nỗ lực vươn lên trong tập thể).",
+    "explain": "Nhóm kích thích và điều chỉnh hành vi gồm 3 phương pháp: khen thưởng để củng cố việc tốt, trách phạt để uốn nắn hành vi sai, và thi đua để khơi dậy nỗ lực vươn lên trong tập thể.",
     "chapter": "chu_de_4"
   },
   {
@@ -6127,7 +6127,7 @@ window.QUESTIONS = [
       "D. Quy trách nhiệm và trách phạt toàn bộ tập thể lớp bất kể ai là người gây ra lỗi."
     ],
     "correctIndex": 2,
-    "explain": "Mục đích của trách phạt không phải là trả đũa hay làm nhục, mà là thức tỉnh ý thức, ngăn chặn hành vi sai lệch và mở đường sửa sai; vì vậy phải tôn trọng nhân phẩm, phê phán hành vi sai chứ không phủ nhận giá trị con người học sinh.",
+    "explain": "Trách phạt nhằm giúp học sinh nhận lỗi và sửa sai chứ không để trừng trị. Thầy cô phải khách quan, tuyệt đối tôn trọng nhân phẩm và chỉ phê phán hành vi sai chứ không xúc phạm các em.",
     "chapter": "chu_de_4"
   },
   {
@@ -6155,7 +6155,7 @@ window.QUESTIONS = [
       "D. Mọi lớp học trong cùng một khối bắt buộc phải áp dụng cùng một tổ hợp phương pháp giáo dục giống hệt nhau."
     ],
     "correctIndex": 0,
-    "explain": "Mỗi phương pháp giáo dục đều có ưu thế và giới hạn riêng; hiệu quả giáo dục phụ thuộc vào nghệ thuật lựa chọn và phối hợp đồng bộ các nhóm phương pháp phù hợp với mục tiêu, đối tượng, trình độ tập thể và bối cảnh sư phạm cụ thể.",
+    "explain": "Không có phương pháp giáo dục nào vạn năng. Hiệu quả đến từ việc thầy cô biết chọn lọc và phối hợp linh hoạt nhiều nhóm phương pháp theo mục tiêu, lứa tuổi học sinh và hoàn cảnh cụ thể.",
     "chapter": "chu_de_4"
   },
   {
@@ -6196,7 +6196,7 @@ window.QUESTIONS = [
       "Dạy học chủ yếu giúp chiếm lĩnh hệ thống tri thức khoa học - kỹ năng tư duy, còn giáo dục nghĩa hẹp chủ yếu chuyển hóa chuẩn mực xã hội thành niềm tin, thái độ và thói quen hành vi"
     ],
     "correctIndex": 3,
-    "explain": "Dù luôn thống nhất biện chứng, dạy học có chức năng trội là trang bị tri thức khoa học và phát triển trí tuệ, trong khi giáo dục nghĩa hẹp có chức năng trội là nội tâm hóa các chuẩn mực giá trị thành niềm tin, tình cảm và hành vi ứng xử.",
+    "explain": "Dù luôn gắn bó chặt chẽ, dạy học chủ yếu trang bị tri thức khoa học và kỹ năng tư duy. Giáo dục nghĩa hẹp lại tập trung biến chuẩn mực xã hội thành niềm tin, thái độ và thói quen hành vi.",
     "id": 443,
     "chapter": "chu_de_4"
   },
@@ -6210,7 +6210,7 @@ window.QUESTIONS = [
       "Vì kết quả giáo dục hoàn toàn phụ thuộc vào yếu tố di truyền nên không thể thay đổi nhanh"
     ],
     "correctIndex": 1,
-    "explain": "Khác với việc nắm một quy tắc toán học có thể đạt được trong một tiết học, hình thành một phẩm chất đạo đức hay thói quen tốt đòi hỏi quá trình trải nghiệm, thử thách và củng cố bền bỉ lâu dài để vượt qua sức ỳ của thói quen cũ.",
+    "explain": "Khác với học một công thức có thể hiểu ngay trong tiết học, rèn luyện phẩm chất hay thói quen tốt đòi hỏi trải nghiệm lặp lại lâu dài và sự kiên trì vượt qua sức ỳ của những thói quen cũ.",
     "id": 444,
     "chapter": "chu_de_4"
   },
@@ -6252,7 +6252,7 @@ window.QUESTIONS = [
       "Hai loại mâu thuẫn này tồn tại độc lập và không bao giờ chuyển hóa lẫn nhau"
     ],
     "correctIndex": 1,
-    "explain": "Mâu thuẫn bên ngoài (như giữa mục tiêu mới với phương pháp cũ, hay giữa tác động nhà trường với môi trường xã hội) là điều kiện, còn mâu thuẫn bên trong (giữa yêu cầu giáo dục với trình độ hiện có của bản thân học sinh) mới là động lực trực tiếp thúc đẩy sự tự hoàn thiện.",
+    "explain": "Mâu thuẫn bên ngoài giữa các điều kiện giáo dục chỉ là yếu tố tác động. Mâu thuẫn bên trong giữa yêu cầu mới với trình độ hiện có của học sinh mới là động lực trực tiếp thúc đẩy sự tiến bộ.",
     "id": 447,
     "chapter": "chu_de_4"
   },
@@ -6294,7 +6294,7 @@ window.QUESTIONS = [
       "Từ yêu cầu tự giác bẩm sinh của cá nhân → lan tỏa thành quy định của nhà giáo dục"
     ],
     "correctIndex": 2,
-    "explain": "Dưới sự tổ chức khéo léo của nhà giáo dục, các yêu cầu sư phạm ban đầu được tập thể tiếp nhận thành dư luận và chuẩn mực chung, rồi dần được mỗi học sinh nội tâm hóa thành nhu cầu tự rèn luyện.",
+    "explain": "Nhờ sự dẫn dắt khéo léo của giáo viên, yêu cầu ban đầu được tập thể tiếp nhận thành chuẩn mực chung. Dần dần, mỗi học sinh tự giác tiếp thu và biến chuẩn mực đó thành nhu cầu tự rèn luyện.",
     "id": 450,
     "chapter": "chu_de_4"
   },
@@ -6322,7 +6322,7 @@ window.QUESTIONS = [
       "Sự hòa quyện bền vững giữa tri thức đúng đắn sâu sắc với tình cảm tích cực và ý chí sẵn sàng hành động theo chuẩn mực"
     ],
     "correctIndex": 3,
-    "explain": "Niềm tin là hợp kim tâm lý của nhận thức sáng tỏ, rung cảm chân thành và ý chí kiên định; khi chuẩn mực trở thành niềm tin, nó chuyển hóa thành động cơ nội tại thôi thúc học sinh hành động tự giác.",
+    "explain": "Niềm tin đạo đức là sự hòa quyện chặt chẽ giữa hiểu biết đúng đắn, tình cảm chân thành và ý chí hành động. Khi chuẩn mực trở thành niềm tin, học sinh sẽ tự giác làm điều đúng từ bên trong.",
     "id": 452,
     "chapter": "chu_de_4"
   },
@@ -6350,7 +6350,7 @@ window.QUESTIONS = [
       "Hai khái niệm này hoàn toàn đồng nhất và không có sự khác nhau về mức độ bền vững"
     ],
     "correctIndex": 2,
-    "explain": "Hành vi đạo đức ban đầu đòi hỏi sự cố gắng ý thức trong từng hoàn cảnh cụ thể; khi được lặp lại, củng cố thường xuyên và gắn với cảm xúc tích cực, nó trở thành thói quen tự nhiên, bền vững — mục tiêu cao của quá trình giáo dục.",
+    "explain": "Hành vi đạo đức ban đầu là việc làm có ý thức trong từng tình huống cụ thể. Khi được lặp lại thường xuyên cùng cảm xúc tích cực, nó trở thành thói quen tự nhiên, bền vững của mỗi người.",
     "id": 454,
     "chapter": "chu_de_4"
   },
@@ -6729,7 +6729,7 @@ window.QUESTIONS = [
       "D. Chương trình đảm bảo tính mở, linh hoạt"
     ],
     "correctIndex": 1,
-    "explain": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), quan điểm xây dựng chương trình Hoạt động trải nghiệm, hướng nghiệp đảm bảo tính mở, linh hoạt, chỉnh thể, nhất quán và dựa trên lí thuyết hoạt động/trải nghiệm; KHÔNG áp đặt tính pháp lệnh cho tài liệu/sách giáo khoa (phương án B).",
+    "explain": "Chương trình Hoạt động trải nghiệm, hướng nghiệp (CT GDPT 2018) mang tính mở, linh hoạt và lấy trải nghiệm làm trung tâm, hoàn toàn không áp đặt tính pháp lệnh cho sách giáo khoa.",
     "chapter": "chu_de_5"
   },
   {
@@ -6757,7 +6757,7 @@ window.QUESTIONS = [
       "D. Tất cả các phương án trên"
     ],
     "correctIndex": 3,
-    "explain": "Kế hoạch chủ nhiệm lớp là kim chỉ nam giúp giáo viên và học sinh bám sát mục tiêu phấn đấu, giúp người giáo viên chủ động triển khai công việc khoa học, đồng thời làm cơ sở tranh thủ sự phối hợp, tư vấn từ các lực lượng giáo dục khác.",
+    "explain": "Kế hoạch chủ nhiệm là kim chỉ nam giúp cô trò bám sát mục tiêu phấn đấu, giúp giáo viên chủ động tổ chức công việc khoa học và dễ dàng phối hợp với phụ huynh cùng các lực lượng giáo dục.",
     "chapter": "chu_de_5"
   },
   {
@@ -6771,7 +6771,7 @@ window.QUESTIONS = [
       "D. Cung cấp thông tin nghề và tư vấn nghề."
     ],
     "correctIndex": 1,
-    "explain": "Giáo dục hướng nghiệp thực hiện đầy đủ ba nhiệm vụ liên kết nhau: định hướng nghề nghiệp giúp học sinh hiểu thế giới nghề và bản thân, tư vấn chọn nghề phù hợp, và hỗ trợ quá trình tuyển chọn nghề theo năng lực, nhu cầu xã hội.",
+    "explain": "Giáo dục hướng nghiệp gồm ba nhiệm vụ nối tiếp nhau: định hướng giúp học sinh hiểu thế giới nghề và bản thân, tư vấn chọn nghề phù hợp, và hỗ trợ tuyển chọn nghề theo năng lực, nhu cầu xã hội.",
     "chapter": "chu_de_5"
   },
   {
@@ -6785,7 +6785,7 @@ window.QUESTIONS = [
       "D. Giáo dục kỹ năng thông qua hoạt động ngoại khóa"
     ],
     "correctIndex": 1,
-    "explain": "Chủ đề 'Tuổi dậy thì' tập trung vào những biến đổi tâm sinh lý, giới tính và cách tự chăm sóc, bảo vệ bản thân ở tuổi vị thành niên; hình thức tọa đàm ngoài giờ lên lớp thể hiện rõ nội dung giáo dục sức khỏe sinh sản qua hoạt động ngoại khóa.",
+    "explain": "Chủ đề Tuổi dậy thì đề cập đến biến đổi tâm sinh lý, giới tính và kỹ năng tự bảo vệ của học sinh. Tổ chức bằng hình thức tọa đàm thể hiện rõ giáo dục sức khỏe sinh sản qua ngoại khóa.",
     "chapter": "chu_de_5"
   },
   {
@@ -6799,7 +6799,7 @@ window.QUESTIONS = [
       "D. Chương trình Hoạt động trải nghiệm, Hoạt động trải nghiệm và hướng nghiệp là môn học độc lập với các chương trình môn học khác"
     ],
     "correctIndex": 0,
-    "explain": "Trong Chương trình GDPT 2018, Hoạt động trải nghiệm, hướng nghiệp là hoạt động giáo dục bắt buộc có tính tích hợp cao, huy động và vận dụng kiến thức, kỹ năng từ nhiều môn học khác nhau vào giải quyết các tình huống thực tiễn.",
+    "explain": "Trong CT GDPT 2018, Hoạt động trải nghiệm, hướng nghiệp có tính tích hợp cao, giúp học sinh huy động và vận dụng kiến thức, kỹ năng từ nhiều môn học vào thực tiễn đời sống.",
     "chapter": "chu_de_5"
   },
   {
@@ -6841,7 +6841,7 @@ window.QUESTIONS = [
       "D. chỉ cần theo dõi học sinh trong quá trình chủ nhiệm"
     ],
     "correctIndex": 0,
-    "explain": "Mỗi phương pháp tìm hiểu học sinh (quan sát, đàm thoại, nghiên cứu hồ sơ, điều tra...) đều có ưu điểm và giới hạn riêng. Vì vậy, giáo viên chủ nhiệm phải kết hợp đa dạng nhiều phương pháp để thu nhận thông tin khách quan, toàn diện.",
+    "explain": "Mỗi phương pháp tìm hiểu học sinh như quan sát, trò chuyện hay xem hồ sơ đều có mặt mạnh riêng. Giáo viên chủ nhiệm nên kết hợp đa dạng nhiều cách để hiểu các em khách quan, toàn diện.",
     "chapter": "chu_de_5"
   },
   {
@@ -6869,7 +6869,7 @@ window.QUESTIONS = [
       "D. hoạt động hướng đến tự nhiên"
     ],
     "correctIndex": 0,
-    "explain": "Ở cấp THPT, khi học sinh đứng trước ngưỡng cửa lựa chọn con đường sau phổ thông, chương trình tăng cường mạch nội dung giáo dục hướng nghiệp giúp các em đánh giá sở trường, hứng thú và chuẩn bị phẩm chất, năng lực cho nghề nghiệp tương lai.",
+    "explain": "Ở cấp THPT, học sinh đứng trước ngưỡng cửa chọn nghề nên chương trình đẩy mạnh giáo dục hướng nghiệp. Nhờ đó, các em nhận rõ sở trường, hứng thú và rèn năng lực thích ứng nghề tương lai.",
     "chapter": "chu_de_5"
   },
   {
@@ -6883,7 +6883,7 @@ window.QUESTIONS = [
       "D. Thu thập, xử lý thông tin, xác định các nhiệm vụ trọng tâm. Xác định các biện pháp thực hiện Xây dựng yêu cầu và các chỉ tiêu. Dự kiến phân chia công việc và bố trí thời gian thực hiện"
     ],
     "correctIndex": 0,
-    "explain": "Quy trình lập dự thảo kế hoạch chủ nhiệm đi từ cơ sở thực tiễn (thu thập, xử lý thông tin), đến định hướng đầu ra (xây dựng yêu cầu, chỉ tiêu và xác định nhiệm vụ trọng tâm), sau cùng mới đề ra biện pháp và phân công lịch trình thực hiện.",
+    "explain": "Lập kế hoạch chủ nhiệm đi theo trình tự lôgic: nắm chắc thực tế lớp học, đặt yêu cầu - chỉ tiêu và nhiệm vụ trọng tâm, rồi mới chọn biện pháp, phân công công việc và sắp xếp thời gian.",
     "chapter": "chu_de_5"
   },
   {
@@ -6911,7 +6911,7 @@ window.QUESTIONS = [
       "D. Tất cả phương án trên"
     ],
     "correctIndex": 3,
-    "explain": "Trong dạy học phát huy tính tích cực của người học, vai trò chủ đạo của giáo viên bao trọn chu trình sư phạm: từ thiết kế nhiệm vụ học tập phù hợp, tổ chức hướng dẫn thực hiện đến gợi mở, động viên học sinh hoàn thành nhiệm vụ.",
+    "explain": "Trong dạy học phát huy tính tích cực, vai trò chủ đạo của giáo viên bao gồm cả chu trình: thiết kế nhiệm vụ phù hợp, tổ chức hướng dẫn học sinh thực hiện và gợi mở, khích lệ các em hoàn thành.",
     "chapter": "chu_de_5"
   },
   {
@@ -6953,7 +6953,7 @@ window.QUESTIONS = [
       "D. 140 tiết/năm học (tương đương 4 tiết/tuần)."
     ],
     "correctIndex": 2,
-    "explain": "Chương trình GDPT 2018 quy định thời lượng cho Hoạt động trải nghiệm (Tiểu học) và Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) ở tất cả các lớp từ lớp 1 đến lớp 12 đều là 105 tiết/năm học (3 tiết/tuần trong 35 tuần học).",
+    "explain": "Chương trình GDPT 2018 quy định thống nhất thời lượng Hoạt động trải nghiệm (Tiểu học) và Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) là 105 tiết mỗi năm học, tương đương 3 tiết một tuần.",
     "chapter": "chu_de_5"
   },
   {
@@ -7149,7 +7149,7 @@ window.QUESTIONS = [
       "D. Thường xuyên do tổ chức Đoàn – Đội phụ trách hoàn toàn ở sân trường; định kì do Ban đại diện cha mẹ học sinh tự lên kịch bản thực hiện."
     ],
     "correctIndex": 0,
-    "explain": "Hoạt động giáo dục theo chủ đề gồm 2 dạng: thường xuyên (tổ chức định kỳ hằng tuần tại lớp theo kế hoạch chủ đề) và định kì (tổ chức theo giai đoạn/đợt với quy mô lớn hơn như tham quan, trải nghiệm thực địa, ngày hội hướng nghiệp).",
+    "explain": "Hoạt động giáo dục theo chủ đề gồm hai dạng: thường xuyên diễn ra hằng tuần tại lớp học, còn định kì tổ chức theo đợt với quy mô khối hoặc trường như tham quan, dã ngoại, hội trại.",
     "chapter": "chu_de_5"
   },
   {
@@ -7289,7 +7289,7 @@ window.QUESTIONS = [
       "D. Tên trò chơi; Luật chơi cụ thể; Cơ cấu giải thưởng; Thời gian nghỉ giải lao."
     ],
     "correctIndex": 2,
-    "explain": "Theo hướng dẫn tại Công văn 5512/BGDĐT-GDTrH, mỗi hoạt động học/trải nghiệm trong kế hoạch bài dạy cần xác định rõ 4 mục: Mục tiêu, Nội dung, Sản phẩm và Tổ chức thực hiện (giao nhiệm vụ, thực hiện, báo cáo – thảo luận, kết luận – nhận định).",
+    "explain": "Theo Công văn 5512/BGDĐT-GDTrH, mỗi hoạt động trải nghiệm trong kế hoạch cần nêu rõ 4 thành tố: Mục tiêu, Nội dung, Sản phẩm và Tổ chức thực hiện giúp giờ dạy mạch lạc, dễ triển khai.",
     "chapter": "chu_de_5"
   },
   {
@@ -7373,7 +7373,7 @@ window.QUESTIONS = [
       "D. Thực hành kỹ năng (R); Lý thuyết hàn lâm (I); Sáng tạo tự do (A); Giao tiếp cộng đồng (S); Cạnh tranh kinh tế (E); Kỷ luật quân sự (C)."
     ],
     "correctIndex": 0,
-    "explain": "Sáu nhóm tính cách nghề nghiệp trong mô hình lục giác RIASEC của John Holland là: Realistic (Kỹ thuật/Thực tế), Investigative (Nghiên cứu), Artistic (Nghệ thuật), Social (Xã hội), Enterprising (Quản lý/Kinh doanh) và Conventional (Nghiệp vụ/Quy củ).",
+    "explain": "Mô hình lục giác RIASEC của John Holland chia tính cách nghề nghiệp thành 6 nhóm: Kỹ thuật (R), Nghiên cứu (I), Nghệ thuật (A), Xã hội (S), Quản lý - Kinh doanh (E) và Nghiệp vụ (C).",
     "chapter": "chu_de_5"
   },
   {
@@ -7401,7 +7401,7 @@ window.QUESTIONS = [
       "D. Nhóm C (Conventional – Nghiệp vụ/Quy củ)."
     ],
     "correctIndex": 1,
-    "explain": "Nhóm S (Social – Xã hội) thích làm việc với con người để giúp đỡ, giáo dục, chăm sóc, tư vấn và phục vụ cộng đồng (phù hợp với nghề giáo viên, chuyên viên tâm lý, bác sĩ, công tác xã hội...).",
+    "explain": "Nhóm S (Social – Xã hội) đặc trưng bởi sự đồng cảm, yêu thích giao tiếp, lắng nghe và giúp đỡ người khác. Nhóm này rất hợp với các nghề như giáo viên, tư vấn tâm lý, y tế hay công tác xã hội.",
     "chapter": "chu_de_5"
   },
   {
@@ -7471,7 +7471,7 @@ window.QUESTIONS = [
       "D. Được miễn toàn bộ nghĩa vụ giảng dạy bộ môn theo định mức để tập trung hoàn toàn vào công tác quản lý hành chính và nề nếp tập thể lớp."
     ],
     "correctIndex": 1,
-    "explain": "Điều 29 Thông tư 32/2020/TT-BGDĐT quy định quyền của GVCN gồm: dự giờ/hoạt động giáo dục khác của lớp, dự họp hội đồng khen thưởng/kỷ luật liên quan HS lớp mình, dự bồi dưỡng công tác chủ nhiệm, cho cá nhân HS nghỉ học không quá 3 ngày liên tục và được giảm định mức giờ dạy.",
+    "explain": "Theo Điều 29 Thông tư 32/2020/TT-BGDĐT, giáo viên chủ nhiệm có quyền dự giờ lớp mình, dự họp khen thưởng - kỷ luật liên quan học sinh lớp và cho cá nhân học sinh nghỉ tối đa 3 ngày liên tục.",
     "chapter": "chu_de_5"
   },
   {
@@ -7499,7 +7499,7 @@ window.QUESTIONS = [
       "D. Kiểm tra mức độ ghi nhớ nội quy nhà trường và năng lực thuyết trình trước đám đông của đội ngũ ban cán sự lớp."
     ],
     "correctIndex": 1,
-    "explain": "Trắc nghiệm xã hội (Sociometry) cho phép GVCN lập sơ đồ quan hệ xã hội không chính thức trong lớp học, từ đó phát hiện các tiểu nhóm, những HS có sức ảnh hưởng tích cực/tiêu cực và những HS có nguy cơ bị cô lập để kịp thời hỗ trợ.",
+    "explain": "Trắc nghiệm xã hội giúp giáo viên nhìn rõ mạng lưới quan hệ không chính thức trong lớp, nhận diện nhóm nhỏ, học sinh có uy tín và những em dễ bị cô lập để kịp thời hỗ trợ.",
     "chapter": "chu_de_5"
   },
   {
@@ -7541,7 +7541,7 @@ window.QUESTIONS = [
       "D. Giáo viên chỉ cần xây dựng một bản kế hoạch năm học cố định từ đầu năm và tuyệt đối không điều chỉnh nội dung trong suốt quá trình triển khai."
     ],
     "correctIndex": 0,
-    "explain": "Kế hoạch công tác chủ nhiệm là hệ thống tầng bậc đồng bộ: kế hoạch năm mang tính chiến lược tổng thể, kế hoạch tháng/học kỳ cụ thể hóa theo chủ điểm, còn kế hoạch tuần chi tiết hóa hành động và điều chỉnh linh hoạt trước tình huống phát sinh.",
+    "explain": "Kế hoạch chủ nhiệm liên kết từ rộng đến sát thực tế: kế hoạch năm định hướng chung, kế hoạch học kỳ/tháng cụ thể theo chủ điểm, còn kế hoạch tuần triển khai chi tiết và linh hoạt điều chỉnh.",
     "chapter": "chu_de_5"
   },
   {
@@ -7597,7 +7597,7 @@ window.QUESTIONS = [
       "D. Tập thể lớp tự tách rời khỏi sự định hướng của nhà trường và tổ chức Đoàn – Đội để tự quyết định toàn bộ chương trình hoạt động."
     ],
     "correctIndex": 0,
-    "explain": "Ở giai đoạn 3, tập thể đạt trình độ tự quản cao với dư luận tập thể lành mạnh và thống nhất; tập thể đặt yêu cầu cho mỗi thành viên, đồng thời từng cá nhân nội tâm hóa chuẩn mực thành nhu cầu tự giáo dục.",
+    "explain": "Ở giai đoạn 3, tập thể đạt mức tự quản cao với dư luận lành mạnh, thống nhất. Cả tập thể cùng đặt yêu cầu cho thành viên và mỗi học sinh tự giác đặt yêu cầu phấn đấu cho chính mình.",
     "chapter": "chu_de_5"
   },
   {
@@ -7653,7 +7653,7 @@ window.QUESTIONS = [
       "D. Học sinh chủ động điều hành dưới sự cố vấn của giáo viên; kết hợp sơ kết tuần theo hướng khích lệ với sinh hoạt trải nghiệm theo chủ đề."
     ],
     "correctIndex": 3,
-    "explain": "Giờ sinh hoạt lớp đổi mới khắc phục tình trạng “giờ kiểm điểm, kể tội” một chiều, chuyển sang hai phần hài hòa: (1) Sơ kết tuần ngắn gọn, tích cực, ghi nhận tiến bộ; (2) Sinh hoạt trải nghiệm theo chủ đề phát triển phẩm chất, năng lực.",
+    "explain": "Giờ sinh hoạt lớp theo CT GDPT 2018 khắc phục lối kiểm điểm một chiều: học sinh chủ động điều hành dưới sự cố vấn của thầy cô, kết hợp sơ kết tuần khích lệ với trải nghiệm theo chủ đề.",
     "chapter": "chu_de_5"
   },
   {
@@ -7723,7 +7723,7 @@ window.QUESTIONS = [
       "D. Hành vi sai sót thuần túy về kỹ năng sử dụng phần mềm tin học."
     ],
     "correctIndex": 2,
-    "explain": "Theo tinh thần Nghị định 80/2017/NĐ-CP và phân loại hiện đại về BLHĐ, việc dùng mạng xã hội để lăng mạ, bôi nhọ, cô lập, tẩy chay bạn học là hình thức bắt nạt trực tuyến kết hợp bạo lực tinh thần và xã hội gây tổn thương tâm lý nặng nề.",
+    "explain": "Việc dùng nhóm chat, mạng xã hội để chế ảnh bôi nhọ và kích động tẩy chay bạn là bắt nạt trực tuyến kết hợp bạo lực tinh thần - xã hội, gây tổn thương tâm lý nghiêm trọng cho học sinh.",
     "chapter": "chu_de_5"
   },
   {
@@ -7779,7 +7779,7 @@ window.QUESTIONS = [
       "D. Chỉ áp dụng nguyên tắc bảo mật thông tin đối với học sinh bậc THPT, còn học sinh bậc Tiểu học và THCS phải công khai toàn bộ cho tập thể lớp."
     ],
     "correctIndex": 2,
-    "explain": "Bảo mật là nền tảng tạo niềm tin trong tư vấn tâm lý, nhưng có ngoại lệ đạo đức và pháp lý bắt buộc: khi phát hiện nguy cơ đe dọa an toàn tính mạng (tự sát, tự gây thương tích nghiêm trọng, bạo hành/xâm hại trẻ em), người hỗ trợ phải thông báo có kiểm soát cho người có trách nhiệm để bảo vệ học sinh.",
+    "explain": "Giữ bí mật giúp học sinh tin tưởng chia sẻ, nhưng phải phá vỡ bảo mật có kiểm soát khi có nguy cơ đe dọa tính mạng, an toàn như tự sát, tự hại hay bị xâm hại để bảo vệ các em kịp thời.",
     "chapter": "chu_de_5"
   },
   {
@@ -7793,7 +7793,7 @@ window.QUESTIONS = [
       "D. Đồng ý hứa giữ bí mật hoàn toàn với gia đình và Ban giám hiệu theo lời cầu xin của học sinh nhằm bảo vệ tuyệt đối mối quan hệ tin cậy giữa thầy và trò."
     ],
     "correctIndex": 1,
-    "explain": "GVCN không phải nhà trị liệu lâm sàng và không được giữ bí mật khi tính mạng/sự an toàn của học sinh bị đe dọa. Cách xử lý đúng là đồng cảm, đảm bảo an toàn, kích hoạt quy trình chuyển gửi khẩn cấp tới chuyên gia y tế/tâm lý lâm sàng cùng gia đình.",
+    "explain": "Trước dấu hiệu tự hại, giáo viên cần lắng nghe không phán xét, bảo đảm an toàn và tuân thủ giới hạn chuyên môn bằng cách phối hợp khẩn cấp gia đình, Tổ tư vấn để chuyển gửi chuyên gia.",
     "chapter": "chu_de_5"
   },
   {
@@ -7835,7 +7835,7 @@ window.QUESTIONS = [
       "D. Yêu cầu học sinh không được biết bất kỳ thông tin hay mục tiêu nào của cuộc họp để phụ huynh và giáo viên dễ dàng kiểm soát hành vi các em hơn."
     ],
     "correctIndex": 2,
-    "explain": "Họp cha mẹ học sinh đổi mới tôn trọng quyền riêng tư và lòng tự trọng của học sinh (không bêu tên, không đọc điểm xếp hạng công khai), tạo diễn đàn đối thoại bình đẳng để nhà trường và gia đình thấu hiểu, cùng đồng hành giáo dục con em.",
+    "explain": "Họp phụ huynh nhân văn không bêu tên hay xếp hạng công khai mà tạo không gian đối thoại hai chiều, chia sẻ cách đồng hành cùng con và trao đổi riêng những vấn đề tế nhị của từng em.",
     "chapter": "chu_de_5"
   },
   {
@@ -7848,7 +7848,7 @@ window.QUESTIONS = [
       "Từ hình thành thói quen tích cực, nền nếp và kỹ năng giao tiếp cơ bản (Tiểu học) → củng cố thói quen, phát triển thích ứng và định hướng nghề ban đầu (THCS) → phát triển năng lực thích ứng, tự định hướng và lập kế hoạch học tập theo nghề nghiệp (THPT)"
     ],
     "correctIndex": 3,
-    "explain": "Chương trình GDPT 2018 thiết kế mục tiêu theo hướng đồng tâm, nâng cao dần: Tiểu học trọng tâm thói quen và kỹ năng nền tảng; THCS mở rộng quan hệ xã hội và định hướng nghề ban đầu; THPT nhấn mạnh năng lực thích ứng và tự quyết định hướng nghề.",
+    "explain": "CT GDPT 2018 thiết kế mục tiêu tăng dần: Tiểu học rèn thói quen nền tảng, THCS phát triển thích ứng và định hướng nghề ban đầu, còn THPT chú trọng tự định hướng và lập kế hoạch theo nghề.",
     "id": 561,
     "chapter": "chu_de_5"
   },
@@ -7932,7 +7932,7 @@ window.QUESTIONS = [
       "Gồm hoạt động thiện nguyện và xây dựng cộng đồng; chỉ triển khai duy nhất ở cấp Tiểu học"
     ],
     "correctIndex": 0,
-    "explain": "CT GDPT 2018 thiết kế mạch \"Hướng vào bản thân\" gồm hai nhánh là khám phá bản thân và rèn luyện bản thân, chiếm tỉ trọng lớn nhất ở Tiểu học (60%) rồi giảm dần (40% ở THCS, 30% ở THPT) để nhường thời lượng cho xã hội, tự nhiên và hướng nghiệp.",
+    "explain": "Mạch Hướng vào bản thân trong CT GDPT 2018 gồm khám phá và rèn luyện bản thân. Tỉ lệ thời lượng giảm dần từ 60% ở Tiểu học xuống 40% ở THCS và 30% ở THPT để tăng cho các mạch nội dung khác.",
     "id": 567,
     "chapter": "chu_de_5"
   },
@@ -7974,7 +7974,7 @@ window.QUESTIONS = [
       "Chỉ dựa vào kết quả chấm bài thi cuối kỳ do Sở Giáo dục và Đào tạo ra đề chung"
     ],
     "correctIndex": 0,
-    "explain": "Vì Hoạt động trải nghiệm, hướng nghiệp diễn ra trong cả nhà trường, gia đình và cộng đồng nên CT GDPT 2018 yêu cầu phối hợp nhiều lực lượng đánh giá (tự đánh giá, đánh giá đồng đẳng, giáo viên, phụ huynh, cộng đồng) để bảo đảm tính toàn diện, khách quan.",
+    "explain": "Vì Hoạt động trải nghiệm gắn liền với nhà trường, gia đình và cộng đồng, CT GDPT 2018 kết hợp đánh giá đa chiều từ học sinh, bạn bè, giáo viên, phụ huynh và cộng đồng để bảo đảm khách quan.",
     "id": 570,
     "chapter": "chu_de_5"
   },
@@ -8058,7 +8058,7 @@ window.QUESTIONS = [
       "Định hướng nghề mang tính diện rộng (cung cấp thông tin thế giới nghề, bồi dưỡng hứng thú), còn tư vấn nghề mang tính cá nhân hóa (trợ giúp từng em đối chiếu đặc điểm bản thân với yêu cầu nghề cụ thể)"
     ],
     "correctIndex": 3,
-    "explain": "Định hướng nghề nghiệp tạo nền tảng hiểu biết chung và thái độ tích cực với thế giới nghề cho số đông học sinh, còn tư vấn nghề nghiệp đi sâu hỗ trợ từng cá nhân cân nhắc lựa chọn phù hợp nhất với hồ sơ tâm sinh lý của chính mình.",
+    "explain": "Định hướng nghề triển khai diện rộng để cung cấp thông tin thế giới nghề và khơi gợi hứng thú. Còn tư vấn nghề mang tính cá nhân hóa, giúp từng em đối chiếu đặc điểm riêng với nghề phù hợp.",
     "id": 576,
     "chapter": "chu_de_5"
   },
@@ -8100,7 +8100,7 @@ window.QUESTIONS = [
       "Kết quả mật mã 3 chữ cái là bất biến suốt đời và không chịu ảnh hưởng của giáo dục"
     ],
     "correctIndex": 2,
-    "explain": "Trên lục giác R-I-A-S-E-C của Holland, hai nhóm liền kề chia sẻ nhiều đặc điểm tâm lý tương hợp (tính nhất quán cao), trong khi hai nhóm đối diện (như R đối diện S, I đối diện E, A đối diện C) thường đòi hỏi các khuynh hướng khác biệt lớn.",
+    "explain": "Trên lục giác R-I-A-S-E-C của Holland, các nhóm nằm liền kề có nhiều nét tâm lý gần gũi nên tính nhất quán cao, giúp cá nhân dễ chọn môi trường nghề hài hòa hơn so với các nhóm nằm đối diện.",
     "id": 579,
     "chapter": "chu_de_5"
   },
@@ -8114,7 +8114,7 @@ window.QUESTIONS = [
       "Tích hợp qua dạy học các môn văn hóa; qua Hoạt động trải nghiệm, hướng nghiệp; qua lao động kỹ thuật, tham quan thực tế sản xuất; và qua tư vấn, câu lạc bộ, phối hợp gia đình - xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Giáo dục hướng nghiệp đòi hỏi cách tiếp cận tổng thể qua nhiều con đường bổ trợ nhau: từ nội dung tích hợp trong các môn học, mạch chuyên biệt trong HĐTN, HN đến trải nghiệm nghề thực tế và sự đồng hành của gia đình, doanh nghiệp.",
+    "explain": "Giáo dục hướng nghiệp cần phối hợp đồng bộ nhiều con đường: tích hợp qua các môn học, Hoạt động trải nghiệm - hướng nghiệp, tham quan lao động thực tế và câu lạc bộ cùng gia đình, xã hội.",
     "id": 580,
     "chapter": "chu_de_5"
   },
@@ -8184,7 +8184,7 @@ window.QUESTIONS = [
       "Xây dựng kế hoạch tổ chức hoạt động giáo dục; tìm hiểu nắm vững học sinh; phối hợp gia đình, GV bộ môn, Đoàn - Đội; nhận xét, đánh giá xếp loại học sinh và báo cáo Hiệu trưởng"
     ],
     "correctIndex": 3,
-    "explain": "Điều 27 Thông tư 32/2020/TT-BGDĐT quy định rõ các nhiệm vụ trọng tâm của GVCN gồm lập kế hoạch giáo dục, nắm vững học sinh về mọi mặt, phối hợp các lực lượng giáo dục, đánh giá xếp loại học sinh và báo cáo tình hình lớp với Hiệu trưởng.",
+    "explain": "Điều 27 Thông tư 32/2020/TT-BGDĐT giao giáo viên chủ nhiệm các nhiệm vụ chính: lập kế hoạch giáo dục, hiểu rõ học sinh, phối hợp các lực lượng, đánh giá xếp loại và báo cáo Hiệu trưởng.",
     "id": 585,
     "chapter": "chu_de_5"
   },
@@ -8352,7 +8352,7 @@ window.QUESTIONS = [
       "Dùng nhóm nhắn tin thay thế hoàn toàn mọi cuộc gặp gỡ trực tiếp và hoạt động trải nghiệm cùng phụ huynh"
     ],
     "correctIndex": 1,
-    "explain": "Nguyên tắc tôn trọng nhân phẩm học sinh và giao tiếp chuyên nghiệp trên môi trường số đòi hỏi tách bạch thông tin chung của tập thể với vấn đề riêng tư của từng học sinh, tránh gây xấu hổ hoặc tranh cãi tiêu cực trên nhóm lớp.",
+    "explain": "Để tôn trọng nhân phẩm học sinh trên môi trường số, giáo viên chỉ trao đổi thông tin chung của lớp trên nhóm, còn các vấn đề nhạy cảm của từng em cần trao đổi riêng 1-1 với cha mẹ.",
     "id": 597,
     "chapter": "chu_de_5"
   },
@@ -8366,7 +8366,7 @@ window.QUESTIONS = [
       "Chỉ có nhiệm vụ thu chi quỹ lớp, không tham gia phối hợp giáo dục đạo đức và tổ chức hoạt động cho học sinh"
     ],
     "correctIndex": 0,
-    "explain": "Thông tư 55/2011/TT-BGDĐT khẳng định Ban đại diện cha mẹ học sinh là cầu nối phối hợp giáo dục học sinh; việc huy động kinh phí phải hoàn toàn tự nguyện, công khai, minh bạch, nghiêm cấm cào bằng ép buộc hay thu hộ các khoản trái quy định.",
+    "explain": "Thông tư 55/2011/TT-BGDĐT quy định Ban đại diện cha mẹ học sinh phối hợp chăm lo giáo dục trên tinh thần tự nguyện. Kinh phí phải công khai, không chia bình quân và không thu trái quy định.",
     "id": 598,
     "chapter": "chu_de_5"
   },

@@ -164,7 +164,7 @@ window.QUESTIONS = [
       "D. Tôn giáo"
     ],
     "correctIndex": 3,
-    "explain": "Tôn giáo (tín ngưỡng đa thần và niềm tin vào sự bất tử của linh hồn) chi phối sâu sắc mọi lĩnh vực của văn minh Ai Cập cổ đại, từ kiến trúc Kim tự tháp, nghệ thuật ướp xác đến văn tự (phương án D).",
+    "explain": "Tôn giáo chi phối mọi mặt đời sống Ai Cập cổ đại. Tín ngưỡng đa thần và niềm tin linh hồn bất tử đã thúc đẩy sự ra đời của Kim tự tháp, tục ướp xác và chữ viết.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -304,7 +304,7 @@ window.QUESTIONS = [
       "D. Ven các con sông lớn."
     ],
     "correctIndex": 0,
-    "explain": "Từ khoảng thiên niên kỉ IV TCN, cư dân Ai Cập cổ đại tập hợp sinh sống trong các công xã nông thôn (các nôm), tiền đề hình thành nhà nước thống nhất (phương án A).",
+    "explain": "Từ khoảng thiên niên kỉ IV TCN, cư dân Ai Cập cổ đại đã quy tụ thành các công xã nông thôn (gọi là nôm), đặt tiền đề cho nhà nước thống nhất ra đời.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -346,7 +346,7 @@ window.QUESTIONS = [
       "D. Khoảng thiên niên kỉ thứ IV TCN."
     ],
     "correctIndex": 3,
-    "explain": "Các nhà nước thành bang đầu tiên ở Lưỡng Hà (như Uruk, Ur, Lagash của người Sumer) ra đời vào khoảng thiên niên kỉ thứ IV TCN (phương án D).",
+    "explain": "Khoảng thiên niên kỉ IV TCN, người Sumer ở Lưỡng Hà đã xây dựng những nhà nước thành bang đầu tiên trên thế giới như Uruk, Ur và Lagash.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Chữ viết trên đất sét."
     ],
     "correctIndex": 0,
-    "explain": "Cư dân Lưỡng Hà (người Sumer) sáng tạo ra chữ hình nêm (còn gọi là chữ tiết hình, viết bằng que vót nhọn trên bảng đất sét ướt - phương án A).",
+    "explain": "Người Sumer ở Lưỡng Hà sáng tạo ra chữ hình nêm (chữ tiết hình), dùng que vót nhọn ấn lên bảng đất sét ướt để ghi chép rồi đem phơi hoặc nung khô.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -458,7 +458,7 @@ window.QUESTIONS = [
       "D. Sông Ơ-phơ-rát và Ti-gơ-rơ."
     ],
     "correctIndex": 3,
-    "explain": "Sông Ơ-phơ-rát và sông Ti-gơ-rơ hằng năm đổ phù sa xuống vịnh Ba Tư, bồi đắp nên đồng bằng Lưỡng Hà màu mỡ (phương án D).",
+    "explain": "Hằng năm vào mùa xuân, hai con sông Ơ-phơ-rát và Ti-gơ-rơ dâng nước, mang phù sa màu mỡ bồi đắp nên đồng bằng Lưỡng Hà rộng lớn hướng ra vịnh Ba Tư.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -500,7 +500,7 @@ window.QUESTIONS = [
       "D. Thế kỉ II TCN."
     ],
     "correctIndex": 1,
-    "explain": "Năm 30 TCN (cuối thế kỉ I TCN), sau thất bại của nữ hoàng Cleopatra VII trước Octavianus, Ai Cập bị La Mã chinh phục và biến thành một tỉnh của đế chế La Mã (phương án B).",
+    "explain": "Năm 30 TCN (cuối thế kỉ I TCN), sau thất bại của nữ hoàng Cleopatra VII trước Octavianus, Ai Cập bị chinh phục và trở thành một tỉnh của đế chế La Mã.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -514,7 +514,7 @@ window.QUESTIONS = [
       "D. 339 TCN."
     ],
     "correctIndex": 1,
-    "explain": "Năm 539 TCN, hoàng đế Cyrus Đại đế của Ba Tư đánh chiếm kinh thành Babylon, chấm dứt thời kỳ độc lập của vương quốc Tân Babylon ở Lưỡng Hà (phương án B).",
+    "explain": "Năm 539 TCN, vua Cyrus Đại đế của Ba Tư đánh chiếm kinh thành Babylon, chấm dứt thời kỳ độc lập của vương quốc Tân Babylon ở Lưỡng Hà.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -542,7 +542,7 @@ window.QUESTIONS = [
       "D. Sử gia Hy Lạp Hê-rô-đốt từng viết: “Ai Cập là tặng phẩm của sông Nin”."
     ],
     "correctIndex": 2,
-    "explain": "Ai Cập giáp Địa Trung Hải ở phía Bắc và Biển Đỏ (Hồng Hải) ở phía Đông; vùng giáp vịnh Ba Tư thuộc khu vực Lưỡng Hà, không phải Ai Cập (phương án C).",
+    "explain": "Ai Cập cổ đại phía Bắc giáp Địa Trung Hải và phía Đông giáp Biển Đỏ; vùng giáp sa mạc Ả Rập và vịnh Ba Tư là đặc điểm địa lý của Lưỡng Hà.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Quanh năm mưa lũ, gây thiệt hại và khó khăn cho cư dân."
     ],
     "correctIndex": 3,
-    "explain": "Sông Nin và hai con sông Lưỡng Hà không có lũ lụt quanh năm; đặc biệt lũ sông Nin lên xuống rất đều đặn theo mùa mỗi năm một lần (phương án D là nhận định không đúng).",
+    "explain": "Sông Nin không hề có lũ quanh năm gây hại mà dâng và rút rất đều đặn theo mùa mỗi năm một lần, bồi đắp phù sa cho nông nghiệp phát triển.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -570,7 +570,7 @@ window.QUESTIONS = [
       "D. Biết làm đồng hồ cát."
     ],
     "correctIndex": 0,
-    "explain": "Người Ai Cập cổ đại sáng tạo ra Dương lịch dựa trên chu kỳ Mặt trời và sự xuất hiện của sao Thiên Lang, chia một năm thành 365 ngày gồm 12 tháng (30 ngày/tháng) cộng 5 ngày lễ (phương án A).",
+    "explain": "Dựa vào chu kỳ Mặt Trời và sự xuất hiện của sao Thiên Lang, người Ai Cập lập Dương lịch 365 ngày gồm 12 tháng (mỗi tháng 30 ngày) cộng thêm 5 ngày lễ.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -584,7 +584,7 @@ window.QUESTIONS = [
       "D. Vùng ven biển có nhiều vũng, vịnh sâu, kín gió."
     ],
     "correctIndex": 3,
-    "explain": "Đặc điểm \"vùng ven biển có nhiều vũng, vịnh sâu, kín gió\" là cơ sở tự nhiên điển hình của văn minh Hy Lạp - La Mã cổ đại (phương Tây), không phải Ai Cập - Lưỡng Hà (phương án D).",
+    "explain": "Bờ biển nhiều vũng, vịnh sâu và kín gió là lợi thế hàng hải của Hy Lạp – La Mã cổ đại, không phải điều kiện hình thành văn minh sông nước Ai Cập – Lưỡng Hà.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -668,7 +668,7 @@ window.QUESTIONS = [
       "D. Do nhu cầu chinh phục các dòng sông, phát triển kinh tế,... nên người Ai Cập và Lưỡng Hà có nhiều phát minh quan trọng phục vụ cho sản xuất nông nghiệp."
     ],
     "correctIndex": 0,
-    "explain": "Cư dân Ai Cập và Lưỡng Hà cổ đại đã biết làm nông nghiệp từ hơn 5.000 năm trước, dùng cày gỗ/đồng kéo bằng súc vật chứ chưa có \"máy cày\" hiện đại (phương án A là nhận định sai).",
+    "explain": "Cư dân Ai Cập và Lưỡng Hà cổ đại đã biết dùng cày gỗ, cày đồng do súc vật kéo từ hơn 5.000 năm trước, chứ thời cổ đại chưa thể có \"máy cày\" hiện đại.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -696,7 +696,7 @@ window.QUESTIONS = [
       "D. Người có năng lực siêu nhiên."
     ],
     "correctIndex": 1,
-    "explain": "Trong tiếng Ai Cập cổ, \"Pharaoh\" (Per-aa) có nghĩa là \"Ngôi nhà lớn\" — chỉ người ngự trị trong cung điện (nhà vua Ai Cập - phương án B).",
+    "explain": "Trong tiếng Ai Cập cổ, \"Pharaoh\" (Per-aa) mang nghĩa là \"Ngôi nhà lớn\", dùng để tôn xưng kẻ ngự trị trong cung điện, tức vị vua tối cao của đất nước.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -780,7 +780,7 @@ window.QUESTIONS = [
       "D. Cả A, B, C đều đúngg."
     ],
     "correctIndex": 3,
-    "explain": "Nhân loại ngày nay vẫn thừa hưởng trực tiếp nhiều phát minh từ Ai Cập và Lưỡng Hà cổ đại như hệ đếm 60 (chia giờ, phút, độ), lịch pháp, bánh xe và cái cày (phương án D).",
+    "explain": "Nhân loại ngày nay vẫn thừa hưởng nhiều phát minh từ Ai Cập và Lưỡng Hà cổ đại như hệ đếm 60 để chia giờ, phút, độ, lịch pháp, bánh xe và cái cày.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -836,7 +836,7 @@ window.QUESTIONS = [
       "D. Vườn treo Ba-bi-lon."
     ],
     "correctIndex": 3,
-    "explain": "Kim tự tháp Giza và tượng Nhân sư vẫn còn tồn tại đến ngày nay; chỉ có Vườn treo Babylon của Lưỡng Hà đã bị tàn phá và không còn tồn tại (phương án D).",
+    "explain": "Trong khi Kim tự tháp Giza và tượng Nhân sư vẫn sừng sững tới ngày nay, Vườn treo Babylon của Lưỡng Hà đã bị thời gian và chiến tranh tàn phá hoàn toàn.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -864,7 +864,7 @@ window.QUESTIONS = [
       "D. Lớp đất mềm, xốp, dễ canh tác."
     ],
     "correctIndex": 2,
-    "explain": "Nước sông Nin dâng lên và rút xuống rất đều đặn, ổn định theo chu kỳ mùa hằng năm — đây là đặc điểm khác biệt so với sự thất thường của sông Lưỡng Hà (phương án C là nhận định sai).",
+    "explain": "Khác với hai con sông thất thường ở Lưỡng Hà, nước sông Nin dâng và rút theo chu kỳ mùa cực kỳ đều đặn, nên nhận định mực nước không ổn định là sai.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -892,7 +892,7 @@ window.QUESTIONS = [
       "D. 174m."
     ],
     "correctIndex": 1,
-    "explain": "Kim tự tháp Kê-ốp (Khufu) tại Giza ban đầu có chiều cao khoảng 146,6 m (xấp xỉ 147 m), là công trình cao nhất thế giới trong suốt hàng nghìn năm (phương án B).",
+    "explain": "Kim tự tháp Kê-ốp (Khufu) tại Giza ban đầu cao khoảng 146,6 m (xấp xỉ 147 m), giữ kỷ lục công trình nhân tạo cao nhất thế giới suốt hàng nghìn năm.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1046,7 +1046,7 @@ window.QUESTIONS = [
       "D. Euratosthene"
     ],
     "correctIndex": 0,
-    "explain": "Nhà toán học, triết học Hy Lạp cổ đại Thales (Ta-lét) là người đầu tiên tính được chiều cao Kim tự tháp Kê-ốp bằng cách đo bóng nắng và áp dụng định lý tam giác đồng dạng (phương án A).",
+    "explain": "Nhà toán học Hy Lạp cổ đại Thales là người đầu tiên đo đúng chiều cao Kim tự tháp Cheops (146,6 m) nhờ đo bóng nắng và áp dụng tam giác đồng dạng.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1074,7 +1074,7 @@ window.QUESTIONS = [
       "D. Buôn bán xung quanh"
     ],
     "correctIndex": 0,
-    "explain": "Theo sử gia Herodotus và giáo trình Lịch sử văn minh thế giới, toán học (đặc biệt là hình học) Ai Cập cổ đại ra đời sớm chủ yếu từ nhu cầu đo đạc lại ruộng đất nông nghiệp hằng năm sau mỗi mùa nước sông Nile rút (phương án A).",
+    "explain": "Toán học, nhất là hình học Ai Cập cổ đại, ra đời sớm xuất phát từ nhu cầu thực tế: phải đo đạc, phân chia lại ranh giới ruộng đất sau mỗi mùa lũ sông Nile.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1088,7 +1088,7 @@ window.QUESTIONS = [
       "D. Kênh đào Suez"
     ],
     "correctIndex": 2,
-    "explain": "Ai Cập cổ đại phía Bắc giáp Địa Trung Hải, phía Đông giáp Biển Đỏ (Hồng Hải), còn phía Nam tiếp giáp với vùng cao nguyên Nubi (Nubia - phương án C).",
+    "explain": "Địa giới Ai Cập cổ đại giáp Địa Trung Hải ở phía Bắc, Biển Đỏ ở phía Đông và tiếp giáp trực tiếp với vùng cao nguyên Nubi (Nubia) ở phía Nam.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1102,7 +1102,7 @@ window.QUESTIONS = [
       "D. Khoảng thiên niên kỷ 4 - 3 TCN"
     ],
     "correctIndex": 3,
-    "explain": "Các quốc gia cổ đại phương Đông (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Quốc) hình thành sớm ở lưu vực các con sông lớn từ khoảng cuối thiên niên kỷ IV đến thiên niên kỷ III TCN (phương án D).",
+    "explain": "Các quốc gia cổ đại phương Đông như Ai Cập, Lưỡng Hà, Ấn Độ và Trung Quốc hình thành rất sớm bên các dòng sông lớn vào khoảng thiên niên kỷ IV – III TCN.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1116,7 +1116,7 @@ window.QUESTIONS = [
       "D. Amon - Ra"
     ],
     "correctIndex": 1,
-    "explain": "Trong thần thoại Ai Cập cổ đại, Osiris là vị thần của sông Nile, nông nghiệp, sự màu mỡ và phán xét cõi âm (phương án B).",
+    "explain": "Trong thần thoại Ai Cập cổ đại, Osiris là vị thần sông Nile bảo trợ cho nông nghiệp, sự màu mỡ và hồi sinh, đồng thời cai quản cõi âm.",
     "chapter": "ai_cap_luong_ha"
   },
   {
@@ -1213,7 +1213,7 @@ window.QUESTIONS = [
       "Gồm mở đầu, 282 điều luật và kết luận khắc trên bia đá bazan đen, áp dụng nguyên tắc \"đồng thái phục thù\" nhưng có sự phân biệt đẳng cấp"
     ],
     "correctIndex": 3,
-    "explain": "Bộ luật Hammurabi khắc trên bia đá bazan đen gồm 282 điều bao quát hình sự, dân sự, hôn nhân và thương mại; luật áp dụng nguyên tắc trả thù ngang bằng giữa người cùng địa vị nhưng xử phạt nặng nhẹ khác nhau giữa dân tự do, người phụ thuộc và nô lệ.",
+    "explain": "Bộ luật Hammurabi khắc 282 điều trên bia đá bazan đen, áp dụng nguyên tắc \"đồng thái phục thù\" nhưng xử phạt nặng nhẹ khác nhau rõ rệt theo đẳng cấp xã hội.",
     "id": 87,
     "chapter": "ai_cap_luong_ha"
   },
@@ -1353,7 +1353,7 @@ window.QUESTIONS = [
       "Quy định bắt buộc mọi tư tế phải nghiên cứu y thư từ Hy Lạp"
     ],
     "correctIndex": 2,
-    "explain": "Quá trình mổ tách nội tạng và dùng muối natron cùng nhựa thơm để ướp xác giúp người Ai Cập hiểu rõ cấu tạo nhiều cơ quan trong cơ thể; họ đã biết chữa trị theo chuyên khoa và ghi chép trong các cuộn giấy y học như Ebers và Edwin Smith.",
+    "explain": "Tục ướp xác để giữ thể xác cho linh hồn hồi sinh đã giúp người Ai Cập sớm hiểu rõ giải phẫu nội tạng, mở đường cho nền y học chuyên khoa ghi trong cuộn Ebers.",
     "id": 97,
     "chapter": "ai_cap_luong_ha"
   },
@@ -1410,7 +1410,7 @@ window.QUESTIONS = [
       "D. Mahabharata"
     ],
     "correctIndex": 3,
-    "explain": "Sử thi Mahabharata (dài khoảng 220.000 câu thơ) được ví như \"Đại Bách khoa toàn thư\" phản ánh toàn cảnh đời sống Ấn Độ cổ đại (phương án D).",
+    "explain": "Sử thi Mahabharata đồ sộ với khoảng 220.000 câu thơ được ví như bộ bách khoa toàn thư, phản ánh trọn vẹn đời sống xã hội và tư tưởng Ấn Độ cổ đại.",
     "chapter": "an_do_dna"
   },
   {
@@ -1438,7 +1438,7 @@ window.QUESTIONS = [
       "D. Do Thái giáo"
     ],
     "correctIndex": 1,
-    "explain": "Bà-la-môn giáo là tôn giáo cổ xưa nhất được truyền bá rộng rãi ở Ấn Độ, thờ đa thần với 3 vị thần tối cao (Brahma, Vishnu, Shiva) và giáo lý nghiệp báo, luân hồi (phương án B).",
+    "explain": "Bà-la-môn giáo là tôn giáo cổ xưa nhất phổ biến rộng rãi ở Ấn Độ, thờ bộ ba thần tối cao Brahma, Vishnu, Shiva cùng giáo lý nghiệp báo và luân hồi.",
     "chapter": "an_do_dna"
   },
   {
@@ -1452,7 +1452,7 @@ window.QUESTIONS = [
       "D. Khổ đế - Thiên đế - Diệt đế - Đạo đế"
     ],
     "correctIndex": 0,
-    "explain": "Tứ diệu đế (4 chân lý nhiệm màu) là giáo lý nền tảng của Phật giáo gồm: Khổ đế, Tập đế, Diệt đế và Đạo đế (phương án A).",
+    "explain": "Tứ diệu đế là bốn chân lý nền tảng của Phật giáo, gồm Khổ đế (nhận diện nỗi khổ), Tập đế (nguyên nhân khổ), Diệt đế (diệt khổ) và Đạo đế (con đường tu tập).",
     "chapter": "an_do_dna"
   },
   {
@@ -1466,7 +1466,7 @@ window.QUESTIONS = [
       "D. Sikh giáo"
     ],
     "correctIndex": 0,
-    "explain": "Các khái niệm Dharma, Karma, Samsara và giải thoát (Moksha/Nirvana) bắt nguồn từ truyền thống tư tưởng Bà-la-môn giáo (Ấn Độ cổ đại) trước khi được Phật giáo tiếp biến (phương án A).",
+    "explain": "Các khái niệm cốt lõi như Đạo pháp (Dharma), Nghiệp (Karma), Luân hồi (Samsara) và giải thoát vốn bắt nguồn từ Bà-la-môn giáo trước khi Phật giáo tiếp biến.",
     "chapter": "an_do_dna"
   },
   {
@@ -1816,7 +1816,7 @@ window.QUESTIONS = [
       "D. Vườn treo Babylon"
     ],
     "correctIndex": 0,
-    "explain": "Đền Taj Mahal (Ấn Độ), Vườn treo Babylon (Lưỡng Hà) và Cung A Phòng (theo giai thoại) gắn với câu chuyện xây tặng hoàng hậu/vợ; còn đền Loro Jonggrang (Prambanan, Indonesia) là quần thể đền thờ Hindu giáo (phương án A).",
+    "explain": "Đền Taj Mahal, Vườn treo Babylon và giai thoại Cung A Phòng đều gắn với chuyện xây tặng vợ, còn đền Loro Jonggrang (Prambanan) ở Indonesia là quần thể đền thờ Hindu.",
     "chapter": "an_do_dna"
   },
   {
@@ -1830,7 +1830,7 @@ window.QUESTIONS = [
       "D. Duy tâm chủ quan"
     ],
     "correctIndex": 1,
-    "explain": "Phật giáo nguyên thủy mang tính chất vô thần, không thừa nhận đấng sáng thế tối cao và phản đối chế độ đẳng cấp Varna của Bà-la-môn giáo (phương án B).",
+    "explain": "Phật giáo nguyên thủy mang tính vô thần, không thừa nhận đấng sáng thế tối cao và phản đối mạnh mẽ chế độ đẳng cấp Varna bất bình đẳng của Bà-la-môn giáo.",
     "chapter": "an_do_dna"
   },
   {
@@ -1844,7 +1844,7 @@ window.QUESTIONS = [
       "D. Hình trụ đứng"
     ],
     "correctIndex": 1,
-    "explain": "Bảo tháp Stupa Sanchi (Ấn Độ) tiêu biểu cho kiến trúc Phật giáo cổ đại với mái vòm bán cầu hình bát úp (phương án B).",
+    "explain": "Bảo tháp Stupa Sanchi ở Ấn Độ là kiệt tác tiêu biểu của kiến trúc Phật giáo cổ đại, nổi bật với mái vòm bán cầu vững chãi mang hình dáng chiếc bát úp.",
     "chapter": "an_do_dna"
   },
   {
@@ -1858,7 +1858,7 @@ window.QUESTIONS = [
       "D. Trích đoạn sử thi Ramayana"
     ],
     "correctIndex": 1,
-    "explain": "Borobudur là ngôi đền Phật giáo Đại thừa vĩ đại nhất thế giới ở Indonesia, với hàng nghìn bức phù điêu miêu tả cuộc đời Đức Phật và thế giới nhà Phật (phương án B).",
+    "explain": "Borobudur ở Indonesia là ngôi đền Phật giáo Đại thừa vĩ đại nhất thế giới, nổi tiếng với hàng nghìn bức phù điêu chạm khắc sống động cuộc đời Đức Phật và cõi Phật.",
     "chapter": "an_do_dna"
   },
   {
@@ -1872,7 +1872,7 @@ window.QUESTIONS = [
       "D. Đặt thánh tích (xá lợi) của đức Phật"
     ],
     "correctIndex": 3,
-    "explain": "Stupa (phù đồ/bảo tháp) trong kiến trúc Phật giáo Ấn Độ cổ đại được xây dựng ban đầu làm nơi lưu giữ và tôn thờ thánh tích (xá lợi) của Đức Phật (phương án D).",
+    "explain": "Trong kiến trúc Phật giáo Ấn Độ cổ đại, các bảo tháp Stupa (phù đồ) ban đầu được dựng lên làm nơi tôn nghiêm để cất giữ và thờ phụng xá lợi của Đức Phật.",
     "chapter": "an_do_dna"
   },
   {
@@ -1886,7 +1886,7 @@ window.QUESTIONS = [
       "D. Thần Vishnu"
     ],
     "correctIndex": 0,
-    "explain": "Trong Hindu giáo, Linga là biểu tượng sinh thực khí nam tượng trưng cho sức mạnh sáng tạo và tái sinh của thần Shiva (phương án A).",
+    "explain": "Trong tín ngưỡng Hindu giáo, Linga là biểu tượng sinh thực khí nam, đại diện cho sức mạnh sáng tạo bất tận và năng lượng tái sinh của vị thần Shiva.",
     "chapter": "an_do_dna"
   },
   {
@@ -1900,7 +1900,7 @@ window.QUESTIONS = [
       "D. Hồi giáo"
     ],
     "correctIndex": 0,
-    "explain": "Loro Jonggrang (quần thể Prambanan ở Java, Indonesia) là công trình kiến trúc đền thờ Hindu giáo lớn nhất Indonesia (phương án A).",
+    "explain": "Loro Jonggrang thuộc quần thể Prambanan trên đảo Java là công trình đền tháp thờ Hindu giáo quy mô lớn và lộng lẫy bậc nhất tại Indonesia.",
     "chapter": "an_do_dna"
   },
   {
@@ -1914,7 +1914,7 @@ window.QUESTIONS = [
       "D. Thatbyinnyu Pahto"
     ],
     "correctIndex": 0,
-    "explain": "Bảo tháp Shwezigon Paya ở cố đô Pagan (Bagan, Myanmar) là công trình kiến trúc Phật giáo nổi tiếng được dát vàng rực rỡ toàn bộ thân tháp (phương án A).",
+    "explain": "Bảo tháp Shwezigon Paya tại cố đô Pagan (Bagan, Myanmar) là công trình Phật giáo trứ danh, nổi bật với toàn bộ thân tháp được dát vàng rực rỡ.",
     "chapter": "an_do_dna"
   },
   {
@@ -1928,7 +1928,7 @@ window.QUESTIONS = [
       "D. Vương triều Hồi giáo Delhi"
     ],
     "correctIndex": 0,
-    "explain": "Những dấu tích chữ viết sớm nhất của Ấn Độ là chữ tượng hình trên các con dấu đất nung thời kỳ văn minh sông Ấn (Mohenjo-Daro - Harappa, thiên niên kỷ III TCN - phương án A).",
+    "explain": "Dấu tích chữ viết đầu tiên của Ấn Độ là các ký tự tượng hình khắc trên con dấu đất nung thuộc nền văn minh sông Ấn (Mohenjo-Daro – Harappa, thiên niên kỷ III TCN).",
     "chapter": "an_do_dna"
   },
   {
@@ -2375,7 +2375,7 @@ window.QUESTIONS = [
       "Bộ luật Justinian"
     ],
     "correctIndex": 2,
-    "explain": "Luật Manu (pháp điển của đạo Bà-la-môn – Hindu) hợp pháp hóa sự phân hóa sâu sắc của chế độ đẳng cấp Varna, bảo vệ đặc quyền của tăng lữ Brahmin và đặt ra quy tắc xử phạt nặng nhẹ tùy thuộc đẳng cấp người phạm tội và nạn nhân.",
+    "explain": "Bộ luật Manu (Manusmriti) của Ấn Độ cổ đại hợp pháp hóa chế độ đẳng cấp Varna, bảo vệ đặc quyền tăng lữ Brahmin và quy định rõ địa vị phụ thuộc của phụ nữ.",
     "id": 170,
     "chapter": "an_do_dna"
   },
@@ -2473,7 +2473,7 @@ window.QUESTIONS = [
       "Truyện ngụ ngôn Aesop"
     ],
     "correctIndex": 2,
-    "explain": "Panchatantra được tương truyền do học giả Vishnu Sharma biên soạn để giáo dục các hoàng tử; tác phẩm được dịch sang tiếng Ba Tư trung đại, tiếng Ả Rập (dưới tên \"Kalila và Dimna\") và ảnh hưởng sâu đậm đến văn học ngụ ngôn phương Tây.",
+    "explain": "Panchatantra (Năm cuốn sách) viết bằng tiếng Sanskrit mượn chuyện loài vật để dạy đạo trị nước, rồi lan rộng sang Ả Rập và châu Âu, truyền cảm hứng cho văn học ngụ ngôn.",
     "id": 177,
     "chapter": "an_do_dna"
   },
@@ -2501,7 +2501,7 @@ window.QUESTIONS = [
       "Chỉ sử dụng chất liệu gỗ sơn son thếp vàng để tạo tượng"
     ],
     "correctIndex": 1,
-    "explain": "Ra đời từ sự giao lưu văn hóa Ấn Độ với thế giới Hy Lạp hóa sau cuộc chinh phục của Alexander Đại đế, nghệ thuật Gandhara tạo nên những pho tượng Phật đầu tiên mang hình dáng con người với gương mặt cân đối và nếp áo cà-sa tả thực.",
+    "explain": "Nghệ thuật điêu khắc Gandhara là kết tinh giao lưu Ấn Độ và Hy Lạp – La Mã, sáng tạo nên những pho tượng Phật hình người đầu tiên với gương mặt cân đối, nếp áo tả thực.",
     "id": 179,
     "chapter": "an_do_dna"
   },
@@ -2585,7 +2585,7 @@ window.QUESTIONS = [
       "Văn hóa Đông Sơn"
     ],
     "correctIndex": 0,
-    "explain": "Văn hóa Sa Huỳnh phát triển rực rỡ nghề rèn sắt, chế tác đồ thủy tinh và đá quý (nổi tiếng với khuyên tai hai đầu thú và khuyên tai ba mấu), có quan hệ giao thương biển rộng khắp khu vực và chuyển tiếp trực tiếp lên văn minh Chăm-pa.",
+    "explain": "Văn hóa Sa Huỳnh ở miền Trung Việt Nam nổi bật với nghề rèn sắt, táng thức mộ chum và khuyên tai hai đầu thú, là cơ sở trực tiếp chuyển tiếp lên vương quốc Chăm-pa.",
     "id": 185,
     "chapter": "an_do_dna"
   },
@@ -2641,7 +2641,7 @@ window.QUESTIONS = [
       "Lấy Hồi giáo làm quốc giáo kết hợp tín ngưỡng thờ thần biển"
     ],
     "correctIndex": 2,
-    "explain": "Thời Lý – Trần duy trì chính sách dung hòa Tam giáo (trong đó Phật giáo phát triển cực thịnh với Thiền phái Trúc Lâm Yên Tử thời Trần, đồng thời Nho giáo từng bước củng cố qua Văn Miếu – Quốc Tử Giám và khoa cử) phục vụ sự nghiệp dựng nước và giữ nước.",
+    "explain": "Văn minh Đại Việt thời Lý – Trần nổi bật với tinh thần \"Tam giáo đồng nguyên\": dung hòa Phật, Nho, Đạo trên nền tảng yêu nước, gắn liền với Thiền phái Trúc Lâm và khoa cử.",
     "id": 189,
     "chapter": "an_do_dna"
   },
@@ -2655,7 +2655,7 @@ window.QUESTIONS = [
       "Chữ Phạn (Sanskrit)"
     ],
     "correctIndex": 1,
-    "explain": "Chữ Nôm dùng các yếu tố hội ý, hình thanh, giả tá từ chữ Hán để ghi lại tiếng nói của người Việt, đánh dấu ý thức tự cường văn hóa dân tộc với nhiều kiệt tác như \"Quốc âm thi tập\" của Nguyễn Trãi và \"Truyện Kiều\" của Nguyễn Du.",
+    "explain": "Người Việt sáng tạo chữ Nôm bằng cách mượn yếu tố chữ Hán để ghi âm tiếng Việt, đánh dấu ý thức tự cường văn hóa qua nhiều kiệt tác như \"Quốc âm thi tập\" và \"Truyện Kiều\".",
     "id": 190,
     "chapter": "an_do_dna"
   },
@@ -2711,7 +2711,7 @@ window.QUESTIONS = [
       "Được xây dựng hoàn toàn bằng gạch nung mà không sử dụng đá sa thạch"
     ],
     "correctIndex": 0,
-    "explain": "Trong khi đa số đền thờ Hindu quay về hướng Đông đón bình minh, Angkor Wat quay về hướng Tây — hướng biểu trưng của thần Vishnu đồng thời gắn với nghi lễ tang chế, khẳng định công trình vừa là đền thờ thần vừa là lăng mộ vua Suryavarman II.",
+    "explain": "Khác với đa số đền Hindu quay hướng Đông đón bình minh, đền Angkor Wat quay về hướng Tây — hướng của thần Vishnu và nghi lễ tang chế, khẳng định đây cũng là lăng mộ vua Suryavarman II.",
     "id": 194,
     "chapter": "an_do_dna"
   },
@@ -2739,7 +2739,7 @@ window.QUESTIONS = [
       "Bộ ba vị thần tối cao Trimurti gồm Shiva (đền trung tâm cao nhất), Vishnu và Brahma"
     ],
     "correctIndex": 3,
-    "explain": "Prambanan là đỉnh cao kiến trúc Hindu giáo ở Java với ngôi đền trung tâm thờ thần Shiva cao khoảng 47 m, hai bên là đền thờ thần Vishnu (phía Bắc) và thần Brahma (phía Nam), đối diện là ba đền nhỏ thờ các linh thú vật cưỡi của các vị thần.",
+    "explain": "Tại quần thể đền Hindu Prambanan (Java, Indonesia), ba tháp chính thờ bộ ba Trimurti với đền thờ Shiva cao nhất ở giữa (47 m), hai bên là đền thờ Vishnu và Brahma.",
     "id": 196,
     "chapter": "an_do_dna"
   },
@@ -2753,7 +2753,7 @@ window.QUESTIONS = [
       "Vương quốc Srivijaya"
     ],
     "correctIndex": 0,
-    "explain": "Đóng đô ở Đông Java sau khi đánh bại quân viễn chinh Nguyên – Mông năm 1293, Majapahit kiểm soát mạng lưới hàng hải rộng khắp quần đảo Indonesia và bán đảo Mã Lai, để lại dấu ấn sâu đậm về văn học, luật pháp và nghệ thuật Java.",
+    "explain": "Thành lập năm 1293 ở Đông Java sau chiến thắng trước quân Nguyên – Mông, Majapahit là vương quốc Hindu – Phật giáo cuối cùng và rộng lớn nhất thời Trung đại ở Indonesia.",
     "id": 197,
     "chapter": "an_do_dna"
   },
@@ -2795,7 +2795,7 @@ window.QUESTIONS = [
       "Quá trình tiếp thu và \"bản địa hóa\" sáng tạo sử thi Ramayana của Ấn Độ theo tâm hồn, phong tục và ngôn ngữ từng dân tộc Đông Nam Á"
     ],
     "correctIndex": 3,
-    "explain": "Khi tiếp nhận cốt truyện Ramayana từ Ấn Độ, các dân tộc Đông Nam Á đã lồng ghép cảnh quan, tín ngưỡng, nhân vật và đạo lý bản địa vào tác phẩm, biến chúng thành di sản văn học và nghệ thuật múa rối, múa cung đình đặc sắc của riêng mình.",
+    "explain": "Các bản sử thi như Ramakien, Riêm Kê hay Phạ Lắc – Phạ Lam cho thấy cư dân Đông Nam Á đã tiếp thu Ramayana từ Ấn Độ rồi sáng tạo, bản địa hóa theo phong tục riêng.",
     "id": 200,
     "chapter": "an_do_dna"
   },
@@ -2852,7 +2852,7 @@ window.QUESTIONS = [
       "D. Thanh"
     ],
     "correctIndex": 2,
-    "explain": "Quy mô đồ sộ và kiên cố của Vạn Lý Trường Thành hiện tồn chủ yếu được xây dựng và hoàn thiện dưới thời nhà Minh (phương án C).",
+    "explain": "Dù khởi xây từ thời Xuân Thu – Tần, quy mô đồ sộ và kiên cố bằng gạch đá của Vạn Lý Trường Thành còn thấy ngày nay chủ yếu được xây dựng, hoàn thiện dưới thời nhà Minh.",
     "chapter": "trung_quoc"
   },
   {
@@ -2922,7 +2922,7 @@ window.QUESTIONS = [
       "D. Nhật quỹ"
     ],
     "correctIndex": 0,
-    "explain": "Người Trung Quốc cổ đại dùng \"Nhật quỹ\" để chỉ đồng hồ mặt trời và \"Lậu hồ\" (đồng hồ chảy giọt) để chỉ đồng hồ nước (phương án A).",
+    "explain": "Trong kỹ thuật đo thời gian cổ đại ở Trung Quốc, đồng hồ mặt trời được gọi là \"Nhật quỹ\", còn đồng hồ nước tính giờ bằng dòng nước chảy giọt gọi là \"Lậu hồ\".",
     "chapter": "trung_quoc"
   },
   {
@@ -2936,7 +2936,7 @@ window.QUESTIONS = [
       "D. Đề cao chữ Nhân và yêu thương con người"
     ],
     "correctIndex": 1,
-    "explain": "Khổng Tử chủ trương \"Kính quỷ thần nhi viễn chi\" (không bàn chuyện ma quỷ, tập trung vào đạo làm người và trật tự xã hội). Do đó phương án B là nhận định không chính xác.",
+    "explain": "Khổng Tử chủ trương \"Kính quỷ thần nhi viễn chi\", tập trung bàn đạo làm người và trật tự xã hội chứ không tuyên truyền mê tín quỷ thần.",
     "chapter": "trung_quoc"
   },
   {
@@ -2950,7 +2950,7 @@ window.QUESTIONS = [
       "D. Nhà Tần"
     ],
     "correctIndex": 0,
-    "explain": "Theo sử sách truyền thống Trung Quốc, nhà Hạ (khoảng thế kỷ XXI - XVI TCN) là triều đại nhà nước chiếm hữu nô lệ đầu tiên, tiếp đến là nhà Thương và nhà Chu (phương án A).",
+    "explain": "Theo sử sách truyền thống Trung Quốc, nhà Hạ (khoảng thế kỷ XXI – XVI TCN) là nhà nước chiếm hữu nô lệ đầu tiên, mở đầu cho chuỗi triều đại Hạ – Thương – Chu.",
     "chapter": "trung_quoc"
   },
   {
@@ -3006,7 +3006,7 @@ window.QUESTIONS = [
       "D. Nhà Tần"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 3: Văn minh Trung Quốc cổ - trung đại), Nhà Hạ (khoảng thế kỷ XXI–XVI TCN) được coi là triều đại / nhà nước chiếm hữu nô lệ đầu tiên trong lịch sử Trung Quốc (phương án A).",
+    "explain": "Nhà Hạ (khoảng thế kỷ XXI – XVI TCN) được sử sách truyền thống ghi nhận là triều đại chiếm hữu nô lệ đầu tiên mở màn cho lịch sử nhà nước ở Trung Quốc cổ đại.",
     "chapter": "trung_quoc"
   },
   {
@@ -3677,7 +3677,7 @@ window.QUESTIONS = [
       "Thời Xuân Thu chủ yếu là chiến tranh tranh ngôi \"Bá chủ\" vẫn tôn danh nghĩa thiên tử nhà Chu, còn thời Chiến Quốc là chiến tranh thôn tính diệt quốc quyết liệt nhằm thống nhất thiên hạ"
     ],
     "correctIndex": 3,
-    "explain": "Nếu các nước lớn thời Xuân Thu (Ngũ bá) giương khẩu hiệu \"tôn Vương nhương Di\" để xưng bá, thì sang thời Chiến Quốc uy quyền nhà Chu tan rã hoàn toàn và bảy cường quốc (Thất hùng) tiến hành chiến tranh quy mô lớn nhằm tiêu diệt lẫn nhau.",
+    "explain": "Thời Xuân Thu, các nước lớn tranh ngôi \"Bá chủ\" nhưng vẫn tôn danh nghĩa thiên tử nhà Chu; sang thời Chiến Quốc, uy quyền nhà Chu sụp đổ và Thất hùng đánh nhau để diệt quốc, thống nhất.",
     "id": 263,
     "chapter": "trung_quoc"
   },
@@ -3719,7 +3719,7 @@ window.QUESTIONS = [
       "Gia Cát Lượng"
     ],
     "correctIndex": 0,
-    "explain": "Cuộc biến pháp Hy Ninh (từ năm 1069) do Vương An Thạch chủ xướng dưới sự ủng hộ của Tống Thần Tông nhằm tăng thu ngân sách, kiềm chế cường hào địa chủ và nâng cao sức chiến đấu quân đội, nhưng vấp phải sự phản đối quyết liệt của phe bảo thủ.",
+    "explain": "Để cứu Bắc Tống khỏi cảnh \"tích bần, tích nhược\", tể tướng Vương An Thạch thực hiện biến pháp Hy Ninh (1069) với các phép Thanh miêu, Mộ dịch, Bảo giáp nhằm tăng ngân sách và binh lực.",
     "id": 266,
     "chapter": "trung_quoc"
   },
@@ -3845,7 +3845,7 @@ window.QUESTIONS = [
       "Đổng Trọng Thư"
     ],
     "correctIndex": 0,
-    "explain": "Tuân Tử cho rằng tự nhiên vận hành theo quy luật khách quan không phụ thuộc ý muốn con người, con người phải nỗ lực học tập và chế ngự tự nhiên; tư tưởng coi trọng cả Lễ lẫn Pháp của ông có ảnh hưởng trực tiếp tới hai học trò là Hàn Phi Tử và Lý Tư.",
+    "explain": "Tuân Tử đối lập với Mạnh Tử khi nêu thuyết \"Tính ác\", chủ trương dùng cả Lễ lẫn Pháp để giáo hóa con người, đồng thời kêu gọi chủ động chế ngự tự nhiên phục vụ đời sống.",
     "id": 275,
     "chapter": "trung_quoc"
   },
@@ -3859,7 +3859,7 @@ window.QUESTIONS = [
       "Loại bỏ hoàn toàn các quy phạm lễ giáo để đề cao tự do cá nhân tuyệt đối"
     ],
     "correctIndex": 2,
-    "explain": "Lý học thời Tống (Trình – Chu lý học) nâng Nho giáo lên tầm hệ thống triết học vũ trụ sâu sắc hơn, nhưng khẩu hiệu \"tồn thiên lý, diệt nhân dục\" cũng trói buộc chặt chẽ hơn đời sống tinh thần và địa vị phụ nữ thời phong kiến hậu kỳ.",
+    "explain": "Tống Nho (Lý học) với đại biểu Chu Hy tiếp thu tư duy bản thể luận của Phật – Đạo để xây dựng cặp phạm trù \"Lý – Khí\", vừa nâng tầm triết học vừa siết chặt lễ giáo phong kiến.",
     "id": 276,
     "chapter": "trung_quoc"
   },
@@ -3887,7 +3887,7 @@ window.QUESTIONS = [
       "Sử ký"
     ],
     "correctIndex": 0,
-    "explain": "Bộ \"Binh pháp Tôn Tử\" do nhà quân sự Tôn Vũ nước Ngô biên soạn đã tổng kết sâu sắc quy luật chiến tranh, nhấn mạnh yếu tố mưu lược, tình báo, địa hình và tính biến hóa, có ảnh hưởng vượt ra ngoài phạm vi quân sự đến tận ngày nay.",
+    "explain": "Gồm 13 thiên do danh tướng Tôn Vũ biên soạn cuối thời Xuân Thu, \"Binh pháp Tôn Tử\" tổng kết sâu sắc quy luật chiến tranh, mưu lược và có tầm ảnh hưởng rộng khắp đến tận ngày nay.",
     "id": 278,
     "chapter": "trung_quoc"
   },
@@ -3915,7 +3915,7 @@ window.QUESTIONS = [
       "Phật giáo hòa nhập hoàn toàn vào Pháp gia để soạn bộ luật hình sự nhà Đường"
     ],
     "correctIndex": 1,
-    "explain": "Huyền Trang (629–645) mang về hàng trăm bộ kinh Phật và viết \"Đại Đường Tây Vực ký\", còn Thiền tông dưới sự cải cách của Lục tổ Huệ Năng đề cao \"đốn ngộ\" (trực chỉ nhân tâm, kiến tính thành Phật), mang đậm bản sắc tư duy Trung Hoa.",
+    "explain": "Phật giáo thời Đường mang đậm dấu ấn Trung Quốc hóa qua hành trình thỉnh kinh, dịch thuật của đại sư Huyền Trang và sự hưng thịnh của Thiền tông với tư tưởng \"đốn ngộ\" của Lục tổ Huệ Năng.",
     "id": 280,
     "chapter": "trung_quoc"
   },
@@ -3957,7 +3957,7 @@ window.QUESTIONS = [
       "Chế tạo được nhiều loại hỏa khí như hỏa tiễn, hỏa cầu, bom \"chấn thiên lôi\" và ống phóng \"đột hỏa thương\" (tiền thân của súng nòng)"
     ],
     "correctIndex": 3,
-    "explain": "Sách \"Vũ kinh tổng yếu\" thời Bắc Tống đã ghi công thức chế tạo thuốc súng quân dụng; đến thời Nam Tống xuất hiện đột hỏa thương bằng ống tre (rồi ống kim loại thời Nguyên), đặt nền móng cho vũ khí hỏa lực truyền sang phương Tây.",
+    "explain": "Từ thời Đường – Tống, Trung Quốc đã chế tạo hỏa tiễn, bom \"chấn thiên lôi\" và ống phóng \"đột hỏa thương\" — tiền thân trực tiếp của súng nòng đặt nền móng cho vũ khí hỏa lực thế giới.",
     "id": 283,
     "chapter": "trung_quoc"
   },
@@ -3999,7 +3999,7 @@ window.QUESTIONS = [
       "Biển Thước đặt nền móng phương pháp chẩn bệnh \"Tứ chẩn\" (Vọng, Văn, Vấn, Thiết), còn Trương Trọng Cảnh soạn bộ \"Thương hàn tạp bệnh luận\" về biện chứng luận trị"
     ],
     "correctIndex": 3,
-    "explain": "Biển Thước tổng kết bốn bước khám bệnh kinh điển của Đông y (nhìn sắc mặt, nghe âm thanh, hỏi triệu chứng và bắt mạch), còn bộ \"Thương hàn tạp bệnh luận\" của Trương Trọng Cảnh là sách gối đầu giường về kê đơn điều trị lâm sàng.",
+    "explain": "Biển Thước đặt nền móng phương pháp \"Tứ chẩn\" (Vọng, Văn, Vấn, Thiết) trong khám bệnh Đông y, còn \"Y thánh\" Trương Trọng Cảnh soạn bộ \"Thương hàn tạp bệnh luận\" kinh điển về kê đơn trị bệnh.",
     "id": 286,
     "chapter": "trung_quoc"
   },
@@ -4027,7 +4027,7 @@ window.QUESTIONS = [
       "Âm nhạc cung đình và nghệ thuật thư pháp"
     ],
     "correctIndex": 1,
-    "explain": "\"Tề dân yếu thuật\" (thời Bắc Ngụy) là bộ nông thư cổ nhất còn nguyên vẹn của Trung Quốc, còn \"Thiên công khai vật\" (cuối thời Minh) minh họa sinh động quy trình luyện kim, dệt lụa, làm gốm, làm giấy, khai khoáng và được mệnh danh là bách khoa toàn thư công nghệ thế kỷ XVII.",
+    "explain": "\"Tề dân yếu thuật\" của Giả Tư Hiệp là bộ nông thư cổ nhất còn nguyên vẹn, còn \"Thiên công khai vật\" (1637) của Tống Ứng Tinh được ví như bách khoa toàn thư về công nghệ – thủ công thế kỷ XVII.",
     "id": 288,
     "chapter": "trung_quoc"
   },
@@ -4069,7 +4069,7 @@ window.QUESTIONS = [
       "Phú thời Hán"
     ],
     "correctIndex": 2,
-    "explain": "Do giới trí thức Hán tộc bị gạt ra ngoài chính trường thời Nguyên, nhiều văn nhân chuyển sang sáng tác kịch bản cho sân khấu bình dân, đưa Tạp kịch (Nguyên khúc) phát triển rực rỡ với Quan Hán Khanh, Vương Thực Phủ (\"Tây sương ký\").",
+    "explain": "Bị gạt khỏi quan trường thời nhà Nguyên, nhiều văn nhân Hán tộc chuyển sang viết kịch bình dân, đưa Nguyên khúc (Tạp kịch) đạt đỉnh cao với Quan Hán Khanh (\"Đậu Nga oan\") và Vương Thực Phủ.",
     "id": 291,
     "chapter": "trung_quoc"
   },
@@ -4083,7 +4083,7 @@ window.QUESTIONS = [
       "Hàn Dũ và Liễu Tông Nguyên"
     ],
     "correctIndex": 2,
-    "explain": "Bồ Tùng Linh mượn chuyện hồ ly, ma quái trong \"Liêu trai chí dị\" để phê phán quan lại tham nhũng và lễ giáo khắc nghiệt, còn Ngô Kính Tử dùng ngòi bút hiện thực sắc sảo trong \"Nho lâm ngoại sử\" phơi bày sự tha hóa của giới sĩ tử dưới chế độ thi cử bát cổ.",
+    "explain": "Bồ Tùng Linh mượn chuyện ma quái trong \"Liêu trai chí dị\" để châm biếm quan tham, lễ giáo, còn Ngô Kính Tử viết \"Nho lâm ngoại sử\" phơi bày sự tha hóa của sĩ tử dưới chế độ thi cử bát cổ.",
     "id": 292,
     "chapter": "trung_quoc"
   },
@@ -4097,7 +4097,7 @@ window.QUESTIONS = [
       "Thể nhật ký hành trình của các sứ thần ngoại giao"
     ],
     "correctIndex": 0,
-    "explain": "Cấu trúc kỷ truyện do Tư Mã Thiên đặt nền móng bao quát cả hoạt động của đế vương (Bản kỷ), các chư hầu (Thế gia), các lĩnh vực kinh tế – văn hóa – lễ nhạc (Thư) và tiểu sử nhiều hạng người từ danh tướng, học giả đến thích khách, thương nhân (Liệt truyện).",
+    "explain": "Trong bộ \"Sử ký\" (130 thiên), Tư Mã Thiên sáng tạo thể kỷ truyện gồm Bản kỷ, Biểu, Thư, Thế gia, Liệt truyện, trở thành khuôn mẫu cho suốt hai nghìn năm sử học phong kiến Trung Quốc.",
     "id": 293,
     "chapter": "trung_quoc"
   },
@@ -4181,7 +4181,7 @@ window.QUESTIONS = [
       "Minh Thái Tổ"
     ],
     "correctIndex": 2,
-    "explain": "Tùy Dạng Đế huy động hàng triệu dân phu nối liền các đoạn kênh cổ thành hệ thống Đại Vận Hà lấy Lạc Dương làm trung tâm (sau thời Nguyên cải tạo kéo thẳng tới Bắc Kinh), giữ vai trò huyết mạch giao thông và vận chuyển lương thực Nam – Bắc suốt hơn một nghìn năm.",
+    "explain": "Đầu thế kỷ VII, Tùy Dạng Đế huy động hàng triệu dân phu nối thông hệ thống Đại Vận Hà kết nối Hoàng Hà với Trường Giang, tạo tuyến giao thông và vận tải lương thực Nam – Bắc hơn nghìn năm.",
     "id": 299,
     "chapter": "trung_quoc"
   },
@@ -4434,7 +4434,7 @@ window.QUESTIONS = [
       "D. 340"
     ],
     "correctIndex": 2,
-    "explain": "Năm 313, hai hoàng đế La Mã Constantinus và Licinius ký Sắc lệnh Milano chính thức công nhận quyền tự do tín ngưỡng và chấm dứt việc đàn áp tín đồ Kitô giáo (phương án C).",
+    "explain": "Năm 313, hai hoàng đế La Mã Constantinus và Licinius ký Sắc lệnh Milano, chính thức công nhận quyền tự do tín ngưỡng và chấm dứt việc đàn áp tín đồ Kitô giáo.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4448,7 +4448,7 @@ window.QUESTIONS = [
       "D. 476 – 1495"
     ],
     "correctIndex": 2,
-    "explain": "Đế quốc La Mã chính thức chia làm Đông và Tây năm 395; Đế chế Đông La Mã tồn tại cho đến năm 1453 khi Constantinople thất thủ trước đế quốc Ottoman (phương án C).",
+    "explain": "Đế quốc La Mã tách đôi năm 395, và phần Đế chế Đông La Mã (Byzantium) tiếp tục tồn tại suốt hơn một nghìn năm đến năm 1453 khi Constantinople rơi vào tay quân Ottoman.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4462,7 +4462,7 @@ window.QUESTIONS = [
       "D. Vì các nhà quân sự yêu cầu"
     ],
     "correctIndex": 2,
-    "explain": "Bộ luật Mười hai bảng (khoảng năm 450 TCN) ra đời là kết quả cuộc đấu tranh kiên quyết của tầng lớp bình dân (Plebeians) đòi công khai luật pháp để hạn chế sự lạm quyền của quý tộc (phương án C).",
+    "explain": "Bộ luật Mười hai bảng (khoảng năm 450 TCN) ra đời từ cuộc đấu tranh bền bỉ của tầng lớp bình dân La Mã, đòi công khai pháp luật để ngăn giới quý tộc xét xử tùy tiện.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4476,7 +4476,7 @@ window.QUESTIONS = [
       "D. Có nhiều công trình kiến trúc công cộng và nhà tắm công cộng quy mô lớn"
     ],
     "correctIndex": 3,
-    "explain": "Văn minh La Mã nổi bật về tính thực dụng và kỹ thuật xây dựng đồ sộ: cầu dẫn nước, đường sá, đấu trường và các nhà tắm công cộng (Thermae) vượt trội hơn Hy Lạp (phương án D).",
+    "explain": "Văn minh La Mã vượt trội Hy Lạp về tính thực dụng và kỹ thuật xây dựng công trình công cộng đồ sộ như cầu dẫn nước, mạng lưới đường lát đá, đấu trường và nhà tắm công cộng.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4490,7 +4490,7 @@ window.QUESTIONS = [
       "D. Cả A và B đều đúngg"
     ],
     "correctIndex": 0,
-    "explain": "Đền thờ Hy Lạp cổ đại chủ yếu là \"ngôi nhà\" đặt tượng thần ở chính điện, còn các nghi lễ tế tự của tín đồ thường diễn ra ở bàn thờ ngoài trời phía trước đền (phương án A).",
+    "explain": "Đền thờ Hy Lạp cổ đại chủ yếu là \"ngôi nhà\" đặt tượng thần ở chính điện, còn các nghi lễ tế tự của đông đảo tín đồ thường diễn ra bên bàn thờ ngoài trời trước đền.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4504,7 +4504,7 @@ window.QUESTIONS = [
       "D. Sophocles"
     ],
     "correctIndex": 0,
-    "explain": "Eschyle (Aeschylus) — \"cha đẻ của bi kịch Hy Lạp\" — là tác giả của vở bi kịch kinh điển \"Prométhée bị xiềng\" (phương án A).",
+    "explain": "Eschyle (Aeschylus), người được mệnh danh là \"cha đẻ của bi kịch Hy Lạp\", là tác giả vở bi kịch bất hủ \"Prométhée bị xiềng\" ca ngợi vị thần dám đánh cắp lửa cho loài người.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4518,7 +4518,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 12 TCN"
     ],
     "correctIndex": 3,
-    "explain": "Văn minh Crete - Mycenae suy tàn và bị hủy diệt vào khoảng thế kỷ XII TCN do cuộc xâm nhập của tộc người Dorian từ phương Bắc (phương án D).",
+    "explain": "Văn minh Crete – Mycenae ở Hy Lạp cổ đại suy tàn và bị hủy diệt vào khoảng thế kỷ XII TCN sau làn sóng xâm nhập từ phương Bắc của tộc người Dorian.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4532,7 +4532,7 @@ window.QUESTIONS = [
       "D. Avicenna"
     ],
     "correctIndex": 1,
-    "explain": "Hippocrates (thế kỷ V - IV TCN) là thầy thuốc vĩ đại nhất Hy Lạp cổ đại, tác giả Lời thề Hippocrates và được tôn vinh là ông tổ ngành y học phương Tây (phương án B).",
+    "explain": "Hippocrates (thế kỷ V – IV TCN) là thầy thuốc vĩ đại nhất Hy Lạp cổ đại, gắn liền với Lời thề Hippocrates và được hậu thế tôn vinh là \"Ông tổ của y học phương Tây\".",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4546,7 +4546,7 @@ window.QUESTIONS = [
       "D. Kuteris"
     ],
     "correctIndex": 0,
-    "explain": "Năm 1952, kiến trúc sư kiêm nhà ngôn ngữ học người Anh Michael Ventris đã giải mã thành công chữ tuyến tính B (Linear B) của văn minh Mycenae (phương án A).",
+    "explain": "Năm 1952, kiến trúc sư kiêm nhà ngôn ngữ học người Anh Michael Ventris đã giải mã thành công chữ tuyến tính B (Linear B) — thứ chữ cổ của văn minh Mycenae.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4560,7 +4560,7 @@ window.QUESTIONS = [
       "D. Newton"
     ],
     "correctIndex": 1,
-    "explain": "Nhà toán học Hy Lạp cổ đại Apollonios (thế kỷ III - II TCN) nổi tiếng với công trình về các đường conic và quy luật viễn - cận (phương án B).",
+    "explain": "Nhà toán học Hy Lạp cổ đại Apollonios (thế kỷ III – II TCN) nổi danh với công trình nghiên cứu sâu sắc về các đường conic và đặt nền móng cho quy luật viễn – cận.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4574,7 +4574,7 @@ window.QUESTIONS = [
       "D. Syracuse"
     ],
     "correctIndex": 3,
-    "explain": "Archimedes (khoảng 287 - 212 TCN) sinh ra và hoạt động khoa học suốt đời tại thành bang Syracuse trên đảo Sicilia (phương án D).",
+    "explain": "Nhà bác học vĩ đại Archimedes (khoảng 287 – 212 TCN) sinh ra, nghiên cứu và cống hiến trọn đời cho khoa học tại thành bang Syracuse trên đảo Sicilia.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4588,7 +4588,7 @@ window.QUESTIONS = [
       "D. Ptolemy (Ptôlêmê)"
     ],
     "correctIndex": 3,
-    "explain": "Claudius Ptolemy (thế kỷ II) đã hệ thống hóa hoàn chỉnh thuyết Địa tâm trong tác phẩm Almagest, thống trị thiên văn học châu Âu suốt hơn 1.400 năm (phương án D).",
+    "explain": "Thế kỷ II SCN, nhà thiên văn học Claudius Ptolemy đã hệ thống hóa hoàn chỉnh thuyết Địa tâm trong tác phẩm Almagest, chi phối nhận thức thiên văn châu Âu suốt hơn 1.400 năm.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4686,7 +4686,7 @@ window.QUESTIONS = [
       "D. Kuterois"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), học giả người Anh Michael Ventris là người giải mã thành công chữ cổ Hy Lạp tuyến tính loại B (Linear B) vào năm 1952 (phương án A).",
+    "explain": "Năm 1952, học giả người Anh Michael Ventris đã giải mã thành công chữ cổ Hy Lạp tuyến tính loại B (Linear B), trong khi loại A đến nay vẫn là bí ẩn.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4700,7 +4700,7 @@ window.QUESTIONS = [
       "D. người Etrusque, người La Mã"
     ],
     "correctIndex": 0,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), trước khi nhà nước La Mã thành lập năm 753 TCN, bán đảo Ý có nhiều tộc người sinh sống như người Ligures, người Etrusque, người Italici/Latinh và người Hy Lạp (phương án A).",
+    "explain": "Trước khi nhà nước La Mã thành lập năm 753 TCN, bán đảo Ý đã có nhiều tộc người cổ sinh sống như người Ligures, người Etrusque, người Italici (Latinh) và người Hy Lạp.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4728,7 +4728,7 @@ window.QUESTIONS = [
       "D. Newton"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), họa sĩ Apollodor (Apôlôđo, thế kỷ V TCN) là người phát minh ra luật viễn - cận (luật xa gần) và kỹ thuật sáng tối trong hội họa Hy Lạp cổ đại (phương án C).",
+    "explain": "Họa sĩ Hy Lạp cổ đại Apollodor (thế kỷ V TCN) là người đầu tiên phát minh ra luật viễn – cận (xa gần) cùng kỹ thuật đổ bóng sáng tối trong hội họa.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4742,7 +4742,7 @@ window.QUESTIONS = [
       "D. Syracuse"
     ],
     "correctIndex": 3,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), nhà toán học, vật lý học vĩ đại Archimedes sinh ra tại thành phố Syracuse trên đảo Sicily (phương án D).",
+    "explain": "Nhà toán học, vật lý học thiên tài Archimedes sinh ra tại thành phố cảng Syracuse trên đảo Sicilia, nơi ông cũng sáng chế nhiều vũ khí bảo vệ quê hương.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4756,7 +4756,7 @@ window.QUESTIONS = [
       "D. Ptolemee"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 4: Văn minh Hy Lạp & La Mã cổ đại), Aristotle (thế kỷ IV TCN) là người đầu tiên hệ thống hóa thuyết Địa tâm (sau đó được Claudius Ptolemy hoàn thiện vào thế kỷ II SCN) (phương án C).",
+    "explain": "Triết gia Hy Lạp cổ đại Aristotle (thế kỷ IV TCN) là người đầu tiên đặt nền móng hệ thống cho thuyết Địa tâm, trước khi Claudius Ptolemy hoàn thiện nó vào thế kỷ II SCN.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4770,7 +4770,7 @@ window.QUESTIONS = [
       "D. Athens chuyên nông nghiệp và theo chế độ quân chủ chuyên chế; Sparta mạnh về thương mại biển và theo chế độ cộng hòa dân chủ"
     ],
     "correctIndex": 2,
-    "explain": "Nhờ vị trí thuận lợi gần biển ở vùng Attica, Athens phát triển kinh tế công thương nghiệp và xác lập chế độ dân chủ chủ nô tiêu biểu nhất cổ đại. Ngược lại, Sparta ở đồng bằng Laconia sống dựa vào bóc lột tầng lớp nông nô công hữu Helot nên duy trì bộ máy cộng hòa quý tộc quân sự hóa nghiêm ngặt.",
+    "explain": "Nhờ hướng biển ở vùng Attica, Athens phát triển công thương và dân chủ chủ nô; còn Sparta dựa vào nông nghiệp và bóc lột nông nô Helot nên duy trì chế độ quý tộc quân sự hóa.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4784,7 +4784,7 @@ window.QUESTIONS = [
       "D. Xóa bỏ chế độ nô lệ vì nợ đối với công dân Athens và phân chia quyền chính trị theo mức tài sản thay vì dòng dõi quý tộc"
     ],
     "correctIndex": 3,
-    "explain": "Solon ban hành sắc lệnh xóa nợ (Seisachtheia), cấm biến công dân Athens thành nô lệ vì nợ, đồng thời chia công dân thành 4 đẳng cấp dựa trên thu nhập nông sản để mở rộng sự tham gia chính trị cho tầng lớp công thương mới nổi, đặt nền móng cho dân chủ Athens.",
+    "explain": "Cải cách Solon (594 TCN) xóa bỏ chế độ nô lệ vì nợ cho công dân Athens và phân chia quyền chính trị theo tài sản thay vì dòng dõi, mở đường cho nền dân chủ ra đời.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4798,7 +4798,7 @@ window.QUESTIONS = [
       "D. Chia 10 bộ lạc theo lãnh thổ, lập Hội đồng 500 người và đặt luật bỏ phiếu mảnh gốm (Ostracism)"
     ],
     "correctIndex": 3,
-    "explain": "Cleisthenes xóa bỏ sự phân chia theo 4 bộ lạc huyết thống cũ để làm suy yếu thế lực quý tộc thị tộc, thay bằng 10 bộ lạc hành chính theo lãnh thổ, lập Hội đồng 500 người (Boule) và áp dụng chế độ Ostracism (bỏ phiếu ghi tên lên mảnh gốm lưu đày 10 năm những cá nhân đe dọa nền dân chủ).",
+    "explain": "Cleisthenes xóa bỏ 4 bộ lạc huyết thống cũ, lập 10 bộ lạc theo lãnh thổ, dựng Hội đồng 500 người và đặt luật bỏ phiếu mảnh gốm (Ostracism) để ngăn ngừa nguy cơ độc tài.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4812,7 +4812,7 @@ window.QUESTIONS = [
       "D. Đại hội công dân bị thu hẹp thành cơ quan tư vấn, mọi quyết định tối cao do riêng Pericles ban hành"
     ],
     "correctIndex": 1,
-    "explain": "Thời Pericles, công dân nghèo có thể tham gia chính sự nhờ chế độ trả lương cho thẩm phán và quan chức được chọn bằng bốc thăm, đưa Đại hội công dân (Ecclesia) thành cơ quan quyền lực tối cao. Tuy nhiên, về bản chất đó vẫn là dân chủ chủ nô vì loại trừ phụ nữ, kiều dân và đông đảo nô lệ.",
+    "explain": "Thời Pericles, Đại hội công dân nắm quyền tối cao, chức vụ được bốc thăm và trả lương cho dân nghèo tham gia, nhưng dân chủ vẫn loại trừ phụ nữ, kiều dân và nô lệ.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4826,7 +4826,7 @@ window.QUESTIONS = [
       "D. Kỷ niệm chiến thắng của các thành bang Hy Lạp trước quân xâm lược Ba Tư tại trận Marathon"
     ],
     "correctIndex": 2,
-    "explain": "Thế vận hội Olympic (776 TCN) là lễ hội thể thao – tôn giáo toàn Hy Lạp dâng lên thần Zeus tại thánh địa Olympia. Mọi cuộc xung đột vũ trang giữa các thành bang đều tạm dừng theo quy ước 'hòa bình thiêng liêng' (Ekecheiria) để vận động viên và khách hành hương đi lại an toàn.",
+    "explain": "Tổ chức 4 năm một lần từ năm 776 TCN để tôn vinh thần Zeus, Thế vận hội Olympic cổ đại gắn với quy ước \"hòa bình thiêng liêng\" tạm ngừng mọi cuộc chiến trên khắp Hy Lạp.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4840,7 +4840,7 @@ window.QUESTIONS = [
       "D. Cuộc viễn chinh chinh phục phương Đông đến tận Ấn Độ của Alexander Đại đế"
     ],
     "correctIndex": 0,
-    "explain": "'Iliad' tập trung miêu tả những tuần cuối trong năm thứ mười của cuộc vây hãm thành Troy và cơn giận của người anh hùng Achilles, còn 'Odyssey' kể lại chuyến phiêu lưu trở về đảo Ithaca của Odysseus. Hai thiên sử thi này là nguồn tư liệu quý về xã hội Hy Lạp thời sơ kỳ.",
+    "explain": "Hai thiên sử thi kinh điển của Homer xoay quanh thành Troy: \"Iliad\" kể hồi cuối cuộc vây hãm và cơn giận của Achilles, còn \"Odyssey\" kể 10 năm trở về quê của Odysseus.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4854,7 +4854,7 @@ window.QUESTIONS = [
       "D. Menander"
     ],
     "correctIndex": 2,
-    "explain": "Sophocles (khoảng 496–406 TCN) là đỉnh cao của nghệ thuật bi kịch cổ điển Athens, đưa thêm diễn viên thứ ba lên sân khấu và đào sâu xung đột giữa ý chí, nhân phẩm con người với định mệnh khắt khe qua các vở 'Vua Oedipus' và 'Antigone' (cùng thời với Euripides – tác giả vở 'Medea').",
+    "explain": "Sophocles là đỉnh cao bi kịch cổ điển Athens với kiệt tác \"Vua Oedipus\" và \"Antigone\", đào sâu xung đột bi tráng giữa ý chí, nhân phẩm con người với định mệnh khắt khe.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4868,7 +4868,7 @@ window.QUESTIONS = [
       "D. Sappho"
     ],
     "correctIndex": 1,
-    "explain": "Aristophanes (khoảng 446–386 TCN) là đại diện kiệt xuất nhất của hài kịch cổ điển Athens. Ông dùng tiếng cười sắc sảo để đả kích giới chính khách hiếu chiến trong cuộc chiến tranh Peloponnese, lên tiếng kêu gọi hòa bình (như trong 'Lysistrata') và phê phán các thói hư tật xấu xã hội.",
+    "explain": "Được tôn là \"cha đẻ của hài kịch\", Aristophanes dùng tiếng cười châm biếm sắc bén qua \"Lysistrata\", \"Những đám mây\" để đả kích chiến tranh Peloponnese và thói hư tật xấu ở Athens.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4882,7 +4882,7 @@ window.QUESTIONS = [
       "D. Loại bỏ yếu tố thần linh, kiểm chứng tư liệu chặt chẽ và phân tích nguyên nhân khách quan của lịch sử"
     ],
     "correctIndex": 3,
-    "explain": "Nếu Herodotus có công mở đầu ngành sử học qua việc ghi chép cuộc chiến Hy Lạp – Ba Tư và phong tục các dân tộc, thì Thucydides đặt nền móng cho sử học khoa học thực chứng bằng cách đối chiếu lời kể nhân chứng và lý giải chiến tranh từ tương quan quyền lực, tâm lý và lợi ích con người.",
+    "explain": "Khác với Herodotus còn pha trộn truyền thuyết, Thucydides đặt nền móng sử học khoa học thực chứng khi loại bỏ yếu tố thần linh, kiểm chứng tư liệu và phân tích nguyên nhân khách quan.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4896,7 +4896,7 @@ window.QUESTIONS = [
       "D. Thuyết nguyên tử: vạn vật cấu tạo từ những hạt vật chất cực nhỏ không thể phân chia vận động trong chân không"
     ],
     "correctIndex": 3,
-    "explain": "Democritus (khoảng 460–370 TCN) phát triển học thuyết nguyên tử (Atomism), giải thích sự đa dạng và biến đổi của thế giới vật chất bằng sự kết hợp, phân tách của các nguyên tử (atomos) trong không gian chân không – một tư tưởng duy vật thiên tài thời cổ đại.",
+    "explain": "Democritus đề xướng thuyết nguyên tử duy vật thiên tài thời cổ đại, giải thích mọi sự vật đều cấu tạo từ những hạt vật chất cực nhỏ không thể phân chia (atomos) vận động trong chân không.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4910,7 +4910,7 @@ window.QUESTIONS = [
       "D. Socrates"
     ],
     "correctIndex": 1,
-    "explain": "Aristotle (384–322 TCN) là học trò xuất sắc của Plato và là thầy dạy của Alexander Đại đế. Ông phê phán thuyết Ý niệm tách rời thực tại của thầy, sáng lập trường Lyceum và để lại những công trình đặt nền tảng cho logic học (Organon), chính trị học, đạo đức học, mỹ học và sinh học.",
+    "explain": "Học trò của Plato và thầy dạy Alexander Đại đế, Aristotle sáng lập trường Lyceum, xây dựng logic học hình thức và để lại kho tri thức bách khoa bao trùm từ chính trị đến sinh học.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4924,7 +4924,7 @@ window.QUESTIONS = [
       "D. Phát minh ra hệ chữ số thập phân và phép tính đại số giải phương trình bậc hai"
     ],
     "correctIndex": 0,
-    "explain": "Bộ sách 'Cơ sở' (Elements) gồm 13 quyển của Euclid tập hợp và chứng minh logic toàn bộ tri thức hình học phẳng, hình học không gian và lý thuyết số của người Hy Lạp từ một hệ tiên đề và định đề tối giản, trở thành nền tảng của hình học cổ điển suốt hơn hai thiên niên kỷ.",
+    "explain": "Bộ sách \"Cơ sở\" (Elements) gồm 13 quyển của Euclid đã hệ thống hóa toàn bộ hình học cổ đại bằng phương pháp tiên đề – suy diễn chặt chẽ, làm chuẩn mực toán học suốt hơn hai nghìn năm.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4938,7 +4938,7 @@ window.QUESTIONS = [
       "D. Định luật bảo toàn năng lượng nhiệt học và lý thuyết giao thoa sóng ánh sáng"
     ],
     "correctIndex": 1,
-    "explain": "Archimedes tìm ra định luật đòn bẩy, nguyên lý lực đẩy chất lỏng mang tên ông (ứng dụng kiểm tra vàng giả trên vương miện vua Hiero II), tính diện tích hình cầu, sáng chế vít bơm nước Archimedes và chặn được giá trị số Pi chính xác trong khoảng từ 3 10/71 đến 3 1/7.",
+    "explain": "Archimedes tìm ra nguyên lý đòn bẩy, lực đẩy chất lỏng mang tên ông, sáng chế vít bơm nước và tính gần đúng cực kỳ chính xác trị số Pi.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4952,7 +4952,7 @@ window.QUESTIONS = [
       "D. Thờ nữ thần bảo hộ Athena Parthenos và là kiệt tác tiêu biểu nhất của thức cột Doric"
     ],
     "correctIndex": 3,
-    "explain": "Đền Parthenon (447–432 TCN) do hai kiến trúc sư Ictinus và Callicrates thiết kế dưới sự chỉ đạo nghệ thuật của nhà điêu khắc Phidias, là đỉnh cao hoàn mỹ về tỷ lệ của thức cột Doric Hy Lạp cổ điển, xây bằng đá cẩm thạch trắng để thờ nữ thần Athena bảo hộ thành Athens.",
+    "explain": "Tọa lạc trên đồi Acropolis, đền Parthenon bằng đá cẩm thạch trắng được dựng thời Pericles để thờ nữ thần bảo hộ Athena Parthenos và là kiệt tác chuẩn mực nhất của thức cột Doric.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4966,7 +4966,7 @@ window.QUESTIONS = [
       "D. Cả ba thức cột đều có đầu cột hoàn toàn giống nhau, chỉ khác biệt về vật liệu xây dựng bằng gỗ, gạch hay đá"
     ],
     "correctIndex": 1,
-    "explain": "Ba thức cột Hy Lạp phản ánh sự phát triển thẩm mỹ từ khỏe khoắn, trang nghiêm (Doric: thân cột không đế, đầu cột phẳng đơn giản) sang thanh nhã, duyên dáng (Ionic: có đế cột, đầu cột cuộn hai vòng xoắn ốc) đến lộng lẫy, hoa mỹ (Corinthian: đầu cột trang trí các tầng lá ô rô chạm nổi).",
+    "explain": "Ba thức cột Hy Lạp phân biệt dễ nhất ở phần đầu cột: Doric trơn giản dị không đế, Ionic duyên dáng với hai vòng xoắn ốc, còn Corinthian lộng lẫy với tầng lá ô rô chạm nổi.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4980,7 +4980,7 @@ window.QUESTIONS = [
       "D. Chức Quan bảo dân (Tribunus plebis) có quyền phủ quyết nghị quyết bất lợi cho bình dân"
     ],
     "correctIndex": 3,
-    "explain": "Năm 494 TCN, trước áp lực bãi công và rút khỏi thành Roma của bình dân, giới quý tộc phải nhượng bộ cho phép lập chức Quan bảo dân (Tribunus plebis) có thân phận bất khả xâm phạm và quyền phủ quyết (veto) các đạo luật hay lệnh của quan chấp chính xâm phạm quyền lợi bình dân.",
+    "explain": "Năm 494 TCN, nhờ đấu tranh quyết liệt, bình dân La Mã buộc quý tộc phải cho lập chức Quan bảo dân (Tribunus plebis) bất khả xâm phạm, có quyền phủ quyết các lệnh bất lợi cho dân thường.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -4994,7 +4994,7 @@ window.QUESTIONS = [
       "D. Phân chia chính thức và vĩnh viễn Đế quốc La Mã thành hai đế chế Đông và Tây riêng biệt"
     ],
     "correctIndex": 2,
-    "explain": "Sau khi đánh bại Antony và Cleopatra, Octavianus thâu tóm thực quyền dù vẫn giữ hình thức các cơ quan cộng hòa. Việc nhận tước hiệu Augustus năm 27 TCN đưa ông trở thành hoàng đế đầu tiên của La Mã, mở ra kỷ nguyên ổn định và phồn thịnh Pax Romana kéo dài hơn hai thế kỷ.",
+    "explain": "Việc Viện Nguyên lão trao danh hiệu Augustus cho Octavianus năm 27 TCN đã khép lại nền Cộng hòa, mở đầu thời kỳ Đế chế La Mã và hơn hai thế kỷ thái bình Pax Romana.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5008,7 +5008,7 @@ window.QUESTIONS = [
       "D. Là hiệp ước thương mại hàng hải xác lập phạm vi ảnh hưởng giữa Roma và đế quốc Carthage"
     ],
     "correctIndex": 0,
-    "explain": "Ra đời từ yêu cầu công khai hóa pháp luật của tầng lớp bình dân, Luật 12 bảng là văn bản pháp lý thành văn đầu tiên của La Mã, khắc trên 12 tấm bảng đồng đặt tại quảng trường Forum. Đây là viên gạch nền móng cho truyền thống pháp lý La Mã (về sau được hệ thống hóa trong bộ Corpus Juris Civilis thời Justinian I).",
+    "explain": "Ra đời khoảng năm 450 TCN theo yêu cầu của giới bình dân, Luật 12 bảng là bộ luật thành văn đầu tiên của La Mã, đặt nền móng lâu dài cho truyền thống luật dân sự phương Tây.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5022,7 +5022,7 @@ window.QUESTIONS = [
       "D. Một năm gồm 10 tháng với 304 ngày, không tính mùa đông vào lịch chính thức"
     ],
     "correctIndex": 2,
-    "explain": "Với sự tư vấn của nhà thiên văn học Sosigenes thành Alexandria, Julius Caesar định ra năm dương lịch dài trung bình 365,25 ngày bằng cách đặt năm thường 365 ngày và năm nhuận 366 ngày sau mỗi 4 năm. Lịch Julius được sử dụng rộng rãi ở châu Âu suốt hơn 1.600 năm trước khi được hiệu chỉnh nhẹ thành lịch Gregory năm 1582.",
+    "explain": "Năm 46 TCN, Julius Caesar cải cách lịch thành năm dương lịch 365 ngày chia 12 tháng, cứ 4 năm thêm một ngày nhuận; Lịch Julius là nền tảng trực tiếp của Công lịch ngày nay.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5036,7 +5036,7 @@ window.QUESTIONS = [
       "D. Tiếp thu từ chữ cái Hy Lạp (qua trung gian người Etrusca), hoàn thiện thành hệ chữ ghi âm giản tiện và phổ biến nhất thế giới hiện nay"
     ],
     "correctIndex": 3,
-    "explain": "Người La Mã tiếp thu bảng chữ cái Hy Lạp thông qua cư dân Etrusca ở miền Trung bán đảo Ý, đơn giản hóa thành hệ chữ cái ghi âm rõ ràng, dễ học. Theo bước mở rộng của văn hóa phương Tây, chữ cái Latinh trở thành bộ chữ viết thông dụng nhất toàn cầu, bao gồm cả chữ Quốc ngữ của Việt Nam.",
+    "explain": "Người La Mã tiếp thu chữ cái Hy Lạp qua người Etrusca rồi giản lược thành bảng chữ cái Latinh dễ học, nay trở thành hệ chữ viết phổ biến nhất thế giới, kể cả chữ Quốc ngữ.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5050,7 +5050,7 @@ window.QUESTIONS = [
       "D. Toàn bộ ngôi đền được đục khoét nguyên khối trực tiếp vào sườn vách núi đá sa thạch đỏ"
     ],
     "correctIndex": 0,
-    "explain": "Kỹ sư La Mã đã đổ mái vòm Pantheon bằng bê tông trộn các loại cốt liệu nhẹ dần từ chân lên đỉnh (từ đá bazan nặng tới đá bọt núi lửa) và tạo các ô lõm giảm trọng lượng. Đến nay, Pantheon vẫn là mái vòm bê tông không cốt thép lớn nhất thế giới với lỗ tròn oculus rộng gần 9 m ở đỉnh vòm.",
+    "explain": "Đền Pantheon ở Roma là kỳ quan kỹ thuật cổ đại với mái vòm bê tông không cốt thép rộng 43,3 m — lớn nhất thế giới đến nay — cùng lỗ tròn lấy sáng (oculus) ở chính đỉnh vòm.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5064,7 +5064,7 @@ window.QUESTIONS = [
       "D. Dùng các cối xay gió khổng lồ dọc bờ sông để tát nước lên các tháp gỗ cao phục vụ tưới tiêu nông nghiệp"
     ],
     "correctIndex": 0,
-    "explain": "Người La Mã xây dựng hàng trăm tuyến dẫn nước kết hợp đường hầm ngầm và cầu vòm đá nhiều tầng bắc qua thung lũng với độ dốc được tính toán tinh vi để nước tự chảy êm về cấp cho đài phun nước, nhà tắm công cộng và khu dân cư cách nguồn hàng chục kilômét.",
+    "explain": "Hệ thống cầu dẫn nước Aqueduct của La Mã kết hợp vòm cuốn nhiều tầng với độ dốc thủy lực chuẩn xác, dẫn nước sạch bằng trọng lực từ miền núi về đô thị cách hàng chục kilômét.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5078,7 +5078,7 @@ window.QUESTIONS = [
       "D. Seneca"
     ],
     "correctIndex": 1,
-    "explain": "Virgil (70–19 TCN) sáng tác bộ sử thi gồm 12 quyển 'Aeneid' theo cảm hứng từ sử thi Homer, kể hành trình người anh hùng Aeneas rời thành Troy đổ nát đến đất Ý đặt nền móng cho dòng dõi thành lập Roma, trở thành kiệt tác kinh điển của văn học Latinh.",
+    "explain": "Dưới thời hoàng đế Augustus, nhà thơ Virgil sáng tác bộ sử thi quốc gia \"Aeneid\" (12 quyển) kể hành trình anh hùng Aeneas từ thành Troy đến Ý lập dòng dõi khai sinh thành Roma.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5092,7 +5092,7 @@ window.QUESTIONS = [
       "D. Quảng trường Trajan và cột chiến thắng Trajan"
     ],
     "correctIndex": 2,
-    "explain": "Đấu trường Colosseum (khánh thành năm 80 SCN thuộc triều đại Flavian) có sức chứa khoảng 50.000 khán giả, nổi bật bởi hệ thống hành lang vòm cuốn bằng bê tông và đá travertine cho phép đám đông ra vào nhanh chóng, đồng thời tổng hòa nghệ thuật thức cột Hy Lạp trên mặt tiền nhiều tầng.",
+    "explain": "Khánh thành năm 80 SCN thời triều Flavian, đấu trường Colosseum chứa khoảng 50.000 người, nổi bật với kết cấu vòm cuốn chịu lực và mặt đứng kết hợp hài hòa các thức cột Hy Lạp.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5106,7 +5106,7 @@ window.QUESTIONS = [
       "D. Sắc lệnh phân chia Đế quốc La Mã của hoàng đế Diocletianus vào cuối thế kỷ III"
     ],
     "correctIndex": 0,
-    "explain": "Khởi nguồn vào thế kỷ I tại vùng Palestine trong cộng đồng dân nghèo và nô lệ, Kitô giáo trải qua gần ba thế kỷ bị đàn áp trước khi được Sắc lệnh Milan (313) công nhận tự do tín ngưỡng. Đến năm 380, hoàng đế Theodosius I ban hành Sắc lệnh Thessalonica xác lập Kitô giáo chính thống là quốc giáo duy nhất của Đế quốc La Mã.",
+    "explain": "Sau Sắc lệnh Milan (313) cho tự do tín ngưỡng, đến năm 380 hoàng đế Theodosius I ban hành Sắc lệnh Thessalonica, chính thức xác lập Kitô giáo là quốc giáo duy nhất của La Mã.",
     "chapter": "hy_lap_la_ma"
   },
   {
@@ -5119,7 +5119,7 @@ window.QUESTIONS = [
       "Thúc đẩy sự ra đời của các thành bang độc lập nhỏ bé cùng nền kinh tế thủ công nghiệp và thương mại hàng hải phát triển sớm"
     ],
     "correctIndex": 3,
-    "explain": "Địa hình chia cắt bởi núi non khiến Hy Lạp cổ đại không hình thành nhà nước thống nhất sớm mà phân hóa thành hàng trăm thành bang độc lập. Bờ biển khúc khuỷu giàu vũng vịnh và khoáng sản thúc đẩy cư dân phát triển mạnh thủ công nghiệp và mậu dịch đường biển.",
+    "explain": "Địa hình núi non chia cắt khiến Hy Lạp cổ đại hình thành hàng trăm thành bang độc lập thay vì đế chế sớm, trong khi bờ biển nhiều vũng vịnh thúc đẩy thủ công và thương mại biển.",
     "id": 366,
     "chapter": "hy_lap_la_ma"
   },
@@ -5133,7 +5133,7 @@ window.QUESTIONS = [
       "Khu đền thờ Olympia"
     ],
     "correctIndex": 0,
-    "explain": "Cung điện Knossos là trung tâm chính trị - văn hóa rực rỡ nhất của nền văn minh Crete (Minoan), gắn liền với truyền thuyết mê cung Minotaur. Công trình thể hiện trình độ kiến trúc, hội họa tường và kỹ thuật dẫn nước vượt bậc thời đại đồ đồng.",
+    "explain": "Cung điện Knossos là trung tâm rực rỡ của văn minh đảo Crete (Minoan), nổi tiếng với hàng trăm phòng như mê cung Minotaur, bích họa sinh động và hệ thống cấp thoát nước tinh vi.",
     "id": 367,
     "chapter": "hy_lap_la_ma"
   },
@@ -5147,7 +5147,7 @@ window.QUESTIONS = [
       "Người Etruscan"
     ],
     "correctIndex": 2,
-    "explain": "Người Achaean (một nhánh người Hy Lạp cổ) đã xây dựng nền văn minh Mycenae thịnh vượng trên bán đảo Peloponnese với các thành lũy đá lớn như Mycenae và Tiryns. Nền văn minh này suy vong vào cuối thế kỷ XII TCN sau các cuộc xâm nhập của người Dorian.",
+    "explain": "Người Achaean là chủ nhân văn minh Mycenae thời đồ đồng trên đất liền Hy Lạp, nổi tiếng với pháo đài tường đá khổng lồ có Cổng Sư tử và gắn với cuộc chiến thành Troy.",
     "id": 368,
     "chapter": "hy_lap_la_ma"
   },
@@ -5175,7 +5175,7 @@ window.QUESTIONS = [
       "Gồm hai vua có quyền lực ngang nhau chủ yếu chỉ huy quân sự, Hội đồng trưởng lão (Gerousia) nắm thực quyền và 5 quan giám sát (Ephor)"
     ],
     "correctIndex": 3,
-    "explain": "Sparta duy trì chế độ cộng hòa quý tộc chủ nô bảo thủ với hai vua cùng trị vì để kiềm chế nhau, Hội đồng trưởng lão gồm 28 quý tộc trên 60 tuổi cùng hai vua quyết định quốc sự và 5 quan giám sát kiểm soát toàn diện đời sống nhà nước.",
+    "explain": "Thể chế cộng hòa quý tộc quân phiệt ở Sparta gồm hai vua đồng trị để kiềm chế nhau, Hội đồng trưởng lão (Gerousia) nắm thực quyền và 5 quan giám sát (Ephor) kiểm soát nhà nước.",
     "id": 370,
     "chapter": "hy_lap_la_ma"
   },
@@ -5189,7 +5189,7 @@ window.QUESTIONS = [
       "Người Perioeci"
     ],
     "correctIndex": 2,
-    "explain": "Người Helot là cư dân bản địa vùng Laconia và Messenia bị người Sparta chinh phục và biến thành nô lệ công hữu gắn với ruộng đất. Số lượng đông đảo của người Helot khiến nhà nước Sparta luôn phải tổ chức đời sống theo kỷ luật quân sự nghiêm ngặt để đàn áp các cuộc nổi dậy.",
+    "explain": "Người Helot là cư dân bị Sparta chinh phục và biến thành nô lệ công hữu gắn với ruộng đất. Vì họ quá đông, Sparta phải quân sự hóa toàn xã hội để kiểm soát và đàn áp nổi dậy.",
     "id": 371,
     "chapter": "hy_lap_la_ma"
   },
@@ -5217,7 +5217,7 @@ window.QUESTIONS = [
       "Đế quốc Assyria"
     ],
     "correctIndex": 2,
-    "explain": "Trong nửa đầu thế kỷ V TCN, các thành bang Hy Lạp đã đánh bại hai cuộc xâm lược quy mô lớn của Đế quốc Ba Tư dưới thời Darius I và Xerxes I. Chiến thắng này đưa Athens trở thành trung tâm kinh tế, chính trị và văn hóa hàng đầu thế giới Hy Lạp.",
+    "explain": "Chiến thắng vang dội trước Đế quốc Ba Tư tại Marathon (490 TCN) và hải chiến Salamis (480 TCN) đã bảo vệ độc lập cho Hy Lạp, đưa Athens bước vào thời kỳ hoàng kim rực rỡ.",
     "id": 373,
     "chapter": "hy_lap_la_ma"
   },
@@ -5231,7 +5231,7 @@ window.QUESTIONS = [
       "Giúp các thành bang Hy Lạp liên kết thành một nhà nước liên bang hùng mạnh thống trị toàn Địa Trung Hải"
     ],
     "correctIndex": 0,
-    "explain": "Chiến tranh Peloponnese tàn phá nặng nề kinh tế, nhân lực và làm khủng hoảng sâu sắc chế độ thành bang Hy Lạp. Lợi dụng sự suy yếu đó, vua Philip II xứ Macedonia đã đánh bại liên quân Hy Lạp tại trận Chaeronea (338 TCN) và khuất phục toàn bộ Hy Lạp.",
+    "explain": "Gần 30 năm nội chiến Peloponnese (431–404 TCN) giữa Athens và Sparta đã vắt kiệt sức mạnh các thành bang Hy Lạp, mở đường cho vua Philip II xứ Macedonia chinh phục năm 338 TCN.",
     "id": 374,
     "chapter": "hy_lap_la_ma"
   },
@@ -5245,7 +5245,7 @@ window.QUESTIONS = [
       "Xóa bỏ hoàn toàn chữ viết và tín ngưỡng bản địa của các quốc gia phương Đông"
     ],
     "correctIndex": 0,
-    "explain": "Thời kỳ Hy Lạp hóa (cuối thế kỷ IV đến cuối thế kỷ I TCN) chứng kiến sự kết hợp sáng tạo giữa tri thức, nghệ thuật Hy Lạp với truyền thống Ai Cập, Lưỡng Hà và Ba Tư. Thành phố Alexandria ở Ai Cập trở thành trung tâm khoa học và thư viện lớn bậc nhất thế giới cổ đại.",
+    "explain": "Các cuộc chinh phạt của Alexander Đại đế mở ra thời kỳ Hy Lạp hóa, dung hợp văn minh Hy Lạp với Ai Cập, Lưỡng Hà, Ba Tư và biến Alexandria thành trung tâm học thuật hàng đầu cổ đại.",
     "id": 375,
     "chapter": "hy_lap_la_ma"
   },
@@ -5259,7 +5259,7 @@ window.QUESTIONS = [
       "Kết hợp hàng nghìn ký hiệu biểu ý lấy từ chữ giáp cốt phương Đông"
     ],
     "correctIndex": 2,
-    "explain": "Người Hy Lạp tiếp thu bảng chữ cái gồm 22 phụ âm của thương nhân Phoenicia rồi sáng tạo thêm các ký tự ghi nguyên âm, hình thành hệ chữ cái ghi âm hoàn chỉnh đầu tiên. Đây là cơ sở trực tiếp sinh ra hệ chữ Latinh và chữ Kirin.",
+    "explain": "Kế thừa bảng chữ cái 22 phụ âm của người Phoenicia, người Hy Lạp bổ sung hoàn chỉnh các chữ ghi nguyên âm, tạo nên hệ chữ cái ghi âm đầu tiên — nguồn gốc chữ Latinh và Kirin.",
     "id": 376,
     "chapter": "hy_lap_la_ma"
   },
@@ -5273,7 +5273,7 @@ window.QUESTIONS = [
       "Hoàn toàn vô hình và bị nghiêm cấm miêu tả trong điêu khắc hay hội họa"
     ],
     "correctIndex": 2,
-    "explain": "Thần thoại Hy Lạp mang đậm tinh thần nhân bản khi hình dung các vị thần mang vẻ đẹp cơ thể chuẩn mực cùng đầy đủ hỉ, nộ, ái, ố như con người. Đặc điểm này nuôi dưỡng nguồn cảm hứng phong phú cho văn học, điêu khắc và hội họa Hy Lạp cổ đại.",
+    "explain": "Khác với nhiều thần linh phương Đông mang hình thù kỳ dị, các vị thần đỉnh Olympus của Hy Lạp được nhân cách hóa sâu sắc, mang hình dáng đẹp chuẩn mực và đủ hỉ, nộ, ái, ố như con người.",
     "id": 377,
     "chapter": "hy_lap_la_ma"
   },
@@ -5301,7 +5301,7 @@ window.QUESTIONS = [
       "Menander"
     ],
     "correctIndex": 0,
-    "explain": "Aesop (tương truyền vốn là một người nô lệ thông minh sống ở thế kỷ VI TCN) là tác giả của kho tàng truyện ngụ ngôn kinh điển như Rùa và Thỏ, Con cáo và chùm nho. Nghệ thuật ngụ ngôn của ông ảnh hưởng sâu rộng tới văn học thế giới, trong đó có La Fontaine.",
+    "explain": "Aesop (thế kỷ VI TCN) là tác giả kho tàng truyện ngụ ngôn kinh điển như Rùa và Thỏ, Con cáo và chùm nho, mượn chuyện loài vật để châm biếm và gửi gắm bài học đạo đức sâu sắc.",
     "id": 379,
     "chapter": "hy_lap_la_ma"
   },
@@ -5315,7 +5315,7 @@ window.QUESTIONS = [
       "Thespis"
     ],
     "correctIndex": 2,
-    "explain": "Euripides (khoảng 480–406 TCN) đưa bi kịch Hy Lạp tiến gần hơn với đời thực qua việc khắc họa những xung đột nội tâm dữ dội của con người bình thường. Các vở kịch như Medea, Những người đàn bà thành Troy thể hiện tư tưởng nhân đạo tiến bộ trước thời đại.",
+    "explain": "Cùng Aeschylus và Sophocles, Euripides là cây đại thụ bi kịch Athens thế kỷ V TCN; vở \"Medea\" nổi tiếng nhờ phân tích tâm lý sắc sảo và tiếng nói cảm thông sâu sắc với phụ nữ.",
     "id": 380,
     "chapter": "hy_lap_la_ma"
   },
@@ -5329,7 +5329,7 @@ window.QUESTIONS = [
       "Cuộc chiến tranh Peloponnese giữa hai thành bang Athens và Sparta"
     ],
     "correctIndex": 1,
-    "explain": "Herodotus (khoảng 484–425 TCN) biên soạn bộ Lịch sử để tường thuật nguyên nhân và diễn biến cuộc chiến tranh Hy Lạp – Ba Tư, đồng thời ghi chép phong phú về lịch sử, địa lý, văn hóa Ai Cập, Lưỡng Hà và Scythia qua những chuyến đi thực tế.",
+    "explain": "Được tôn là \"Cha đẻ của sử học phương Tây\", Herodotus viết bộ \"Lịch sử\" (9 quyển) lấy cuộc chiến Hy Lạp – Ba Tư làm trục chính, đồng thời ghi chép sinh động phong tục nhiều dân tộc.",
     "id": 381,
     "chapter": "hy_lap_la_ma"
   },
@@ -5343,7 +5343,7 @@ window.QUESTIONS = [
       "Ánh sáng"
     ],
     "correctIndex": 0,
-    "explain": "Thales xứ Miletus (khoảng 624–546 TCN) đặt nền móng cho triết học duy vật tự phát khi giải thích thế giới không bằng thần linh mà bằng một yếu tố vật chất cụ thể là nước. Ông cũng là một trong những nhà toán học và thiên văn học tiên phong của Hy Lạp.",
+    "explain": "Thales xứ Miletus đặt nền móng cho triết học duy vật tự phát khi coi nước là bản nguyên vật chất của vũ trụ thay vì thần linh; ông cũng sớm dự báo nhật thực năm 585 TCN.",
     "id": 382,
     "chapter": "hy_lap_la_ma"
   },
@@ -5357,7 +5357,7 @@ window.QUESTIONS = [
       "Lửa"
     ],
     "correctIndex": 3,
-    "explain": "Heraclitus coi lửa là bản nguyên của thế giới vật chất, luôn cháy lên và tắt đi theo quy luật (Logos). Tư tưởng mọi sự vật đều biến đổi không ngừng và vận động thông qua đấu tranh giữa các mặt đối lập giúp ông trở thành người đặt nền móng cho phép biện chứng cổ đại.",
+    "explain": "Heraclitus coi lửa là bản nguyên biểu trưng cho sự biến đổi không ngừng của vạn vật, với câu nói bất hủ \"Không ai tắm hai lần trên cùng một dòng sông\", đặt nền móng cho phép biện chứng.",
     "id": 383,
     "chapter": "hy_lap_la_ma"
   },
@@ -5371,7 +5371,7 @@ window.QUESTIONS = [
       "Zeno"
     ],
     "correctIndex": 2,
-    "explain": "Socrates chuyển trọng tâm triết học Hy Lạp từ nghiên cứu giới tự nhiên sang tìm hiểu bản chất con người, đạo đức và tri thức. Ông dùng phương pháp hỏi đáp biện chứng để giúp người đối thoại tự nhận ra sai lầm và tiếp cận chân lý.",
+    "explain": "Socrates chuyển hướng triết học sang nghiên cứu con người và đạo đức với châm ngôn \"Hãy tự biết mình\", không viết sách mà dùng phương pháp đối thoại hỏi đáp để truy tìm chân lý.",
     "id": 384,
     "chapter": "hy_lap_la_ma"
   },
@@ -5385,7 +5385,7 @@ window.QUESTIONS = [
       "Aristotle"
     ],
     "correctIndex": 0,
-    "explain": "Plato (427–347 TCN) cho rằng thế giới Ý niệm tồn tại khách quan, vĩnh cửu và là nguồn gốc sinh ra thế giới sự vật cảm tính. Học viện do ông lập năm 387 TCN là mô hình trung tâm nghiên cứu triết học - toán học có ảnh hưởng lâu dài ở phương Tây.",
+    "explain": "Học trò xuất sắc của Socrates, Plato lập Học viện (Academy) ở Athens, viết \"Nước Cộng hòa\" và xây dựng triết học duy tâm khách quan với thuyết \"Thế giới Ý niệm\" vĩnh cửu.",
     "id": 385,
     "chapter": "hy_lap_la_ma"
   },
@@ -5399,7 +5399,7 @@ window.QUESTIONS = [
       "Trái Đất có hình cầu và chuyển động theo quỹ đạo nhất định trong vũ trụ"
     ],
     "correctIndex": 3,
-    "explain": "Pythagoras và trường phái của ông đã sớm bác bỏ quan niệm Trái Đất phẳng, đề xuất Trái Đất hình cầu vì coi hình cầu là hình khối hoàn hảo nhất. Giả thuyết này mở đường cho các tính toán thiên văn và địa lý khoa học ở Hy Lạp sau này.",
+    "explain": "Bên cạnh định lý tam giác vuông nổi tiếng, Pythagoras và trường phái của ông đã sớm bác bỏ quan niệm Trái Đất phẳng, đề xuất Trái Đất hình cầu chuyển động theo quỹ đạo trong vũ trụ.",
     "id": 386,
     "chapter": "hy_lap_la_ma"
   },
@@ -5413,7 +5413,7 @@ window.QUESTIONS = [
       "Claudius Ptolemy"
     ],
     "correctIndex": 1,
-    "explain": "Aristarchus xứ Samos (khoảng 310–230 TCN) dựa trên quan sát và tính toán hình học đã ước lượng Mặt Trời lớn hơn Trái Đất nhiều lần, từ đó đưa ra mô hình Nhật tâm đầu tiên trong lịch sử khoa học. Đáng tiếc là giả thuyết này chưa được chấp nhận rộng rãi ở thời cổ đại.",
+    "explain": "Trước Copernicus hơn 1.700 năm, Aristarchus xứ Samos (thế kỷ III TCN) đã dùng tính toán hình học ước lượng Mặt Trời lớn hơn Trái Đất nhiều lần và nêu giả thuyết Nhật tâm đầu tiên.",
     "id": 387,
     "chapter": "hy_lap_la_ma"
   },
@@ -5427,7 +5427,7 @@ window.QUESTIONS = [
       "Tính toán gần chính xác chu vi Trái Đất và đặt nền móng cho ngành địa lý học"
     ],
     "correctIndex": 3,
-    "explain": "Eratosthenes (khoảng 276–194 TCN) tính được chu vi Trái Đất khoảng 39.690 km, sai số chưa tới 1% so với số đo hiện đại. Ông cũng là người đầu tiên sử dụng thuật ngữ địa lý học (Geographia) và phác thảo hệ thống kinh tuyến, vĩ tuyến sơ khai.",
+    "explain": "Từ góc bóng nắng ngày hạ chí giữa Syene và Alexandria, Eratosthenes tính ra chu vi Trái Đất gần 39.690 km (sai số dưới 1%) và là người đầu tiên dùng thuật ngữ địa lý học.",
     "id": 388,
     "chapter": "hy_lap_la_ma"
   },
@@ -5441,7 +5441,7 @@ window.QUESTIONS = [
       "Praxiteles"
     ],
     "correctIndex": 1,
-    "explain": "Myron (thế kỷ V TCN) nổi tiếng với khả năng nắm bắt khoảnh khắc chuyển động căng thẳng nhất của cơ thể vận động viên trong tư thế chuẩn bị tung đĩa. Tác phẩm nguyên bản bằng đồng đã thất lạc và được biết đến rộng rãi qua các bản sao đá cẩm thạch thời La Mã.",
+    "explain": "Pho tượng \"Người ném đĩa\" (Discobolus) là kiệt tác thế kỷ V TCN của nhà điêu khắc Myron, bắt trọn khoảnh khắc cơ thể vận động viên căng tràn sức sống và chuẩn bị bung lực.",
     "id": 389,
     "chapter": "hy_lap_la_ma"
   },
@@ -5455,7 +5455,7 @@ window.QUESTIONS = [
       "Myron"
     ],
     "correctIndex": 1,
-    "explain": "Phidias (khoảng 480–430 TCN) đại diện cho đỉnh cao điêu khắc cổ điển Hy Lạp với phong cách trang nghiêm, hài hòa và hùng vĩ. Bên cạnh tượng thần Zeus ở Olympia cao hơn 12 mét, ông còn tạc tượng nữ thần Athena Parthenos trong đền Parthenon.",
+    "explain": "Phidias là nhà điêu khắc lừng danh nhất thời Pericles, tổng chỉ huy trang trí đền Parthenon và là tác giả pho tượng thần Zeus bằng vàng – ngà voi ở Olympia, một trong 7 kỳ quan cổ đại.",
     "id": 390,
     "chapter": "hy_lap_la_ma"
   },
@@ -5469,7 +5469,7 @@ window.QUESTIONS = [
       "Thời kỳ Tam hùng liên minh"
     ],
     "correctIndex": 1,
-    "explain": "Thời kỳ Vương chính (753–509 TCN) là giai đoạn chuyển tiếp từ xã hội thị tộc sang nhà nước ở Roma với 7 vị vua nối tiếp nhau trị vì. Năm 509 TCN, người La Mã lật đổ vị vua cuối cùng gốc Etruscan để thiết lập nền Cộng hòa quý tộc chủ nô.",
+    "explain": "Từ khi thành Roma ra đời theo truyền thuyết năm 753 TCN đến năm 509 TCN là thời kỳ Vương chính với 7 đời vua, trước khi người La Mã lật đổ nhà vua cuối cùng để lập nền Cộng hòa.",
     "id": 391,
     "chapter": "hy_lap_la_ma"
   },
@@ -5483,7 +5483,7 @@ window.QUESTIONS = [
       "Đế quốc Ba Tư Parthia"
     ],
     "correctIndex": 2,
-    "explain": "Ba cuộc chiến tranh Punic giữa La Mã và Carthage (nổi tiếng với chiến dịch vượt dãy Alps của danh tướng Hannibal) kết thúc bằng việc Carthage bị san phẳng năm 146 TCN. Thắng lợi này đưa La Mã thành cường quốc thống trị tuyệt đối vùng Tây Địa Trung Hải.",
+    "explain": "Từ 264 đến 146 TCN, La Mã tiến hành ba cuộc chiến tranh Punic khốc liệt chống đế chế hàng hải Carthage ở Bắc Phi; chiến thắng cuối cùng đưa La Mã thành bá chủ Tây Địa Trung Hải.",
     "id": 392,
     "chapter": "hy_lap_la_ma"
   },
@@ -5497,7 +5497,7 @@ window.QUESTIONS = [
       "Gaius Marius"
     ],
     "correctIndex": 1,
-    "explain": "Spartacus (một đấu sĩ xuất thân từ xứ Thrace) đã lãnh đạo hàng vạn nô lệ và dân nghèo đánh bại nhiều quân đoàn chính quy La Mã trên bán đảo Italia trong suốt ba năm. Dù bị đàn áp dã man, cuộc khởi nghĩa đã thúc đẩy quá trình chuyển từ chế độ Cộng hòa sang Đế chế ở La Mã.",
+    "explain": "Đấu sĩ Spartacus đã lãnh đạo hàng vạn nô lệ và dân nghèo nổi dậy từ Capua (73–71 TCN), làm rung chuyển nền Cộng hòa La Mã và góp phần thúc đẩy bước chuyển sang chế độ Đế chế.",
     "id": 393,
     "chapter": "hy_lap_la_ma"
   },
@@ -5511,7 +5511,7 @@ window.QUESTIONS = [
       "Julius Caesar"
     ],
     "correctIndex": 3,
-    "explain": "Julius Caesar (100–44 TCN) là nhân vật trung tâm trong giai đoạn khủng hoảng cuối thời Cộng hòa, nổi tiếng với cả tài năng quân sự, cải cách lịch Julius lẫn tác phẩm sử ký Ký sự chiến tranh xứ Gaul. Cái chết của ông dẫn tới cuộc nội chiến cuối cùng kết thúc bằng việc Octavianus lập nền Đế chế.",
+    "explain": "Julius Caesar chinh phục xứ Gaul, vượt sông Rubicon giành quyền độc tài suốt đời và cải cách lịch Julius; vụ ám sát ông năm 44 TCN mở màn nội chiến dẫn tới Đế chế La Mã.",
     "id": 394,
     "chapter": "hy_lap_la_ma"
   },
@@ -5525,7 +5525,7 @@ window.QUESTIONS = [
       "Ovid"
     ],
     "correctIndex": 2,
-    "explain": "Marcus Tullius Cicero (106–43 TCN) để lại hàng chục bài diễn văn chính trị, luận thuyết triết học và thư từ bằng tiếng Latinh trong sáng, chặt chẽ. Ông có công lớn trong việc chuyển tải và phổ biến nhiều khái niệm triết học Hy Lạp sang ngôn ngữ Latinh.",
+    "explain": "Cicero (106–43 TCN) là chính khách và nhà hùng biện kiệt xuất cuối thời Cộng hòa, để lại chuẩn mực văn xuôi Latinh trong sáng và có công truyền bá triết học Hy Lạp sang tiếng Latinh.",
     "id": 395,
     "chapter": "hy_lap_la_ma"
   },
@@ -5539,7 +5539,7 @@ window.QUESTIONS = [
       "Titus Livius"
     ],
     "correctIndex": 0,
-    "explain": "Publius Cornelius Tacitus (khoảng 56–120 SCN) được đánh giá là một trong những nhà sử học sâu sắc nhất của La Mã cổ đại nhờ phong cách viết cô đọng và thái độ phê phán thói chuyên quyền của nhiều hoàng đế. Tác phẩm Germania của ông là tư liệu vô giá về xã hội người German cổ.",
+    "explain": "Tacitus (khoảng 56–120 SCN) là nhà sử học sắc sảo thời Đế chế với văn phong cô đọng; bộ \"Biên niên sử\" phê phán thói chuyên quyền, còn \"Germania\" là tư liệu quý về người German cổ.",
     "id": 396,
     "chapter": "hy_lap_la_ma"
   },
@@ -5553,7 +5553,7 @@ window.QUESTIONS = [
       "Vitruvius"
     ],
     "correctIndex": 1,
-    "explain": "Pliny Già (Plinius, 23–79 SCN) đã tổng hợp tri thức đương thời về thiên văn, địa lý, động thực vật, khoáng vật, y học và nghệ thuật vào bộ Naturalis Historia. Tác phẩm này giữ vai trò nguồn bách khoa quan trọng suốt thời cổ đại và trung đại châu Âu.",
+    "explain": "Pliny Già (23–79 SCN) biên soạn bộ bách khoa 37 quyển \"Lịch sử tự nhiên\" tổng hợp tri thức đương thời từ thiên văn đến y học; ông tử nạn khi đi quan sát núi lửa Vesuvius phun trào.",
     "id": 397,
     "chapter": "hy_lap_la_ma"
   },
@@ -5567,7 +5567,7 @@ window.QUESTIONS = [
       "Thay thế hoàn toàn vai trò lập pháp của Viện Nguyên lão bằng luật tục của các bộ lạc German"
     ],
     "correctIndex": 1,
-    "explain": "Jus Civile vốn chỉ áp dụng cho công dân thành Roma, nên sự ra đời của Jus Gentium dựa trên lẽ công bằng chung đã đáp ứng nhu cầu giao thương rộng lớn trên toàn đế quốc. Các nguyên tắc về hợp đồng và quyền sở hữu trong luật La Mã trở thành nền tảng cho luật dân sự châu Âu hiện đại.",
+    "explain": "Khi La Mã mở rộng thành đế quốc đa tộc người, \"Luật vạn dân\" (Jus Gentium) ra đời song song với \"Luật công dân\" để điều chỉnh quan hệ dân sự, thương mại chung cho cư dân các tỉnh.",
     "id": 398,
     "chapter": "hy_lap_la_ma"
   },
@@ -5581,7 +5581,7 @@ window.QUESTIONS = [
       "Hệ thống mạng lưới đường đá lát kiên cố nhiều lớp dài hàng vạn kilômét kết nối kinh đô với khắp các tỉnh đế quốc"
     ],
     "correctIndex": 3,
-    "explain": "Người La Mã xây dựng mạng lưới đường giao thông lát đá nhiều lớp (tiêu biểu là con đường Via Appia) với tổng chiều dài hơn 80.000 km đường chính. Hệ thống này giúp quân đội cơ động nhanh, bảo đảm thông tin hành chính và thúc đẩy giao lưu kinh tế - văn hóa toàn Địa Trung Hải.",
+    "explain": "Câu ngạn ngữ \"Mọi con đường đều dẫn đến thành Roma\" bắt nguồn từ mạng lưới đường lát đá nhiều lớp dài hơn 80.000 km như tuyến Via Appia, giúp hành quân nhanh và kết nối giao thương.",
     "id": 399,
     "chapter": "hy_lap_la_ma"
   },
@@ -5595,7 +5595,7 @@ window.QUESTIONS = [
       "Xuất hiện tại Ai Cập và được hoàng đế Augustus lập làm quốc giáo ngay từ thế kỷ I"
     ],
     "correctIndex": 0,
-    "explain": "Kitô giáo nảy sinh tại Palestine vào thế kỷ I trên nền tảng truyền thống Do Thái giáo và tư tưởng khắc kỷ Hy Lạp – La Mã. Với thông điệp bình đẳng trước Thượng đế và an ủi nỗi khổ trần thế, tôn giáo này ban đầu lan truyền mạnh trong nô lệ và tầng lớp nghèo khổ.",
+    "explain": "Kitô giáo ra đời vào thế kỷ I tại vùng Palestine thuộc Đế quốc La Mã; với thông điệp bình đẳng trước Thượng đế và an ủi nỗi khổ, tôn giáo này ban đầu thu hút đông đảo nô lệ và dân nghèo.",
     "id": 400,
     "chapter": "hy_lap_la_ma"
   },
@@ -5680,7 +5680,7 @@ window.QUESTIONS = [
       "D. 12"
     ],
     "correctIndex": 0,
-    "explain": "Người Maya cổ đại phát triển hệ đếm nhị thập phân (cơ số 20) và đã biết đến khái niệm số 0 từ rất sớm (phương án A).",
+    "explain": "Người Maya cổ đại xây dựng hệ đếm nhị thập phân (cơ số 20) kết hợp quy tắc vị trí và sớm phát minh ra khái niệm số 0 rất chính xác.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5694,7 +5694,7 @@ window.QUESTIONS = [
       "D. Bắc Mỹ"
     ],
     "correctIndex": 0,
-    "explain": "Văn minh Maya phát triển rực rỡ ở khu vực Trung Mỹ (bán đảo Yucatan - Mexico, Guatemala, Belize ngày nay - phương án A).",
+    "explain": "Nền văn minh Maya với những kim tự tháp bậc thang kỳ vĩ phát triển rực rỡ tại khu vực Trung Mỹ, gồm bán đảo Yucatán (Mexico), Guatemala và Belize ngày nay.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5708,7 +5708,7 @@ window.QUESTIONS = [
       "D. Một trong những kỳ quan kiến trúc Hồi giáo"
     ],
     "correctIndex": 0,
-    "explain": "Thánh đường Thạch Vòm (Dome of the Rock - Kubbat al-Sakhra) được xây dựng tại Jerusalem (không phải Mecca - phương án A).",
+    "explain": "Thánh đường Thạch Vòm (Kubbat al-Sakhra) là kiệt tác kiến trúc Hồi giáo sớm nhất, tọa lạc tại thành phố Jerusalem chứ không phải ở Mecca.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5722,7 +5722,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 8"
     ],
     "correctIndex": 2,
-    "explain": "Văn minh A Rập gắn liền với sự ra đời của đạo Hồi do tiên tri Muhammad sáng lập vào đầu thế kỷ VII (năm 610 - 622) và quá trình thống nhất bán đảo A Rập (phương án C).",
+    "explain": "Văn minh Ả Rập – Hồi giáo hình thành vào nửa đầu thế kỷ VII, gắn liền với sự ra đời của đạo Hồi do tiên tri Muhammad sáng lập (610–622) và công cuộc thống nhất bán đảo Ả Rập.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5764,7 +5764,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 8"
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 5: Văn minh A Rập & Văn minh cổ đại châu Mỹ), nền văn minh Ả Rập gắn liền với sự ra đời của đạo Hồi và nhà nước Ả Rập vào nửa đầu thế kỷ VII (610–632) (phương án C).",
+    "explain": "Văn minh Ả Rập hình thành vào nửa đầu thế kỷ VII (610–632), gắn liền với sự ra đời của đạo Hồi và quá trình thống nhất các bộ lạc thành nhà nước Ả Rập đầu tiên.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5778,7 +5778,7 @@ window.QUESTIONS = [
       "D. Người Bedouin (Bêđuan)"
     ],
     "correctIndex": 3,
-    "explain": "Phần lớn bán đảo Ả Rập là sa mạc và thảo nguyên khô hạn, nơi các bộ lạc du mục người Bedouin sinh sống bằng chăn nuôi và dẫn các đoàn thương buôn qua sa mạc. Chỉ vùng Tây Nam (Yemen) và ven biển Đỏ (Hijaz) mới có điều kiện phát triển nông nghiệp và thương mại định cư.",
+    "explain": "Trên vùng sa mạc và thảo nguyên khô hạn của bán đảo Ả Rập, cư dân du mục bản địa sống bằng nghề chăn nuôi lạc đà, cừu và dẫn đoàn buôn được gọi là người Bedouin.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5792,7 +5792,7 @@ window.QUESTIONS = [
       "D. Ngôi đền hình khối Kaaba thờ Đá Đen"
     ],
     "correctIndex": 3,
-    "explain": "Mecca nằm trên tuyến thương mại huyết mạch nối Địa Trung Hải với Ấn Độ Dương và là nơi tọa lạc của đền Kaaba lưu giữ phiến Đá Đen, thu hút các bộ lạc Ả Rập về hành hương hằng năm. Sau khi Hồi giáo thắng thế, đền Kaaba được thanh tẩy tượng đa thần và trở thành thánh địa linh thiêng nhất của đạo Hồi.",
+    "explain": "Trước thời Hồi giáo, Mecca vừa là đầu mối buôn bán sầm uất vừa có đền hình khối Kaaba thờ Đá Đen thu hút hành hương; sau này Kaaba trở thành thánh địa linh thiêng nhất của đạo Hồi.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5806,7 +5806,7 @@ window.QUESTIONS = [
       "D. Thừa nhận đa thần giáo truyền thống nhưng tôn thần Mặt Trời lên vị trí cao nhất"
     ],
     "correctIndex": 2,
-    "explain": "Muhammad đề xướng chủ nghĩa độc thần tuyệt đối thờ Allah duy nhất và coi mọi tín đồ bình đẳng trước Thượng đế, vượt lên ranh giới bộ lạc. Tư tưởng này trực tiếp đáp ứng yêu cầu thống nhất các bộ lạc phân tán trên bán đảo Ả Rập đầu thế kỷ VII.",
+    "explain": "Từ năm 610 tại Mecca, Muhammad truyền bá tư tưởng độc thần tuyệt đối thờ duy nhất Thượng đế Allah, xóa bỏ thờ ngẫu tượng và kêu gọi đoàn kết cộng đồng vượt qua ranh giới bộ lạc.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5820,7 +5820,7 @@ window.QUESTIONS = [
       "D. Đánh dấu lần đầu tiên Kinh Koran được dịch trọn vẹn sang tiếng Latinh và Hy Lạp"
     ],
     "correctIndex": 0,
-    "explain": "Bị giới quý tộc bảo thủ ở Mecca truy bức, năm 622 Muhammad cùng tín đồ di cư lên Yathrib (sau đổi tên là Medina – 'Thành phố của Nhà tiên tri'), xây dựng cộng đồng Umma và nhà nước Hồi giáo sơ khai. Về sau, năm 622 được chọn làm năm thứ nhất của kỷ nguyên Hồi giáo (Hijri).",
+    "explain": "Năm 622, Muhammad cùng tín đồ rời Mecca lên Medina (cuộc Thiên di Hijra) lập cộng đồng và nhà nước Hồi giáo đầu tiên; sự kiện này được chọn làm năm mở đầu lịch Hồi giáo.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5834,7 +5834,7 @@ window.QUESTIONS = [
       "D. Là thánh kinh tối cao ghi lời mặc khải của Allah, đồng thời là nguồn gốc nền tảng của luật pháp và đạo đức xã hội"
     ],
     "correctIndex": 3,
-    "explain": "Kinh Koran được coi là lời phán truyền trực tiếp của Allah qua nhà tiên tri Muhammad, không chỉ định hướng đức tin tôn giáo mà còn quy định hôn nhân, thừa kế, thương mại và ứng xử xã hội. Cùng với Sunna (lời dạy và gương mẫu của Muhammad), Kinh Koran tạo nên hệ thống luật Hồi giáo Sharia.",
+    "explain": "Kinh Koran (114 chương) được tôn kính là lời mặc khải tối cao của Allah, vừa dẫn dắt đức tin tôn giáo vừa là nguồn nền tảng định hình đạo đức và hệ thống luật Hồi giáo Sharia.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5848,7 +5848,7 @@ window.QUESTIONS = [
       "D. Vào 40 ngày trước dịp lễ hành hương đến Damascus"
     ],
     "correctIndex": 0,
-    "explain": "Năm trụ cột của Hồi giáo gồm tuyên xưng đức tin (Shahada), cầu nguyện 5 lần mỗi ngày (Salat), bố thí từ thiện (Zakat), nhịn ăn tháng Ramadan (Sawm) và hành hương về Mecca ít nhất một lần trong đời nếu đủ điều kiện (Hajj). Tháng Ramadan được tôn kính là tháng Kinh Koran bắt đầu được mặc khải cho Muhammad.",
+    "explain": "Trong Ngũ trụ của đạo Hồi, bổn phận nhịn ăn uống ban ngày (Sawm) diễn ra trọn tháng Ramadan — tháng thứ 9 lịch Hồi giáo, kỷ niệm thời điểm Kinh Koran bắt đầu được mặc khải.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5862,7 +5862,7 @@ window.QUESTIONS = [
       "D. Đúc phù điêu đồng miêu tả các trận hải chiến trên mặt tiền thánh đường"
     ],
     "correctIndex": 1,
-    "explain": "Tuân thủ nguyên tắc tránh thờ ngẫu tượng, nghệ nhân Hồi giáo đã đưa thư pháp chép trích đoạn Kinh Koran và các mô-típ hình học, dây lá cách điệu đối xứng (Arabesque) lên trình độ thẩm mỹ đỉnh cao trên kiến trúc, gốm sứ và sách chép tay.",
+    "explain": "Do đạo Hồi cấm tạc tượng, vẽ hình thần linh và con người trong nơi thờ tự, nghệ nhân Ả Rập đã đưa nghệ thuật thư pháp kết hợp hoa văn hình học, dây lá cách điệu (Arabesque) lên đỉnh cao.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5876,7 +5876,7 @@ window.QUESTIONS = [
       "D. Archon"
     ],
     "correctIndex": 2,
-    "explain": "Caliph (Khalifa, nghĩa là 'người kế vị sứ giả của Allah') là tước hiệu của nguyên thủ Đế quốc Hồi giáo từ sau năm 632. Bốn vị Caliph đầu tiên được bầu chọn (Abu Bakr, Umar, Uthman và Ali) được lịch sử gọi là các Caliph Chính thống (Rashidun).",
+    "explain": "Sau khi Muhammad qua đời năm 632, nguyên thủ kế vị đứng đầu Đế quốc Ả Rập kiêm lãnh đạo tôn giáo – quân sự mang tước hiệu Caliph (nghĩa là người kế vị sứ giả của Allah).",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5890,7 +5890,7 @@ window.QUESTIONS = [
       "D. Dòng Bà La Môn và dòng Kỳ Na"
     ],
     "correctIndex": 1,
-    "explain": "Phái Sunni (chiếm đa số) chấp nhận các vị Caliph được cộng đồng tín đồ suy tôn theo truyền thống Sunna, trong khi phái Shia chủ trương quyền lãnh đạo tối cao chỉ hợp pháp khi thuộc về hậu duệ trực hệ của Ali (em họ kiêm con rể Muhammad).",
+    "explain": "Tranh chấp quyền kế vị chức Caliph đã chia Hồi giáo thành hai nhánh lớn: dòng Sunni chấp nhận người được cộng đồng suy tôn, còn dòng Shia tin quyền lãnh đạo chỉ thuộc hậu duệ trực hệ của Ali.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5904,7 +5904,7 @@ window.QUESTIONS = [
       "D. Vương triều Ottoman"
     ],
     "correctIndex": 0,
-    "explain": "Do Muawiya sáng lập năm 661 với kinh đô tại Damascus (Syria), triều Umayyad biến Đế quốc Ả Rập thành một đế quốc xuyên lục địa trải dài qua Tây Á, Bắc Phi và phần lớn bán đảo Iberia, đồng thời xác lập tiếng Ả Rập làm ngôn ngữ hành chính thống nhất.",
+    "explain": "Vương triều Umayyad (661–750) là triều đại cha truyền con nối đầu tiên của Đế quốc Ả Rập, đặt kinh đô ở Damascus và mở rộng lãnh thổ xuyên lục địa từ Tây Ban Nha tới lưu vực sông Ấn.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5918,7 +5918,7 @@ window.QUESTIONS = [
       "D. Triều đại Abbasid"
     ],
     "correctIndex": 3,
-    "explain": "Triều Abbasid (750–1258) dời trung tâm quyền lực sang vùng Lưỡng Hà với kinh đô Baghdad (thành lập năm 762 dưới thời Caliph Al-Mansur), biến nơi đây thành đô thị phồn hoa và trung tâm học thuật lớn nhất thế giới trước khi bị quân Mông Cổ tàn phá năm 1258.",
+    "explain": "Lật đổ triều Umayyad năm 750, triều đại Abbasid lập kinh đô Baghdad hoa lệ bên bờ sông Tigris, mở ra \"Thời kỳ Hoàng kim\" rực rỡ về khoa học và văn hóa của văn minh Ả Rập.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5932,7 +5932,7 @@ window.QUESTIONS = [
       "D. Đại học Phật giáo Nalanda"
     ],
     "correctIndex": 0,
-    "explain": "Nhà Thông thái (Bayt al-Hikma) ở Baghdad là biểu tượng đỉnh cao của phong trào dịch thuật thời Abbasid, nơi các học giả Hồi giáo, Kitô giáo và Do Thái giáo dịch và nghiên cứu các tác phẩm khoa học, triết học từ tiếng Hy Lạp, Ba Tư và tiếng Phạn sang tiếng Ả Rập.",
+    "explain": "Đầu thế kỷ IX tại Baghdad, Caliph Al-Ma'mun bảo trợ xây dựng Nhà Thông thái (Bayt al-Hikma) — viện hàn lâm và trung tâm dịch thuật quy tụ học giả nhiều tôn giáo dịch sách Hy Lạp, Ba Tư, Ấn Độ.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5946,7 +5946,7 @@ window.QUESTIONS = [
       "D. Hình học phi Euclid"
     ],
     "correctIndex": 1,
-    "explain": "Tác phẩm 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala' của Al-Khwarizmi lần đầu trình bày có hệ thống phương pháp giải phương trình bậc nhất và bậc hai; từ 'al-Jabr' trong nhan đề trở thành nguồn gốc của danh từ 'Algebra' (Đại số học).",
+    "explain": "Nhà toán học thế kỷ IX Al-Khwarizmi viết tác phẩm giải phương trình đầu tiên đặt nền móng cho Đại số học (Algebra, từ \"al-Jabr\"), còn tên ông trở thành nguồn gốc từ \"thuật toán\" (Algorithm).",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5974,7 +5974,7 @@ window.QUESTIONS = [
       "D. Y học điển phạm"
     ],
     "correctIndex": 3,
-    "explain": "Bộ 'Y học điển phạm' (The Canon of Medicine) gồm 5 quyển của Ibn Sina hệ thống hóa toàn bộ kiến thức giải phẫu, bệnh lý, dược học và phương pháp thử nghiệm thuốc lâm sàng, được dịch sang tiếng Latinh và giảng dạy tại châu Âu đến tận thế kỷ XVII.",
+    "explain": "Danh y kiêm triết gia Ibn Sina (Avicenna) soạn bộ \"Y học điển phạm\" gồm 5 quyển tổng hợp giải phẫu, bệnh lý và dược học, được dùng làm giáo trình y khoa chuẩn mực ở châu Âu đến thế kỷ XVII.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -5988,7 +5988,7 @@ window.QUESTIONS = [
       "D. Khám phá ra vi khuẩn lao thông qua kính hiển vi quang học hai thấu kính"
     ],
     "correctIndex": 2,
-    "explain": "Al-Razi là bác sĩ trưởng tại bệnh viện Baghdad, tác giả bộ bách khoa y học 'Al-Hawi' và chuyên khảo nổi tiếng lần đầu phân biệt rõ triệu chứng, diễn biến của bệnh đậu mùa với bệnh sởi, đồng thời chú trọng quan sát thực nghiệm và vệ sinh bệnh viện.",
+    "explain": "Bác sĩ trưởng bệnh viện Baghdad Al-Razi (Rhazes) là danh y tiên phong mô tả, phân biệt chính xác về mặt lâm sàng giữa bệnh đậu mùa và bệnh sởi, đồng thời rất coi trọng thực nghiệm y khoa.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6002,7 +6002,7 @@ window.QUESTIONS = [
       "D. Màu sắc là thuộc tính bất biến của vật chất, hoàn toàn không phụ thuộc vào ánh sáng"
     ],
     "correctIndex": 1,
-    "explain": "Bằng hàng loạt thí nghiệm chặt chẽ với thấu kính, gương cầu và nguyên lý buồng tối (camera obscura), Ibn al-Haytham chứng minh mắt người tiếp nhận tia sáng phản xạ từ vật thể, đồng thời đặt nền móng quan trọng cho phương pháp khoa học thực nghiệm.",
+    "explain": "Trong \"Sách về Quang học\", Ibn al-Haytham (Alhazen) dùng thí nghiệm thấu kính và buồng tối chứng minh mắt nhìn thấy nhờ ánh sáng phản xạ từ vật truyền vào mắt, đặt nền cho quang học hiện đại.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6016,7 +6016,7 @@ window.QUESTIONS = [
       "D. Xây dựng bảng tuần hoàn các nguyên tố hóa học theo khối lượng nguyên tử"
     ],
     "correctIndex": 0,
-    "explain": "Từ thực hành giả kim thuật và bào chế dược phẩm, giới học giả Ả Rập đã phát triển kỹ thuật chưng cất, kết tinh, lọc chất và điều chế nhiều hóa chất cơ bản; các thuật ngữ như 'alchemy', 'alkali', 'alcohol', 'alembic' đều bắt nguồn từ tiếng Ả Rập.",
+    "explain": "Từ thực hành giả kim và bào chế thuốc, các học giả Ả Rập như Jabir ibn Hayyan đã cải tiến thiết bị chưng cất (alembic), nghiên cứu kiềm (alkali) và axit, để lại nhiều thuật ngữ hóa học quốc tế.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6030,7 +6030,7 @@ window.QUESTIONS = [
       "D. Chỉ huy hạm đội Ả Rập vượt Đại Tây Dương đặt chân lên bờ biển Brazil"
     ],
     "correctIndex": 1,
-    "explain": "Dựa trên tri thức địa lý Hy Lạp kết hợp ghi chép thực địa của các thương nhân và nhà du hành Ả Rập, Al-Idrisi hoàn thành tác phẩm 'Nuzhat al-Mushtaq' (Sách của Roger) và bản đồ 'Tabula Rogeriana' (1154) mô tả chi tiết vùng Âu – Á và Bắc Phi.",
+    "explain": "Thế kỷ XII, được vua Roger II xứ Sicily bảo trợ, nhà địa lý Al-Idrisi soạn bộ \"Nuzhat al-Mushtaq\" kèm bản đồ Tabula Rogeriana chi tiết bậc nhất thời Trung đại về Âu – Á, Bắc Phi.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6044,7 +6044,7 @@ window.QUESTIONS = [
       "D. Là biên niên sử chính thức ghi chép các chiến dịch quân sự của triều đại Umayyad"
     ],
     "correctIndex": 2,
-    "explain": "Thông qua khung truyện nàng Scheherazade kể chuyện suốt 1001 đêm cho vua Shahryar, tác phẩm hòa quyện kho tàng truyện cổ phương Đông (như Sinbad, Aladdin, Ali Baba) và khắc họa chân thực đời sống thương nhân, cung đình Baghdad thời Caliph Harun al-Rashid.",
+    "explain": "\"Nghìn lẻ một đêm\" mượn khung chuyện nàng Scheherazade để kết tinh truyện dân gian Ba Tư, Ấn Độ, Ai Cập và Ả Rập, khắc họa sinh động đời sống thương nhân và cung đình Baghdad thời Abbasid.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6058,7 +6058,7 @@ window.QUESTIONS = [
       "D. Kim tự tháp bậc thang xây bằng đá bazan với bàn thờ hiến tế ngoài trời trên đỉnh"
     ],
     "correctIndex": 1,
-    "explain": "Thánh đường Hồi giáo luôn có hốc tường Mihrab hướng về đền Kaaba ở Mecca để tín đồ hành lễ, tháp Minaret để người hô kinh (muezzin) báo giờ cầu nguyện, sân có bể nước tẩy uế trước khi vào lễ và không gian mái vòm thoáng rộng không đặt tượng thờ.",
+    "explain": "Một Thánh đường Hồi giáo (Masjid) truyền thống dễ nhận biết qua mái vòm rộng thoáng không đặt tượng, tháp nhọn Minaret kêu gọi cầu nguyện và hốc tường Mihrab chỉ đúng hướng về Mecca.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6072,7 +6072,7 @@ window.QUESTIONS = [
       "D. Vùng lưu vực sông Ấn (Pakistan)"
     ],
     "correctIndex": 0,
-    "explain": "Trong suốt gần tám thế kỷ hiện diện của người Ả Rập – Hồi giáo tại Tây Ban Nha (Al-Andalus), nghệ thuật kiến trúc Moorish đã tạo nên Đại Thánh đường Cordoba với rừng cột vòm móng ngựa hai tầng và Cung điện Alhambra ở Granada lộng lẫy nghệ thuật chạm khắc vữa và thủy cảnh.",
+    "explain": "Đại Thánh đường Cordoba với rừng cột vòm móng ngựa và Cung điện Alhambra lộng lẫy ở Granada là hai đỉnh cao của kiến trúc Hồi giáo vùng Al-Andalus (Tây Ban Nha).",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6086,7 +6086,7 @@ window.QUESTIONS = [
       "D. Sáng lập học thuyết Nho giáo mới truyền bá sang các trường đại học Ý"
     ],
     "correctIndex": 0,
-    "explain": "Khi nhiều di sản Hy Lạp cổ đại bị thất truyền ở Tây Âu, các học giả Ả Rập – đỉnh cao là Ibn Rushd (Averroes) – đã dịch, bảo tồn và chú giải hệ thống triết học Aristotle; các bản dịch Latinh từ công trình của ông có ảnh hưởng sâu rộng đến triết học kinh viện và phong trào Phục hưng châu Âu.",
+    "explain": "Triết gia Ibn Rushd (Averroes) ở Cordoba nổi tiếng nhờ bảo tồn và chú giải sâu sắc các tác phẩm của Aristotle; bản dịch Latinh từ công trình của ông đã khơi dậy tư duy duy lý ở Tây Âu.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6100,7 +6100,7 @@ window.QUESTIONS = [
       "D. Kỹ thuật luyện thép bằng lò cao chạy hơi nước"
     ],
     "correctIndex": 1,
-    "explain": "Từ những thợ thủ công Trung Quốc sau trận Talas (751), kỹ thuật làm giấy nhanh chóng phát triển mạnh ở Samarkand, Baghdad, Damascus và Tây Ban Nha. Giấy rẻ và tiện lợi hơn giấy da cừu đã thúc đẩy sự bùng nổ sách vở, thư viện trong thế giới Hồi giáo trước khi truyền vào châu Âu.",
+    "explain": "Sau trận sông Talas (751) với nhà Đường, người Ả Rập học kỹ thuật làm giấy từ thợ thủ công Trung Quốc, mở xưởng ở Samarkand, Baghdad rồi truyền nghề sang châu Âu, thúc đẩy bùng nổ sách vở.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6114,7 +6114,7 @@ window.QUESTIONS = [
       "D. Âm lịch thuần túy gồm 12 tháng mặt trăng (354 hoặc 355 ngày) và không đặt tháng nhuận"
     ],
     "correctIndex": 3,
-    "explain": "Lịch Hồi giáo dựa hoàn toàn vào chu kỳ tuần trăng (12 tháng kéo dài 29 hoặc 30 ngày, tổng cộng 354 hoặc 355 ngày) và không có tháng nhuận. Vì ngắn hơn năm dương lịch khoảng 11 ngày, các tháng lễ Hồi giáo (như Ramadan) xoay vòng qua tất cả các mùa trong năm.",
+    "explain": "Lịch Hồi giáo (Hijri) là âm lịch thuần túy gồm 12 tháng mặt trăng (354 hoặc 355 ngày) không có tháng nhuận, nên các tháng lễ như Ramadan dịch chuyển lần lượt qua mọi mùa dương lịch.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6128,7 +6128,7 @@ window.QUESTIONS = [
       "D. Bán đảo Yucatán (miền Nam Mexico) cùng vùng Guatemala, Belize và một phần Trung Mỹ"
     ],
     "correctIndex": 3,
-    "explain": "Cư dân Maya sinh sống và dựng nên hàng chục đô thị cổ nổi tiếng (như Tikal, Palenque, Copán, Chichén Itzá) tại khu vực Trung Mỹ (Mesoamerica), trải rộng trên bán đảo Yucatán của Mexico, Guatemala, Belize cùng phần phía tây Honduras và El Salvador ngày nay.",
+    "explain": "Văn minh Maya phát triển rực rỡ ở khu vực Trung Mỹ, trải rộng trên bán đảo Yucatán (miền Nam Mexico), Guatemala, Belize và một phần Honduras, El Salvador với các đô thị như Tikal, Chichén Itzá.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6142,7 +6142,7 @@ window.QUESTIONS = [
       "D. Một vương quốc duy nhất đặt dưới quyền cai trị trực tiếp của một hoàng đế thần thánh"
     ],
     "correctIndex": 1,
-    "explain": "Văn minh Maya chưa bao giờ thống nhất thành một đế chế tập trung duy nhất mà tồn tại dưới dạng mạng lưới các thành bang độc lập (tiêu biểu như Tikal, Calakmul, Palenque), chia sẻ chung ngôn ngữ, tôn giáo và lịch pháp nhưng có triều đại cai trị riêng.",
+    "explain": "Khác với đế chế tập quyền Aztec hay Inca, thời Cổ điển văn minh Maya tổ chức thành mạng lưới nhiều thành bang độc lập như Tikal, Palenque; chúng chung văn hóa nhưng có triều đại riêng.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6156,7 +6156,7 @@ window.QUESTIONS = [
       "D. Hệ dây thắt nút nhiều màu sắc dùng để thay thế hoàn toàn cho ký tự viết trên giấy"
     ],
     "correctIndex": 1,
-    "explain": "Chữ Maya là hệ thống chữ viết hoàn chỉnh nhất châu Mỹ cổ đại, kết hợp ký hiệu biểu ý với ký hiệu ghi âm tiết (khoảng 800 ký tự). Người Maya khắc chữ lên bia đá, đền đài và chép sách lịch pháp, thiên văn trên giấy làm từ vỏ cây sung (giấy amate) gấp thành tập gọi là Codex.",
+    "explain": "Chữ Maya là hệ chữ hoàn chỉnh nhất châu Mỹ cổ đại, kết hợp ký hiệu biểu ý và biểu âm (khoảng 800 ký tự), được khắc trên bia đá và chép vào sách gấp làm từ vỏ cây (Codex).",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6170,7 +6170,7 @@ window.QUESTIONS = [
       "D. Xây dựng lý thuyết hình học không gian theo phương pháp tiên đề và chứng minh định lý tam giác"
     ],
     "correctIndex": 2,
-    "explain": "Bên cạnh hệ đếm vị trí cơ số 20, người Maya là một trong những nền văn minh hiếm hoi trên thế giới phát minh độc lập ra số 0 (biểu diễn bằng hình vỏ sò), cho phép họ thực hiện các phép tính thiên văn và thời gian lên tới hàng triệu ngày chỉ bằng 3 ký hiệu cơ bản.",
+    "explain": "Người Maya đạt kỳ tích toán học khi phát minh độc lập ra số 0 (ký hiệu hình vỏ sò), dùng hệ cơ số 20 với dấu chấm (= 1) và gạch ngang (= 5) để tính toán thiên văn cực kỳ chuẩn xác.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6184,7 +6184,7 @@ window.QUESTIONS = [
       "D. Lịch mặt trăng 354 ngày (12 tháng không nhuận) và lịch sao Kim 584 ngày dùng cho nghi lễ"
     ],
     "correctIndex": 2,
-    "explain": "Người Maya kết hợp đồng thời lịch dân sự mặt trời Haab' (365 ngày, gồm 18 tháng 20 ngày và 5 ngày dư Wayeb') với lịch thiêng Tzolk'in (260 ngày, tổ hợp từ 13 số và 20 tên ngày); hai lịch này trùng khớp điểm khởi đầu trở lại sau đúng 52 năm Haab'.",
+    "explain": "Lịch pháp Maya vận hành song song lịch mặt trời Haab' (365 ngày) và lịch nghi lễ Tzolk'in (260 ngày); hai chu kỳ này khớp lại điểm khởi đầu sau đúng 52 năm, tạo thành \"Vòng lịch\".",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6198,7 +6198,7 @@ window.QUESTIONS = [
       "D. Xây dựng hoàn toàn bằng đá hoa cương vận chuyển từ dãy núi Andes mà không cần đặt nền móng"
     ],
     "correctIndex": 2,
-    "explain": "Đền Kukulcán tại Chichén Itzá có 4 cầu thang mỗi bên 91 bậc cộng với bệ đền trên đỉnh thành tổng cộng 365 bậc, tương ứng số ngày trong năm mặt trời Haab'. Vào hoàng hôn các ngày xuân phân và thu phân, ánh nắng chiếu qua các góc bậc tháp tạo ảo giác thân rắn lông vũ trườn xuống chân tháp.",
+    "explain": "Kim tự tháp El Castillo ở Chichén Itzá có tổng 365 bậc ứng với số ngày trong năm, và vào hoàng hôn xuân phân, thu phân, ánh nắng chiếu tạo ảo giác thần rắn Kukulcán trườn xuống chân tháp.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6212,7 +6212,7 @@ window.QUESTIONS = [
       "D. Trên đỉnh núi đá cao hơn 2.400 m thuộc dãy Andes ở Peru"
     ],
     "correctIndex": 0,
-    "explain": "Theo truyền thuyết, người Mexica (Aztec) dừng chân lập kinh đô Tenochtitlan năm 1325 trên một hòn đảo giữa hồ nước mặn – ngọt Texcoco (thung lũng Mexico) khi thấy chim đại bàng đậu trên cây xương rồng ngậm rắn. Thành phố nối với bờ bằng các con đường đắp cao, nay là trung tâm thủ đô Mexico City.",
+    "explain": "Năm 1325, người Aztec dừng chân lập kinh đô Tenochtitlan ngay trên một hòn đảo giữa hồ Texcoco trong thung lũng Mexico, nối với bờ bằng các con đường đắp cao; nay nơi đây là Mexico City.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6226,7 +6226,7 @@ window.QUESTIONS = [
       "D. Hệ thống kênh ngầm qanat dẫn nước ngầm sa mạc xuyên qua núi đá"
     ],
     "correctIndex": 0,
-    "explain": "Người Aztec đóng cọc gỗ và đan phên dưới vùng nước nông của hồ Texcoco, đổ lớp bùn hồ màu mỡ và trồng cây liễu xung quanh giữ đất để tạo nên các 'vườn nổi' Chinampa. Mô hình này giữ ẩm tự nhiên và cho phép thu hoạch nhiều vụ ngô, đậu, bí, ớt trong năm.",
+    "explain": "Để nuôi hàng trăm nghìn dân vùng đầm hồ Tenochtitlan, người Aztec sáng tạo hệ thống \"vườn nổi\" Chinampa đắp từ bùn hồ màu mỡ, cho thu hoạch nhiều vụ ngô, đậu, bí mỗi năm.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6240,7 +6240,7 @@ window.QUESTIONS = [
       "D. Liên minh Thương mại của các thành bang Maya trên bán đảo Yucatán"
     ],
     "correctIndex": 1,
-    "explain": "Năm 1428, ba thành bang ven hồ Texcoco là Tenochtitlan, Texcoco và Tlacopan lập nên Liên minh Ba thành bang (trong đó Tenochtitlan dần giữ vai trò chủ đạo), chinh phục và thu cống nạp lương thực, hàng thủ công, tù binh từ hàng trăm thị trấn chư hầu.",
+    "explain": "Từ năm 1428, ba thành bang Tenochtitlan, Texcoco và Tlacopan lập nên Liên minh Ba thành bang (Triple Alliance), đưa Đế chế Aztec vươn lên chinh phục và thu cống nạp khắp miền Trung Mexico.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6254,7 +6254,7 @@ window.QUESTIONS = [
       "D. Bản gia phả khắc nổi ghi đầy đủ tên tuổi và chiến công của 12 đời hoàng đế thành Tenochtitlan"
     ],
     "correctIndex": 0,
-    "explain": "Đá Mặt Trời (đường kính khoảng 3,6 m, nặng gần 24 tấn) đặt hình tượng thần Mặt Trời (thường nhận diện là Tonatiuh) ở chính giữa, bao quanh bởi biểu tượng 4 'Mặt Trời' (4 kỷ nguyên vũ trụ đã bị hủy diệt trước đó) và vòng tròn 20 ký hiệu ngày trong lịch nghi lễ Aztec.",
+    "explain": "Khối đá bazan Đá Mặt Trời nặng gần 24 tấn của người Aztec khắc họa vũ trụ quan và lịch pháp với thần Mặt Trời ở tâm, bao quanh bởi 4 kỷ nguyên vũ trụ trước đó và vòng 20 ký hiệu ngày.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6268,7 +6268,7 @@ window.QUESTIONS = [
       "D. Thần Huitzilopochtli"
     ],
     "correctIndex": 3,
-    "explain": "Huitzilopochtli là vị thần bảo trợ tối cao của người Mexica (Aztec), được thờ tại đền lớn Templo Mayor ở trung tâm Tenochtitlan cùng với thần Mưa Tlaloc. Người Aztec tin rằng cần thường xuyên tiến hành nghi lễ hiến tế để duy trì sức mạnh của Mặt Trời và ngăn vũ trụ sụp đổ.",
+    "explain": "Thần Mặt Trời kiêm thần Chiến tranh Huitzilopochtli là vị thần bảo hộ tối cao của người Aztec, được thờ tại đền lớn Templo Mayor ở trung tâm kinh đô Tenochtitlan.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6282,7 +6282,7 @@ window.QUESTIONS = [
       "D. Hernán Cortés"
     ],
     "correctIndex": 3,
-    "explain": "Từ năm 1519 đến 1521, nhà chinh phục Tây Ban Nha Hernán Cortés đã tận dụng vũ khí sắt, súng đạn, ngựa chiến, dịch bệnh đậu mùa và đặc biệt là sự liên minh của các bộ tộc bản địa bất mãn với ách cống nạp của Aztec (như người Tlaxcala) để hạ thành Tenochtitlan.",
+    "explain": "Năm 1521, nhà chinh phục Tây Ban Nha Hernán Cortés đã hạ thành Tenochtitlan và lật đổ Đế chế Aztec nhờ ưu thế súng đạn, ngựa chiến, dịch đậu mùa và liên minh với các bộ tộc bản địa bất mãn.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6296,7 +6296,7 @@ window.QUESTIONS = [
       "D. Tenochtitlan"
     ],
     "correctIndex": 2,
-    "explain": "Từ thế kỷ XV, người Inca đã thống nhất một lãnh thổ rộng lớn kéo dài hơn 4.000 km dọc dãy Andes (từ Ecuador, Peru, Bolivia đến bắc Chile và tây bắc Argentina ngày nay) với trung tâm chính trị – tôn giáo đặt tại kinh đô Cuzco ở Peru.",
+    "explain": "Đế chế Inca (Tawantinsuyu) rộng lớn nhất châu Mỹ tiền Colombia trải dài hơn 4.000 km dọc dãy núi Andes với trung tâm chính trị – tôn giáo đặt tại kinh đô Cuzco (Peru ngày nay).",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6310,7 +6310,7 @@ window.QUESTIONS = [
       "D. Thần Mặt Trời Inti"
     ],
     "correctIndex": 3,
-    "explain": "Người Inca coi Sapa Inca là 'Con của Mặt Trời' – hậu duệ trực tiếp của thần Mặt Trời Inti, vị thần được tôn thờ trang trọng nhất tại ngôi đền dát vàng Coricancha ở kinh đô Cuzco, qua đó củng cố tính thiêng liêng tuyệt đối cho quyền lực hoàng đế.",
+    "explain": "Hoàng đế tối cao Sapa Inca được tôn sùng là \"Con của Mặt Trời\" — hiện thân của thần Mặt Trời Inti thờ tại đền dát vàng Coricancha, qua đó khẳng định quyền lực thiêng liêng tuyệt đối.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6324,7 +6324,7 @@ window.QUESTIONS = [
       "D. Dùng làm bùa hộ mệnh trừ tà và phù hiệu phân biệt đẳng cấp đeo trên áo giáp chiến binh"
     ],
     "correctIndex": 2,
-    "explain": "Quipu gồm một dây chính gắn nhiều dây nhánh bằng sợi bông hoặc len lạc đà với màu sắc, vị trí và kiểu nút thắt khác nhau. Các viên quan chuyên trách (quipucamayoc) dùng Quipu để ghi chép chính xác số liệu dân số, nghĩa vụ lao dịch (mit'a), kho lương thực và quân đội trên toàn đế chế.",
+    "explain": "Không dùng chữ viết ghi âm, bộ máy hành chính Inca sử dụng hệ thống dây thắt nút Quipu với màu sắc và kiểu nút đa dạng để lưu trữ chuẩn xác số liệu dân số, thuế khóa, kho lương và quân đội.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6338,7 +6338,7 @@ window.QUESTIONS = [
       "D. Đào hệ thống giếng sâu ở sa mạc cát và dùng sức gió quay bánh xe bơm nước"
     ],
     "correctIndex": 0,
-    "explain": "Ruộng bậc thang lát đá (andenes) của người Inca vừa chống xói mòn sườn dốc, vừa tạo các vi khí hậu khác nhau phù hợp với nhiều giống khoai tây, ngô và hạt diêm mạch (quinoa). Họ còn sáng tạo kỹ thuật sấy đông khoai tây (chuño) để bảo quản lương thực dự trữ trong nhiều năm.",
+    "explain": "Trên sườn núi Andes dốc hiểm trở, cư dân Inca xây dựng hệ thống ruộng bậc thang có tường đá chắn (andenes) kết hợp kênh tưới từ núi cao để chống xói mòn và trồng khoai tây, ngô, diêm mạch.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6352,7 +6352,7 @@ window.QUESTIONS = [
       "D. Hệ thống thương cảng nước sâu kết nối hàng trăm đội thuyền buồm ven biển"
     ],
     "correctIndex": 2,
-    "explain": "Mạng lưới đường đá Qhapaq Ñan dài khoảng 30.000–40.000 km xuyên qua núi cao, hẻm vực (bằng cầu treo bện từ sợi thực vật) và sa mạc, đi kèm các kho hậu cần (tambo) và đội chạy tiếp sức Chasqui cho phép chuyển mệnh lệnh hoàng đế hàng trăm kilômét chỉ trong một ngày.",
+    "explain": "Dù không có xe bánh hay ngựa, Đế chế Inca vẫn quản lý chặt lãnh thổ rộng lớn nhờ mạng đường đá Qhapaq Ñan dài 30.000–40.000 km với cầu treo dây bện, kho tiếp tế và đội chạy truyền tin Chasqui.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6366,7 +6366,7 @@ window.QUESTIONS = [
       "D. Đúc nguyên khối các cột đá nhân tạo bằng hỗn hợp cát, vôi và tro núi lửa"
     ],
     "correctIndex": 2,
-    "explain": "Kiến trúc đá Inca tại Machu Picchu và Cuzco áp dụng kỹ thuật đẽo gọt đá ghép khít không vữa (ashlar masonry) tinh xảo đến mức không thể lách lưỡi dao qua khe hở; các khối đá lồng khớp nhẹ khi rung chấn giúp công trình đứng vững qua nhiều trận động đất suốt hàng thế kỷ.",
+    "explain": "Thành cổ Machu Picchu (thế kỷ XV) thể hiện đỉnh cao kỹ thuật đá Inca: các khối đá khổng lồ được đẽo gọt và ghép khít tuyệt đối không cần vữa, giúp công trình đứng vững qua nhiều trận động đất.",
     "chapter": "a_rap_chau_my"
   },
   {
@@ -6379,7 +6379,7 @@ window.QUESTIONS = [
       "Có lượng mưa gió mùa tương đối dồi dào, đất đai màu mỡ và nằm trên tuyến giao thương biển Đỏ – Ấn Độ Dương"
     ],
     "correctIndex": 3,
-    "explain": "Vùng Tây Nam bán đảo Ả Rập (Yemen cổ đại, được người La Mã gọi là 'Ả Rập phồn vinh') có khí hậu ẩm ướt hơn phần sa mạc nội địa, cho phép trồng trọt, xây đập thủy lợi và buôn bán hương liệu, gia vị dọc tuyến hàng hải nối Ấn Độ Dương với Địa Trung Hải.",
+    "explain": "Khác với nội địa sa mạc khô cằn, Tây Nam Ả Rập (Yemen cổ đại) có mưa gió mùa dồi dào, đất màu mỡ và nằm trên tuyến biển Đỏ – Ấn Độ Dương nên sớm phát triển nông nghiệp, buôn bán.",
     "id": 456,
     "chapter": "a_rap_chau_my"
   },
@@ -6393,7 +6393,7 @@ window.QUESTIONS = [
       "Thành phố của Sa mạc"
     ],
     "correctIndex": 0,
-    "explain": "Khi chuyển từ Mecca đến Yathrib năm 622, Muhammad đã xây dựng cộng đồng tín đồ Hồi giáo đầu tiên (Umma) có tổ chức chính trị - tôn giáo chặt chẽ tại đây. Tên gọi Medinat al-Nabi ('Thành phố của Nhà tiên tri') tôn vinh vai trò lịch sử ấy và biến Medina thành thánh địa lớn thứ hai của đạo Hồi.",
+    "explain": "Sau cuộc Thiên di năm 622, ốc đảo Yathrib được đổi tên thành Medinat al-Nabi (gọi tắt là Medina), nghĩa là \"Thành phố của Nhà tiên tri\", trở thành thánh địa lớn thứ hai của đạo Hồi.",
     "id": 457,
     "chapter": "a_rap_chau_my"
   },
@@ -6421,7 +6421,7 @@ window.QUESTIONS = [
       "Tiếng Hy Lạp cổ, truyền đạt trực tiếp qua các triết gia vùng Alexandria"
     ],
     "correctIndex": 1,
-    "explain": "Tín đồ Hồi giáo tin rằng Kinh Koran là lời phán truyền nguyên vẹn của Allah do thiên thần Gabriel mặc khải cho Muhammad trong hơn hai thập kỷ. Chính yêu cầu giữ nguyên ngôn ngữ Ả Rập của Kinh Koran đã giúp tiếng Ả Rập trở thành ngôn ngữ văn hóa chung trên toàn đế quốc.",
+    "explain": "Tín đồ Hồi giáo tin Kinh Koran là lời mặc khải của Thượng đế Allah qua thiên thần Gabriel bằng tiếng Ả Rập cổ điển; yêu cầu giữ nguyên bản ngôn ngữ này đã giúp tiếng Ả Rập lan rộng toàn đế quốc.",
     "id": 459,
     "chapter": "a_rap_chau_my"
   },
@@ -6449,7 +6449,7 @@ window.QUESTIONS = [
       "Năm lần mỗi ngày vào các khung giờ quy định, hướng mặt về phía đền Kaaba tại Mecca"
     ],
     "correctIndex": 3,
-    "explain": "Bổn phận Salat đòi hỏi tín đồ thực hiện nghi thức tẩy rửa rồi cầu nguyện 5 lần mỗi ngày (bình minh, trưa, chiều, hoàng hôn và tối) theo hướng Qibla về đền Kaaba. Riêng buổi cầu nguyện trưa thứ Sáu thường được tổ chức tập trung tại Thánh đường.",
+    "explain": "Bổn phận Salat quy định tín đồ sau khi tẩy rửa phải cầu nguyện 5 lần mỗi ngày theo khung giờ cố định và luôn hướng mặt về đền Kaaba ở Mecca (hướng Qibla).",
     "id": 461,
     "chapter": "a_rap_chau_my"
   },
@@ -6477,7 +6477,7 @@ window.QUESTIONS = [
       "Phải học thuộc lòng ít nhất một bộ sử biên niên về các vị Caliph"
     ],
     "correctIndex": 0,
-    "explain": "Cuộc hành hương Hajj diễn ra vào tháng cuối của lịch Hồi giáo, quy tụ tín đồ từ khắp các châu lục về Mecca trong trang phục trắng giản dị bình đẳng. Đây là dịp củng cố mạnh mẽ ý thức thống nhất tôn giáo và giao lưu văn hóa của thế giới Hồi giáo.",
+    "explain": "Nghĩa vụ Hajj yêu cầu mỗi tín đồ Hồi giáo có đủ sức khỏe và tài chính phải hành hương về thánh địa Mecca ít nhất một lần trong đời, củng cố tinh thần bình đẳng và đoàn kết cộng đồng.",
     "id": 463,
     "chapter": "a_rap_chau_my"
   },
@@ -6491,7 +6491,7 @@ window.QUESTIONS = [
       "Kinh Talmud"
     ],
     "correctIndex": 0,
-    "explain": "Khi các tình huống đời sống xã hội không được quy định trực tiếp trong Kinh Koran, các học giả luật Hồi giáo tra cứu Kinh Hadith — tập hợp các ghi chép về lời nói và cách ứng xử của Muhammad — để xây dựng hệ thống luật Sharia toàn diện.",
+    "explain": "Bên cạnh Kinh Koran, Kinh Hadith (cùng truyền thống Sunna) ghi chép lời dạy và cách ứng xử mẫu mực của tiên tri Muhammad là nguồn pháp lý quan trọng thứ hai tạo nên Luật Hồi giáo Sharia.",
     "id": 464,
     "chapter": "a_rap_chau_my"
   },
@@ -6519,7 +6519,7 @@ window.QUESTIONS = [
       "Trận Hastings"
     ],
     "correctIndex": 2,
-    "explain": "Năm 732, tướng Charles Martel của vương quốc Frank đã đánh bại đạo quân Ả Rập - Berber tại trận Poitiers (miền Trung nước Pháp ngày nay). Trận đánh này ngăn chặn sự bành trướng tiếp tục của đạo Hồi lên Bắc Âu nhưng người Ả Rập vẫn duy trì nền văn minh rực rỡ tại Tây Ban Nha suốt nhiều thế kỷ.",
+    "explain": "Năm 732, tướng Charles Martel của vương quốc Frank đánh bại quân Ả Rập tại trận Poitiers (Tours), chặn đà tiến của Hồi giáo vào sâu Tây Âu dù người Ả Rập vẫn giữ vùng Tây Ban Nha nhiều thế kỷ.",
     "id": 466,
     "chapter": "a_rap_chau_my"
   },
@@ -6533,7 +6533,7 @@ window.QUESTIONS = [
       "Caliph Saladin"
     ],
     "correctIndex": 0,
-    "explain": "Dưới thời Caliph Harun al-Rashid, Baghdad trở thành đô thị giàu có và tráng lệ bậc nhất thế giới trung đại, nơi quy tụ thương nhân, thi sĩ và học giả từ Á sang Âu. Hình ảnh triều đình phồn hoa của ông đi vào nhiều câu chuyện trong tập Nghìn lẻ một đêm.",
+    "explain": "Dưới triều Caliph Harun al-Rashid (786–809), kinh đô Baghdad đạt đỉnh cao thịnh vượng kinh tế, ngoại giao và học thuật, đi vào huyền thoại qua nhiều câu chuyện trong \"Nghìn lẻ một đêm\".",
     "id": 467,
     "chapter": "a_rap_chau_my"
   },
@@ -6547,7 +6547,7 @@ window.QUESTIONS = [
       "Hải quân Đế quốc Byzantium từ Constantinople"
     ],
     "correctIndex": 2,
-    "explain": "Năm 1258, đội quân Mông Cổ của Húc Liệt Ngột đánh chiếm và hủy diệt Baghdad, chấm dứt hơn 5 thế kỷ tồn tại của vương triều Abbasid. Biến cố này đánh dấu sự kết thúc thời kỳ Hoàng kim rực rỡ của trung tâm văn minh Ả Rập ở vùng Lưỡng Hà.",
+    "explain": "Năm 1258, quân đội Mông Cổ do Húc Liệt Ngột (Hulagu Khan) chỉ huy đánh chiếm và tàn phá Baghdad cùng Nhà Thông thái, chấm dứt vương triều Abbasid và thời kỳ Hoàng kim Ả Rập ở Iraq.",
     "id": 468,
     "chapter": "a_rap_chau_my"
   },
@@ -6561,7 +6561,7 @@ window.QUESTIONS = [
       "Trạm kiểm dịch hàng hải chỉ phục vụ riêng cho gia đình hoàng tộc"
     ],
     "correctIndex": 1,
-    "explain": "Các bệnh viện Bimaristan ở thế giới Ả Rập thời Abbasid được tổ chức rất khoa học với các khoa riêng cho nội khoa, ngoại khoa, nhãn khoa và tâm thần, phục vụ miễn phí cho mọi tầng lớp không phân biệt tôn giáo. Bác sĩ muốn hành nghề phải vượt qua kỳ sát hạch y khoa nghiêm ngặt.",
+    "explain": "Văn minh Ả Rập tiên phong xây dựng hệ thống bệnh viện công cộng Bimaristan phân chia chuyên khoa rõ ràng, chữa bệnh miễn phí, giảng dạy lâm sàng và tổ chức sát hạch cấp chứng chỉ bác sĩ.",
     "id": 469,
     "chapter": "a_rap_chau_my"
   },
@@ -6575,7 +6575,7 @@ window.QUESTIONS = [
       "Thước đo tinh tú (Astrolabe)"
     ],
     "correctIndex": 3,
-    "explain": "Kế thừa ý tưởng từ Hy Lạp cổ đại, các nhà thiên văn Ả Rập đã cải tiến Astrolabe thành một thiết bị tính toán thiên văn tinh xảo phục vụ xác định giờ cầu nguyện, phương hướng Mecca và định hướng tàu thuyền. Dụng cụ này sau đó truyền sang châu Âu và góp phần đắc lực cho các cuộc phát kiến địa lí.",
+    "explain": "Các nhà thiên văn Ả Rập hoàn thiện thước đo tinh tú (Astrolabe) để đo độ cao thiên thể, tính giờ, tìm hướng Mecca và định vị tàu thuyền, sau này hỗ trợ đắc lực cho phát kiến địa lí.",
     "id": 470,
     "chapter": "a_rap_chau_my"
   },
@@ -6589,7 +6589,7 @@ window.QUESTIONS = [
       "Xây dựng hình học phi Euclid và sáng tác tập truyện Nghìn lẻ một đêm"
     ],
     "correctIndex": 2,
-    "explain": "Omar Khayyam là bậc thầy toàn tài: trong toán học ông hệ thống hóa cách giải phương trình bậc ba bằng giao điểm các đường conic và hiệu chỉnh bộ lịch Jalali có độ chính xác cao; trong văn học ông lưu danh hậu thế qua những bài thơ tứ tuyệt Rubaiyat sâu sắc triết lý nhân sinh.",
+    "explain": "Nhà bác học Ba Tư Omar Khayyam vừa giải phương trình bậc ba bằng hình học và cải cách bộ lịch Jalali rất chuẩn xác, vừa lưu danh văn đàn với tập thơ tứ tuyệt \"Rubaiyat\" giàu triết lý.",
     "id": 471,
     "chapter": "a_rap_chau_my"
   },
@@ -6603,7 +6603,7 @@ window.QUESTIONS = [
       "Ibn Battuta"
     ],
     "correctIndex": 3,
-    "explain": "Ibn Battuta (1304–1369) đi xa gấp khoảng ba lần hành trình của Marco Polo, vượt qua gần như toàn bộ thế giới Hồi giáo và các vùng lân cận. Tác phẩm du ký Rihla của ông cung cấp nguồn tư liệu lịch sử, địa lý và văn hóa đặc biệt quý giá về thế kỷ XIV.",
+    "explain": "Nhà lữ hành Maroc thế kỷ XIV Ibn Battuta đã đi gần 30 năm qua hơn 117.000 km từ Bắc Phi tới Trung Quốc; tập du ký \"Rihla\" của ông là nguồn tư liệu lịch sử – địa lý vô giá.",
     "id": 472,
     "chapter": "a_rap_chau_my"
   },
@@ -6617,7 +6617,7 @@ window.QUESTIONS = [
       "Ibn Khaldun"
     ],
     "correctIndex": 3,
-    "explain": "Ibn Khaldun (1332–1406) đã vượt ra khỏi lối chép sử biên niên đơn thuần để nghiên cứu tác động của điều kiện địa lý, kinh tế, lao động và tính cố kết cộng đồng (Asabiyyah) đối với sự phát triển của xã hội loài người trong tác phẩm Muqaddimah.",
+    "explain": "Trong bộ \"Muqaddimah\", sử gia Ả Rập thế kỷ XIV Ibn Khaldun vượt qua lối chép biên niên để phân tích quy luật hưng thịnh, suy vong của các nền văn minh, đặt nền móng cho xã hội học.",
     "id": 473,
     "chapter": "a_rap_chau_my"
   },
@@ -6631,7 +6631,7 @@ window.QUESTIONS = [
       "Kịch câm tôn giáo bằng tiếng Hy Lạp"
     ],
     "correctIndex": 0,
-    "explain": "Trong xã hội bộ lạc tiền Hồi giáo, thơ ca giữ vị trí văn hóa tối thượng, phản ánh đời sống sa mạc, tinh thần hào hiệp và tình yêu tự do. Tập Mu'allaqat (những bài thơ được treo trang trọng tại đền Kaaba) là đỉnh cao của văn học Ả Rập giai đoạn này.",
+    "explain": "Trong xã hội bộ lạc Ả Rập tiền Hồi giáo, thơ ca truyền miệng giữ vị trí văn hóa tối thượng; các tuyệt tác tập \"Thất huyền thi\" (Mu'allaqat) từng được thêu chữ vàng treo ở đền Kaaba.",
     "id": 474,
     "chapter": "a_rap_chau_my"
   },
@@ -6645,7 +6645,7 @@ window.QUESTIONS = [
       "Là những học viện đào tạo tôn giáo, luật học, toán học, thiên văn và y học danh tiếng, nằm trong số các trường đại học lâu đời nhất thế giới"
     ],
     "correctIndex": 3,
-    "explain": "Hệ thống Madrasa cùng các thư viện công cộng ở thế giới Hồi giáo thúc đẩy mạnh mẽ phong trào học thuật và cấp chứng chỉ giảng dạy (Ijazah). Đại học Al-Qarawiyyin ở Maroc và Al-Azhar ở Ai Cập vẫn duy trì hoạt động liên tục cho đến ngày nay.",
+    "explain": "Các học viện Madrasa như Al-Qarawiyyin (859, Maroc) và Al-Azhar (thế kỷ X, Cairo) là những trung tâm đào tạo tôn giáo, luật, toán, y học danh tiếng, thuộc nhóm đại học lâu đời nhất thế giới.",
     "id": 475,
     "chapter": "a_rap_chau_my"
   },
@@ -6673,7 +6673,7 @@ window.QUESTIONS = [
       "Qua tuyến đường biển vòng quanh cực Nam châu Phi từ thế kỷ X"
     ],
     "correctIndex": 1,
-    "explain": "Tại Toledo (Tây Ban Nha) và Sicily (Nam Italia), các học giả Kitô giáo, Do Thái và Hồi giáo đã dịch hàng trăm công trình tiếng Ả Rập sang tiếng Latinh vào thế kỷ XII–XIII. Nguồn tri thức này góp phần khơi dậy sự phục hưng học thuật và hình thành các trường đại học Tây Âu.",
+    "explain": "Tri thức Hy Lạp và Ả Rập truyền mạnh sang Tây Âu qua trung tâm dịch thuật Toledo (Tây Ban Nha), đảo Sicily (Nam Italia) và giao lưu Địa Trung Hải, góp phần khơi dậy học thuật châu Âu.",
     "id": 477,
     "chapter": "a_rap_chau_my"
   },
@@ -6687,7 +6687,7 @@ window.QUESTIONS = [
       "Hình thức trao đổi hiện vật trực tiếp cấm sử dụng mọi loại chứng từ viết tay"
     ],
     "correctIndex": 2,
-    "explain": "Từ 'sakk' trong tiếng Ả Rập chỉ tờ giấy cam kết chi trả tiền tại một thành phố khác của hệ thống ngân hàng - thương hội thời Abbasid. Công cụ này giúp giảm rủi ro cướp bóc trên các tuyến đường thương mại xuyên lục địa và sau đó du nhập vào hệ thống ngân hàng châu Âu.",
+    "explain": "Thương nhân Ả Rập thời Abbasid sáng tạo phiếu thanh toán \"Sakk\" (nguồn gốc từ \"cheque/check\") để rút tiền ở thành phố khác, giúp buôn bán đường dài an toàn mà không mang nhiều vàng bạc.",
     "id": 478,
     "chapter": "a_rap_chau_my"
   },
@@ -6701,7 +6701,7 @@ window.QUESTIONS = [
       "Đi qua cầu đất liền nối vùng Siberia với Alaska (nay là eo biển Bering)"
     ],
     "correctIndex": 3,
-    "explain": "Trong thời kỳ Băng hà cuối cùng khi mực nước biển hạ thấp, một dải đất rộng lớn (Beringia) nối liền Đông Bắc Á với Tây Bắc châu Mỹ. Các nhóm thợ săn - hái lượm từ châu Á đã đi qua vùng đất này rồi dần phân tán xuống khắp Bắc, Trung và Nam Mỹ.",
+    "explain": "Cuối thời Băng hà khi mực nước biển rút thấp, tổ tiên cư dân bản địa châu Mỹ đã di cư từ châu Á sang qua cầu đất liền nối Siberia với Alaska (nay là eo biển Bering) rồi tỏa đi khắp châu lục.",
     "id": 479,
     "chapter": "a_rap_chau_my"
   },
@@ -6715,7 +6715,7 @@ window.QUESTIONS = [
       "Các nền văn minh châu Mỹ sớm chế tạo công cụ cày sắt và dùng ngựa chiến từ thiên niên kỷ III TCN"
     ],
     "correctIndex": 1,
-    "explain": "Phát triển tương đối độc lập với Cựu Thế giới, cư dân châu Mỹ cổ đại đã thuần hóa nhiều giống cây trồng quý giá làm thay đổi nông nghiệp toàn cầu như ngô, khoai tây, cà chua, ca cao. Dù không có đại gia súc kéo cày hay xe có bánh (chỉ có lạc đà không bướu llama ở Andes), họ vẫn kiến tạo những đô thị và công trình đồ sộ.",
+    "explain": "Phát triển độc lập với Cựu Thế giới, cư dân châu Mỹ trồng ngô, khoai tây, đậu, bí; họ không có trâu, bò, ngựa kéo cày hay xe bánh (chỉ có lạc đà llama ở Andes) nhưng vẫn dựng đô thị lớn.",
     "id": 480,
     "chapter": "a_rap_chau_my"
   },
@@ -6729,7 +6729,7 @@ window.QUESTIONS = [
       "Văn minh Nazca"
     ],
     "correctIndex": 1,
-    "explain": "Văn minh Olmec tại vùng đất thấp ven vịnh Mexico đã đặt nền móng cho nhiều yếu tố văn hóa chung của khu vực Trung Mỹ (Mesoamerica) sau này như kiến trúc gò đền kim tự tháp, trò chơi bóng nghi lễ, lịch pháp sơ khai và nghệ thuật điêu khắc đá lớn.",
+    "explain": "Văn minh Olmec ven vịnh Mexico (1200–400 TCN), nổi tiếng với những tượng đầu người bằng đá bazan khổng lồ, được xem là \"nền văn minh mẹ\" đặt nền cho lịch pháp, kim tự tháp và văn hóa Trung Mỹ.",
     "id": 481,
     "chapter": "a_rap_chau_my"
   },
@@ -6743,7 +6743,7 @@ window.QUESTIONS = [
       "Tikal, Palenque và Copán"
     ],
     "correctIndex": 3,
-    "explain": "Tikal (Guatemala), Palenque (Mexico) và Copán (Honduras) là những thành bang hùng mạnh nhất của văn minh Maya thời Cổ điển với hàng loạt kim tự tháp bậc thang, cung điện và bia khắc lịch tinh xảo. Sau thế kỷ IX, trọng tâm văn minh Maya chuyển lên phía Bắc bán đảo Yucatán với Chichén Itzá và Uxmal.",
+    "explain": "Thời Cổ điển (thế kỷ III–IX SCN), văn minh Maya đạt đỉnh cao kiến trúc, chữ viết và thiên văn tại các thành bang vùng đất thấp phía Nam như Tikal, Palenque và Copán trước khi dịch lên Yucatán.",
     "id": 482,
     "chapter": "a_rap_chau_my"
   },
@@ -6757,7 +6757,7 @@ window.QUESTIONS = [
       "Các cuốn sách bị chôn vùi hoàn toàn dưới đáy hồ Texcoco sau trận động đất"
     ],
     "correctIndex": 2,
-    "explain": "Người Maya tạo ra hàng nghìn cuốn sách vỏ cây ghi chép sâu rộng về lịch sử, toán học và thiên văn. Tuy nhiên, trong quá trình xâm lược và cưỡng bức cải đạo ở thế kỷ XVI (điển hình là cuộc đốt sách năm 1562 do giám mục Diego de Landa ra lệnh), gần như toàn bộ di sản thư tịch này bị hủy diệt, chỉ còn 4 bản chính thống tồn tại.",
+    "explain": "Hàng nghìn cuốn sách vỏ cây (Codex) quý giá của người Maya đã bị giáo sĩ và thực dân Tây Ban Nha đốt hủy ở thế kỷ XVI vì coi là dị giáo (như vụ năm 1562), khiến nay chỉ còn sót lại 4 bản.",
     "id": 483,
     "chapter": "a_rap_chau_my"
   },
@@ -6771,7 +6771,7 @@ window.QUESTIONS = [
       "Các nút thắt màu sắc khác nhau buộc dọc theo sợi dây len"
     ],
     "correctIndex": 1,
-    "explain": "Hệ thống ký hiệu toán học của người Maya cực kỳ đơn giản mà hiệu quả: dấu chấm là 1, thanh ngang là 5 và hình vỏ sò là số 0, xếp chồng theo cột dọc theo lũy thừa cơ số 20. Nhờ đó họ thực hiện được các phép tính thiên văn với con số lên tới hàng triệu.",
+    "explain": "Hệ đếm vị trí cơ số 20 của người Maya biểu diễn mọi con số cực kỳ gọn bằng ba ký hiệu xếp chồng theo cột dọc: dấu chấm là 1, gạch ngang là 5 và hình vỏ sò là số 0.",
     "id": 484,
     "chapter": "a_rap_chau_my"
   },
@@ -6785,7 +6785,7 @@ window.QUESTIONS = [
       "Sao Kim (Venus)"
     ],
     "correctIndex": 3,
-    "explain": "Trong bản thảo Dresden Codex, các nhà thiên văn Maya đã lập bảng chu kỳ giao hội của Sao Kim là 584 ngày (so với con số thực 583,92 ngày), đạt độ chính xác đáng kinh ngạc chỉ sai lệch khoảng 1 ngày sau 500 năm mà không cần kính thiên văn.",
+    "explain": "Không cần kính thiên văn, các nhà thiên văn Maya đã lập bảng chu kỳ giao hội của Sao Kim trong Dresden Codex là 584 ngày (thực tế 583,92 ngày), sai số chỉ khoảng 1 ngày sau 500 năm.",
     "id": 485,
     "chapter": "a_rap_chau_my"
   },
@@ -6799,7 +6799,7 @@ window.QUESTIONS = [
       "Gilgamesh"
     ],
     "correctIndex": 2,
-    "explain": "Popol Vuh ('Sách của Hội đồng') kể về hành trình các vị thần tạo ra loài người từ bột ngô và câu chuyện hai anh em anh hùng sinh đôi. Đây là nguồn tư liệu vô giá giúp hậu thế hiểu sâu về thế giới quan, tôn giáo và văn học của người Maya.",
+    "explain": "\"Popol Vuh\" (Sách của Hội đồng) của nhánh Maya Quiché ghi lại thần thoại sáng thế con người từ bột ngô và chuyện hai anh em anh hùng sinh đôi, là tư liệu vô giá về thế giới quan Maya.",
     "id": 486,
     "chapter": "a_rap_chau_my"
   },
@@ -6813,7 +6813,7 @@ window.QUESTIONS = [
       "Khai thác nguồn băng tuyết tan từ các đỉnh núi cao trên 5.000 mét"
     ],
     "correctIndex": 0,
-    "explain": "Người Maya phát triển mô hình canh tác Milpa trồng xen canh ngô, đậu và bí nhằm giữ độ phì nhiêu cho đất. Ở miền Bắc Yucatán khô hạn, các hố sụt đá vôi Cenote vừa là nguồn nước sinh hoạt sống còn vừa là địa điểm tổ chức nghi lễ tôn giáo linh thiêng.",
+    "explain": "Trên bán đảo Yucatán chủ yếu là đá vôi ít sông mặt đất, người Maya trồng xen canh ngô – đậu – bí theo lối Milpa và khai thác nguồn nước ngầm từ các hố sụt tự nhiên Cenote để sinh hoạt, hành lễ.",
     "id": 487,
     "chapter": "a_rap_chau_my"
   },
@@ -6827,7 +6827,7 @@ window.QUESTIONS = [
       "Bệnh dịch hạch bùng phát do thương nhân châu Âu mang tới vào thế kỷ IX"
     ],
     "correctIndex": 2,
-    "explain": "Các nghiên cứu khí hậu cổ đại và khảo cổ học chỉ ra rằng không có một nguyên nhân đơn lẻ nào, mà chính chu kỳ hạn hán khắc nghiệt cộng hưởng với sự khai thác cạn kiệt môi trường rừng, mất mùa và xung đột nội bộ giữa các vương quốc Maya đã làm sụp đổ hệ thống thành bang thời Cổ điển.",
+    "explain": "Sự bỏ hoang hàng loạt các thành bang Maya vùng đất thấp cuối thế kỷ IX không do một nguyên nhân đơn lẻ, mà do hạn hán kéo dài cộng hưởng với phá rừng, cạn kiệt đất, áp lực dân số và chiến tranh.",
     "id": 488,
     "chapter": "a_rap_chau_my"
   },
@@ -6841,7 +6841,7 @@ window.QUESTIONS = [
       "Một con rồng đá nổi lên giữa dòng sông lớn vào ngày xuân phân"
     ],
     "correctIndex": 0,
-    "explain": "Sau nhiều thập kỷ du cư tìm đất định cư ở thung lũng Mexico, người Aztec tin rằng họ đã thấy điềm báo thiêng đại bàng ngậm rắn đậu trên xương rồng ở một hòn đảo nhỏ đầm lầy giữa hồ Texcoco. Từ đó họ xây dựng nên đô thị Tenochtitlan huy hoàng.",
+    "explain": "Theo truyền thuyết Aztec, họ dừng chân lập kinh đô Tenochtitlan (1325) trên đảo hồ Texcoco khi thấy điềm báo thiêng của thần Huitzilopochtli: đại bàng đậu trên cây xương rồng ngậm rắn.",
     "id": 489,
     "chapter": "a_rap_chau_my"
   },
@@ -6855,7 +6855,7 @@ window.QUESTIONS = [
       "Hoàn toàn nằm trên đỉnh núi đá cao trên 3.500 mét và không có đường bộ dẫn vào"
     ],
     "correctIndex": 1,
-    "explain": "Tenochtitlan được quy hoạch đối xứng khoa học với bốn khu lớn hội tụ về trung tâm tôn giáo Templo Mayor. Hệ thống đê điều ngăn nước mặn hồ Texcoco, cầu dẫn nước ngọt Chapultepec và kênh đào sạch sẽ khiến người châu Âu ví thành phố như một 'Venice của Tân Thế giới'.",
+    "explain": "Tenochtitlan gây kinh ngạc với quy mô khoảng 200.000 dân, nối bờ bằng đường đắp cao có cầu rút, bên trong có kênh đào, đê ngăn mặn, ống dẫn nước ngọt và khu đền Templo Mayor đối xứng.",
     "id": 490,
     "chapter": "a_rap_chau_my"
   },
@@ -6869,7 +6869,7 @@ window.QUESTIONS = [
       "Đưa toàn bộ trẻ em sang đào tạo tại các thành bang Maya ở phía Nam"
     ],
     "correctIndex": 2,
-    "explain": "Đế chế Aztec là một trong số ít nhà nước cổ - trung đại ban hành giáo dục phổ cập bắt buộc. Trường Calmecac đào tạo quý tộc và nhân tài về luật pháp, lịch sử, thiên văn, nghi lễ, trong khi trường Telpochcalli rèn luyện kỹ năng quân sự, nghề nghiệp và đạo đức công dân cho con em bình dân.",
+    "explain": "Dựa trên công xã Calpulli, Đế chế Aztec sớm áp dụng giáo dục bắt buộc cho mọi trẻ em nam nữ qua trường Calmecac (đào tạo quý tộc, trí thức) và Telpochcalli (đào tạo nghề nghiệp, quân sự).",
     "id": 491,
     "chapter": "a_rap_chau_my"
   },
@@ -6883,7 +6883,7 @@ window.QUESTIONS = [
       "Hạt ca cao và các tấm vải bông dệt theo kích thước tiêu chuẩn"
     ],
     "correctIndex": 3,
-    "explain": "Dù không đúc tiền kim loại như Cựu Thế giới, nền thương mại Aztec vận hành rất sôi động và chặt chẽ dưới sự giám sát của quan tòa chợ. Hạt ca cao dùng để thanh toán các món hàng nhỏ, còn các tấm vải bông (quachtli) dùng cho giao dịch giá trị lớn.",
+    "explain": "Dù không đúc tiền kim loại, chợ lớn Tlatelolco ở Tenochtitlan vẫn giao dịch rất sôi động nhờ dùng hạt ca cao làm vật ngang giá cho món hàng nhỏ và vải bông tiêu chuẩn cho giao dịch lớn.",
     "id": 492,
     "chapter": "a_rap_chau_my"
   },
@@ -6897,7 +6897,7 @@ window.QUESTIONS = [
       "Do bắt buộc phải tuân theo điều khoản hòa ước ký với Đế chế Inca"
     ],
     "correctIndex": 0,
-    "explain": "Theo thần thoại 'Năm Mặt Trời' của người Aztec, thế giới hiện tại là Mặt Trời thứ năm và luôn đứng trước nguy cơ sụp đổ. Vì thế họ xem việc hiến tế tù binh chiến tranh là bổn phận thiêng liêng nhằm trả nợ các vị thần và duy trì trật tự vũ trụ.",
+    "explain": "Theo thần thoại \"Năm Mặt Trời\", người Aztec tin rằng thần Mặt Trời cần được nuôi dưỡng bằng sinh lực và máu con người để tiếp tục vận hành, nên họ mở \"Chiến tranh hoa\" bắt tù binh hiến tế.",
     "id": 493,
     "chapter": "a_rap_chau_my"
   },
@@ -6911,7 +6911,7 @@ window.QUESTIONS = [
       "Thổi thủy tinh màu kích thước lớn để làm cửa sổ nhà thờ"
     ],
     "correctIndex": 0,
-    "explain": "Các nghệ nhân Aztec nổi tiếng với kỹ thuật đúc vàng sáp mất tinh vi và đặc biệt là nghề ghép lông vũ (amanteca) tạo nên áo choàng, khiên và mũ miện lộng lẫy cho hoàng đế và chiến binh. Những tác phẩm này từng khiến họa sĩ Phục hưng Albrecht Dürer hết lời thán phục khi chiêm ngưỡng tại châu Âu.",
+    "explain": "Tuy công cụ và vũ khí chủ yếu bằng gỗ, đá núi lửa obsidian, nghệ nhân Aztec lại đạt đỉnh cao tinh xảo về đúc vàng bạc, chạm ngọc bích và nghệ thuật ghép lông chim rực rỡ (như lông chim Quetzal).",
     "id": 494,
     "chapter": "a_rap_chau_my"
   },
@@ -6939,7 +6939,7 @@ window.QUESTIONS = [
       "Chế độ tô thuế bằng tiền vàng"
     ],
     "correctIndex": 1,
-    "explain": "Thông qua chế độ Mita, mỗi gia đình bình dân Inca đóng góp định kỳ một khoảng thời gian lao động công ích để xây dựng hạ tầng và canh tác ruộng đất nhà nước. Đổi lại, triều đình lưu trữ lương thực, vải vóc trong hàng nghìn kho dự trữ (Qullqa) để cứu trợ dân khi mất mùa, thiên tai.",
+    "explain": "Không dùng tiền tệ, Đế chế Inca vận hành kinh tế tập trung bằng chế độ lao dịch Mita: dân làm công ích xây hạ tầng, cày ruộng nhà nước, đổi lại triều đình tích trữ lương cứu trợ mất mùa.",
     "id": 496,
     "chapter": "a_rap_chau_my"
   },
@@ -6953,7 +6953,7 @@ window.QUESTIONS = [
       "Calpulli"
     ],
     "correctIndex": 0,
-    "explain": "Công xã Ayllu là tế bào bền vững nhất của xã hội Andes cổ đại, gắn kết cư dân bằng quan hệ huyết thống, đất đai chung và tín ngưỡng tổ tiên. Đế chế Inca đã khéo léo lồng ghép cấu trúc Ayllu truyền thống vào hệ thống quản lý hành chính trung ương.",
+    "explain": "Ayllu là đơn vị công xã huyết thống bền vững nhất vùng Andes, nơi cư dân tương trợ sản xuất trên ruộng đất chia làm ba phần rõ rệt: cho Thần Mặt Trời, cho Hoàng đế và cho cộng đồng tự nuôi sống.",
     "id": 497,
     "chapter": "a_rap_chau_my"
   },
@@ -6967,7 +6967,7 @@ window.QUESTIONS = [
       "Chụp X-quang chẩn đoán gãy xương"
     ],
     "correctIndex": 0,
-    "explain": "Khảo cổ học phát hiện hàng trăm hộp sọ thời Inca có dấu hiệu xương đã liền sẹo hoàn toàn sau phẫu thuật khoan sọ, chứng tỏ tỷ lệ bệnh nhân sống sót lên tới khoảng 70–80%. Các thầy thuốc Inca dùng dao đồng và đá obsidian sắc bén kết hợp thảo dược sát trùng, giảm đau để chữa vết thương chiến trận.",
+    "explain": "Các thầy thuốc Inca dùng lá coca giảm đau, thảo dược sát trùng cùng dao đồng, đá obsidian thực hiện thành công phẫu thuật khoan mở hộp sọ (Trepanation) chữa chấn thương với tỷ lệ sống tới 70–80%.",
     "id": 498,
     "chapter": "a_rap_chau_my"
   },
@@ -6981,7 +6981,7 @@ window.QUESTIONS = [
       "Tiếng Bồ Đào Nha"
     ],
     "correctIndex": 1,
-    "explain": "Hoàng đế Pachacuti và các người kế vị đã quy định tiếng Quechua (gọi là Runa Simi) làm ngôn ngữ hành chính thống nhất trên toàn Đế chế Inca. Nhờ sức sống văn hóa mạnh mẽ, Quechua ngày nay vẫn là ngôn ngữ bản địa có số người nói đông nhất Nam Mỹ.",
+    "explain": "Để thống nhất quản lý đế chế đa tộc người dọc dãy Andes, các hoàng đế Inca chọn tiếng Quechua làm ngôn ngữ chính thức; nay đây vẫn là ngôn ngữ bản địa đông người nói nhất Nam Mỹ.",
     "id": 499,
     "chapter": "a_rap_chau_my"
   },
@@ -6995,7 +6995,7 @@ window.QUESTIONS = [
       "Pedro Álvares Cabral"
     ],
     "correctIndex": 2,
-    "explain": "Lợi dụng cuộc nội chiến tranh ngôi vừa kết thúc giữa hai anh em Atahualpa và Huáscar cùng ưu thế về súng ống, ngựa chiến và dịch bệnh từ châu Âu, Francisco Pizarro đã phục kích bắt giữ Atahualpa tại Cajamarca (1532) và đánh chiếm kinh đô Cuzco năm 1533.",
+    "explain": "Lợi dụng nội chiến tranh ngôi giữa Atahualpa và Huáscar cùng ưu thế súng đạn, ngựa chiến và dịch bệnh, năm 1532–1533 đạo quân Tây Ban Nha do Francisco Pizarro chỉ huy đã hạ gục Đế chế Inca.",
     "id": 500,
     "chapter": "a_rap_chau_my"
   },
@@ -7024,7 +7024,7 @@ window.QUESTIONS = [
       "D. Đề cao con người, coi con người là “vàng ngọc của vũ trụ”"
     ],
     "correctIndex": 2,
-    "explain": "Phong trào văn hóa Phục hưng chống giáo hội và quý tộc phong kiến, đề cao con người và hạnh phúc trần thế; còn việc \"tuyên truyền lối sống khổ hạnh, hạnh phúc nơi thiên đàng\" là tư tưởng của Giáo hội Trung cổ (phương án C là nhận định không đúng).",
+    "explain": "Phong trào Văn hóa Phục hưng đề cao con người, lý trí và hạnh phúc trần thế; còn tư tưởng sống khổ hạnh, chờ hạnh phúc nơi thiên đàng là giáo điều của Giáo hội Trung cổ.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7038,7 +7038,7 @@ window.QUESTIONS = [
       "D. Nửa cuối thế kỉ IX đến đầu thế kỉ X"
     ],
     "correctIndex": 2,
-    "explain": "Phong trào \"Phục hưng thời Carolingien\" diễn ra dưới triều đại Charlemagne (Saclơmanhơ, 768 - 814), tức vào nửa cuối thế kỉ VIII đến đầu thế kỉ IX (phương án C).",
+    "explain": "\"Phục hưng thời Carolingien\" — điểm sáng hiếm hoi của văn hóa Tây Âu thời sơ kỳ trung đại — diễn ra dưới triều vua Charlemagne (768–814), tức nửa cuối thế kỉ VIII đến đầu thế kỉ IX.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7262,7 +7262,7 @@ window.QUESTIONS = [
       "D. Dùng bơm hút nước chuyển động bằng sức ngựa"
     ],
     "correctIndex": 0,
-    "explain": "Tiến bộ luyện kim Tây Âu hậu kì trung đại là sự ra đời của lò cao, búa tạ chạy bằng sức nước, máy khoan/mài và bơm hút nước; nấu quặng trong lò thấp và hở là kĩ thuật cũ lạc hậu (phương án A).",
+    "explain": "Tiến bộ luyện kim hậu kỳ trung đại ở Tây Âu gắn với lò cao, búa tạ chạy sức nước và bơm hút nước hầm mỏ; còn nấu quặng trong lò thấp và hở là kỹ thuật lạc hậu trước đó.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7528,7 +7528,7 @@ window.QUESTIONS = [
       "D. Được coi là nghệ thuật kiến trúc đồng quê"
     ],
     "correctIndex": 1,
-    "explain": "Kiến trúc Rôman dùng vòm tròn bán nguyệt, tường dày; còn kiến trúc Gôtích nổi bật với vòm nhọn và hệ thống gân cung giao nhau, cột cao, cửa kính màu lớn (phương án B).",
+    "explain": "Nếu kiến trúc Roman dùng vòm tròn bán nguyệt và tường đá dày nặng, thì kiến trúc Gothic tạo bước ngoặt với hệ thống vòm nhọn, gân cung giao nhau, cột vươn cao và cửa kính màu rộng lớn.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7542,7 +7542,7 @@ window.QUESTIONS = [
       "D. Y học"
     ],
     "correctIndex": 0,
-    "explain": "Tại các trường đại học châu Âu trung đại, sinh viên phải hoàn thành chương trình cơ sở tại khoa Nghệ thuật (gồm 7 môn tự do - Thất nghệ) trước khi học tiếp Thần học, Luật hoặc Y học (phương án A).",
+    "explain": "Ở các đại học Tây Âu trung đại, sinh viên bắt buộc phải học xong chương trình cơ sở tại khoa Nghệ thuật (gồm 7 môn Thất nghệ) rồi mới được học tiếp lên các khoa Thần học, Luật hoặc Y học.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7556,7 +7556,7 @@ window.QUESTIONS = [
       "D. Ra đời một cách tự phát"
     ],
     "correctIndex": 0,
-    "explain": "Các trường đại học châu Âu thế kỷ XI–XII ra đời tự phát theo mô hình phường hội tự trị của thầy và trò, tự chủ tài chính (học phí, tài trợ), không phải do ngân sách quốc gia cung cấp (phương án A).",
+    "explain": "Các trường đại học Tây Âu thế kỷ XI–XII ra đời tự phát theo kiểu phường hội tự trị của thầy và trò, tự chủ tài chính bằng học phí và tài trợ chứ không do ngân sách quốc gia cấp.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7570,7 +7570,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 10"
     ],
     "correctIndex": 2,
-    "explain": "Theo Hòa ước Verdun năm 843 (thế kỷ IX), đế quốc Charlemagne chia thành ba phần, đặt nền móng hình thành các quốc gia Pháp, Đức và Italia ngày nay (phương án C).",
+    "explain": "Năm 843 (thế kỷ IX), Hòa ước Verdun phân chia đế quốc Charlemagne thành ba vùng lãnh thổ, đặt nền móng trực tiếp hình thành các quốc gia Pháp, Đức và Italia sau này.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7640,7 +7640,7 @@ window.QUESTIONS = [
       "D. Thế kỷ 10."
     ],
     "correctIndex": 2,
-    "explain": "Theo giáo trình Lịch sử văn minh thế giới (Chủ đề 6: Văn minh Tây Âu trung đại, Phục hưng & Khái luận văn minh), vào thế kỷ IX (năm 843 với Hiệp ước Verdun phân chia đế quốc Charlemagne và quá trình thống nhất nước Anh năm 829), các quốc gia Pháp, Đức, Italia, Anh từng bước được hình thành (phương án C).",
+    "explain": "Thế kỷ IX đánh dấu bước hình thành sơ khai của các quốc gia Tây Âu: nước Anh thống nhất năm 829, còn Hiệp ước Verdun năm 843 chia đế quốc Charlemagne thành tiền thân của Pháp, Đức và Italia.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7668,7 +7668,7 @@ window.QUESTIONS = [
       "D. Văn minh sông ngòi, văn minh hàng hải và văn minh chinh phục vũ trụ"
     ],
     "correctIndex": 2,
-    "explain": "Theo học thuyết \"Ba làn sóng\" của Alvin Toffler, loài người phát triển qua ba nấc thang văn minh gắn với các bước nhảy vọt về phương thức sản xuất: văn minh nông nghiệp, văn minh công nghiệp và văn minh hậu công nghiệp (văn minh thông tin – trí tuệ).",
+    "explain": "Trong học thuyết \"Ba làn sóng\" của Alvin Toffler, nhân loại phát triển qua ba nền văn minh kế tiếp gắn với bước nhảy kỹ thuật: văn minh nông nghiệp, công nghiệp và hậu công nghiệp.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7682,7 +7682,7 @@ window.QUESTIONS = [
       "D. Kinh tế thủ công nghiệp tập trung trong các công trường thủ công có phân công lao động"
     ],
     "correctIndex": 0,
-    "explain": "Trong lãnh địa phong kiến Tây Âu thời sơ kỳ trung đại, hầu hết lương thực và đồ dùng đều do nông nô tự sản xuất và tiêu thụ ngay tại chỗ, ít trao đổi buôn bán với bên ngoài ngoại trừ một vài mặt hàng thiết yếu như muối và sắt.",
+    "explain": "Trong lãnh địa phong kiến Tây Âu thời sơ kỳ trung đại, nền kinh tế mang tính tự nhiên, đóng kín, tự cung tự cấp dựa vào lao động nông nô, hầu như chỉ mua ngoài vài thứ thiết yếu như muối, sắt.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7920,7 +7920,7 @@ window.QUESTIONS = [
       "D. Nhu cầu vàng bạc, hương liệu tăng cao khi tuyến thương mại qua Tây Á bị Đế quốc Ottoman kiểm soát"
     ],
     "correctIndex": 3,
-    "explain": "Sau khi Đế quốc Ottoman chiếm Constantinople (1453) và kiểm soát các tuyến buôn bán truyền thống qua Tây Á – Địa Trung Hải, nhu cầu vàng bạc, hương liệu và thị trường buộc các nước Tây Âu phải tìm con đường biển mới sang phương Đông.",
+    "explain": "Sau khi Đế quốc Ottoman chiếm Constantinople (1453) và kiểm soát tuyến buôn bán qua Tây Á, cơn khát vàng bạc và hương liệu đã trực tiếp thúc đẩy Tây Âu tìm con đường biển mới sang phương Đông.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -7990,7 +7990,7 @@ window.QUESTIONS = [
       "D. Giai cấp chủ nô điền trang và giai cấp bình dân thành thị"
     ],
     "correctIndex": 0,
-    "explain": "Cách mạng công nghiệp chuyển nền sản xuất từ công trường thủ công sang đại công nghiệp cơ khí, đẩy mạnh đô thị hóa và làm hình thành hai giai cấp cơ bản của xã hội tư bản là tư sản công nghiệp và vô sản công nghiệp (công nhân).",
+    "explain": "Cách mạng công nghiệp đưa sản xuất lên đại công nghiệp cơ khí và đẩy mạnh đô thị hóa, trực tiếp làm xuất hiện hai giai cấp trung tâm đối lập nhau là tư sản công nghiệp và vô sản công nghiệp.",
     "chapter": "tay_au_khai_luan"
   },
   {
@@ -8003,7 +8003,7 @@ window.QUESTIONS = [
       "Các đồng bằng phù sa châu thổ rộng lớn với nền kinh tế trồng lúa nước chuyên canh là chủ yếu"
     ],
     "correctIndex": 1,
-    "explain": "Khác với văn minh nông nghiệp lưu vực sông ở phương Đông, điều kiện tự nhiên ven Địa Trung Hải giúp Hy Lạp và La Mã phát triển mạnh công cụ sắt, trồng cây công nghiệp (nho, ô liu), thủ công nghiệp và kinh tế hàng hóa đường biển.",
+    "explain": "Khác với văn minh nông nghiệp lưu vực sông ở phương Đông, Hy Lạp – La Mã nằm ven Địa Trung Hải đất hẹp nhưng giàu khoáng sản và cảng biển, thúc đẩy sớm thủ công nghiệp và thương mại hàng hải.",
     "id": 572,
     "chapter": "tay_au_khai_luan"
   },
@@ -8017,7 +8017,7 @@ window.QUESTIONS = [
       "Việc phát minh ra động cơ hơi nước và hệ thống nhà máy cơ khí quy mô lớn"
     ],
     "correctIndex": 2,
-    "explain": "Sự xuất hiện của công cụ kim loại (đồng, đồng thau, sắt) làm tăng vọt năng suất lao động, tạo của cải dư thừa và phân hóa xã hội thành giai cấp. Từ đó nhà nước, đô thị và chữ viết ra đời — những dấu mốc cơ bản đánh dấu sự khởi đầu của văn minh nhân loại.",
+    "explain": "Kỹ thuật luyện kim tạo năng suất cao và của cải thặng dư dẫn tới phân hóa giai cấp, từ đó làm xuất hiện nhà nước, đô thị và chữ viết — dấu mốc đưa nhân loại bước vào thời đại văn minh.",
     "id": 573,
     "chapter": "tay_au_khai_luan"
   },
@@ -8031,7 +8031,7 @@ window.QUESTIONS = [
       "Đồng hóa cưỡng bức để xóa bỏ hoàn toàn bản sắc văn hóa của các dân tộc khác"
     ],
     "correctIndex": 1,
-    "explain": "Lịch sử chứng minh các nền văn minh phát triển rực rỡ nhất đều là những nơi có sự giao lưu rộng mở (như Con đường Tơ lụa, lưu vực Địa Trung Hải hay thế giới Ả Rập trung đại). Sự tiếp thu chọn lọc thành tựu của nhau vừa làm giàu bản sắc riêng vừa thúc đẩy văn minh chung của loài người.",
+    "explain": "Lịch sử cho thấy các nền văn minh rực rỡ nhất đều mở cửa giao lưu, tiếp xúc và tiếp biến văn hóa qua thương mại, di cư và trao đổi tri thức để vừa giàu bản sắc vừa thúc đẩy tiến bộ chung.",
     "id": 574,
     "chapter": "tay_au_khai_luan"
   },
@@ -8045,7 +8045,7 @@ window.QUESTIONS = [
       "Phá vỡ nền kinh tế tự nhiên lãnh địa, thúc đẩy kinh tế hàng hóa – tiền tệ, hình thành tầng lớp thị dân và hỗ trợ quá trình thống nhất quốc gia"
     ],
     "correctIndex": 3,
-    "explain": "Thành thị trung đại trở thành trung tâm sản xuất thủ công và buôn bán tự do, từng bước làm tan rã trật tự lãnh địa đóng kín. Tầng lớp thị dân giàu có thường liên minh với nhà vua chống lại các lãnh chúa cát cứ, đồng thời tạo môi trường văn hóa cởi mở cho các trường đại học ra đời.",
+    "explain": "Thành thị Tây Âu hưng thịnh từ thế kỷ XI đã phá vỡ kinh tế lãnh địa khép kín, thúc đẩy hàng hóa – tiền tệ, sản sinh thị dân liên minh với nhà vua xóa phân quyền và mở ra các đại học.",
     "id": 575,
     "chapter": "tay_au_khai_luan"
   },
@@ -8059,7 +8059,7 @@ window.QUESTIONS = [
       "Đại học Madrid và Đại học Lisbon"
     ],
     "correctIndex": 0,
-    "explain": "Đại học Paris (gắn với tên tuổi khu học xá Sorbonne, nổi tiếng hàng đầu về Thần học và Triết học) và Đại học Oxford ở Anh là hai trụ cột học thuật lớn của Tây Âu trung đại. Cùng với Bologna, các trường này xác lập mô hình tổ chức khoa, học vị và quyền tự trị đại học châu Âu.",
+    "explain": "Bên cạnh Đại học Bologna danh tiếng về Luật học, Đại học Paris (gắn với khu Sorbonne về Thần học – Triết học) và Đại học Oxford ở Anh là hai trung tâm học thuật lớn ra đời từ thế kỷ XII.",
     "id": 576,
     "chapter": "tay_au_khai_luan"
   },
@@ -8073,7 +8073,7 @@ window.QUESTIONS = [
       "Nhóm Nông học – Thủy lợi và nhóm Chiến thuật – Binh pháp"
     ],
     "correctIndex": 0,
-    "explain": "Kế thừa truyền thống giáo dục cổ đại Hy Lạp – La Mã, hệ thống 7 môn nghệ thuật tự do gồm Tam khoa (Trivium) rèn luyện tư duy ngôn ngữ và Tứ khoa (Quadrivium) rèn luyện tư duy định lượng. Hoàn thành khoa Nghệ thuật là điều kiện để sinh viên học lên các khoa chuyên sâu như Thần học, Luật học hoặc Y học.",
+    "explain": "Chương trình Thất nghệ (7 môn tự do) ở khoa Nghệ thuật gồm Tam khoa (Ngữ pháp, Tu từ, Logic) rèn tư duy ngôn ngữ và Tứ khoa (Số học, Hình học, Thiên văn, Âm nhạc) rèn tư duy định lượng.",
     "id": 577,
     "chapter": "tay_au_khai_luan"
   },
@@ -8087,7 +8087,7 @@ window.QUESTIONS = [
       "Tường đá dày nặng nề, cửa sổ nhỏ hẹp, vòm cuốn tròn bán nguyệt và dáng vẻ kiên cố như pháo đài"
     ],
     "correctIndex": 3,
-    "explain": "Kiến trúc Roman chịu ảnh hưởng rõ nét từ kỹ thuật vòm bán nguyệt La Mã và bối cảnh bất ổn của thời phong kiến phân quyền. Do mái đá nặng đè trực tiếp xuống tường, nhà thờ Roman phải xây tường rất dày và mở ít cửa sổ nên nội thất thường tối và trầm mặc.",
+    "explain": "Chịu ảnh hưởng vòm tròn La Mã và bối cảnh phong kiến bất ổn, kiến trúc Roman (thế kỷ XI–XII) có tường đá dày chịu lực, cửa sổ nhỏ hẹp, vòm bán nguyệt và dáng vẻ kiên cố như pháo đài.",
     "id": 578,
     "chapter": "tay_au_khai_luan"
   },
@@ -8101,7 +8101,7 @@ window.QUESTIONS = [
       "Thomas Aquinas"
     ],
     "correctIndex": 3,
-    "explain": "Thomas Aquinas (1225–1274) đại diện cho đỉnh cao của triết học kinh viện trung đại khi lập luận rằng lý trí con người và đức tin tôn giáo không mâu thuẫn nhau mà bổ trợ để nhận thức chân lý. Hệ thống tư tưởng của ông trở thành học thuyết thần học - triết học nền tảng của Giáo hội Công giáo.",
+    "explain": "Trong bộ \"Tổng luận thần học\", nhà triết học kinh viện Thomas Aquinas tìm cách dung hòa triết học lý tính Aristotle với giáo lý Kitô giáo, khẳng định lý trí và đức tin bổ trợ nhau tìm chân lý.",
     "id": 579,
     "chapter": "tay_au_khai_luan"
   },
@@ -8115,7 +8115,7 @@ window.QUESTIONS = [
       "Sáng chế máy in dùng chữ rời kim loại và mực in dầu, giúp in sách nhanh, hạ giá thành và lan tỏa tri thức rộng khắp châu Âu"
     ],
     "correctIndex": 3,
-    "explain": "Trước Gutenberg, sách ở châu Âu chủ yếu được chép tay công phu nên rất đắt đỏ và khan hiếm. Máy in chữ rời kim loại của ông cho phép nhân bản hàng chục nghìn bản sách, Kinh Thánh và luận thuyết nhân văn trong thời gian ngắn, đẩy nhanh tốc độ truyền bá tư tưởng mới.",
+    "explain": "Khoảng năm 1450, Johannes Gutenberg chế tạo máy in chữ rời kim loại và mực in dầu, giúp nhân bản sách nhanh, hạ giá thành và lan tỏa mạnh mẽ tư tưởng Phục hưng lẫn Cải cách tôn giáo.",
     "id": 580,
     "chapter": "tay_au_khai_luan"
   },
@@ -8129,7 +8129,7 @@ window.QUESTIONS = [
       "Vì Italia khi đó là một nhà nước quân chủ tập quyền thống nhất mạnh nhất châu Âu"
     ],
     "correctIndex": 2,
-    "explain": "Các thành thị tự trị giàu có ở Italia đóng vai trò đầu mối giao thương Địa Trung Hải, nuôi dưỡng giai cấp tư sản sơ khai cần một hệ tư tưởng mới giải phóng con người khỏi sự trói buộc phong kiến. Vị trí ngay trên mảnh đất cội nguồn của Đế quốc La Mã cùng làn sóng học giả Byzantium di cư sang càng làm phong trào bùng nổ mạnh mẽ.",
+    "explain": "Phong trào Phục hưng khởi phát sớm nhất tại các thành thị Italia như Florence, Venice nhờ công thương và giới tư sản bảo trợ văn nghệ sớm phát triển, lại kế thừa trực tiếp di sản cổ đại.",
     "id": 581,
     "chapter": "tay_au_khai_luan"
   },
@@ -8143,7 +8143,7 @@ window.QUESTIONS = [
       "Giovanni Boccaccio"
     ],
     "correctIndex": 2,
-    "explain": "Francesco Petrarca (1304–1374) mở đường cho phong trào nhân văn chủ nghĩa khi đề cao nghiên cứu ngôn ngữ, văn học cổ điển và phẩm giá cá nhân thay vì thuần túy thần học kinh viện. Thể thơ sonnet chuẩn mực của ông có sức ảnh hưởng sâu rộng khắp thơ ca châu Âu.",
+    "explain": "Francesco Petrarca được tôn là \"Cha đẻ của Chủ nghĩa Nhân văn\" nhờ tiên phong phục hồi di sản Hy Lạp – La Mã, đề cao phẩm giá cá nhân và ca ngợi tình yêu trần thế trong tập \"Canzoniere\".",
     "id": 582,
     "chapter": "tay_au_khai_luan"
   },
@@ -8171,7 +8171,7 @@ window.QUESTIONS = [
       "Cổ vũ chiến tranh xâm lược thuộc địa và chế độ chiếm hữu nô lệ"
     ],
     "correctIndex": 0,
-    "explain": "Kịch của Shakespeare đưa chủ nghĩa nhân văn Phục hưng lên đỉnh cao nghệ thuật nhờ khả năng khắc họa tâm lý nhân vật đa chiều và những xung đột thời đại sâu sắc. Ông phản ánh cả niềm tin vào vẻ đẹp trí tuệ con người lẫn những mâu thuẫn gay gắt khi xã hội tư sản sơ khai nảy sinh.",
+    "explain": "Qua \"Hamlet\", \"Romeo và Juliet\" hay \"Vua Lear\", Shakespeare đề cao phẩm giá, tình yêu tự do và công lý, đồng thời vạch trần bi kịch từ hận thù phong kiến, tham vọng quyền lực và đồng tiền.",
     "id": 584,
     "chapter": "tay_au_khai_luan"
   },
@@ -8185,7 +8185,7 @@ window.QUESTIONS = [
       "Cả hai tác phẩm đều bảo vệ quyền lực tối cao của Giáo hoàng đối với mọi nhà nước châu Âu"
     ],
     "correctIndex": 1,
-    "explain": "Machiavelli (Italia) phân tích nghệ thuật cầm quyền dựa trên quy luật thực tiễn chính trị thay vì giáo điều tôn giáo. Trong khi đó, Thomas More (Anh) lên án thảm cảnh 'cừu ăn thịt người' của quá trình tích lũy tư bản nguyên thủy và đặt nền móng cho dòng chủ nghĩa xã hội không tưởng.",
+    "explain": "Machiavelli viết \"Quân vương\" đặt nền cho khoa học chính trị thế tục thực tế tách khỏi thần học, còn Thomas More viết \"Không tưởng\" phê phán tệ nạn tư hữu sơ khai và phác họa xã hội công bằng.",
     "id": 585,
     "chapter": "tay_au_khai_luan"
   },
@@ -8199,7 +8199,7 @@ window.QUESTIONS = [
       "Vesalius đặt nền móng giải phẫu học hiện đại qua thực nghiệm mổ xác người, còn Harvey khám phá quy luật tuần hoàn máu trong cơ thể"
     ],
     "correctIndex": 3,
-    "explain": "Tác phẩm Về cấu tạo cơ thể người (1543) của Vesalius đã chỉnh sửa nhiều sai lầm tồn tại hàng nghìn năm trong giải phẫu học truyền thống. Tiếp đó, William Harvey (1628) chứng minh tim hoạt động như một máy bơm đẩy máu tuần hoàn khép kín trong mạch máu, mở ra kỷ nguyên sinh lý học thực nghiệm.",
+    "explain": "Andreas Vesalius (1543) đặt nền móng giải phẫu học hiện đại nhờ thực nghiệm mổ xác người sửa nhiều sai lầm cũ, còn William Harvey (1628) khám phá tim bơm máu tuần hoàn khép kín trong cơ thể.",
     "id": 586,
     "chapter": "tay_au_khai_luan"
   },
@@ -8213,7 +8213,7 @@ window.QUESTIONS = [
       "Khẳng định thuyết Địa tâm của Ptolemy là chân lý bất biến trong suốt thời cận đại"
     ],
     "correctIndex": 2,
-    "explain": "Tác phẩm năm 1543 của Copernicus chứng minh Trái Đất chỉ là một hành tinh tự quay quanh trục và quay quanh Mặt Trời. Học thuyết Nhật tâm đã phá vỡ vị trí trung tâm vũ trụ của Trái Đất theo giáo điều trung đại, tạo tiền đề cho các khám phá tiếp theo của Kepler, Galileo và Newton.",
+    "explain": "Công bố năm 1543, thuyết Nhật tâm của Copernicus khẳng định Trái Đất quay quanh Mặt Trời, giáng đòn mạnh vào giáo điều Địa tâm trung đại và mở màn cuộc cách mạng khoa học tự nhiên.",
     "id": 587,
     "chapter": "tay_au_khai_luan"
   },
@@ -8227,7 +8227,7 @@ window.QUESTIONS = [
       "Chấm dứt hoàn toàn việc in ấn sách báo bằng tiếng bản địa tại Trung Âu"
     ],
     "correctIndex": 2,
-    "explain": "Nhờ bản dịch tiếng Đức sống động của Luther kết hợp với kỹ thuật in chữ rời Gutenberg, Kinh Thánh nhanh chóng đến tay đông đảo cư dân bình thường. Công trình này không chỉ hiện thực hóa tư tưởng cải cách tôn giáo mà còn đặt nền tảng quan trọng cho tiếng Đức văn học hiện đại.",
+    "explain": "Martin Luther dịch Kinh Thánh sang tiếng Đức, kết hợp máy in Gutenberg đã phá vỡ độc quyền giải thích kinh của tăng lữ, giúp dân tự đọc hiểu giáo lý và góp phần chuẩn hóa tiếng Đức.",
     "id": 588,
     "chapter": "tay_au_khai_luan"
   },
@@ -8241,7 +8241,7 @@ window.QUESTIONS = [
       "Giai cấp tư sản đang lên, vì đề cao lao động cần cù, tiết kiệm, kỷ luật và xem thành đạt kinh tế là dấu hiệu được Thượng đế ban phước"
     ],
     "correctIndex": 3,
-    "explain": "Khác với quan niệm khinh rẻ việc tích lũy của cải thời trung cổ, đạo Calvin khuyến khích lối sống cần kiệm, tôn trọng hợp đồng và tinh thần kinh doanh tích cực, đồng thời tổ chức giáo hội không có giám mục do tín đồ bầu chọn. Nhờ vậy đạo Calvin lan rộng mạnh tại Hà Lan, Thụy Sĩ, Pháp (Huguenot), Anh và Bắc Mỹ.",
+    "explain": "Với thuyết \"Tiền định\" và giáo hội dân chủ, đạo Calvin đề cao lao động cần cù, tiết kiệm, kỷ luật và xem thành công kinh tế là ơn Chúa — rất phù hợp với tâm lý giai cấp tư sản đang lên.",
     "id": 589,
     "chapter": "tay_au_khai_luan"
   },
@@ -8255,7 +8255,7 @@ window.QUESTIONS = [
       "Hủy bỏ hoàn toàn Kinh Thánh tiếng Latinh và sáp nhập vào đạo Tin Lành"
     ],
     "correctIndex": 0,
-    "explain": "Công đồng Trent (1545–1563) khẳng định lại các giáo lý cốt lõi của Công giáo nhưng chấn chỉnh tình trạng tham nhũng, chấm dứt việc bán thẻ xá tội tràn lan. Đồng thời Dòng Tên (do Ignatius de Loyola lập năm 1534) đóng vai trò mũi nhọn trong mở trường học và truyền đạo ra châu Á, châu Mỹ.",
+    "explain": "Trước làn sóng Tin Lành, Giáo hội Công giáo thực hiện Phản cải cách qua Công đồng Trent (1545–1563) chấn chỉnh kỷ luật tăng lữ và lập Dòng Tên (Jesuit) đẩy mạnh giáo dục, truyền giáo.",
     "id": 590,
     "chapter": "tay_au_khai_luan"
   },
@@ -8269,7 +8269,7 @@ window.QUESTIONS = [
       "Sử dụng hoàn toàn thuyền chèo nhiều tầng mái chèo kiểu Hy Lạp cổ đại"
     ],
     "correctIndex": 1,
-    "explain": "Tàu Caravel có trọng tải vừa phải nhưng rất chắc chắn, đáy sâu ổn định và nhờ hệ buồm tam giác (lateen) kết hợp buồm vuông nên có thể cơ động ngay cả khi ngược gió trên Đại Tây Dương. Đây là phương tiện chủ lực trong các chuyến thám hiểm của Bartolomeu Dias, Columbus và Vasco da Gama.",
+    "explain": "Thế kỷ XV, tàu buồm Caravel của Bồ Đào Nha và Tây Ban Nha có bánh lái đuôi chắc chắn, kết hợp buồm vuông và buồm tam giác giúp chạy ngược gió linh hoạt, mở đường cho các chuyến vượt biển.",
     "id": 591,
     "chapter": "tay_au_khai_luan"
   },
@@ -8283,7 +8283,7 @@ window.QUESTIONS = [
       "Nhằm tìm đường biển đi về phía Tây để sang Ấn Độ và châu Á, nhưng thực tế đã cập bến quần đảo Bahamas và vùng biển Caribe thuộc châu Mỹ"
     ],
     "correctIndex": 3,
-    "explain": "Tin rằng Trái Đất hình cầu và tính toán chu vi nhỏ hơn thực tế, Columbus chọn hướng Tây để tìm đường tới nguồn gia vị châu Á. Khi đặt chân lên quần đảo Caribe (10/1492), ông vẫn nhầm tưởng đó là Ấn Độ nên gọi cư dân bản địa là 'người Ấn Độ' (Indians), dù thực chất đã mở ra bước ngoặt phát hiện châu Mỹ.",
+    "explain": "Năm 1492, Columbus đi về hướng Tây với mục tiêu tìm đường biển sang Ấn Độ, nhưng thực tế đã cập bến quần đảo Bahamas và vùng Caribe, mở ra bước ngoặt lịch sử phát hiện châu Mỹ.",
     "id": 592,
     "chapter": "tay_au_khai_luan"
   },
@@ -8297,7 +8297,7 @@ window.QUESTIONS = [
       "Đại Tây Dương là đại dương duy nhất có thể đi lại bằng tàu buồm"
     ],
     "correctIndex": 0,
-    "explain": "Vượt qua eo biển cực Nam châu Mỹ rồi băng qua Thái Bình Dương về tới quần đảo Philippines và vòng qua châu Phi trở lại Tây Ban Nha, đoàn thám hiểm Magellan đã mang lại bằng chứng thực nghiệm không thể chối cãi về hình cầu của Trái Đất và tính liên thông của các đại dương.",
+    "explain": "Chuyến đi vòng quanh thế giới do Magellan khởi xướng (1519–1522, hoàn tất dưới quyền Elcano) chứng minh thực tế Trái Đất hình cầu, các đại dương thông nhau và phát hiện Thái Bình Dương.",
     "id": 593,
     "chapter": "tay_au_khai_luan"
   },
@@ -8311,7 +8311,7 @@ window.QUESTIONS = [
       "Giúp các đế chế Aztec và Inca duy trì nền độc lập và phát triển công nghiệp hiện đại"
     ],
     "correctIndex": 0,
-    "explain": "Các cuộc phát kiến địa lí mang tính hai mặt sâu sắc: cùng với 'cuộc trao đổi Colombia' về cây trồng, vật nuôi và tri thức, chúng dẫn tới sự sụp đổ của các nền văn minh tiền Colombia ở châu Mỹ và hàng thế kỷ buôn bán hàng chục triệu nô lệ châu Phi sang Tân Thế giới.",
+    "explain": "Bên cạnh mở rộng thương mại toàn cầu, các cuộc phát kiến địa lí cũng mở đầu thời kỳ xâm lược thuộc địa, tàn sát cư dân bản địa châu Mỹ và hàng thế kỷ buôn bán nô lệ da đen xuyên Đại Tây Dương.",
     "id": 594,
     "chapter": "tay_au_khai_luan"
   },
@@ -8325,7 +8325,7 @@ window.QUESTIONS = [
       "Michael Faraday và James Clerk Maxwell"
     ],
     "correctIndex": 1,
-    "explain": "Máy kéo sợi chạy sức nước của Arkwright (1769) tạo ra sợi bền chắc và mở đầu mô hình công xưởng tập trung, còn máy dệt máy của Cartwright (1785) giúp năng suất dệt tăng gấp hàng chục lần, hoàn thiện quá trình cơ khí hóa dây chuyền ngành dệt nước Anh.",
+    "explain": "Sau máy Jenny (1764), máy kéo sợi chạy sức nước của Richard Arkwright (1769) mở đầu mô hình công xưởng, còn máy dệt sức nước của Edmund Cartwright (1785) hoàn thiện cơ khí hóa ngành dệt.",
     "id": 595,
     "chapter": "tay_au_khai_luan"
   },
@@ -8339,7 +8339,7 @@ window.QUESTIONS = [
       "Thomas Edison"
     ],
     "correctIndex": 0,
-    "explain": "Năm 1807, tàu thủy hơi nước Clermont của Robert Fulton thực hiện thành công hành trình thương mại ngược dòng sông Hudson. Sự kết hợp giữa tàu thủy hơi nước và đường sắt đã tạo ra cuộc cách mạng giao thông vận tải, rút ngắn đáng kể thời gian và chi phí vận chuyển hàng hóa.",
+    "explain": "Năm 1807, Robert Fulton chạy thử thành công tàu thủy hơi nước Clermont ngược dòng sông Hudson; kết hợp với đường sắt của Stephenson, phát minh này đã cách mạng hóa giao thông vận tải thế kỷ XIX.",
     "id": 596,
     "chapter": "tay_au_khai_luan"
   },
@@ -8353,7 +8353,7 @@ window.QUESTIONS = [
       "Phát minh ra máy kéo sợi nhiều cọc thay thế lao động thủ công"
     ],
     "correctIndex": 2,
-    "explain": "Bóng đèn sợi đốt thực dụng cùng nhà máy phát điện trung tâm Pearl Street (1882) của Thomas Edison đã đưa điện năng vào sản xuất công nghiệp và sinh hoạt hằng ngày. Điện lực dần thay thế động cơ hơi nước để trở thành nguồn năng lượng chủ đạo của Cách mạng công nghiệp lần thứ hai.",
+    "explain": "Từ hiện tượng cảm ứng điện từ của Faraday, năm 1879 Thomas Edison chế tạo bóng đèn sợi đốt bền bỉ và xây mạng lưới điện đô thị, đưa điện năng thành động lực chính của công nghiệp lần hai.",
     "id": 597,
     "chapter": "tay_au_khai_luan"
   },
@@ -8367,7 +8367,7 @@ window.QUESTIONS = [
       "Ngành công nghiệp in ấn khắc bản gỗ truyền thống"
     ],
     "correctIndex": 1,
-    "explain": "Động cơ đốt trong gọn nhẹ và hiệu suất cao hơn nhiều so với động cơ hơi nước cồng kềnh, giúp Karl Benz và Gottlieb Daimler chế tạo những chiếc ô tô đầu tiên (1885–1886). Động cơ xăng cũng là động lực then chốt giúp anh em nhà Wright thực hiện chuyến bay có động cơ đầu tiên năm 1903.",
+    "explain": "Động cơ đốt trong gọn nhẹ và hiệu suất cao (của Otto, Benz, Daimler, Diesel) đã khai sinh ngành ô tô, xe máy cuối thế kỷ XIX và tạo tiền đề cho chuyến bay đầu tiên của anh em nhà Wright.",
     "id": 598,
     "chapter": "tay_au_khai_luan"
   },
@@ -8381,7 +8381,7 @@ window.QUESTIONS = [
       "Động cơ hơi nước, máy phát điện xoay chiều và máy ảnh kỹ thuật số"
     ],
     "correctIndex": 1,
-    "explain": "Điện báo của Morse (giữa thế kỷ XIX), điện thoại của Bell (1876) và sóng vô tuyến của Marconi (cuối thế kỷ XIX) đã cách mạng hóa khả năng truyền tải thông tin tức thời xuyên lục địa và đại dương, gắn kết chặt chẽ thị trường tài chính – thương mại thế giới.",
+    "explain": "Điện báo của Samuel Morse, điện thoại (1876) của Alexander Graham Bell và vô tuyến điện (radio) của Guglielmo Marconi đã tạo bước ngoặt truyền tin xuyên đại dương, gắn kết kinh tế toàn cầu.",
     "id": 599,
     "chapter": "tay_au_khai_luan"
   },
@@ -8395,7 +8395,7 @@ window.QUESTIONS = [
       "Chế tác đơn chiếc bằng tay theo quy định khắt khe của phường hội trung đại"
     ],
     "correctIndex": 0,
-    "explain": "Thép chất lượng cao giá rẻ từ lò Bessemer và lò Martin trở thành vật liệu nền tảng cho cầu đường, nhà cao tầng, tàu thủy và máy móc hiện đại. Việc Henry Ford ứng dụng dây chuyền lắp ráp di động (1913) đã hạ mạnh giá thành ô tô và xác lập chuẩn mực sản xuất đại trà của công nghiệp thế kỷ XX.",
+    "explain": "Luyện thép giá rẻ bằng lò Bessemer (1856) kết hợp dây chuyền lắp ráp chuyên môn hóa của Henry Ford (1913) đã đẩy vọt năng suất, hạ giá thành và xác lập chuẩn sản xuất hàng loạt hiện đại.",
     "id": 600,
     "chapter": "tay_au_khai_luan"
   }

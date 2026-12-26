@@ -25,7 +25,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Nguyên văn Điếu văn của Ban Chấp hành Trung ương Đảng tại Lễ truy điệu Chủ tịch Hồ Chí Minh (9/1969) khẳng định: \"Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ tịch, người anh hùng dân tộc vĩ đại...\"."
+    "explain": "Điếu văn của Trung ương Đảng tháng 9/1969 gọi Hồ Chí Minh là \"người anh hùng dân tộc vĩ đại\", ghi nhận trọn vẹn công lao to lớn của Người đối với đất nước."
   },
   {
     "id": 3,
@@ -263,7 +263,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Việc đứng vững trên lập trường giai cấp công nhân song hành với bảo đảm tính khách quan, khoa học của các luận đề chính là nội hàm cốt lõi của nguyên tắc thống nhất tính đảng và tính khoa học."
+    "explain": "Đứng vững trên lập trường giai cấp công nhân đi đôi với giữ cái nhìn khách quan, khoa học chính là cốt lõi của nguyên tắc thống nhất tính đảng và tính khoa học."
   },
   {
     "id": 20,
@@ -333,7 +333,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Học tập tư tưởng Hồ Chí Minh trước hết nhằm nâng cao năng lực tư duy lý luận khoa học về con đường cách mạng Việt Nam, từ đó tạo cơ sở vững chắc để rèn luyện đạo đức và phong cách công tác."
+    "explain": "Học tư tưởng Hồ Chí Minh trước hết giúp sinh viên hình thành tư duy lý luận khoa học về cách mạng Việt Nam, tạo nền tảng vững chắc để rèn đạo đức và phong cách."
   },
   {
     "id": 25,
@@ -347,7 +347,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Ý nghĩa nâng cao năng lực tư duy lý luận thể hiện trực tiếp qua việc trang bị tri thức khoa học về hệ thống quan điểm toàn diện, sâu sắc về cách mạng Việt Nam; các lựa chọn khác thuộc về bản lĩnh chính trị và đạo đức."
+    "explain": "Nâng cao năng lực tư duy lý luận thể hiện trực tiếp ở việc trang bị hệ thống tri thức khoa học toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam."
   },
   {
     "id": 26,
@@ -360,7 +360,7 @@ window.QUESTIONS = [
       "D. Hệ thống các nguyên tắc phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh."
     ],
     "correctIndex": 1,
-    "explain": "Khái niệm Tư tưởng Hồ Chí Minh tại Đại hội XI (2011) cấu trúc rõ ba nội dung lớn: bản chất và nội dung cơ bản; cơ sở hình thành; và ý nghĩa của tư tưởng Hồ Chí Minh. Đoạn trích nêu trên xác định trực tiếp ba nguồn gốc lý luận cơ bản hình thành tư tưởng của Người.",
+    "explain": "Vế trích dẫn này chỉ rõ ba nguồn gốc lý luận hình thành nên tư tưởng Hồ Chí Minh: chủ nghĩa Mác - Lênin, truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại.",
     "chapter": "chuong1"
   },
   {
@@ -374,7 +374,7 @@ window.QUESTIONS = [
       "D. Là toàn bộ hệ thống các bài viết, bài nói, sắc lệnh và chỉ thị hành chính của Chủ tịch Hồ Chí Minh."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (Bộ GD&ĐT, 2021), mệnh đề \"hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam\" khẳng định bản chất cách mạng, khoa học và nội dung cốt lõi của tư tưởng Hồ Chí Minh.",
+    "explain": "Mệnh đề này khẳng định bản chất khoa học, cách mạng và phạm vi cốt lõi của tư tưởng Hồ Chí Minh: giải đáp toàn diện những vấn đề cơ bản của cách mạng Việt Nam.",
     "chapter": "chuong1"
   },
   {
@@ -388,7 +388,7 @@ window.QUESTIONS = [
       "D. Đại hội đại biểu toàn quốc lần thứ X (2006)."
     ],
     "correctIndex": 0,
-    "explain": "Nếu Đại hội VII (1991) là mốc son khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, thì đến Đại hội IX (2001) Đảng ta lần đầu tiên nêu khái niệm tương đối hoàn chỉnh và hệ thống các nội dung cơ bản của tư tưởng Hồ Chí Minh.",
+    "explain": "Sau mốc Đại hội VII (1991) khẳng định nền tảng tư tưởng, đến Đại hội IX (2001), Đảng ta lần đầu đưa ra định nghĩa tương đối hoàn chỉnh về tư tưởng Hồ Chí Minh.",
     "chapter": "chuong1"
   },
   {
@@ -402,7 +402,7 @@ window.QUESTIONS = [
       "D. Học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch."
     ],
     "correctIndex": 3,
-    "explain": "Văn kiện Đại hội II (2/1951) nêu rõ toàn Đảng phải ra sức học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch, coi đó là điều kiện cốt yếu để làm cho Đảng mạnh và cách mạng mau đi đến thắng lợi hoàn toàn.",
+    "explain": "Ngay tại Đại hội II (2/1951), Đảng đã yêu cầu toàn Đảng học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch để xây dựng Đảng ngày càng vững mạnh.",
     "chapter": "chuong1"
   },
   {
@@ -416,7 +416,7 @@ window.QUESTIONS = [
       "D. Xác định tư tưởng Hồ Chí Minh chủ yếu bao gồm các quan điểm về đấu tranh vũ trang và nghệ thuật quân sự giải phóng dân tộc."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), Đại hội V (3/1982) đánh dấu bước phát triển mới trong nhận thức khi nhấn mạnh yêu cầu tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng.",
+    "explain": "Tại Đại hội V (3/1982), Đảng nâng tầm nhận thức khi nhấn mạnh phải tổ chức học tập có hệ thống tư tưởng, đạo đức và tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng.",
     "chapter": "chuong1"
   },
   {
@@ -444,7 +444,7 @@ window.QUESTIONS = [
       "D. Là học thuyết bổ trợ có giá trị lịch sử to lớn trong giai đoạn đấu tranh giành độc lập dân tộc và thống nhất đất nước trước thời kỳ đổi mới."
     ],
     "correctIndex": 1,
-    "explain": "Đại hội X (2006) khẳng định tư tưởng vĩ đại của Hồ Chí Minh cùng với chủ nghĩa Mác - Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam, là tài sản tinh thần vô giá của Đảng và dân tộc ta.",
+    "explain": "Đại hội X (2006) khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác - Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam hành động và tài sản tinh thần vô giá của dân tộc.",
     "chapter": "chuong1"
   },
   {
@@ -458,7 +458,7 @@ window.QUESTIONS = [
       "D. Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh."
     ],
     "correctIndex": 3,
-    "explain": "Văn kiện Đại hội XIII (2021) xác định quan điểm chỉ đạo hàng đầu là phải kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội.",
+    "explain": "Đại hội XIII (2021) đặt lên hàng đầu quan điểm chỉ đạo: kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh trong bối cảnh mới.",
     "chapter": "chuong1"
   },
   {
@@ -472,7 +472,7 @@ window.QUESTIONS = [
       "D. Thu hẹp phạm vi nghiên cứu tư tưởng Hồ Chí Minh tập trung vào hệ giá trị đạo đức cách mạng và bản sắc văn hóa dân tộc."
     ],
     "correctIndex": 2,
-    "explain": "Từ mốc son khẳng định nền tảng tư tưởng ở Đại hội VII (1991) và định nghĩa tương đối hoàn chỉnh ở Đại hội IX (2001), đến Đại hội XI (2011) Đảng đã hoàn thiện khái niệm khoa học, toàn diện về tư tưởng Hồ Chí Minh trong Cương lĩnh bổ sung, phát triển năm 2011.",
+    "explain": "So với Đại hội VII (1991), bước tiến nổi bật ở Đại hội XI (2011) là hoàn thiện khái niệm khoa học về tư tưởng Hồ Chí Minh, làm rõ nguồn gốc, bản chất và giá trị lâu dài.",
     "chapter": "chuong1"
   },
   {
@@ -486,7 +486,7 @@ window.QUESTIONS = [
       "D. Do Nguyễn Ái Quốc chủ trương tạm gác việc truyền bá chủ nghĩa Mác - Lênin vào Đông Dương để chờ thời cơ mới."
     ],
     "correctIndex": 1,
-    "explain": "Trong những năm 1930–1940, do ảnh hưởng bởi khuynh hướng \"tả\" khuynh, giáo điều của Quốc tế Cộng sản lúc bấy giờ, Luận cương chính trị tháng 10/1930 đã không nhất trí với một số luận điểm sáng tạo của Nguyễn Ái Quốc về vấn đề dân tộc và đoàn kết các giai tầng yêu nước.",
+    "explain": "Giai đoạn 1930–1940, khuynh hướng giáo điều, \"tả\" khuynh từ Quốc tế Cộng sản quá nhấn mạnh đấu tranh giai cấp khiến nhiều quan điểm sáng tạo của Nguyễn Ái Quốc chưa được hiểu đủ.",
     "chapter": "chuong1"
   },
   {
@@ -500,7 +500,7 @@ window.QUESTIONS = [
       "D. Toàn bộ hệ thống văn bản quy phạm pháp luật hiện hành của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam."
     ],
     "correctIndex": 0,
-    "explain": "Đối tượng nghiên cứu của môn Tư tưởng Hồ Chí Minh gồm hai nội dung gắn bó mật thiết: toàn bộ hệ thống quan điểm của Hồ Chí Minh trong di sản của Người và quá trình hệ thống quan điểm đó vận động, hiện thực hóa trong thực tiễn cách mạng Việt Nam.",
+    "explain": "Môn Tư tưởng Hồ Chí Minh không chỉ nghiên cứu hệ thống quan điểm của Người, mà còn tìm hiểu quá trình những quan điểm ấy đi vào thực tiễn và làm biến đổi đời sống dân tộc.",
     "chapter": "chuong1"
   },
   {
@@ -528,7 +528,7 @@ window.QUESTIONS = [
       "D. Là một chuyên đề thu nhỏ trực thuộc môn Kinh tế chính trị Mác - Lênin nhằm giải thích các quy luật kinh tế thời kỳ quá độ ở Việt Nam."
     ],
     "correctIndex": 2,
-    "explain": "Chủ nghĩa Mác - Lênin là cơ sở thế giới quan, phương pháp luận trực tiếp của tư tưởng Hồ Chí Minh; ngược lại, nghiên cứu tư tưởng Hồ Chí Minh làm sáng tỏ sự vận dụng, phát triển sáng tạo và bổ sung kho tàng lý luận Mác - Lênin từ thực tiễn Việt Nam.",
+    "explain": "Chủ nghĩa Mác - Lênin là nền tảng thế giới quan của tư tưởng Hồ Chí Minh; ngược lại, môn học làm rõ cách Người vận dụng, phát triển sáng tạo lý luận ấy vào Việt Nam.",
     "chapter": "chuong1"
   },
   {
@@ -556,7 +556,7 @@ window.QUESTIONS = [
       "D. Khuynh hướng tuyệt đối hóa phương pháp lịch sử và xem nhẹ phương pháp thống kê trắc lượng văn bản."
     ],
     "correctIndex": 1,
-    "explain": "Thống nhất lý luận và thực tiễn đòi hỏi thấy rõ cơ sở thực tiễn của mỗi luận điểm Hồ Chí Minh và vận dụng vào giải quyết vấn đề thực tiễn hiện nay, qua đó khắc phục cả bệnh giáo điều, sách vở lẫn chủ nghĩa kinh nghiệm tự phát.",
+    "explain": "Gắn lý luận với thực tiễn giúp người học hiểu rõ nguồn gốc đời sống của từng luận điểm Hồ Chí Minh, tránh cả bệnh giáo điều sách vở lẫn thói làm việc theo kinh nghiệm mù quáng.",
     "chapter": "chuong1"
   },
   {
@@ -570,7 +570,7 @@ window.QUESTIONS = [
       "D. Xem xét tư tưởng Hồ Chí Minh như một chỉnh thể thống nhất, quán triệt mối liên hệ biện chứng, tránh phiến diện, cắt xén."
     ],
     "correctIndex": 3,
-    "explain": "Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện, các yếu tố liên hệ chặt chẽ với nhau xoay quanh hạt nhân độc lập dân tộc gắn liền với chủ nghĩa xã hội; do đó không được tách rời hay tuyệt đối hóa một khía cạnh đơn lẻ.",
+    "explain": "Tư tưởng Hồ Chí Minh là một chỉnh thể thống nhất xoay quanh độc lập dân tộc gắn với chủ nghĩa xã hội, nên cần nhìn nhận toàn diện, hệ thống và tránh cắt xén, phiến diện.",
     "chapter": "chuong1"
   },
   {
@@ -584,7 +584,7 @@ window.QUESTIONS = [
       "D. Tập trung tìm kiếm những khác biệt giữa tư tưởng Hồ Chí Minh và chủ nghĩa Mác - Lênin để tách rời hai hệ thống lý luận."
     ],
     "correctIndex": 2,
-    "explain": "Tư tưởng Hồ Chí Minh là một hệ thống mở; nguyên tắc kế thừa và phát triển yêu cầu vừa kiên định những giá trị bền vững, vừa vận dụng sáng tạo, phát triển tư tưởng của Người đáp ứng yêu cầu đổi mới và hội nhập quốc tế hiện nay.",
+    "explain": "Di sản Hồ Chí Minh là một hệ thống tư tưởng mở, đòi hỏi người học vừa kiên định giá trị bền vững, vừa vận dụng sáng tạo và phát triển cho phù hợp với điều kiện lịch sử mới.",
     "chapter": "chuong1"
   },
   {
@@ -598,7 +598,7 @@ window.QUESTIONS = [
       "D. Vì tư tưởng Hồ Chí Minh là sản phẩm sáng tạo hoàn toàn mang tính chủ quan, không chịu sự quy định của các điều kiện lịch sử."
     ],
     "correctIndex": 0,
-    "explain": "Tính đảng đòi hỏi đứng trên lập trường giai cấp công nhân và chủ nghĩa Mác - Lênin; tính khoa học đòi hỏi khách quan, trung thực với sự thật lịch sử. Hai mặt này thống nhất hữu cơ vì lợi ích của giai cấp công nhân và nhân dân lao động phù hợp với quy luật tiến bộ của lịch sử.",
+    "explain": "Tính đảng và tính khoa học thống nhất với nhau vì lập trường giai cấp công nhân cùng chủ nghĩa Mác - Lênin luôn phù hợp với lợi ích nhân dân và quy luật tiến bộ của lịch sử.",
     "chapter": "chuong1"
   },
   {
@@ -612,7 +612,7 @@ window.QUESTIONS = [
       "D. Chủ yếu phục vụ việc giám định văn bản và xác minh niên đại xuất bản các văn kiện của Đảng trong thời kỳ trước năm 1945."
     ],
     "correctIndex": 1,
-    "explain": "Phương pháp lịch sử giúp nhận thức sự phát sinh, phát triển của tư tưởng Hồ Chí Minh gắn với từng giai đoạn lịch sử, còn phương pháp logic giúp khái quát bản chất và quy luật; kết hợp hai phương pháp này bảo đảm cái nhìn vừa sinh động vừa sâu sắc.",
+    "explain": "Phương pháp lịch sử giúp theo dõi quá trình hình thành tư tưởng qua từng chặng đường, còn phương pháp logic giúp rút ra bản chất và quy luật vận động sâu xa của tư tưởng đó.",
     "chapter": "chuong1"
   },
   {
@@ -668,7 +668,7 @@ window.QUESTIONS = [
       "D. Giúp sinh viên thành thạo các quy tắc nghi lễ và thủ tục hành chính trong hoạt động đối ngoại đa phương hiện nay."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Bộ GD&ĐT (2021), học tập tư tưởng Hồ Chí Minh tạo động lực tu dưỡng đạo đức cách mạng, thực hành cần, kiệm, liêm, chính, chí công vô tư, chống chủ nghĩa cá nhân và bồi đắp tình cảm, niềm tin cách mạng bền vững.",
+    "explain": "Học tư tưởng Hồ Chí Minh khơi dậy động lực rèn đạo đức cách mạng, sống cần, kiệm, liêm, chính, có trách nhiệm và kiên quyết đấu tranh chống chủ nghĩa cá nhân, suy thoái.",
     "chapter": "chuong1"
   },
   {
@@ -696,7 +696,7 @@ window.QUESTIONS = [
       "D. Khuyến khích sinh viên chỉ tiếp thu giá trị văn hóa phương Đông và bài trừ toàn bộ thành tựu văn minh của phương Tây."
     ],
     "correctIndex": 0,
-    "explain": "Học tập tư tưởng Hồ Chí Minh trang bị nền tảng tư tưởng vững chắc, giúp thế hệ trẻ kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, chủ động hội nhập nhưng không hòa tan và vững vàng trước các luận điệu xuyên tạc.",
+    "explain": "Trong bối cảnh toàn cầu hóa, tư tưởng Hồ Chí Minh củng cố niềm tin khoa học vào độc lập dân tộc và chủ nghĩa xã hội, giúp sinh viên vững vàng trước các luận điệu xuyên tạc.",
     "chapter": "chuong1"
   },
   {
@@ -709,7 +709,7 @@ window.QUESTIONS = [
       "Nguồn gốc tư tưởng, lý luận trực tiếp quyết định sự hình thành tư tưởng Hồ Chí Minh"
     ],
     "correctIndex": 2,
-    "explain": "Khái niệm tại Đại hội XI (2011) gồm ba vế: bản chất và nội dung cơ bản, nguồn gốc hình thành, và ý nghĩa lịch sử. Vế cuối khẳng định giá trị tinh thần vô giá và vai trò soi đường lâu dài của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam.",
+    "explain": "Vế cuối định nghĩa tại Đại hội XI (2011) khẳng định giá trị tinh thần vô cùng to lớn, trường tồn và vai trò soi đường lâu dài của tư tưởng Hồ Chí Minh cho cách mạng Việt Nam.",
     "id": 51,
     "chapter": "chuong1"
   },
@@ -737,7 +737,7 @@ window.QUESTIONS = [
       "Lần đầu tiên sử dụng thuật ngữ \"tư tưởng Hồ Chí Minh\" trong văn kiện chính thức của Đảng"
     ],
     "correctIndex": 0,
-    "explain": "Đại hội IX (2001) đã đưa ra khái niệm tương đối đầy đủ nhưng chưa nêu trọn vẹn ba nguồn gốc hình thành ngay trong câu định nghĩa chính. Đến Đại hội XI (2011), Đảng hoàn chỉnh khái niệm khi nhấn mạnh cả truyền thống dân tộc, tinh hoa văn hóa nhân loại và vị trí tài sản tinh thần vô cùng to lớn, quý giá.",
+    "explain": "So với Đại hội IX (2001), Đại hội XI (2011) bổ sung trọn vẹn nguồn gốc truyền thống dân tộc, tinh hoa văn hóa nhân loại và khẳng định đây là tài sản tinh thần vô giá.",
     "id": 53,
     "chapter": "chuong1"
   },
@@ -751,7 +751,7 @@ window.QUESTIONS = [
       "Tư tưởng về phát triển kinh tế, văn hóa và đạo đức cách mạng"
     ],
     "correctIndex": 0,
-    "explain": "Đại hội IX (2001) khái quát 9 nội dung lớn của tư tưởng Hồ Chí Minh, trong đó đặt lên hàng đầu tư tưởng về giải phóng dân tộc, giải phóng giai cấp, giải phóng con người vì đây là sợi chỉ đỏ xuyên suốt toàn bộ di sản của Người.",
+    "explain": "Trong 9 nội dung lớn được Đại hội IX (2001) khái quát, tư tưởng giải phóng dân tộc, giai cấp và con người đứng đầu tiên vì đó là sợi chỉ đỏ xuyên suốt di sản của Bác.",
     "id": 54,
     "chapter": "chuong1"
   },
@@ -765,7 +765,7 @@ window.QUESTIONS = [
       "Văn hóa, giáo dục và nghệ thuật"
     ],
     "correctIndex": 3,
-    "explain": "Nghị quyết khóa 24 của Đại hội đồng UNESCO (1987) đánh giá cao đóng góp quan trọng nhiều mặt của Chủ tịch Hồ Chí Minh trên các lĩnh vực văn hóa, giáo dục và nghệ thuật, kết tinh truyền thống văn hóa hàng nghìn năm của dân tộc Việt Nam.",
+    "explain": "Tháng 11/1987, Nghị quyết 24C/18.6.5 của UNESCO ghi nhận đóng góp quan trọng nhiều mặt của Chủ tịch Hồ Chí Minh trên ba lĩnh vực nổi bật là văn hóa, giáo dục và nghệ thuật.",
     "id": 55,
     "chapter": "chuong1"
   },
@@ -807,7 +807,7 @@ window.QUESTIONS = [
       "Được xây dựng trên một nền tảng triết học nhất quán, đại diện cho lợi ích giai cấp, dân tộc và trở lại chỉ đạo cải tạo thực tiễn"
     ],
     "correctIndex": 3,
-    "explain": "Thuật ngữ \"tư tưởng\" trong môn học chỉ một hệ thống quan điểm, luận điểm có nền tảng triết học (thế giới quan và phương pháp luận) nhất quán, phản ánh ý chí, nguyện vọng của giai cấp và dân tộc, bắt nguồn từ thực tiễn và chỉ đạo cải tạo hiện thực.",
+    "explain": "Trong khoa học chính trị, \"tư tưởng\" là hệ thống quan điểm có nền tảng triết học nhất quán, đại diện cho lợi ích giai cấp, dân tộc và quay trở lại định hướng cải tạo thực tiễn.",
     "id": 58,
     "chapter": "chuong1"
   },
@@ -821,7 +821,7 @@ window.QUESTIONS = [
       "Quy định tư tưởng Hồ Chí Minh chỉ là tài liệu tham khảo nội bộ trong ngành giáo dục đại học"
     ],
     "correctIndex": 1,
-    "explain": "Điều 4 Hiến pháp năm 2013 (kế thừa và phát triển Hiến pháp 1992 sửa đổi năm 2001) hiến định Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, lực lượng lãnh đạo Nhà nước và xã hội.",
+    "explain": "Điều 4 Hiến pháp 2013 khẳng định địa vị pháp lý cao nhất: Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng lãnh đạo đất nước.",
     "id": 59,
     "chapter": "chuong1"
   },
@@ -835,7 +835,7 @@ window.QUESTIONS = [
       "Quyết định thủ tiêu Chánh cương vắn tắt, Sách lược vắn tắt vì cho rằng chỉ lo phản đế mà quên lợi ích đấu tranh giai cấp"
     ],
     "correctIndex": 3,
-    "explain": "Do ảnh hưởng khuynh hướng \"tả\" trong Quốc tế Cộng sản lúc bấy giờ, Hội nghị Trung ương tháng 10/1930 chưa nhận thức đầy đủ tính sáng tạo của Nguyễn Ái Quốc nên ra Án nghị quyết thủ tiêu Chánh cương vắn tắt, Sách lược vắn tắt.",
+    "explain": "Do ảnh hưởng khuynh hướng \"tả\" khuynh lúc bấy giờ, Hội nghị Trung ương tháng 10/1930 cho rằng văn kiện đầu năm 1930 nhẹ về đấu tranh giai cấp nên quyết định thủ tiêu chúng.",
     "id": 60,
     "chapter": "chuong1"
   },
@@ -863,7 +863,7 @@ window.QUESTIONS = [
       "Lần đầu tiên đưa ra định nghĩa hoàn chỉnh gồm ba vế về khái niệm tư tưởng Hồ Chí Minh"
     ],
     "correctIndex": 2,
-    "explain": "Dù tại Đại hội II (1951) chưa sử dụng thuật ngữ khoa học hoàn chỉnh \"tư tưởng Hồ Chí Minh\", nhưng Đảng đã sớm khẳng định đường lối chính trị, tác phong và đạo đức Hồ Chủ tịch là điều kiện tiên quyết làm cho Đảng mạnh và cách mạng thắng lợi.",
+    "explain": "Dù Đại hội II (1951) chưa dùng thuật ngữ \"tư tưởng Hồ Chí Minh\", lời kêu gọi học tập đường lối, tác phong và đạo đức của Bác đã sớm khẳng định sức dẫn dắt thực tế của di sản Người.",
     "id": 62,
     "chapter": "chuong1"
   },
@@ -877,7 +877,7 @@ window.QUESTIONS = [
       "Giữ nguyên các biện pháp hành chính thời chiến để vận dụng vào phát triển kinh tế thị trường"
     ],
     "correctIndex": 2,
-    "explain": "Đại hội XII (2016) tiếp tục khẳng định kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đồng thời đẩy mạnh việc học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh trở thành công việc tự giác, thường xuyên.",
+    "explain": "Đại hội XII (2016) nhấn mạnh vừa kiên định, vận dụng sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, vừa đưa việc học tập và làm theo Bác thành nếp sống tự giác, thường xuyên.",
     "id": 63,
     "chapter": "chuong1"
   },
@@ -891,7 +891,7 @@ window.QUESTIONS = [
       "Diễn ra hoàn toàn trọn vẹn ngay từ năm 1930 mà không cần bổ sung, phát triển thêm"
     ],
     "correctIndex": 0,
-    "explain": "Nhận thức của Đảng về tư tưởng Hồ Chí Minh phát triển theo tiến trình lịch sử gắn liền với thực tiễn cách mạng Việt Nam, từ bước đầu định hình năm 1930, khẳng định vai trò nền tảng tại Đại hội VII (1991), đến định nghĩa hoàn chỉnh tại Đại hội XI (2011) và tiếp tục phát triển tại Đại hội XII, XIII.",
+    "explain": "Nhận thức của Đảng về tư tưởng Hồ Chí Minh là một quá trình lâu dài, ngày càng sâu sắc và hoàn thiện hơn gắn liền với tổng kết thực tiễn cách mạng qua từng kỳ Đại hội.",
     "id": 64,
     "chapter": "chuong1"
   },
@@ -933,7 +933,7 @@ window.QUESTIONS = [
       "Chỉ các viện nghiên cứu lịch sử và các cơ sở giáo dục đại học"
     ],
     "correctIndex": 0,
-    "explain": "Quá trình hiện thực hóa tư tưởng Hồ Chí Minh là quá trình Đảng Cộng sản Việt Nam và nhân dân ta vận dụng, phát triển sáng tạo hệ thống quan điểm của Người vào thực tiễn cách mạng để biến tư tưởng thành sức mạnh vật chất cải tạo xã hội.",
+    "explain": "Đảng Cộng sản Việt Nam cùng toàn thể nhân dân là chủ thể trực tiếp vận dụng sáng tạo tư tưởng Hồ Chí Minh vào thực tiễn, biến lý luận thành sức mạnh vật chất cải tạo xã hội.",
     "id": 67,
     "chapter": "chuong1"
   },
@@ -961,7 +961,7 @@ window.QUESTIONS = [
       "Chiến lược cạnh tranh thương mại giữa các tập đoàn kinh tế đa quốc gia"
     ],
     "correctIndex": 1,
-    "explain": "Đối tượng nghiên cứu môn học không chỉ dừng ở những vấn đề phát triển của dân tộc Việt Nam mà còn bao gồm những đóng góp tư tưởng của Hồ Chí Minh cho sự phát triển văn minh, tiến bộ, hòa bình và đoàn kết quốc tế của nhân loại.",
+    "explain": "Ngoài các vấn đề phát triển của Việt Nam, môn học còn nghiên cứu những đóng góp tư tưởng của Hồ Chí Minh cho sự tiến bộ, văn minh, hòa bình và hữu nghị giữa các dân tộc.",
     "id": 69,
     "chapter": "chuong1"
   },
@@ -975,7 +975,7 @@ window.QUESTIONS = [
       "Môn Tư tưởng Hồ Chí Minh không nghiên cứu các văn kiện của Đảng, còn Lịch sử Đảng không đề cập vai trò Hồ Chí Minh"
     ],
     "correctIndex": 1,
-    "explain": "Tuy gắn bó mật thiết với nhau, mỗi môn có đối tượng riêng: Lịch sử Đảng tập trung vào tiến trình lịch sử lãnh đạo cách mạng của Đảng, trong khi Tư tưởng Hồ Chí Minh tập trung vào hệ thống quan điểm của Hồ Chí Minh và sự vận động, hiện thực hóa của nó trong thực tiễn.",
+    "explain": "Lịch sử Đảng nghiên cứu quá trình ra đời và lãnh đạo của Đảng qua các thời kỳ, còn Tư tưởng Hồ Chí Minh tập trung vào hệ thống quan điểm của Bác cùng quá trình đưa vào thực tiễn.",
     "id": 70,
     "chapter": "chuong1"
   },
@@ -1003,7 +1003,7 @@ window.QUESTIONS = [
       "Yêu cầu bảo đảm tính khách quan, khoa học của các luận đề nghiên cứu"
     ],
     "correctIndex": 3,
-    "explain": "Nguyên tắc thống nhất tính đảng và tính khoa học yêu cầu vừa kiên định lập trường giai cấp công nhân và đường lối của Đảng, vừa tôn trọng sự thật lịch sử, bảo đảm tính khách quan, khoa học, tránh mọi biểu hiện chủ quan, áp đặt hay thần thánh hóa.",
+    "explain": "Thần thánh hóa hay áp đặt ý muốn chủ quan đều đi ngược lại sự thật lịch sử, trực tiếp vi phạm yêu cầu bảo đảm tính khách quan, khoa học khi nghiên cứu di sản của Bác.",
     "id": 72,
     "chapter": "chuong1"
   },
@@ -1017,7 +1017,7 @@ window.QUESTIONS = [
       "Khắc phục triệt để bệnh giáo điều và chủ nghĩa kinh nghiệm trong nghiên cứu"
     ],
     "correctIndex": 2,
-    "explain": "Bản chất tư tưởng Hồ Chí Minh mang sâu sắc lập trường giai cấp công nhân và mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội; do đó, thái độ \"phi giai cấp\" sẽ làm đánh mất tính đảng và sai lệch bản chất cách mạng của tư tưởng Người.",
+    "explain": "Tư tưởng Hồ Chí Minh mang đậm lập trường giai cấp công nhân gắn với mục tiêu độc lập dân tộc và chủ nghĩa xã hội, nên thái độ \"phi giai cấp\" sẽ làm méo mó bản chất cách mạng của Người.",
     "id": 73,
     "chapter": "chuong1"
   },
@@ -1087,7 +1087,7 @@ window.QUESTIONS = [
       "Khái quát được mối liên hệ hữu cơ giữa các lĩnh vực chính trị, kinh tế, văn hóa, đạo đức"
     ],
     "correctIndex": 2,
-    "explain": "Vì tư tưởng Hồ Chí Minh là một chỉnh thể thống nhất hữu cơ, việc xa rời quan điểm toàn diện và hệ thống dễ dẫn đến nhận thức phiến diện, cắt khúc, đối lập giữa dân tộc với giai cấp hay giữa độc lập dân tộc với chủ nghĩa xã hội.",
+    "explain": "Vì tư tưởng Hồ Chí Minh là một chỉnh thể gắn bó chặt chẽ, rời xa cái nhìn toàn diện, hệ thống rất dễ dẫn đến phiến diện, cắt khúc hoặc đối lập giữa vấn đề dân tộc và giai cấp.",
     "id": 78,
     "chapter": "chuong1"
   },
@@ -1185,7 +1185,7 @@ window.QUESTIONS = [
       "Phương pháp dự báo khí tượng và đo đạc địa chất"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình 2021 chỉ ra bên cạnh các phương pháp chủ yếu, việc nghiên cứu tư tưởng Hồ Chí Minh còn cần phối hợp linh hoạt các phương pháp phân tích, tổng hợp, so sánh, thống kê trắc lượng, văn bản học, điều tra xã hội học và phỏng vấn nhân chứng lịch sử.",
+    "explain": "Bên cạnh các phương pháp chủ yếu, nghiên cứu tư tưởng Hồ Chí Minh còn cần kết hợp linh hoạt phân tích - tổng hợp, so sánh, thống kê, văn bản học, điều tra xã hội học và phỏng vấn nhân chứng.",
     "id": 85,
     "chapter": "chuong1"
   },
@@ -1199,7 +1199,7 @@ window.QUESTIONS = [
       "Chỉ có giá trị giải trí văn học mà không có ý nghĩa kiểm chứng khoa học"
     ],
     "correctIndex": 1,
-    "explain": "Di sản của Hồ Chí Minh không chỉ nằm trên trang giấy mà còn thể hiện sâu sắc trong thực tiễn sinh hoạt, chỉ đạo hằng ngày; vì vậy tư liệu từ nhân chứng lịch sử và hồi ký giúp bổ sung, kiểm chứng nguồn tư liệu một cách khách quan, sinh động.",
+    "explain": "Di sản của Bác không chỉ nằm trên trang giấy mà sống động trong đời sống hằng ngày, nên hồi ký và lời kể nhân chứng giúp kiểm chứng, bổ sung nhiều tư liệu chân thực, quý giá.",
     "id": 86,
     "chapter": "chuong1"
   },
@@ -1213,7 +1213,7 @@ window.QUESTIONS = [
       "Tiếp nhận không chọn lọc mọi trào lưu tư tưởng phương Tây trên không gian mạng"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình 2021 nêu rõ nâng cao năng lực tư duy lý luận giúp người học củng cố lập trường cách mạng, kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội, đồng thời tích cực đấu tranh phản bác các quan điểm sai trái, bảo vệ nền tảng tư tưởng của Đảng.",
+    "explain": "Tư duy lý luận vững vàng giúp sinh viên củng cố lập trường cách mạng, chủ động phản bác các quan điểm sai trái, thù địch và bảo vệ nền tảng tư tưởng của Đảng hiện nay.",
     "id": 87,
     "chapter": "chuong1"
   },
@@ -1227,7 +1227,7 @@ window.QUESTIONS = [
       "Phong cách nghệ thuật, phong cách kiến trúc, phong cách ẩm thực, phong cách du lịch và phong cách tiêu dùng"
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình 2021 xác định rõ việc học tập môn học giúp người học xây dựng và rèn luyện năm phương diện phong cách Hồ Chí Minh: phong cách tư duy, phong cách diễn đạt, phong cách làm việc, phong cách ứng xử và phong cách sinh hoạt.",
+    "explain": "Học tập tư tưởng Hồ Chí Minh giúp người học rèn luyện đồng bộ năm nét phong cách của Bác: phong cách tư duy, diễn đạt, làm việc, ứng xử và sinh hoạt hằng ngày.",
     "id": 88,
     "chapter": "chuong1"
   },
@@ -1241,7 +1241,7 @@ window.QUESTIONS = [
       "\"Dĩ bất biến, ứng vạn biến\""
     ],
     "correctIndex": 3,
-    "explain": "Phương châm \"Dĩ bất biến, ứng vạn biến\" của Hồ Chí Minh giúp người học kiên định mục tiêu, nguyên tắc nền tảng (cái bất biến), đồng thời ứng xử sáng tạo, linh hoạt về phương pháp, sách lược trước những biến động phức tạp của cuộc sống (cái vạn biến).",
+    "explain": "Phương châm \"Dĩ bất biến, ứng vạn biến\" dạy người học giữ vững mục tiêu, nguyên tắc cốt lõi, đồng thời linh hoạt, sáng tạo về cách làm trước mọi biến động của cuộc sống.",
     "id": 89,
     "chapter": "chuong1"
   },
@@ -1369,7 +1369,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d1",
     "chapter": "chuong2",
-    "explain": "Qua thực tế sống và lao động cùng nhân dân nhiều nước trong giai đoạn 1911-1920, nhận thức mới đầu tiên của Nguyễn Tất Thành là phân biệt rạch ròi bạn - thù: ở đâu cũng có người bị áp bức là bạn và bọn đế quốc thực dân là thù."
+    "explain": "Sống và lao động cùng người nghèo ở nhiều nước giai đoạn 1911–1920 giúp Nguyễn Tất Thành sớm phân định rõ bạn - thù: người bị áp bức khắp nơi là bạn, đế quốc thực dân là thù."
   },
   {
     "id": 99,
@@ -1565,7 +1565,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d1",
     "chapter": "chuong2",
-    "explain": "Ngay khi V.I. Lênin từ trần (1/1924), Nguyễn Ái Quốc đang công tác ở Liên Xô đã viết bài \"Lênin và các dân tộc thuộc địa\" đăng trên báo Pravda (Sự thật) ngày 27/1/1924, bày tỏ niềm tiếc thương sâu sắc của các dân tộc thuộc địa."
+    "explain": "Khi V.I. Lênin qua đời tháng 1/1924, Nguyễn Ái Quốc đang ở Liên Xô đã viết bài \"Lênin và các dân tộc thuộc địa\" đăng trên báo Pravda (Sự thật), bày tỏ niềm tiếc thương sâu sắc."
   },
   {
     "id": 113,
@@ -1677,7 +1677,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d1",
     "chapter": "chuong2",
-    "explain": "Luận điểm trích từ Nghị quyết Hội nghị Trung ương 8 (5/1941) nhấn mạnh trong giờ phút sinh tử của đất nước, lợi ích bộ phận và giai cấp phải đặt dưới lợi ích tối cao của quốc gia, tức đặt nhiệm vụ dân tộc lên trên hết, trước hết."
+    "explain": "Câu nói trong Nghị quyết Hội nghị Trung ương 8 (5/1941) khẳng định trong giờ phút sinh tử của đất nước, lợi ích bộ phận hay giai cấp đều phải đặt dưới nhiệm vụ giải phóng dân tộc."
   },
   {
     "id": 121,
@@ -1691,7 +1691,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "\"Lời kêu gọi toàn quốc kháng chiến\" (19/12/1946) của Chủ tịch Hồ Chí Minh vừa khái quát đường lối kháng chiến toàn dân, toàn diện chống thực dân Pháp, vừa là lời thề thiêng liêng \"thà hy sinh tất cả, chứ nhất định không chịu mất nước\"."
+    "explain": "\"Lời kêu gọi toàn quốc kháng chiến\" (19/12/1946) vừa vạch rõ đường lối kháng chiến chống Pháp, vừa vang lên như lời thề thiêng liêng quyết không chịu mất nước của cả dân tộc."
   },
   {
     "id": 122,
@@ -1733,7 +1733,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Tư tưởng Hồ Chí Minh hình thành từ sự hội tụ biện chứng của ba nhóm nguồn gốc toàn diện: cơ sở thực tiễn (Việt Nam và thế giới), cơ sở lý luận (truyền thống dân tộc, tinh hoa nhân loại, chủ nghĩa Mác - Lênin) và nhân tố chủ quan của Người."
+    "explain": "Tư tưởng Hồ Chí Minh được hình thành từ sự kết hợp chặt chẽ ba nguồn gốc: cơ sở thực tiễn trong nước và thế giới, cơ sở lý luận phong phú cùng phẩm chất, tài năng của chính Người."
   },
   {
     "id": 125,
@@ -1761,7 +1761,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Bên cạnh mâu thuẫn cũ giữa nông dân và địa chủ phong kiến, công cuộc khai thác thuộc địa của Pháp làm xuất hiện hai mâu thuẫn mới: giữa công nhân Việt Nam với giai cấp tư sản và mâu thuẫn bao trùm giữa toàn thể nhân dân ta với đế quốc Pháp."
+    "explain": "Cuộc khai thác thuộc địa của Pháp làm nảy sinh hai mâu thuẫn mới: giữa công nhân Việt Nam với giai cấp tư sản, và mâu thuẫn bao trùm giữa toàn thể dân tộc ta với đế quốc Pháp."
   },
   {
     "id": 127,
@@ -1859,7 +1859,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Trong các nguồn gốc lý luận, chủ nghĩa Mác - Lênin quyết định bước chuyển biến về chất trong tư tưởng Hồ Chí Minh, đưa Người từ chủ nghĩa yêu nước truyền thống vươn tới lập trường cộng sản khoa học và chủ nghĩa quốc tế vô sản."
+    "explain": "Trong các nguồn gốc lý luận, chủ nghĩa Mác - Lênin tạo nên bước ngoặt về chất, đưa Nguyễn Ái Quốc từ một người yêu nước truyền thống trở thành người chiến sĩ cộng sản khoa học."
   },
   {
     "id": 134,
@@ -1887,7 +1887,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Cùng sống trong bối cảnh lịch sử Việt Nam và thế giới đầu thế kỷ XX, chính phẩm chất đạo đức, tư duy độc lập, sáng tạo và tài năng hoạt động thực tiễn xuất chúng của Hồ Chí Minh là nhân tố quyết định sự hình thành tư tưởng của Người."
+    "explain": "Cùng sống trong bối cảnh đầu thế kỷ XX, chính phẩm chất đạo đức, tư duy độc lập và tài năng thực tiễn xuất chúng của Hồ Chí Minh là yếu tố quyết định tạo nên tư tưởng của Người."
   },
   {
     "id": 136,
@@ -1915,7 +1915,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Cảm phục trước phong thái giản dị, nhân cách thanh cao và trí tuệ uyên bác của Chủ tịch Hồ Chí Minh, nhà báo Pháp J. Roux đã nhận xét sự kết hợp giữa chất anh hùng với đạo lý khiến Người trở thành đại diện của \"triết lý Á Đông\"."
+    "explain": "Khâm phục phong thái giản dị mà giàu trí tuệ và nhân cách thanh cao của Bác, nhà báo Pháp J. Roux đã ca ngợi Người là sự kết hợp giữa chất anh hùng với đạo lý, đại diện cho \"triết lý Á Đông\"."
   },
   {
     "id": 138,
@@ -1957,7 +1957,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d2",
     "chapter": "chuong2",
-    "explain": "Nguyên văn Điếu văn của Ban Chấp hành Trung ương Đảng đọc ngày 9/9/1969 ghi: \"Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ tịch, người anh hùng dân tộc vĩ đại, và chính Người đã làm rạng rỡ dân tộc ta...\"."
+    "explain": "Điếu văn của Trung ương Đảng đọc ngày 9/9/1969 khẳng định đất nước và nhân dân ta đã sinh ra Hồ Chủ tịch, người \"anh hùng dân tộc vĩ đại\", người đã làm rạng rỡ non sông đất nước."
   },
   {
     "id": 141,
@@ -1984,7 +1984,7 @@ window.QUESTIONS = [
       "D. \"Đưa hổ cửa trước, rước beo cửa sau.\""
     ],
     "correctIndex": 3,
-    "explain": "Nguyễn Tất Thành khâm phục tinh thần yêu nước của các bậc tiền bối nhưng sáng suốt nhận ra hạn chế: dựa vào Nhật (Phan Bội Châu) chẳng khác nào \"đưa hổ cửa trước, rước beo cửa sau\", còn trông chờ Pháp cải cách (Phan Châu Trinh) là \"xin giặc rủ lòng thương\".",
+    "explain": "Nguyễn Tất Thành khâm phục lòng yêu nước của cụ Phan Bội Châu nhưng sáng suốt nhận ra việc cầu viện Nhật Bản chẳng khác nào \"đưa hổ cửa trước, rước beo cửa sau\", khó giữ được độc lập.",
     "chapter": "chuong2"
   },
   {
@@ -2026,7 +2026,7 @@ window.QUESTIONS = [
       "D. Học thuyết về nghiệp báo luân hồi và con đường tu hành xuất thế nhằm giải thoát hoàn toàn khỏi mọi khổ đau trần thế."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Bộ GD&ĐT (2021), Hồ Chí Minh tiếp thu mặt tích cực của Lão giáo là tư tưởng sống hòa đồng với thiên nhiên, bảo vệ môi trường sinh thái và khuyên cán bộ, đảng viên ít lòng tham muốn về vật chất, thoát khỏi vòng danh lợi.",
+    "explain": "Từ Lão giáo, Hồ Chí Minh chắt lọc lối sống hòa hợp với thiên nhiên, ý thức bảo vệ môi trường cùng lời khuyên cán bộ sống giản dị, ít ham muốn vật chất và thoát khỏi vòng danh lợi.",
     "chapter": "chuong2"
   },
   {
@@ -2040,7 +2040,7 @@ window.QUESTIONS = [
       "D. Tư tưởng \"Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc\"."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh đánh giá cao giá trị tiến bộ trong Chủ nghĩa Tam dân của Tôn Trung Sơn (Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc) vì đáp ứng khát vọng giải phóng dân tộc và mưu cầu hạnh phúc cho nhân dân ở một nước thuộc địa.",
+    "explain": "Hồ Chí Minh trân trọng tinh thần \"Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc\" trong Chủ nghĩa Tam dân của Tôn Trung Sơn vì rất gần với khát vọng của một nước thuộc địa.",
     "chapter": "chuong2"
   },
   {
@@ -2054,7 +2054,7 @@ window.QUESTIONS = [
       "D. Quan niệm thiên mệnh quyết định tuyệt đối vận mệnh lịch sử của các dân tộc, khuyên con người cam chịu hoàn cảnh hiện tại."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh tiếp thu sâu sắc tinh thần từ bi, bác ái, thương người, sống trong sạch, giản dị, bình đẳng và đề cao lao động của Phật giáo, đồng thời kết hợp tinh thần đó với chủ nghĩa yêu nước và hành động cứu nước thiết thực.",
+    "explain": "Hồ Chí Minh tiếp thu sâu sắc tinh thần từ bi, bác ái, thương người, sống giản dị, bình đẳng và trọng lao động của Phật giáo, gắn kết hài hòa với lòng yêu nước và hành động cứu nước.",
     "chapter": "chuong2"
   },
   {
@@ -2096,7 +2096,7 @@ window.QUESTIONS = [
       "D. Vốn ngoại ngữ phong phú và kinh nghiệm làm việc lâu năm trong bộ máy quan lại triều Nguyễn."
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình Bộ GD&ĐT (2021) xác định nhân tố chủ quan hình thành tư tưởng Hồ Chí Minh gồm hai mặt thống nhất: (1) Phẩm chất Hồ Chí Minh và (2) Tài năng hoạt động, tổng kết thực tiễn phát triển lý luận.",
+    "explain": "Nhân tố chủ quan quyết định trực tiếp đến sự hình thành tư tưởng Hồ Chí Minh gồm hai mặt gắn liền nhau: phẩm chất cao đẹp của Người và tài năng hoạt động, tổng kết thực tiễn thành lý luận.",
     "chapter": "chuong2"
   },
   {
@@ -2124,7 +2124,7 @@ window.QUESTIONS = [
       "D. Hoàn thành toàn bộ quá trình hình thành và phát triển tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Đại hội Tua (12/1920) là bước ngoặt lớn trong cuộc đời và tư tưởng Nguyễn Ái Quốc: Người chính thức đứng hẳn về phía chủ nghĩa Mác - Lênin, trở thành người cộng sản đầu tiên của dân tộc Việt Nam và tìm thấy phương hướng giải phóng dân tộc theo con đường cách mạng vô sản.",
+    "explain": "Tại Đại hội Tua (12/1920), Nguyễn Ái Quốc tán thành Quốc tế Cộng sản và sáng lập Đảng Cộng sản Pháp, đánh dấu bước chuyển từ người yêu nước thành người chiến sĩ cộng sản Việt Nam đầu tiên.",
     "chapter": "chuong2"
   },
   {
@@ -2152,7 +2152,7 @@ window.QUESTIONS = [
       "D. Là tập hợp các bài giảng huấn luyện cán bộ ở Quảng Châu, chuẩn bị trực tiếp về chính trị, tư tưởng và tổ chức cho việc thành lập Đảng."
     ],
     "correctIndex": 3,
-    "explain": "Tác phẩm Đường cách mệnh (1927) tập hợp các bài giảng chính trị của Nguyễn Ái Quốc cho thanh niên yêu nước tại Quảng Châu (1925–1927), trình bày có hệ thống những vấn đề cốt yếu của cách mạng giải phóng dân tộc và chuẩn bị trực tiếp cho sự ra đời của Đảng.",
+    "explain": "Tác phẩm \"Đường cách mệnh\" (1927) tập hợp các bài giảng huấn luyện cán bộ tại Quảng Châu, đặt nền móng trực tiếp về chính trị, tư tưởng và tổ chức cho việc thành lập Đảng.",
     "chapter": "chuong2"
   },
   {
@@ -2166,7 +2166,7 @@ window.QUESTIONS = [
       "D. Vì Người phản đối sự liên minh chặt chẽ giữa giai cấp công nhân với giai cấp nông dân trong cách mạng giải phóng dân tộc."
     ],
     "correctIndex": 0,
-    "explain": "Do ảnh hưởng của tư tưởng \"tả\" khuynh giai đoạn 1928–1934 trong Quốc tế Cộng sản, quan điểm đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và đại đoàn kết rộng rãi của Nguyễn Ái Quốc bị một số ý kiến hiểu lầm là \"hữu khuynh\", đòi hỏi Người phải kiên trì bảo vệ chân lý.",
+    "explain": "Giai đoạn 1930–1934, khuynh hướng giáo điều, \"tả\" khuynh trong Quốc tế Cộng sản đã khiến quan điểm đề cao giải phóng dân tộc và đại đoàn kết của Nguyễn Ái Quốc bị hiểu lầm, phê phán.",
     "chapter": "chuong2"
   },
   {
@@ -2180,7 +2180,7 @@ window.QUESTIONS = [
       "D. Cách mạng Tân Hợi tại Trung Quốc lật đổ hoàn toàn chế độ quân chủ chuyên chế tồn tại hàng nghìn năm."
     ],
     "correctIndex": 1,
-    "explain": "Đại hội VII Quốc tế Cộng sản (7/1935) tự phê bình những sai lầm \"tả\" khuynh trước đó và đề ra chủ trương thành lập Mặt trận nhân dân rộng rãi, qua đó khẳng định tầm nhìn chiến lược đúng đắn ngay từ năm 1930 của Nguyễn Ái Quốc.",
+    "explain": "Đại hội VII Quốc tế Cộng sản (7/1935) phê phán sai lầm \"tả\" khuynh và chủ trương lập Mặt trận nhân dân rộng rãi, qua đó khẳng định tầm nhìn đại đoàn kết đúng đắn của Nguyễn Ái Quốc.",
     "chapter": "chuong2"
   },
   {
@@ -2208,7 +2208,7 @@ window.QUESTIONS = [
       "D. Xây dựng chủ nghĩa xã hội ở miền Bắc và tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam nhằm thống nhất Tổ quốc."
     ],
     "correctIndex": 3,
-    "explain": "Từ 1954 đến 1969, tư tưởng Hồ Chí Minh tiếp tục phát triển với đường lối tiến hành đồng thời hai chiến lược cách mạng: xây dựng chủ nghĩa xã hội ở miền Bắc (hậu phương lớn) và cách mạng dân tộc dân chủ nhân dân ở miền Nam (tiền tuyến lớn).",
+    "explain": "Giai đoạn 1954–1969, Hồ Chí Minh và Trung ương Đảng lãnh đạo đồng thời hai nhiệm vụ chiến lược: xây dựng chủ nghĩa xã hội ở miền Bắc và giải phóng miền Nam, thống nhất đất nước.",
     "chapter": "chuong2"
   },
   {
@@ -2222,7 +2222,7 @@ window.QUESTIONS = [
       "D. Giải quyết xong mọi vấn đề kinh tế - xã hội của thời kỳ quá độ; và thiết lập khối liên minh quân sự thường trực trong khu vực."
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình Bộ GD&ĐT (2021) khẳng định hai giá trị lớn đối với cách mạng Việt Nam: (1) đưa cách mạng giải phóng dân tộc đến thắng lợi và bắt đầu xây dựng xã hội mới; (2) là nền tảng tư tưởng và kim chỉ nam cho hành động của cách mạng Việt Nam.",
+    "explain": "Với cách mạng Việt Nam, tư tưởng Hồ Chí Minh có hai giá trị to lớn: đưa sự nghiệp giải phóng dân tộc đến thắng lợi, mở ra xã hội mới; và làm nền tảng tư tưởng, kim chỉ nam hành động.",
     "chapter": "chuong2"
   },
   {
@@ -2236,7 +2236,7 @@ window.QUESTIONS = [
       "D. Tổng kết học thuyết chiến tranh quy ước hiện đại cho các cường quốc công nghiệp; và chuẩn hóa công pháp quốc tế về hàng hải."
     ],
     "correctIndex": 2,
-    "explain": "Không chỉ soi đường cho dân tộc Việt Nam, tư tưởng Hồ Chí Minh còn mở ra con đường giải phóng dân tộc gắn với tiến bộ xã hội cho các dân tộc thuộc địa và đóng góp to lớn vào sự nghiệp hòa bình, dân chủ, hợp tác và phát triển của nhân loại.",
+    "explain": "Đối với nhân loại, tư tưởng Hồ Chí Minh mở ra con đường giải phóng gắn với tiến bộ xã hội cho các dân tộc thuộc địa, đồng thời đóng góp tích cực vì hòa bình, dân chủ và phát triển.",
     "chapter": "chuong2"
   },
   {
@@ -2249,7 +2249,7 @@ window.QUESTIONS = [
       "\"Đưa hổ cửa trước, rước beo cửa sau\""
     ],
     "correctIndex": 1,
-    "explain": "Nguyễn Tất Thành đánh giá cao lòng yêu nước của các bậc tiền bối nhưng nhận rõ hạn chế: đường lối cụ Phan Châu Trinh chẳng khác nào \"xin giặc rủ lòng thương\", trong khi đường lối cụ Phan Bội Châu là \"đưa hổ cửa trước, rước beo cửa sau\".",
+    "explain": "Nguyễn Tất Thành đánh giá cao tâm huyết của cụ Phan Châu Trinh nhưng chỉ rõ việc trông chờ thực dân Pháp cải cách chẳng khác gì \"xin giặc rủ lòng thương\", không thể mang lại độc lập.",
     "id": 161,
     "chapter": "chuong2"
   },
@@ -2263,7 +2263,7 @@ window.QUESTIONS = [
       "Vì cụ Hoàng Hoa Thám từ chối sự tham gia của tầng lớp nông dân lao động"
     ],
     "correctIndex": 2,
-    "explain": "Theo tổng kết trong Giáo trình 2021, Nguyễn Tất Thành nhận thấy cụ Hoàng Hoa Thám có phần thực tế hơn vì trực tiếp đấu tranh chống Pháp, nhưng cuộc khởi nghĩa vẫn mang nặng cốt cách phong kiến, chưa đáp ứng được yêu cầu giải phóng dân tộc của thời đại mới.",
+    "explain": "Nguyễn Tất Thành nhận thấy khởi nghĩa Yên Thế của cụ Hoàng Hoa Thám trực tiếp và thực tế hơn, nhưng vẫn mang nặng cốt cách phong kiến nên chưa mở ra lối thoát cho dân tộc thời đại mới.",
     "id": 162,
     "chapter": "chuong2"
   },
@@ -2291,7 +2291,7 @@ window.QUESTIONS = [
       "Ước vọng về một xã hội bình trị, hòa mục và trọng nhân nghĩa"
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh tiếp thu Nho giáo trên tinh thần biện chứng, lọc bỏ các mặt tiêu cực như tư tưởng đẳng cấp, khinh lao động chân tay, trọng nam khinh nữ, bảo thủ, cố chấp, đồng thời cải biến các khái niệm cũ (trung, hiếu, nhân, nghĩa...) theo nội hàm cách mạng mới.",
+    "explain": "Tiếp thu Nho giáo một cách chọn lọc, Hồ Chí Minh gạt bỏ tư tưởng đẳng cấp, khinh lao động chân tay, trọng nam khinh nữ và lễ giáo bảo thủ, chỉ giữ lại những giá trị đạo đức tích cực.",
     "id": 164,
     "chapter": "chuong2"
   },
@@ -2305,7 +2305,7 @@ window.QUESTIONS = [
       "Chủ nghĩa duy vật biện chứng"
     ],
     "correctIndex": 2,
-    "explain": "Khi đánh giá các học thuyết lớn của nhân loại, Hồ Chí Minh chỉ rõ: học thuyết Khổng Tử có ưu điểm là sự tu dưỡng đạo đức cá nhân, tôn giáo Giêsu có ưu điểm là lòng nhân ái cao cả, chủ nghĩa Mác có ưu điểm là phương pháp làm việc biện chứng.",
+    "explain": "Khi đánh giá các học thuyết lớn của nhân loại, Hồ Chí Minh chỉ rõ ưu điểm nổi bật của Khổng Tử là tu dưỡng đạo đức cá nhân, còn ưu điểm lớn nhất của Chúa Giêsu là lòng nhân ái cao cả.",
     "id": 165,
     "chapter": "chuong2"
   },
@@ -2347,7 +2347,7 @@ window.QUESTIONS = [
       "Tài năng hoạt động, tổng kết thực tiễn phát triển lý luận từ vốn sống cách mạng phong phú trong nước và quốc tế"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình 2021 chia nhân tố chủ quan thành hai nội dung: phẩm chất Hồ Chí Minh và tài năng hoạt động, tổng kết thực tiễn phát triển lý luận — kết tinh từ quá trình lao động, học tập, khảo sát thực tiễn ở gần 30 nước và năng lực tổ chức cách mạng xuất chúng của Người.",
+    "explain": "Cùng với phẩm chất cá nhân kiệt xuất, vốn sống khảo sát thực tiễn ở gần 30 nước và tài năng tổng kết thực tiễn để phát triển lý luận là nhân tố chủ quan thứ hai tạo nên tư tưởng của Người.",
     "id": 168,
     "chapter": "chuong2"
   },
@@ -2361,7 +2361,7 @@ window.QUESTIONS = [
       "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta"
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình 2021 chia quá trình hình thành và phát triển tư tưởng Hồ Chí Minh thành 5 thời kỳ, trong đó thời kỳ thứ 5 (1941–1969) là giai đoạn tư tưởng Hồ Chí Minh tiếp tục phát triển, hoàn thiện và trực tiếp soi đường cho cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác.",
+    "explain": "Giai đoạn 1941–1969 là thời kỳ thứ năm trong tiến trình phát triển tư tưởng Hồ Chí Minh, khi tư tưởng của Người tiếp tục hoàn thiện và trực tiếp soi đường cho cách mạng Việt Nam thắng lợi.",
     "id": 169,
     "chapter": "chuong2"
   },
@@ -2375,7 +2375,7 @@ window.QUESTIONS = [
       "Truyền thống hiếu học, giàu lòng yêu nước, bất khuất trước ngoại xâm và đức tính nhân hậu, cần cù, đảm đang của người lao động"
     ],
     "correctIndex": 3,
-    "explain": "Vùng đất Nghệ An địa linh nhân kiệt giàu truyền thống yêu nước, hiếu học cùng tấm gương cần cù, nhân hậu, thủy chung, thương người của thân mẫu Hoàng Thị Loan đã tạo nền tảng nhân cách và tình cảm yêu nước sâu nặng cho Nguyễn Tất Thành.",
+    "explain": "Quê hương Nghệ An giàu truyền thống yêu nước, hiếu học cùng đức tính cần cù, nhân hậu, đảm đang của thân mẫu Hoàng Thị Loan đã sớm nuôi dưỡng nhân cách và tình thương dân nơi Người.",
     "id": 170,
     "chapter": "chuong2"
   },
@@ -2389,7 +2389,7 @@ window.QUESTIONS = [
       "Cuộc khởi nghĩa vũ trang của nghĩa quân Yên Thế"
     ],
     "correctIndex": 1,
-    "explain": "Tháng 5/1908, khi đang theo học tại Trường Quốc học Huế, Nguyễn Tất Thành đã tham gia phong trào chống thuế ở Trung Kỳ với vai trò phiên dịch giúp đồng bào trình bày yêu sách trước Tòa Khâm sứ Pháp, thể hiện hành động yêu nước trực tiếp đầu tiên.",
+    "explain": "Tháng 5/1908, khi học ở Quốc học Huế, Nguyễn Tất Thành tham gia phiên dịch cho nông dân Trung Kỳ đấu tranh chống thuế trước Tòa Khâm sứ Pháp, đánh dấu hành động yêu nước trực tiếp đầu tiên.",
     "id": 171,
     "chapter": "chuong2"
   },
@@ -2473,7 +2473,7 @@ window.QUESTIONS = [
       "Bản yêu sách tám điểm của nhân dân An Nam gửi tới Hội nghị Vécxây năm 1919"
     ],
     "correctIndex": 1,
-    "explain": "Chánh cương vắn tắt, Sách lược vắn tắt, Chương trình tóm tắt do Nguyễn Ái Quốc soạn thảo tại Hội nghị hợp nhất thành lập Đảng (đầu năm 1930) đã kết tinh đầy đủ, có hệ thống tư tưởng của Người về mục tiêu, nhiệm vụ, lực lượng, vai trò lãnh đạo và đoàn kết quốc tế của cách mạng Việt Nam.",
+    "explain": "Hệ thống văn kiện Cương lĩnh chính trị đầu tiên đầu năm 1930 do Nguyễn Ái Quốc soạn thảo đã kết tinh đầy đủ nhất tư tưởng của Người về mục tiêu, lực lượng và con đường cách mạng Việt Nam.",
     "id": 177,
     "chapter": "chuong2"
   },
@@ -2487,7 +2487,7 @@ window.QUESTIONS = [
       "Mặt trận Dân chủ Đông Dương"
     ],
     "correctIndex": 0,
-    "explain": "Ngày 19/5/1941, theo đề nghị của Nguyễn Ái Quốc tại Hội nghị Trung ương 8, Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh) được thành lập với các Hội Cứu quốc, tạo nên khối đại đoàn kết toàn dân quyết định thắng lợi của Cách mạng Tháng Tám 1945.",
+    "explain": "Tháng 5/1941, theo sáng kiến của Nguyễn Ái Quốc tại Hội nghị Trung ương 8, Mặt trận Việt Minh ra đời để quy tụ mọi tầng lớp yêu nước, tạo nên sức mạnh làm nên Cách mạng Tháng Tám.",
     "id": 178,
     "chapter": "chuong2"
   },
@@ -2501,7 +2501,7 @@ window.QUESTIONS = [
       "Chấm dứt hoàn toàn hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ"
     ],
     "correctIndex": 2,
-    "explain": "Tuyên ngôn Độc lập ngày 2/9/1945 không chỉ tuyên bố sự ra đời của Nhà nước Việt Nam Dân chủ Cộng hòa, mà còn nâng tầm tư tưởng quyền con người thành quyền dân tộc cơ bản, mở ra kỷ nguyên độc lập, tự do cho dân tộc Việt Nam và cổ vũ các dân tộc bị áp bức.",
+    "explain": "Tuyên ngôn Độc lập (2/9/1945) khai sinh nước Việt Nam Dân chủ Cộng hòa, chấm dứt ách thực dân phong kiến và nâng tầm quyền con người thành quyền độc lập, tự do của mọi dân tộc.",
     "id": 179,
     "chapter": "chuong2"
   },
@@ -2515,7 +2515,7 @@ window.QUESTIONS = [
       "Đóng cửa hoàn toàn mọi quan hệ ngoại giao và đồng thời phát động chiến tranh với mọi lực lượng nước ngoài"
     ],
     "correctIndex": 0,
-    "explain": "Giai đoạn 1945–1946, bằng sách lược \"hòa để tiến\", \"dĩ bất biến, ứng vạn biến\", Hồ Chí Minh đã khéo léo tránh thế phải đối phó cùng lúc nhiều kẻ thù, loại trừ 20 vạn quân Tưởng ra khỏi miền Bắc và tranh thủ thời gian quý báu củng cố lực lượng cho toàn quốc kháng chiến.",
+    "explain": "Trong thế \"ngàn cân treo sợi tóc\" (1945–1946), Hồ Chí Minh khéo léo dùng sách lược \"hòa để tiến\", tránh đối đầu nhiều kẻ thù cùng lúc, đẩy 20 vạn quân Tưởng về nước và chuẩn bị kháng chiến.",
     "id": 180,
     "chapter": "chuong2"
   },
@@ -2531,7 +2531,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Theo tiếp cận mới, tư tưởng Hồ Chí Minh về độc lập dân tộc gồm 4 nội dung: quyền thiêng liêng bất khả xâm phạm; gắn với tự do, cơm no, áo ấm, hạnh phúc; độc lập thật sự, hoàn toàn, triệt để; và gắn với thống nhất, toàn vẹn lãnh thổ."
+    "explain": "Tư tưởng Hồ Chí Minh về độc lập dân tộc gồm 4 nội dung cốt lõi: quyền thiêng liêng bất khả xâm phạm; gắn với tự do, ấm no, hạnh phúc; độc lập thật sự, triệt để; và gắn với thống nhất lãnh thổ."
   },
   {
     "id": 182,
@@ -2559,7 +2559,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Trả lời phỏng vấn các nhà báo nước ngoài năm 1946, Hồ Chí Minh đã gói gọn khát vọng suốt đời của mình trong câu nói giản dị mà thiêng liêng: \"Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, Tổ quốc tôi được độc lập\"."
+    "explain": "Trả lời nhà báo nước ngoài năm 1946, Hồ Chí Minh gói trọn khát vọng suốt đời trong câu nói mộc mạc: \"Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, Tổ quốc tôi được độc lập\"."
   },
   {
     "id": 184,
@@ -2587,7 +2587,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Ngày 17/7/1966, trước việc đế quốc Mỹ đẩy mạnh chiến lược \"Chiến tranh cục bộ\" ở miền Nam và leo thang bắn phá miền Bắc, Chủ tịch Hồ Chí Minh ra Lời kêu gọi chống Mỹ cứu nước, khẳng định chân lý thời đại \"Không có gì quý hơn độc lập, tự do\"."
+    "explain": "Ngày 17/7/1966, khi Mỹ đẩy mạnh \"Chiến tranh cục bộ\" và đánh phá miền Bắc, Chủ tịch Hồ Chí Minh ra Lời kêu gọi chống Mỹ cứu nước, nêu chân lý thời đại: \"Không có gì quý hơn độc lập, tự do\"."
   },
   {
     "id": 186,
@@ -2713,7 +2713,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Tổng kết thất bại của các phong trào yêu nước theo hệ tư tưởng phong kiến, tư sản và tiếp thu ánh sáng Cách mạng Tháng Mười Nga, Hồ Chí Minh khẳng định cách mạng giải phóng dân tộc muốn thắng lợi triệt để phải đi theo con đường cách mạng vô sản."
+    "explain": "Rút bài học từ thất bại của các phong trào yêu nước trước đó và tiếp thu ánh sáng Cách mạng Tháng Mười Nga, Hồ Chí Minh khẳng định giải phóng dân tộc phải đi theo con đường cách mạng vô sản."
   },
   {
     "id": 195,
@@ -2769,7 +2769,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Đối với các nước tư bản phát triển châu Âu vốn đã có độc lập dân tộc nhưng mâu thuẫn giai cấp gay gắt, C. Mác và Ph. Ăngghen xác định tiến trình cách mạng vô sản đi từ giải phóng giai cấp, qua đó giải phóng dân tộc, xã hội và con người."
+    "explain": "Ở các nước tư bản châu Âu vốn đã có độc lập nhưng mâu thuẫn giai cấp gay gắt, Mác và Ăngghen xác định cách mạng đi từ giải phóng giai cấp rồi mới đến dân tộc, xã hội và con người."
   },
   {
     "id": 199,
@@ -2783,7 +2783,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Luận điểm này được khẳng định trong \"Chánh cương vắn tắt của Đảng\" (2/1930) do Nguyễn Ái Quốc soạn thảo, thể hiện rõ đường lối kết hợp chống đế quốc với chống phong kiến mà trọng tâm hàng đầu là làm cho nước Nam hoàn toàn độc lập."
+    "explain": "Luận điểm này nằm trong \"Chánh cương vắn tắt của Đảng\" (2/1930) do Nguyễn Ái Quốc soạn thảo, xác định rõ mục tiêu hàng đầu là đánh đổ đế quốc, phong kiến để làm cho nước Nam hoàn toàn độc lập."
   },
   {
     "id": 200,
@@ -2881,7 +2881,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Khác với quan niệm từng phổ biến trong Quốc tế Cộng sản coi cách mạng thuộc địa phụ thuộc chính quốc, đóng góp sáng tạo độc đáo nhất của Hồ Chí Minh là khẳng định cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có thể thắng lợi trước chính quốc."
+    "explain": "Vượt qua quan niệm cho rằng thuộc địa phải chờ chính quốc, sáng tạo độc đáo nhất của Hồ Chí Minh là khẳng định cách mạng giải phóng dân tộc cần chủ động và có thể thắng lợi trước chính quốc."
   },
   {
     "id": 207,
@@ -2923,7 +2923,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d1",
     "chapter": "chuong3",
-    "explain": "Hồ Chí Minh nhận định cách mạng thuộc địa có thể thắng trước chính quốc vì các dân tộc thuộc địa chịu sự bóc lột tàn bạo nhất của chủ nghĩa đế quốc, từ đó nuôi dưỡng mâu thuẫn sâu sắc và tinh thần đấu tranh cách mạng đặc biệt quyết liệt."
+    "explain": "Hồ Chí Minh chỉ ra cách mạng thuộc địa có thể thắng trước chính quốc vì các dân tộc thuộc địa bị đế quốc bóc lột tàn bạo nhất, tích tụ mâu thuẫn sâu sắc và ý chí đấu tranh đặc biệt quyết liệt."
   },
   {
     "id": 210,
@@ -2979,7 +2979,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Nét độc đáo, giàu tính nhân văn trong tư tưởng Hồ Chí Minh là luôn thống nhất biện chứng giữa bạo lực cách mạng với tinh thần nhân đạo và hòa bình, chỉ sử dụng bạo lực khi không còn con đường hòa bình nhằm chấm dứt chiến tranh."
+    "explain": "Nét nhân văn độc đáo trong tư tưởng Hồ Chí Minh là luôn kết hợp bạo lực cách mạng với tinh thần nhân đạo và hòa bình, chỉ buộc phải dùng bạo lực để tự vệ khi kẻ thù cự tuyệt hòa bình."
   },
   {
     "id": 214,
@@ -3007,7 +3007,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Hồ Chí Minh giải quyết hài hòa mối quan hệ cá nhân và tập thể theo nguyên tắc lợi ích cá nhân nằm trong lợi ích tập thể, là một phần của lợi ích chung; lợi ích tập thể được bảo đảm thì lợi ích chính đáng của mỗi người mới được thỏa mãn."
+    "explain": "Hồ Chí Minh giải quyết hài hòa quan hệ cá nhân và tập thể: lợi ích cá nhân nằm trong lợi ích tập thể, chỉ khi lợi ích chung được bảo đảm thì quyền lợi chính đáng của mỗi người mới bền vững."
   },
   {
     "id": 216,
@@ -3021,7 +3021,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Tiếp thu học thuyết hình thái kinh tế - xã hội của chủ nghĩa Mác - Lênin, Hồ Chí Minh khẳng định tiến lên chủ nghĩa xã hội là \"một tất yếu lịch sử\" khách quan của nhân loại và Việt Nam, đồng thời đáp ứng khát vọng của các dân tộc."
+    "explain": "Vận dụng học thuyết hình thái kinh tế - xã hội của Mác - Lênin, Hồ Chí Minh khẳng định tiến lên chủ nghĩa xã hội vừa là một tất yếu lịch sử, vừa đáp ứng khát vọng sâu xa của các dân tộc."
   },
   {
     "id": 217,
@@ -3035,7 +3035,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Tư tưởng Hồ Chí Minh khái quát các đặc trưng bản chất của xã hội xã hội chủ nghĩa trên các lĩnh vực trụ cột: chính trị (dân chủ), kinh tế (phát triển cao, công hữu), cùng văn hóa, đạo đức và quan hệ xã hội công bằng, văn minh."
+    "explain": "Hồ Chí Minh khái quát bản chất xã hội xã hội chủ nghĩa trên các trụ cột chính trị, kinh tế, văn hóa, đạo đức và xã hội — hướng tới một chế độ dân chủ, phát triển cao, công bằng và văn minh."
   },
   {
     "id": 218,
@@ -3049,7 +3049,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Đặc trưng kinh tế căn bản của chủ nghĩa xã hội theo Hồ Chí Minh là nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về các tư liệu sản xuất chủ yếu, nhằm xóa bỏ nguồn gốc của áp bức, bóc lột."
+    "explain": "Đặc trưng kinh tế căn bản của chủ nghĩa xã hội theo Hồ Chí Minh là nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu."
   },
   {
     "id": 219,
@@ -3175,7 +3175,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Hồ Chí Minh đúc kết luận điểm nổi tiếng: \"Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa\", khẳng định nhân tố con người giữ vai trò trung tâm, quyết định thắng lợi của công cuộc xây dựng xã hội mới."
+    "explain": "Với câu nói \"Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa\", Hồ Chí Minh khẳng định con người là nhân tố trung tâm, quyết định thắng lợi của xã hội mới."
   },
   {
     "id": 228,
@@ -3329,7 +3329,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Chủ trương \"làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\" trong Chánh cương vắn tắt (1930) xác lập nhất quán mục tiêu giành độc lập dân tộc để tiến thẳng lên chủ nghĩa xã hội, chủ nghĩa cộng sản."
+    "explain": "Chánh cương vắn tắt (1930) chủ trương làm tư sản dân quyền và thổ địa cách mạng để đi tới xã hội cộng sản, xác lập nhất quán mục tiêu độc lập dân tộc tiến lên chủ nghĩa cộng sản."
   },
   {
     "id": 239,
@@ -3370,7 +3370,7 @@ window.QUESTIONS = [
       "D. Các dân tộc thuộc địa cần đạt trình độ văn minh tư sản trước khi được cộng đồng quốc tế thừa nhận quyền tự quyết."
     ],
     "correctIndex": 1,
-    "explain": "Trong Tuyên ngôn Độc lập (2/9/1945), Hồ Chí Minh nêu rõ: \"Suy rộng ra, câu ấy có ý nghĩa là: tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do\" — khẳng định quyền dân tộc thiêng liêng, bất khả xâm phạm.",
+    "explain": "Từ Tuyên ngôn Mỹ (1776) và Pháp (1791), Bác suy rộng ra chân lý thời đại: mọi dân tộc đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do.",
     "chapter": "chuong3"
   },
   {
@@ -3384,7 +3384,7 @@ window.QUESTIONS = [
       "D. Quyền bình đẳng về mặt pháp lý và quyền tự do, dân chủ cho nhân dân An Nam."
     ],
     "correctIndex": 3,
-    "explain": "Bản yêu sách gồm 8 điểm do Nguyễn Ái Quốc gửi Hội nghị Vécxây (1919) tập trung đòi hai quyền cốt lõi là quyền bình đẳng về pháp lý và các quyền tự do, dân chủ (tự do báo chí, ngôn luận, hội họp, học tập...), mở đầu cuộc đấu tranh khẳng định quyền dân tộc trên trường quốc tế.",
+    "explain": "Bản yêu sách 8 điểm gửi Hội nghị Vécxây (6/1919) đòi quyền bình đẳng pháp lý và các quyền tự do, dân chủ cho dân An Nam, mở đầu cuộc đấu tranh cho quyền dân tộc trên trường quốc tế.",
     "chapter": "chuong3"
   },
   {
@@ -3398,7 +3398,7 @@ window.QUESTIONS = [
       "D. Giữ nguyên cơ cấu thuế khóa cũ, ưu tiên ngân sách hành chính, củng cố tầng lớp thương nhân và mở trường chuyên biệt."
     ],
     "correctIndex": 0,
-    "explain": "Đầu năm 1946, Hồ Chí Minh khẳng định nếu nước độc lập mà dân không hưởng hạnh phúc tự do thì độc lập chẳng có nghĩa lý gì, đồng thời yêu cầu thực hiện ngay bốn việc thiết thực: làm cho dân có ăn, có mặc, có chỗ ở và có học hành.",
+    "explain": "Đầu năm 1946, Hồ Chí Minh nhấn mạnh nước độc lập mà dân không ấm no thì chẳng có nghĩa lý gì, đồng thời đề ra bốn việc làm ngay: cho dân có ăn, có mặc, có chỗ ở và có học hành.",
     "chapter": "chuong3"
   },
   {
@@ -3412,7 +3412,7 @@ window.QUESTIONS = [
       "D. \"Đầu tiên là công việc đối với con người... đối với những người đã dũng cảm hy sinh một phần xương máu của mình cho Tổ quốc.\""
     ],
     "correctIndex": 2,
-    "explain": "Xuyên suốt sự nghiệp cách mạng từ Thư gửi đồng bào Nam Bộ (1946) đến Di chúc (1969), Hồ Chí Minh luôn kiên định tư tưởng nước Việt Nam là một, dân tộc Việt Nam là một, độc lập dân tộc không thể tách rời thống nhất và toàn vẹn lãnh thổ.",
+    "explain": "Từ Thư gửi đồng bào Nam Bộ (1946) đến Di chúc (1969), Bác luôn tin chắc Tổ quốc nhất định thống nhất, Nam - Bắc sum họp một nhà, khẳng định độc lập gắn liền toàn vẹn lãnh thổ.",
     "chapter": "chuong3"
   },
   {
@@ -3426,7 +3426,7 @@ window.QUESTIONS = [
       "D. Cách mạng giải phóng dân tộc phải được tiến hành bằng phương pháp bạo lực cách mạng."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh chỉ rõ thực dân, đế quốc thường dùng chiêu bài \"độc lập giả hiệu\" để che đậy ách thống trị kiểu mới; do đó độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để về chính trị, kinh tế, quân sự và ngoại giao.",
+    "explain": "Hồ Chí Minh kiên quyết vạch trần chiêu bài \"độc lập giả hiệu\" của chính quyền tay sai, khẳng định độc lập dân tộc phải thật sự, hoàn toàn và triệt để trên mọi lĩnh vực.",
     "chapter": "chuong3"
   },
   {
@@ -3440,7 +3440,7 @@ window.QUESTIONS = [
       "D. Giải phóng con người — giải phóng giai cấp — giải phóng xã hội — giải phóng dân tộc."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình Bộ GD&ĐT (2021), vận dụng sáng tạo chủ nghĩa Mác - Lênin vào nước thuộc địa nửa phong kiến, Hồ Chí Minh xác định giải phóng dân tộc phải đặt lên hàng đầu theo trình tự: giải phóng dân tộc — giải phóng xã hội — giải phóng giai cấp — giải phóng con người.",
+    "explain": "Vận dụng sáng tạo chủ nghĩa Mác - Lênin vào nước thuộc địa nửa phong kiến, Hồ Chí Minh đặt giải phóng dân tộc lên trước hết theo trình tự: giải phóng dân tộc, xã hội, giai cấp rồi đến con người.",
     "chapter": "chuong3"
   },
   {
@@ -3454,7 +3454,7 @@ window.QUESTIONS = [
       "D. Lợi dụng, tranh thủ hoặc làm cho họ đứng trung lập; chỉ đánh đổ bộ phận nào đã ra mặt phản cách mạng."
     ],
     "correctIndex": 3,
-    "explain": "Với tư tưởng đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông, Hồ Chí Minh chủ trương phân hóa kẻ thù cao độ, tranh thủ hoặc trung lập hóa các giai tầng trung gian chưa rõ mặt phản cách mạng để tập trung mũi nhọn vào đế quốc và tay sai.",
+    "explain": "Trên nền tảng liên minh công - nông, Hồ Chí Minh chủ trương tranh thủ hoặc trung lập hóa các tầng lớp trung gian chưa phản cách mạng để chĩa mũi nhọn vào đế quốc và tay sai.",
     "chapter": "chuong3"
   },
   {
@@ -3468,7 +3468,7 @@ window.QUESTIONS = [
       "D. Cách mạng giải phóng dân tộc nhất thiết phải chờ sự can thiệp quân sự trực tiếp từ các nước đồng minh bên ngoài."
     ],
     "correctIndex": 0,
-    "explain": "Thư kêu gọi Tổng khởi nghĩa tháng 8/1945 thể hiện sâu sắc tư tưởng chủ động, sáng tạo, tự lực tự cường của cách mạng thuộc địa — nhân tố trực tiếp làm nên thắng lợi của Cách mạng Tháng Tám trước khi có cách mạng vô sản ở chính quốc Pháp.",
+    "explain": "Lời kêu gọi \"đem sức ta mà tự giải phóng cho ta\" tháng 8/1945 thể hiện rõ tinh thần chủ động, tự lực tự cường của cách mạng thuộc địa, không ngồi chờ cách mạng vô sản ở chính quốc Pháp.",
     "chapter": "chuong3"
   },
   {
@@ -3482,7 +3482,7 @@ window.QUESTIONS = [
       "D. Hai phương thức đấu tranh nghị trường ôn hòa và đấu tranh kinh tế hợp pháp trong lòng các nước tư bản phát triển phương Tây."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh ví cách mạng giải phóng dân tộc ở thuộc địa và cách mạng vô sản ở chính quốc như \"hai cánh của một con chim\", khẳng định vai trò bình đẳng, gắn bó khăng khít và hỗ trợ lẫn nhau trong cuộc đấu tranh chống kẻ thù chung là chủ nghĩa đế quốc.",
+    "explain": "Ví cách mạng thuộc địa và cách mạng chính quốc như \"hai cánh của một con chim\", Hồ Chí Minh khẳng định hai lực lượng này bình đẳng, gắn bó mật thiết và cùng hợp sức đánh đổ chủ nghĩa đế quốc.",
     "chapter": "chuong3"
   },
   {
@@ -3496,7 +3496,7 @@ window.QUESTIONS = [
       "D. Giao toàn quyền quyết định vận mệnh và chủ quyền của đất nước cho các cường quốc châu Âu tại Hội nghị Phôngtennơblô."
     ],
     "correctIndex": 2,
-    "explain": "Tư tưởng bạo lực cách mạng của Hồ Chí Minh thấm đượm tinh thần nhân đạo và yêu chuộng hòa bình: Người luôn tận dụng mọi khả năng hòa bình để bảo vệ tính mạng nhân dân, chỉ sử dụng bạo lực cách mạng như biện pháp bắt buộc cuối cùng để tự vệ trước xâm lược.",
+    "explain": "Việc Bác kiên trì đàm phán, ký Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946) chứng minh tư tưởng nhân đạo, chuộng hòa bình: luôn cố tránh đổ máu, chỉ kháng chiến khi Pháp cố tình xâm lược.",
     "chapter": "chuong3"
   },
   {
@@ -3510,7 +3510,7 @@ window.QUESTIONS = [
       "D. Tập trung phát triển thương nghiệp đối ngoại làm khâu đột phá thay thế cho sản xuất vật chất trong nước."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), về kinh tế trong thời kỳ quá độ, nhiệm vụ quan trọng nhất là cải tạo nền kinh tế cũ, xây dựng nền kinh tế mới có công nghiệp và nông nghiệp hiện đại; giữa cải tạo và xây dựng thì xây dựng là nhiệm vụ chủ chốt và lâu dài, gắn liền với việc thực hiện đầy đủ quyền làm chủ của nhân dân.",
+    "explain": "Về kinh tế trong thời kỳ quá độ, cải tạo kinh tế cũ đi đôi với xây dựng nền kinh tế mới có công nghiệp, nông nghiệp hiện đại, trong đó xây dựng là nhiệm vụ chủ chốt và lâu dài.",
     "chapter": "chuong3"
   },
   {
@@ -3524,7 +3524,7 @@ window.QUESTIONS = [
       "D. Chờ các nước xã hội chủ nghĩa hoàn thiện mô hình kinh tế mới rồi mới tiến hành xây dựng đồng bộ ở trong nước."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh khẳng định Việt Nam phải học tập kinh nghiệm các nước anh em nhưng không thể giống Liên Xô vì mỗi nước có phong tục tập quán, lịch sử, địa lý khác nhau; do đó cần vận dụng sáng tạo, phù hợp với điều kiện cụ thể của Việt Nam.",
+    "explain": "Hồ Chí Minh nhắc nhở cần học hỏi kinh nghiệm xây dựng chủ nghĩa xã hội của các nước anh em một cách chọn lọc, sáng tạo theo thực tiễn Việt Nam chứ không rập khuôn máy móc.",
     "chapter": "chuong3"
   },
   {
@@ -3538,7 +3538,7 @@ window.QUESTIONS = [
       "D. Xây dựng các lĩnh vực của đời sống xã hội chủ nghĩa đi đôi với chống thế lực phá hoại và tiêu cực bên trong."
     ],
     "correctIndex": 3,
-    "explain": "Theo nguyên tắc \"Xây phải đi đôi với chống\", muốn đạt được và giữ vững thành quả cách mạng, cùng với việc xây dựng các lĩnh vực của đời sống xã hội chủ nghĩa phải kiên quyết đấu tranh chống mọi thế lực cản trở, phá hoại và khắc phục chủ nghĩa cá nhân, tham ô, lãng phí, quan liêu.",
+    "explain": "Nguyên tắc \"Xây phải đi đôi với chống\" đòi hỏi vừa xây dựng mọi mặt xã hội mới, vừa kiên quyết chống thế lực phá hoại và đẩy lùi chủ nghĩa cá nhân, tham ô, lãng phí, quan liêu.",
     "chapter": "chuong3"
   },
   {
@@ -3552,7 +3552,7 @@ window.QUESTIONS = [
       "D. Xã hội duy trì cơ cấu phân tầng giai cấp cũ nhưng điều chỉnh lại khoảng cách giàu nghèo bằng cứu trợ xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình Tư tưởng Hồ Chí Minh (2021) xác định mục tiêu về quan hệ xã hội của chủ nghĩa xã hội ở Việt Nam là phải bảo đảm dân chủ, công bằng, văn minh; mọi công dân bình đẳng trước pháp luật, được bảo đảm lợi ích cá nhân đúng đắn để phát huy sở trường và đóng góp cho xã hội.",
+    "explain": "Mục tiêu quan hệ xã hội của chủ nghĩa xã hội là xây dựng xã hội dân chủ, công bằng, văn minh, tôn trọng con người và kết hợp hài hòa giữa lợi ích cá nhân chính đáng với lợi ích tập thể.",
     "chapter": "chuong3"
   },
   {
@@ -3566,7 +3566,7 @@ window.QUESTIONS = [
       "D. Thực hiện chế độ đa nguyên chính trị ở trong nước và tham gia các liên minh quân sự lâu dài với cường quốc khu vực."
     ],
     "correctIndex": 2,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), có ba điều kiện bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội: (1) bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; (2) củng cố và tăng cường khối đại đoàn kết dân tộc mà nền tảng là liên minh công - nông; (3) đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.",
+    "explain": "Để độc lập dân tộc gắn liền với chủ nghĩa xã hội cần ba điều kiện: giữ vững lãnh đạo của Đảng, củng cố đại đoàn kết trên nền công - nông và gắn bó chặt chẽ với cách mạng thế giới.",
     "chapter": "chuong3"
   },
   {
@@ -3579,7 +3579,7 @@ window.QUESTIONS = [
       "\"Tất cả mọi người đều sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được\""
     ],
     "correctIndex": 2,
-    "explain": "Trước dã tâm xâm lược trở lại của thực dân Pháp, Lời kêu gọi toàn quốc kháng chiến (19/12/1946) của Chủ tịch Hồ Chí Minh vang lên lời thề bất hủ: \"Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ\".",
+    "explain": "Trước dã tâm xâm lược của Pháp, Lời kêu gọi toàn quốc kháng chiến (19/12/1946) nêu bật ý chí thép: \"Thà hy sinh tất cả, chứ nhất định không chịu mất nước, không chịu làm nô lệ\".",
     "id": 256,
     "chapter": "chuong3"
   },
@@ -3593,7 +3593,7 @@ window.QUESTIONS = [
       "Trong Báo cáo chính trị tại Đại hội II của Đảng tháng 2/1951"
     ],
     "correctIndex": 2,
-    "explain": "Khi đế quốc Mỹ leo thang đánh phá miền Bắc và đẩy mạnh \"Chiến tranh cục bộ\" ở miền Nam, ngày 17/7/1966 Chủ tịch Hồ Chí Minh ra Lời kêu gọi đồng bào và chiến sĩ cả nước, nêu lên chân lý thời đại: \"Không có gì quý hơn độc lập, tự do\".",
+    "explain": "Trước việc Mỹ leo thang đánh phá miền Bắc và đẩy mạnh chiến tranh miền Nam, ngày 17/7/1966 Bác ra Lời kêu gọi cả nước với chân lý bất hủ: \"Không có gì quý hơn độc lập, tự do\".",
     "id": 257,
     "chapter": "chuong3"
   },
@@ -3621,7 +3621,7 @@ window.QUESTIONS = [
       "Có Chính phủ riêng, Nghị viện riêng, quân đội riêng và tài chính riêng"
     ],
     "correctIndex": 3,
-    "explain": "Trong Hiệp định Sơ bộ ngày 6/3/1946, theo yêu cầu kiên quyết của Hồ Chí Minh, Chính phủ Pháp phải công nhận nước Việt Nam Dân chủ Cộng hòa là một quốc gia tự do có Chính phủ riêng, Nghị viện riêng, quân đội riêng và tài chính riêng.",
+    "explain": "Khi đàm phán Hiệp định Sơ bộ (6/3/1946), Bác kiên quyết đòi Pháp công nhận Việt Nam là nước tự do có Chính phủ, Nghị viện, quân đội và tài chính riêng để bảo đảm độc lập thật sự.",
     "id": 259,
     "chapter": "chuong3"
   },
@@ -3649,7 +3649,7 @@ window.QUESTIONS = [
       "Vì Cách mạng Tháng Mười Nga chỉ giải quyết vấn đề kinh tế mà không giải quyết vấn đề dân tộc"
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh chỉ rõ cách mạng Mỹ và Pháp \"tiếng là cộng hòa và dân chủ, kỳ thực trong thì nó tước lục công nông, ngoài thì nó áp bức thuộc địa\"; còn Cách mạng Tháng Mười Nga là \"cách mệnh đến nơi\" vì mang lại hạnh phúc, tự do, bình đẳng thật sự cho đa số nhân dân lao động.",
+    "explain": "Hồ Chí Minh gọi Cách mạng Tháng Mười Nga là \"cách mệnh đến nơi\" vì quyền lực thuộc về số đông công nông, khác với cách mạng tư sản Mỹ, Pháp chỉ thay lớp thống trị cũ bằng thiểu số bóc lột mới.",
     "id": 261,
     "chapter": "chuong3"
   },
@@ -3677,7 +3677,7 @@ window.QUESTIONS = [
       "Cách mạng giải phóng dân tộc phải dựa trên lực lượng đại đoàn kết toàn dân tộc rộng rãi"
     ],
     "correctIndex": 3,
-    "explain": "Đoạn trích trong Lời kêu gọi toàn quốc kháng chiến thể hiện sinh động quan điểm của Hồ Chí Minh: lực lượng cách mạng giải phóng dân tộc là toàn thể nhân dân yêu nước, không phân biệt giới tính, tuổi tác, tôn giáo, đảng phái hay thành phần dân tộc.",
+    "explain": "Lời kêu gọi toàn quốc kháng chiến (19/12/1946) thể hiện sâu sắc tư tưởng lực lượng giải phóng dân tộc là toàn thể nhân dân yêu nước, không phân biệt tuổi tác, giới tính, tôn giáo hay đảng phái.",
     "id": 263,
     "chapter": "chuong3"
   },
@@ -3691,7 +3691,7 @@ window.QUESTIONS = [
       "Quan điểm cho rằng công cuộc giải phóng hoàn toàn các nước thuộc địa chỉ có thể thực hiện được khi giai cấp vô sản ở các nước tư bản chính quốc giành thắng lợi trước"
     ],
     "correctIndex": 3,
-    "explain": "Đại hội VI Quốc tế Cộng sản (1928) có nhận định thiên về sự lệ thuộc của cách mạng thuộc địa vào thắng lợi của cách mạng vô sản chính quốc; trái lại, Hồ Chí Minh khẳng định cách mạng thuộc địa có tính chủ động, sáng tạo và khả năng thắng lợi trước.",
+    "explain": "Đại hội VI Quốc tế Cộng sản (1928) từng cho rằng thuộc địa phải chờ vô sản chính quốc thắng trước; tư tưởng Hồ Chí Minh đã vượt qua hạn chế này bằng tinh thần chủ động, sáng tạo.",
     "id": 264,
     "chapter": "chuong3"
   },
@@ -3705,7 +3705,7 @@ window.QUESTIONS = [
       "Không tạo ra bất kỳ ảnh hưởng kinh tế hay chính trị nào đối với các nước chính quốc"
     ],
     "correctIndex": 0,
-    "explain": "Trong \"Bản án chế độ thực dân Pháp\" (1925) và tham luận tại Đại hội V Quốc tế Cộng sản (1924), Hồ Chí Minh chỉ rõ cách mạng thuộc địa thắng lợi sẽ chặt đứt một vòi sống của chủ nghĩa đế quốc, qua đó \"giúp đỡ những người anh em mình ở phương Tây trong nhiệm vụ giải phóng hoàn toàn\".",
+    "explain": "Hồ Chí Minh chỉ rõ cách mạng thuộc địa thắng lợi sẽ cắt nguồn nuôi sống của chủ nghĩa đế quốc, làm suy yếu kẻ thù chung và tiếp sức cho giai cấp vô sản chính quốc tự giải phóng.",
     "id": 265,
     "chapter": "chuong3"
   },
@@ -3719,7 +3719,7 @@ window.QUESTIONS = [
       "Phong trào Cần Vương cuối thế kỷ XIX"
     ],
     "correctIndex": 0,
-    "explain": "Cách mạng Tháng Tám năm 1945 thắng lợi và chiến thắng Điện Biên Phủ năm 1954 đã diễn ra khi ở nước Pháp chính quốc chưa có cách mạng vô sản thắng lợi, chứng minh sức sống thực tiễn kiệt xuất trong luận điểm sáng tạo của Hồ Chí Minh.",
+    "explain": "Cách mạng Tháng Tám 1945 và chiến thắng Điện Biên Phủ 1954 diễn ra khi chính quốc Pháp chưa có cách mạng vô sản thắng lợi, chứng minh hùng hồn luận điểm sáng tạo của Hồ Chí Minh.",
     "id": 266,
     "chapter": "chuong3"
   },
@@ -3733,7 +3733,7 @@ window.QUESTIONS = [
       "\"Vũ khí phê phán có thể thay thế hoàn toàn cho sự phê phán bằng vũ khí\""
     ],
     "correctIndex": 1,
-    "explain": "Kế thừa luận điểm của C. Mác (\"Bạo lực là bà đỡ của một chế độ xã hội cũ đang thai nghén một chế độ mới\") và tổng kết thực tiễn chống thực dân, Hồ Chí Minh khẳng định tất yếu phải dùng bạo lực cách mạng chống lại bạo lực phản cách mạng.",
+    "explain": "Kế thừa luận điểm của C. Mác coi bạo lực là bà đỡ cho chế độ mới, Hồ Chí Minh khẳng định muốn giành độc lập phải dùng bạo lực cách mạng đánh đổ bạo lực phản cách mạng.",
     "id": 267,
     "chapter": "chuong3"
   },
@@ -3761,7 +3761,7 @@ window.QUESTIONS = [
       "Chỉ đàm phán hòa bình sau khi kẻ thù đã hoàn toàn đầu hàng vô điều kiện"
     ],
     "correctIndex": 1,
-    "explain": "Bạo lực cách mạng trong tư tưởng Hồ Chí Minh luôn gắn chặt với tư tưởng nhân đạo và hòa bình: Người kiên trì tìm mọi giải pháp hòa bình để tránh tổn thất xương máu, và chỉ cầm súng chiến đấu tự vệ khi thực dân, đế quốc buộc dân tộc ta không còn lựa chọn nào khác.",
+    "explain": "Tư tưởng bạo lực cách mạng của Bác thấm đẫm lòng nhân đạo: luôn tận dụng mọi cơ hội hòa bình để tránh đổ máu, chỉ cầm súng tự vệ khi kẻ thù cự tuyệt hòa bình.",
     "id": 269,
     "chapter": "chuong3"
   },
@@ -3775,7 +3775,7 @@ window.QUESTIONS = [
       "Chủ nghĩa vị kỷ cá nhân trong kinh tế tư bản tự do"
     ],
     "correctIndex": 2,
-    "explain": "Năm 1924, Nguyễn Ái Quốc nhận định sâu sắc: \"Chủ nghĩa dân tộc là động lực lớn của đất nước\"; phát động chủ nghĩa dân tộc bản xứ (chủ nghĩa yêu nước chân chính) nhân danh Quốc tế Cộng sản sẽ tạo nên sức mạnh to lớn giải phóng dân tộc.",
+    "explain": "Trong báo cáo năm 1924, Nguyễn Ái Quốc sớm nhận ra \"chủ nghĩa dân tộc là động lực lớn của đất nước\", vì vậy khơi dậy lòng yêu nước chân chính sẽ tạo ra sức mạnh to lớn để giải phóng dân tộc.",
     "id": 270,
     "chapter": "chuong3"
   },
@@ -3803,7 +3803,7 @@ window.QUESTIONS = [
       "Cả hai giai đoạn đều áp dụng nguyên tắc phân phối hoàn toàn giống nhau theo thâm niên công tác"
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh giải thích rõ ràng, dễ hiểu: chủ nghĩa xã hội là giai đoạn đầu nên thực hiện nguyên tắc phân phối theo lao động (\"ai làm nhiều thì ăn nhiều, ai làm ít thì ăn ít, ai không làm thì không ăn\"), còn đến chủ nghĩa cộng sản mới đạt trình độ \"làm theo năng lực, hưởng theo nhu cầu\".",
+    "explain": "Hồ Chí Minh phân biệt rất rõ: chủ nghĩa xã hội phân phối theo lao động (làm nhiều hưởng nhiều), còn đến chủ nghĩa cộng sản mới thực hiện làm theo năng lực, hưởng theo nhu cầu.",
     "id": 272,
     "chapter": "chuong3"
   },
@@ -3817,7 +3817,7 @@ window.QUESTIONS = [
       "Vì chủ nghĩa xã hội là giai đoạn thấp (giai đoạn đầu) mới thoát thai từ xã hội cũ, chưa thể xóa bỏ ngay lập tức mọi tàn dư về tư tưởng, thói quen và sự chênh lệch phát triển"
     ],
     "correctIndex": 3,
-    "explain": "Theo Hồ Chí Minh, xã hội xã hội chủ nghĩa là giai đoạn đầu của xã hội cộng sản nên không còn áp bức, bóc lột nhưng vẫn còn một số vết tích xã hội cũ như thói quen lạc hậu, sự khác biệt giữa lao động trí óc và lao động chân tay, giữa thành thị và nông thôn.",
+    "explain": "Vì là giai đoạn đầu vừa bước ra từ xã hội cũ, chủ nghĩa xã hội dù đã xóa bỏ áp bức, bóc lột nhưng vẫn còn một số tàn dư cũ về thói quen, tư tưởng và chênh lệch giữa thành thị với nông thôn.",
     "id": 273,
     "chapter": "chuong3"
   },
@@ -3831,7 +3831,7 @@ window.QUESTIONS = [
       "Phủ nhận quy luật vận động khách quan của lịch sử loài người qua các hình thái kinh tế - xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh tiếp thu học thuyết hình thái kinh tế - xã hội của C. Mác một cách biện chứng, chỉ rõ Việt Nam từ nước thuộc địa nửa phong kiến có thể quá độ lên chủ nghĩa xã hội thông qua chế độ dân chủ mới, bỏ qua chế độ tư bản chủ nghĩa.",
+    "explain": "Vận dụng linh hoạt học thuyết hình thái kinh tế - xã hội của C. Mác, Hồ Chí Minh chỉ rõ Việt Nam từ nước thuộc địa nửa phong kiến có thể qua chế độ dân chủ mới để tiến thẳng lên chủ nghĩa xã hội.",
     "id": 274,
     "chapter": "chuong3"
   },
@@ -3887,7 +3887,7 @@ window.QUESTIONS = [
       "Ưu tiên tuyệt đối các phong trào chính trị mà xem nhẹ hiệu quả sản xuất kinh tế"
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình 2021 nhấn mạnh Hồ Chí Minh luôn gắn chặt mục tiêu xây dựng nền kinh tế phát triển cao với mục tiêu xây dựng chế độ dân chủ, bởi kinh tế vững mạnh là nền tảng vật chất của dân chủ và dân chủ là động lực của phát triển kinh tế.",
+    "explain": "Hồ Chí Minh gắn chặt dân chủ với phát triển kinh tế: dân chủ khơi dậy động lực làm ăn, còn kinh tế phát triển cao tạo cơ sở vật chất bảo đảm quyền làm chủ của nhân dân.",
     "id": 278,
     "chapter": "chuong3"
   },
@@ -3915,7 +3915,7 @@ window.QUESTIONS = [
       "Coi vốn đầu tư nước ngoài là động lực duy nhất tạo nên chủ nghĩa xã hội"
     ],
     "correctIndex": 0,
-    "explain": "Tư tưởng Hồ Chí Minh về động lực của chủ nghĩa xã hội rất toàn diện: vừa huy động sức mạnh thời đại, sự giúp đỡ quốc tế (ngoại lực rất quan trọng), vừa luôn đặt nguồn nội lực — mà hạt nhân là con người Việt Nam — ở vị trí quyết định nhất.",
+    "explain": "Trong hệ thống động lực xây dựng chủ nghĩa xã hội, Hồ Chí Minh kết hợp chặt chẽ cả sức mạnh trong nước và quốc tế, trong đó nội lực — đặc biệt là con người Việt Nam — giữ vai trò quyết định nhất.",
     "id": 280,
     "chapter": "chuong3"
   },
@@ -3943,7 +3943,7 @@ window.QUESTIONS = [
       "Sự thiếu hụt tài nguyên khoáng sản tự nhiên"
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh chỉ rõ chủ nghĩa cá nhân là kẻ thù nguy hiểm bên trong (\"giặc nội xâm\"), là mẹ đẻ ra nhiều căn bệnh như tham ô, lãng phí, quan liêu, chia rẽ, kiêu ngạo, trực tiếp phá hoại và kìm hãm động lực xây dựng chủ nghĩa xã hội.",
+    "explain": "Hồ Chí Minh gọi chủ nghĩa cá nhân là \"giặc nội xâm\" nguy hiểm nhất vì nó sinh ra tham ô, lãng phí, quan liêu, chia rẽ và kiêu ngạo, trực tiếp phá hoại động lực xây dựng chủ nghĩa xã hội.",
     "id": 282,
     "chapter": "chuong3"
   },
@@ -3985,7 +3985,7 @@ window.QUESTIONS = [
       "Vì đặc điểm này đồng nghĩa với việc Việt Nam không cần phát triển công nghiệp hiện đại"
     ],
     "correctIndex": 2,
-    "explain": "Xuất phát điểm từ nền nông nghiệp lạc hậu, bỏ qua chế độ tư bản chủ nghĩa là đặc điểm lớn nhất vì nó quy định mọi nhiệm vụ cải tạo và xây dựng trên các mặt chính trị, kinh tế, văn hóa, xã hội đều diễn ra hết sức phức tạp, lâu dài và đòi hỏi bước đi thận trọng, sáng tạo.",
+    "explain": "Từ nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, bỏ qua tư bản chủ nghĩa là đặc điểm lớn nhất vì nó quy định tính chất lâu dài, phức tạp và bước đi của cả thời kỳ quá độ.",
     "id": 285,
     "chapter": "chuong3"
   },
@@ -3999,7 +3999,7 @@ window.QUESTIONS = [
       "Xóa bỏ hoàn toàn vai trò quản lý của Nhà nước ngay khi bắt đầu thời kỳ quá độ"
     ],
     "correctIndex": 2,
-    "explain": "Về chính trị trong thời kỳ quá độ, Hồ Chí Minh nhấn mạnh phải xây dựng chế độ dân chủ thực chất, kiên quyết chống chủ nghĩa cá nhân trong Đảng và chính quyền, đồng thời giáo dục, nâng cao tri thức để nhân dân đủ năng lực làm chủ.",
+    "explain": "Về chính trị trong thời kỳ quá độ, Bác đặt trọng tâm xây dựng chế độ dân chủ thực chất, chống chủ nghĩa cá nhân trong Đảng, chính quyền và bồi dưỡng năng lực làm chủ cho dân.",
     "id": 286,
     "chapter": "chuong3"
   },
@@ -4013,7 +4013,7 @@ window.QUESTIONS = [
       "Đóng cửa hoàn toàn giao lưu văn hóa quốc tế để bảo tồn nguyên trạng mọi phong tục cũ"
     ],
     "correctIndex": 0,
-    "explain": "Về nhiệm vụ văn hóa trong thời kỳ quá độ, Hồ Chí Minh chủ trương vừa quét sạch tàn dư văn hóa nô dịch của thực dân, đế quốc, vừa phát huy truyền thống tốt đẹp của dân tộc và tiếp thu cái mới tiến bộ của thế giới để xây dựng nền văn hóa dân tộc, khoa học, đại chúng.",
+    "explain": "Về văn hóa trong thời kỳ quá độ, Hồ Chí Minh chủ trương vừa xóa sạch tàn dư văn hóa nô dịch của thực dân, vừa phát huy truyền thống tốt đẹp dân tộc và tiếp thu tinh hoa văn hóa tiến bộ thế giới.",
     "id": 287,
     "chapter": "chuong3"
   },
@@ -4041,7 +4041,7 @@ window.QUESTIONS = [
       "Thực hiện công nghiệp hóa với tốc độ nhanh nhất bằng mọi giá"
     ],
     "correctIndex": 0,
-    "explain": "Bốn nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ gồm: (1) Mọi tư tưởng, hành động trên nền tảng chủ nghĩa Mác - Lênin; (2) Phải giữ vững độc lập dân tộc; (3) Phải đoàn kết, học tập kinh nghiệm các nước anh em; (4) Xây phải đi đôi với chống.",
+    "explain": "Trong bốn nguyên tắc xây dựng chủ nghĩa xã hội thời kỳ quá độ, nguyên tắc thứ hai là phải giữ vững độc lập dân tộc — điều kiện tiên quyết để nhân dân tự quyết định con đường phát triển của mình.",
     "id": 289,
     "chapter": "chuong3"
   },
@@ -4125,7 +4125,7 @@ window.QUESTIONS = [
       "Đổi mới giáo dục; phát triển du lịch; mở rộng xuất khẩu nông sản; và xây dựng đô thị thông minh"
     ],
     "correctIndex": 2,
-    "explain": "Mục IV Chương 3 Giáo trình 2021 hệ thống hóa bốn phương hướng vận dụng cốt lõi hiện nay: kiên định mục tiêu con đường cách mạng; phát huy dân chủ xã hội chủ nghĩa; củng cố, kiện toàn hệ thống chính trị; và đấu tranh phòng, chống suy thoái, \"tự diễn biến\", \"tự chuyển hóa\".",
+    "explain": "Vận dụng tư tưởng Hồ Chí Minh hiện nay gồm bốn hướng: kiên định mục tiêu cách mạng, phát huy dân chủ xã hội chủ nghĩa, kiện toàn hệ thống chính trị và chống suy thoái, \"tự diễn biến\".",
     "id": 295,
     "chapter": "chuong3"
   },
@@ -4153,7 +4153,7 @@ window.QUESTIONS = [
       "\"Dân bầu, dân chọn, dân quản, dân quyết, dân thưởng, dân phạt\""
     ],
     "correctIndex": 0,
-    "explain": "Trên cơ sở phương châm 4 vế trước đây, Văn kiện Đại hội XIII của Đảng (2021) đã bổ sung hai vế mới là \"dân giám sát\" và \"dân thụ hưởng\", khẳng định đầy đủ vai trò chủ thể và mục tiêu cao nhất của phát triển là hạnh phúc của nhân dân.",
+    "explain": "Kế thừa và phát triển tư tưởng vì dân của Bác, Đại hội XIII (2021) bổ sung hai vế \"dân giám sát\" và \"dân thụ hưởng\", hoàn thiện phương châm dân chủ 6 vế lấy hạnh phúc nhân dân làm đích đến.",
     "id": 297,
     "chapter": "chuong3"
   },
@@ -4181,7 +4181,7 @@ window.QUESTIONS = [
       "Sự tăng trưởng mạnh mẽ của thương mại điện tử và kinh tế số"
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình 2021 nhấn mạnh đấu tranh ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống và \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ là nhiệm vụ cấp bách, sống còn để bảo vệ Đảng, bảo vệ chế độ xã hội chủ nghĩa.",
+    "explain": "Suy thoái tư tưởng chính trị, đạo đức, lối sống cùng biểu hiện \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ, cần kiên quyết đẩy lùi.",
     "id": 299,
     "chapter": "chuong3"
   },
@@ -4195,7 +4195,7 @@ window.QUESTIONS = [
       "Đóng cửa nền kinh tế, hạn chế giao thương quốc tế để bảo toàn độc lập tuyệt đối"
     ],
     "correctIndex": 1,
-    "explain": "Trong thời kỳ hội nhập sâu rộng, vận dụng tư tưởng Hồ Chí Minh đòi hỏi vừa chủ động, tích cực hội nhập quốc tế để tranh thủ ngoại lực phát triển đất nước, vừa giữ vững độc lập, tự chủ, chủ quyền quốc gia, bản sắc dân tộc và định hướng xã hội chủ nghĩa.",
+    "explain": "Trong hội nhập quốc tế sâu rộng hiện nay, vận dụng tư tưởng Hồ Chí Minh đòi hỏi vừa tích cực hội nhập để phát triển, vừa giữ vững độc lập, tự chủ, bản sắc dân tộc và định hướng xã hội chủ nghĩa.",
     "id": 300,
     "chapter": "chuong3"
   },
@@ -4659,7 +4659,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Bản chất giai cấp công nhân của Nhà nước thể hiện ở vai trò cầm quyền của Đảng, định hướng xã hội chủ nghĩa và nguyên tắc tập trung dân chủ; còn cơ sở xã hội là khối đại đoàn kết toàn dân tộc thể hiện tính nhân dân, tính dân tộc."
+    "explain": "Bản chất giai cấp công nhân của Nhà nước thể hiện ở Đảng cầm quyền, định hướng xã hội chủ nghĩa và tập trung dân chủ; còn khối đại đoàn kết toàn dân thuộc về tính nhân dân, dân tộc."
   },
   {
     "id": 334,
@@ -4673,7 +4673,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Ở Việt Nam, lợi ích cơ bản của giai cấp công nhân không tách rời mà thống nhất mật thiết với lợi ích của nhân dân lao động và toàn dân tộc, tạo nên sự thống nhất giữa bản chất giai cấp với tính nhân dân, tính dân tộc của Nhà nước."
+    "explain": "Ở Việt Nam, quyền lợi giai cấp công nhân thống nhất với lợi ích nhân dân lao động và toàn dân tộc, tạo nên sự hòa quyện giữa bản chất công nhân với tính nhân dân, dân tộc của Nhà nước."
   },
   {
     "id": 335,
@@ -4701,7 +4701,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Hồ Chí Minh coi dân chủ trực tiếp là hình thức dân chủ hoàn bị nhất vì nhân dân được trực tiếp tham gia bàn bạc, biểu quyết và quyết định những vấn đề hệ trọng của quốc gia cũng như quyền lợi của chính mình."
+    "explain": "Hồ Chí Minh coi dân chủ trực tiếp là hình thức hoàn bị nhất vì nhân dân được trực tiếp bàn bạc, biểu quyết và quyết định những việc lớn của đất nước cũng như quyền lợi của mình."
   },
   {
     "id": 337,
@@ -4869,7 +4869,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Vận dụng tư tưởng Hồ Chí Minh xây dựng Đảng trong sạch, vững mạnh tập trung vào ba nội dung lớn: đề ra đường lối đúng đắn, tổ chức thực hiện tốt đường lối và đẩy mạnh chỉnh đốn Đảng; bảo đảm trình độ cán bộ không phải mục khái quát này."
+    "explain": "Vận dụng tư tưởng Hồ Chí Minh xây dựng Đảng trong sạch, vững mạnh hiện nay khái quát thành ba trọng tâm: đề ra đường lối đúng, tổ chức thực hiện tốt đường lối và đẩy mạnh công tác chỉnh đốn Đảng."
   },
   {
     "id": 349,
@@ -4924,7 +4924,7 @@ window.QUESTIONS = [
       "D. Vì bản chất giai cấp của một chính đảng hoàn toàn do tên gọi quyết định chứ không phụ thuộc vào cương lĩnh hành động."
     ],
     "correctIndex": 0,
-    "explain": "Theo Hồ Chí Minh, bản chất giai cấp công nhân của Đảng không chỉ quyết định bởi thành phần xuất thân đảng viên, mà căn bản do nền tảng tư tưởng (chủ nghĩa Mác - Lênin), mục tiêu lý tưởng (độc lập dân tộc gắn liền với CNXH) và các nguyên tắc tổ chức, hoạt động của chính đảng vô sản quyết định.",
+    "explain": "Bản chất giai cấp công nhân của Đảng không chỉ do xuất thân đảng viên, mà quyết định căn bản bởi nền tảng chủ nghĩa Mác - Lênin, mục tiêu xã hội chủ nghĩa và nguyên tắc tổ chức vô sản.",
     "chapter": "chuong4"
   },
   {
@@ -4938,7 +4938,7 @@ window.QUESTIONS = [
       "D. Đảng tập trung phát triển các nghi lễ văn hóa truyền thống thay cho nhiệm vụ lãnh đạo phát triển kinh tế và chính trị."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), một Đảng văn minh là Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc; phù hợp với quy luật phát triển tiến bộ của dân tộc và nhân loại; luôn trong sạch, vững mạnh; hoạt động trong khuôn khổ Hiến pháp và pháp luật; đảng viên tiên phong gương mẫu và có quan hệ quốc tế trong sáng.",
+    "explain": "Đảng văn minh theo Hồ Chí Minh là Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự dân tộc, luôn trong sạch, hoạt động trong khuôn khổ Hiến pháp, pháp luật và có quan hệ quốc tế trong sáng.",
     "chapter": "chuong4"
   },
   {
@@ -4952,7 +4952,7 @@ window.QUESTIONS = [
       "D. Tập thể lãnh đạo chỉ được áp dụng tại các cơ quan trung ương, còn cá nhân phụ trách chỉ áp dụng tại các chi bộ cơ sở."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh chỉ rõ: \"Tập thể lãnh đạo là dân chủ. Cá nhân phụ trách là tập trung. Tập thể lãnh đạo, cá nhân phụ trách, tức là dân chủ tập trung\". Cần bàn bạc tập thể để thấy hết mọi mặt, sau đó giao rõ người phụ trách thi hành để tránh tình trạng ỷ lại, không ai chịu trách nhiệm.",
+    "explain": "Hồ Chí Minh giải thích rất rõ: tập thể lãnh đạo là dân chủ để phát huy trí tuệ chung, còn cá nhân phụ trách là tập trung để phân rõ người chịu trách nhiệm, tránh tình trạng đùn đẩy, ỷ lại.",
     "chapter": "chuong4"
   },
   {
@@ -4966,7 +4966,7 @@ window.QUESTIONS = [
       "D. Trung thực, kiên quyết, đúng người đúng việc, có văn hóa và tình đồng chí; phê bình việc làm chứ không đả kích người."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh yêu cầu tự phê bình và phê bình phải tiến hành thường xuyên, trung thực, kiên quyết, đúng người, đúng việc, phải có văn hóa, xuất phát từ tình đồng chí thương yêu lẫn nhau để giúp nhau tiến bộ, kiên quyết chống lợi dụng phê bình để trù dập, đả kích cá nhân.",
+    "explain": "Tự phê bình và phê bình theo Bác phải trung thực, kiên quyết, đúng người đúng việc, có văn hóa và tình đồng chí để giúp nhau tiến bộ, tuyệt đối không trù dập hay đả kích cá nhân.",
     "chapter": "chuong4"
   },
   {
@@ -4980,7 +4980,7 @@ window.QUESTIONS = [
       "D. Nghiêm minh được thực hiện chặt chẽ trong thời kỳ chiến tranh, còn tự giác chỉ được thực hiện rộng rãi trong thời kỳ hòa bình."
     ],
     "correctIndex": 0,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), tính nghiêm minh thuộc về tổ chức Đảng — mọi cán bộ, đảng viên dù ở cương vị nào đều bình đẳng trước kỷ luật Đảng và pháp luật Nhà nước; tính tự giác thuộc về mỗi đảng viên — chấp hành kỷ luật xuất phát từ lòng tự giác và ý thức chính trị sâu sắc.",
+    "explain": "Trong kỷ luật của Đảng, \"nghiêm minh\" thuộc về tổ chức để mọi đảng viên đều bình đẳng trước kỷ luật, còn \"tự giác\" là ý thức tự nguyện chấp hành của từng cán bộ, đảng viên.",
     "chapter": "chuong4"
   },
   {
@@ -4994,7 +4994,7 @@ window.QUESTIONS = [
       "D. Trên cơ sở quan hệ tình cảm cá nhân thân thiết và sự đồng hương giữa các đảng viên trong cùng tổ chức cơ sở Đảng."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh khẳng định đoàn kết trong Đảng phải là đoàn kết thật sự trên nền tảng chủ nghĩa Mác - Lênin, cương lĩnh, đường lối, quan điểm, nghị quyết của Đảng; thực hành dân chủ rộng rãi, nghiêm chỉnh tự phê bình và phê bình, có tình đồng chí thương yêu lẫn nhau.",
+    "explain": "Sự đoàn kết, thống nhất thật sự trong Đảng phải đứng vững trên nền tảng chủ nghĩa Mác - Lênin, cương lĩnh, đường lối của Đảng, đồng thời mở rộng dân chủ và nghiêm túc tự phê bình, phê bình.",
     "chapter": "chuong4"
   },
   {
@@ -5008,7 +5008,7 @@ window.QUESTIONS = [
       "D. Đảng trực tiếp thay mặt nhân dân thực hiện toàn bộ quyền lập pháp, hành pháp và tư pháp không cần qua cơ quan nhà nước."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh nhấn mạnh mối quan hệ máu thịt giữa Đảng với nhân dân: Đảng không có lợi ích nào khác ngoài lợi ích của Tổ quốc và nhân dân; Đảng vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân, luôn tin dân, học dân và chịu sự kiểm soát của nhân dân.",
+    "explain": "Đảng cầm quyền không có lợi ích nào ngoài lợi ích của Tổ quốc và nhân dân, nên vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành, luôn lắng nghe, học hỏi và chịu sự giám sát của dân.",
     "chapter": "chuong4"
   },
   {
@@ -5022,7 +5022,7 @@ window.QUESTIONS = [
       "D. Phải kết hợp chặt chẽ giữa \"đức\" và \"tài\", trong đó đạo đức cách mạng là gốc đi đôi với năng lực thực tiễn."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh luôn đặt yêu cầu xây dựng đội ngũ cán bộ, đảng viên \"vừa hồng, vừa chuyên\", thống nhất giữa phẩm chất đạo đức cách mạng (cái gốc) và năng lực chuyên môn, nghiệp vụ để hoàn thành tốt nhiệm vụ phục vụ Tổ quốc và nhân dân.",
+    "explain": "Qua câu nói nổi tiếng về đức và tài, Hồ Chí Minh yêu cầu xây dựng đội ngũ cán bộ \"vừa hồng, vừa chuyên\": lấy đạo đức cách mạng làm gốc, đồng thời không ngừng trau dồi năng lực thực tiễn.",
     "chapter": "chuong4"
   },
   {
@@ -5036,7 +5036,7 @@ window.QUESTIONS = [
       "D. Mọi chức danh hành chính đều do tổ chức công đoàn trực tiếp bổ nhiệm; pháp luật chỉ bảo vệ công nhân; quản lý bằng sắc lệnh trực tiếp."
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình Tư tưởng Hồ Chí Minh (2021) chỉ rõ bản chất giai cấp công nhân của Nhà nước Việt Nam thể hiện trên 3 phương diện: (1) Đảng Cộng sản Việt Nam giữ vị trí và vai trò cầm quyền; (2) tính định hướng xã hội chủ nghĩa trong sự phát triển đất nước; (3) nguyên tắc tổ chức và hoạt động cơ bản của Nhà nước là tập trung dân chủ.",
+    "explain": "Bản chất giai cấp công nhân của Nhà nước thể hiện ở ba điểm: Đảng Cộng sản Việt Nam cầm quyền, định hướng phát triển xã hội chủ nghĩa và hoạt động theo nguyên tắc tập trung dân chủ.",
     "chapter": "chuong4"
   },
   {
@@ -5050,7 +5050,7 @@ window.QUESTIONS = [
       "D. Bằng vận động tranh cử định kỳ giữa các đảng phái; bằng tài trợ tài chính cho nghị viện; và bằng việc trực tiếp bổ nhiệm thẩm phán."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), Đảng lãnh đạo Nhà nước bằng 3 phương thức: (1) bằng đường lối, quan điểm, chủ trương để Nhà nước thể chế hóa thành pháp luật, chính sách, kế hoạch; (2) bằng hoạt động của các tổ chức Đảng và đảng viên trong bộ máy nhà nước; (3) bằng công tác kiểm tra.",
+    "explain": "Đảng lãnh đạo Nhà nước bằng ba cách chủ yếu: đề ra đường lối, chủ trương để Nhà nước thể chế hóa thành pháp luật; qua tổ chức Đảng và đảng viên trong bộ máy nhà nước; và bằng công tác kiểm tra.",
     "chapter": "chuong4"
   },
   {
@@ -5064,7 +5064,7 @@ window.QUESTIONS = [
       "D. Nhân dân chỉ được bày tỏ ý kiến thông qua các tổ chức đoàn thể xã hội chứ không có quyền bãi miễn đại biểu dân cử."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh khẳng định quyền lực nhà nước là do nhân dân ủy thác; do đó nhân dân có quyền kiểm soát, phê bình Nhà nước, có quyền bãi miễn đại biểu không xứng đáng — như Người viết: \"Nếu Chính phủ làm hại dân thì dân có quyền đuổi Chính phủ\".",
+    "explain": "Vì quyền lực nhà nước do nhân dân ủy thác, khi cơ quan hay đại biểu không còn xứng đáng hoặc làm hại dân, nhân dân có quyền kiểm soát, phê bình, bãi miễn đại biểu, thậm chí \"đuổi Chính phủ\".",
     "chapter": "chuong4"
   },
   {
@@ -5078,7 +5078,7 @@ window.QUESTIONS = [
       "D. Nhân dân làm chủ Nhà nước, gắn quyền làm chủ với nghĩa vụ công dân: tuân thủ pháp luật, đóng thuế, xây dựng và kiểm soát Nhà nước."
     ],
     "correctIndex": 3,
-    "explain": "\"Nhà nước do nhân dân\" theo Hồ Chí Minh có hai nghĩa gắn bó chặt chẽ: Nhà nước do nhân dân lập nên sau thắng lợi cách mạng, và Nhà nước do nhân dân làm chủ — nhấn mạnh cả quyền lợi lẫn nghĩa vụ của người dân trong việc xây dựng, đóng góp, bảo vệ và kiểm soát Nhà nước.",
+    "explain": "\"Nhà nước do nhân dân\" vừa là Nhà nước do dân bầu ra, vừa là Nhà nước do dân làm chủ — nơi quyền làm chủ luôn đi đôi với nghĩa vụ tuân thủ pháp luật, đóng thuế và kiểm soát Nhà nước.",
     "chapter": "chuong4"
   },
   {
@@ -5092,7 +5092,7 @@ window.QUESTIONS = [
       "D. Thiết lập mô hình nhà nước cộng hòa đại nghị theo khuôn mẫu tam quyền phân lập tư sản phương Tây trong giai đoạn đầu."
     ],
     "correctIndex": 0,
-    "explain": "Ngay sau Cách mạng Tháng Tám 1945, Hồ Chí Minh xác định một trong những nhiệm vụ cấp bách là phải sớm có một Hiến pháp dân chủ và tổ chức Tổng tuyển cử (6/1/1946) để xây dựng Nhà nước hợp hiến, hợp pháp, có đầy đủ tư cách pháp lý đại diện cho toàn dân tộc cả về đối nội và đối ngoại.",
+    "explain": "Tổng tuyển cử (6/1/1946) và Hiến pháp 1946 đã xác lập Nhà nước hợp hiến, hợp pháp do nhân dân bầu ra, có đầy đủ tư cách pháp lý đại diện cho đất nước về cả đối nội lẫn đối ngoại.",
     "chapter": "chuong4"
   },
   {
@@ -5106,7 +5106,7 @@ window.QUESTIONS = [
       "D. Tách rời hoàn toàn pháp luật với đạo đức vì pháp luật mang tính cưỡng chế nhà nước còn đạo đức mang tính tự nguyện cá nhân."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh rất coi trọng pháp luật trong quản lý xã hội, yêu cầu mọi người bình đẳng trước pháp luật, song Người không tuyệt đối hóa pháp luật mà luôn kết hợp chặt chẽ giữa \"pháp trị\" và \"đức trị\", lấy giáo dục, cảm hóa kết hợp với sự nghiêm minh của pháp luật.",
+    "explain": "Hồ Chí Minh coi trọng quản lý xã hội bằng pháp luật nghiêm minh, bình đẳng, nhưng luôn kết hợp chặt chẽ \"pháp trị\" với \"đức trị\" để vừa răn đe vừa giáo dục, cảm hóa con người.",
     "chapter": "chuong4"
   },
   {
@@ -5120,7 +5120,7 @@ window.QUESTIONS = [
       "D. Nhà nước chỉ áp dụng chế tài pháp luật trong lĩnh vực kinh tế, còn các quan hệ dân sự hoàn toàn do cá nhân tự thỏa thuận."
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình Tư tưởng Hồ Chí Minh (2021) xác định \"Nhà nước pháp quyền nhân nghĩa\" gồm: Nhà nước tôn trọng, bảo đảm thực hiện đầy đủ các quyền con người, chăm lo lợi ích của mọi người; pháp luật có tính nhân văn, khuyến thiện, nghiêm minh nhưng khách quan, công bằng, tuyệt đối chống đối xử dã man với con người.",
+    "explain": "Nhà nước pháp quyền nhân nghĩa tôn trọng, bảo đảm đầy đủ quyền con người và lợi ích nhân dân; pháp luật vừa nghiêm minh, công bằng, vừa thấm đẫm tính nhân văn, khuyến thiện.",
     "chapter": "chuong4"
   },
   {
@@ -5134,7 +5134,7 @@ window.QUESTIONS = [
       "D. Phát huy vai trò kiểm soát của Đảng cầm quyền, kiểm soát bên trong giữa các cơ quan nhà nước và quyền kiểm soát của nhân dân."
     ],
     "correctIndex": 3,
-    "explain": "Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước là tất yếu và được thực hiện thông qua: vai trò, trách nhiệm kiểm soát của Đảng cầm quyền; cách thức tổ chức bộ máy nhà nước có sự phân công, phối hợp, kiểm soát giữa các cơ quan lập pháp, hành pháp, tư pháp; và nhân dân là chủ thể tối cao kiểm soát quyền lực nhà nước.",
+    "explain": "Kiểm soát quyền lực nhà nước hiệu quả đòi hỏi kết hợp vai trò kiểm soát của Đảng cầm quyền, sự kiểm soát lẫn nhau giữa các cơ quan nhà nước và quyền giám sát của nhân dân.",
     "chapter": "chuong4"
   },
   {
@@ -5148,7 +5148,7 @@ window.QUESTIONS = [
       "D. Nhóm bệnh \"tả khuynh\", \"hữu khuynh\", \"chủ quan duy ý chí\"; nguyên nhân chủ quan sâu xa nhất là tàn dư của chiến tranh."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh chỉ ra các tiêu cực cần kiên quyết phòng, chống trong Nhà nước gồm: đặc quyền, đặc lợi; tham ô, lãng phí, quan liêu; và \"tư túng\", \"chia rẽ\", \"kiêu ngạo\". Nguyên nhân chủ quan sâu xa nhất đẻ ra mọi căn bệnh đó chính là \"chủ nghĩa cá nhân\".",
+    "explain": "Ngoài đặc quyền, đặc lợi và tham ô, lãng phí, quan liêu, Nhà nước còn cần chống nhóm bệnh \"tư túng\", \"chia rẽ\", \"kiêu ngạo\", mà gốc rễ chủ quan sâu xa nhất là chủ nghĩa cá nhân.",
     "chapter": "chuong4"
   },
   {
@@ -5175,7 +5175,7 @@ window.QUESTIONS = [
       "Cách mạng Việt Nam không chịu sự tác động của phong trào cộng sản quốc tế mà hoàn toàn hình thành trên cơ sở cải lương tư sản trong nước."
     ],
     "correctIndex": 1,
-    "explain": "Ở các nước tư bản phát triển, Đảng Cộng sản là sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân; còn ở nước thuộc địa như Việt Nam, Hồ Chí Minh đã bổ sung nhân tố phong trào yêu nước phù hợp với thực tiễn dân tộc.",
+    "explain": "Khác với các nước tư bản phát triển, Việt Nam là nước thuộc địa nửa phong kiến có mâu thuẫn dân tộc gay gắt, nên Hồ Chí Minh sáng tạo bổ sung phong trào yêu nước vào quy luật ra đời của Đảng.",
     "id": 370,
     "chapter": "chuong4"
   },
@@ -5203,7 +5203,7 @@ window.QUESTIONS = [
       "Mục đích hoạt động, đường lối thực tiễn của Đảng đều vì giải phóng dân tộc, xã hội, giai cấp, con người và đội ngũ đảng viên phải luôn thấm nhuần đạo đức cách mạng."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh chỉ rõ “Đảng là đạo đức” trên ba mặt: mục đích cao cả vì độc lập dân tộc và hạnh phúc nhân dân; cương lĩnh, đường lối và thực tiễn hoạt động không có lợi ích riêng ngoài lợi ích Tổ quốc, nhân dân; đội ngũ đảng viên suốt đời tu dưỡng đạo đức cách mạng.",
+    "explain": "\"Đảng là đạo đức\" thể hiện ở mục đích cao cả vì độc lập dân tộc và hạnh phúc nhân dân, đường lối không mang tư lợi, cùng đòi hỏi mỗi đảng viên phải suốt đời thấm nhuần đạo đức cách mạng.",
     "id": 372,
     "chapter": "chuong4"
   },
@@ -5231,7 +5231,7 @@ window.QUESTIONS = [
       "Việc tăng cường trao đổi, học hỏi kinh nghiệm xây dựng kinh tế và khoa học kỹ thuật của các nước tiên tiến."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh đặc biệt lưu ý rằng khi Đảng trở thành Đảng cầm quyền, nếu cán bộ, đảng viên đánh mất đạo đức cách mạng, sa vào chủ nghĩa cá nhân và quan liêu thì Đảng sẽ mất lòng tin của nhân dân và nguy cơ đánh mất vai trò lãnh đạo.",
+    "explain": "Bác cảnh báo nguy cơ lớn nhất của Đảng cầm quyền là cán bộ thoái hóa đạo đức, sa vào chủ nghĩa cá nhân, quan liêu, tham ô và xa rời nhân dân, làm mất lòng tin và vai trò lãnh đạo.",
     "id": 374,
     "chapter": "chuong4"
   },
@@ -5301,7 +5301,7 @@ window.QUESTIONS = [
       "Theo đuôi mọi ý kiến tự phát của quần chúng mà không cần định hướng, giải thích đường lối chính sách của Đảng."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh căn dặn Đảng phải gắn bó máu thịt với nhân dân, lắng nghe tâm tư, nguyện vọng chính đáng của dân, học hỏi kinh nghiệm từ quần chúng và chịu sự kiểm tra, giám sát của nhân dân, tránh xa rời hoặc theo đuôi quần chúng.",
+    "explain": "Liên hệ mật thiết với dân đòi hỏi Đảng vừa tuyên truyền, dẫn dắt nhân dân, vừa khiêm tốn lắng nghe, học hỏi thực tế từ quần chúng và chịu sự giám sát của dân, tránh quan liêu.",
     "id": 379,
     "chapter": "chuong4"
   },
@@ -5343,7 +5343,7 @@ window.QUESTIONS = [
       "Đánh giá cán bộ chủ yếu dựa vào mối quan hệ thân quen và khả năng báo cáo thành tích của từng cá nhân."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh coi cán bộ là gốc của mọi công việc nên Đảng phải làm tốt đồng bộ các khâu: biết người (đánh giá đúng), dạy người (huấn luyện, đào tạo), dùng người đúng sở trường, kết hợp hài hòa các thế hệ cán bộ và kiên quyết chống cục bộ, hẹp hòi.",
+    "explain": "Coi cán bộ là gốc của mọi công việc, Hồ Chí Minh yêu cầu làm tốt đồng bộ các khâu: đánh giá đúng người, chăm lo huấn luyện, đề bạt đúng sở trường, kết hợp cán bộ trẻ với cũ và chống bệnh cục bộ.",
     "id": 382,
     "chapter": "chuong4"
   },
@@ -5413,7 +5413,7 @@ window.QUESTIONS = [
       "Dân chủ trực tiếp chỉ áp dụng trong lĩnh vực kinh tế, còn dân chủ gián tiếp chỉ áp dụng trong lĩnh vực văn hóa."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh khẳng định nhân dân thực thi quyền lực nhà nước bằng cả dân chủ trực tiếp (hình thức hoàn bị nhất) và dân chủ gián tiếp thông qua các cơ quan đại diện do dân bầu, chịu trách nhiệm và chịu sự giám sát của nhân dân.",
+    "explain": "Trong Nhà nước của nhân dân, Hồ Chí Minh coi dân chủ trực tiếp là hình thức hoàn bị nhất cần mở rộng tối đa, đồng thời kết hợp chặt chẽ với dân chủ gián tiếp qua các đại biểu do nhân dân bầu ra.",
     "id": 387,
     "chapter": "chuong4"
   },
@@ -5553,7 +5553,7 @@ window.QUESTIONS = [
       "Vì nhân dân không có khả năng tự quản lý xã hội nên cần một lực lượng bên ngoài giám sát thay."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh chỉ rõ quyền lực nhà nước thuộc về nhân dân và do dân ủy quyền; một khi đã nắm giữ quyền lực, nếu không có cơ chế kiểm soát hiệu quả thì cán bộ, cơ quan nhà nước rất dễ lạm quyền, quan liêu, biến công quyền thành tư lợi.",
+    "explain": "Quyền lực nhà nước vốn là của dân giao phó, nhưng một khi nắm quyền mà thiếu cơ chế giám sát chặt chẽ, cán bộ và cơ quan nhà nước rất dễ lạm quyền, tha hóa, biến công quyền thành lợi ích riêng.",
     "id": 397,
     "chapter": "chuong4"
   },
@@ -5567,7 +5567,7 @@ window.QUESTIONS = [
       "Nguyên nhân do hệ thống pháp luật quá chặt chẽ và nguyên nhân do sự giám sát quá nhiều từ các tổ chức quần chúng."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh chỉ ra tiêu cực trong Nhà nước xuất phát cả từ nguyên nhân chủ quan (chủ nghĩa cá nhân, thiếu rèn luyện đạo đức) lẫn nguyên nhân khách quan (sơ hở của tổ chức, công tác cán bộ chưa tốt, tàn dư xã hội cũ và âm mưu phá hoại của kẻ thù).",
+    "explain": "Tiêu cực trong bộ máy nhà nước xuất phát từ hai nguyên nhân: chủ quan do \"bệnh mẹ\" chủ nghĩa cá nhân, thiếu tu dưỡng; khách quan do sơ hở quản lý, tàn dư cũ và thế lực thù địch phá hoại.",
     "id": 398,
     "chapter": "chuong4"
   },
@@ -5581,7 +5581,7 @@ window.QUESTIONS = [
       "Sáp nhập toàn bộ tổ chức Đảng vào cơ quan nhà nước; thay thế tự phê bình bằng thanh tra tài chính; đẩy mạnh chuyển đổi số."
     ],
     "correctIndex": 2,
-    "explain": "Giáo trình 2021 đúc kết ba nhiệm vụ trọng tâm khi vận dụng tư tưởng Hồ Chí Minh xây dựng Đảng hiện nay: hoạch định đường lối đúng đắn, tổ chức thực hiện nghiêm túc có hiệu quả và đẩy mạnh thường xuyên công tác chỉnh đốn Đảng.",
+    "explain": "Vận dụng tư tưởng Hồ Chí Minh xây dựng Đảng trong sạch, vững mạnh hiện nay gồm ba trọng tâm: đề ra đường lối đúng, tổ chức thực hiện tốt đường lối và đẩy mạnh chỉnh đốn Đảng.",
     "id": 399,
     "chapter": "chuong4"
   },
@@ -5595,7 +5595,7 @@ window.QUESTIONS = [
       "Xây dựng Nhà nước thật sự trong sạch, vững mạnh (hoàn thiện pháp luật, kiểm soát quyền lực, tinh gọn bộ máy, chống tham nhũng) và đổi mới, tăng cường sự lãnh đạo của Đảng đối với Nhà nước."
     ],
     "correctIndex": 3,
-    "explain": "Vận dụng tư tưởng Hồ Chí Minh xây dựng Nhà nước hiện nay đòi hỏi đồng thời hai trọng tâm: xây dựng Nhà nước pháp quyền XHCN thật sự trong sạch, vững mạnh, hiệu lực, hiệu quả và tiếp tục đổi mới, nâng cao chất lượng lãnh đạo của Đảng đối với Nhà nước.",
+    "explain": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa hiện nay gồm hai định hướng lớn: xây dựng Nhà nước thật sự trong sạch, vững mạnh, hiệu quả và đổi mới, tăng cường sự lãnh đạo của Đảng.",
     "id": 400,
     "chapter": "chuong4"
   },
@@ -5653,7 +5653,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Tám chữ \"Đoàn kết toàn dân, phụng sự Tổ quốc\" khi khái quát mục đích của Đảng Lao động Việt Nam thể hiện khẳng định của Hồ Chí Minh rằng đại đoàn kết toàn dân tộc là mục tiêu, nhiệm vụ hàng đầu của Đảng và cách mạng Việt Nam."
+    "explain": "Tám chữ \"Đoàn kết toàn dân, phụng sự Tổ quốc\" khi nêu mục đích Đảng Lao động Việt Nam khẳng định đại đoàn kết toàn dân tộc là mục tiêu, nhiệm vụ hàng đầu của Đảng và cách mạng."
   },
   {
     "id": 405,
@@ -5723,7 +5723,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Bốn điều kiện xây dựng đại đoàn kết toàn dân tộc gồm: lấy lợi ích chung làm điểm quy tụ; kế thừa truyền thống yêu nước, nhân nghĩa; có lòng khoan dung, độ lượng; và có niềm tin vào nhân dân. Sự thống nhất trong Đảng và Mặt trận không thuộc nhóm điều kiện này."
+    "explain": "Bốn điều kiện xây dựng đại đoàn kết gồm: lấy lợi ích chung làm điểm quy tụ, kế thừa truyền thống yêu nước nhân nghĩa, có lòng khoan dung độ lượng và tin vào nhân dân."
   },
   {
     "id": 410,
@@ -5849,7 +5849,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Bên cạnh truyền thống yêu nước dân tộc và tinh hoa nhân loại, chủ nghĩa Mác - Lênin là cơ sở lý luận quan trọng nhất giúp Hồ Chí Minh xây dựng tư tưởng đại đoàn kết trên lập trường khoa học về vai trò quần chúng và liên minh giai cấp."
+    "explain": "Cùng truyền thống dân tộc và tinh hoa nhân loại, chủ nghĩa Mác - Lênin là cơ sở lý luận quan trọng nhất giúp Bác xây dựng tư tưởng đại đoàn kết khoa học về vai trò quần chúng."
   },
   {
     "id": 419,
@@ -5905,7 +5905,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Trước khi sang Pháp năm 1946, Chủ tịch Hồ Chí Minh căn dặn cụ Huỳnh Thúc Kháng phương châm \"Dĩ bất biến, ứng vạn biến\": giữ vững nguyên tắc bất di bất dịch là độc lập dân tộc, đồng thời mềm dẻo, linh hoạt về sách lược đối ngoại."
+    "explain": "Trước khi sang Pháp năm 1946, Bác dặn cụ Huỳnh Thúc Kháng phương châm \"Dĩ bất biến, ứng vạn biến\": giữ vững nguyên tắc độc lập dân tộc không đổi, còn sách lược đối ngoại thì mềm dẻo, linh hoạt."
   },
   {
     "id": 423,
@@ -5933,7 +5933,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Trong quan niệm của Hồ Chí Minh, sức mạnh dân tộc là sự tổng hợp của cả các yếu tố vật chất (nhân lực, tài nguyên, tiềm lực kinh tế - quốc phòng) và các yếu tố tinh thần (lòng yêu nước, ý chí tự cường, truyền thống đoàn kết)."
+    "explain": "Sức mạnh dân tộc theo Hồ Chí Minh là tổng hợp cả yếu tố vật chất (nhân lực, tài nguyên, kinh tế - quốc phòng) lẫn yếu tố tinh thần (lòng yêu nước, ý chí tự cường, đoàn kết)."
   },
   {
     "id": 425,
@@ -5989,7 +5989,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Hồ Chí Minh chủ trương đoàn kết quốc tế không chỉ cho thắng lợi của Việt Nam mà còn nhằm góp phần cùng nhân dân thế giới thực hiện thắng lợi bốn mục tiêu chung của thời đại: hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội."
+    "explain": "Đoàn kết quốc tế theo Hồ Chí Minh không chỉ vì thắng lợi của Việt Nam, mà còn góp phần cùng nhân dân thế giới thực hiện mục tiêu chung: hòa bình, độc lập, dân chủ và tiến bộ xã hội."
   },
   {
     "id": 429,
@@ -6017,7 +6017,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Ba lực lượng đoàn kết quốc tế theo Hồ Chí Minh là phong trào cộng sản và công nhân quốc tế, phong trào đấu tranh giải phóng dân tộc và phong trào hòa bình, dân chủ thế giới; không tách riêng phong trào vô sản ở chính quốc thành một lực lượng độc lập."
+    "explain": "Ba lực lượng đoàn kết quốc tế gồm phong trào cộng sản - công nhân quốc tế, phong trào giải phóng dân tộc và phong trào hòa bình, dân chủ thế giới; không tách riêng vô sản chính quốc."
   },
   {
     "id": 431,
@@ -6045,7 +6045,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Trên cơ sở kế thừa các khẩu hiệu quốc tế của chủ nghĩa Mác - Lênin, Hồ Chí Minh kêu gọi \"Nhân dân lao động các nước đoàn kết lại\" nhằm mở rộng diện tập hợp lực lượng đoàn kết quốc tế tới đông đảo quần chúng lao động tiến bộ trên thế giới."
+    "explain": "Phát triển khẩu hiệu quốc tế của chủ nghĩa Mác - Lênin, Hồ Chí Minh kêu gọi \"Nhân dân lao động các nước đoàn kết lại\" để tập hợp thật rộng rãi người lao động tiến bộ toàn thế giới."
   },
   {
     "id": 433,
@@ -6115,7 +6115,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Tư tưởng đoàn kết của Hồ Chí Minh đã định hướng hình thành bốn tầng mặt trận hỗ trợ nhau: Mặt trận đại đoàn kết dân tộc, Mặt trận Việt - Miên - Lào, Mặt trận nhân dân Á - Phi và Mặt trận nhân dân thế giới đoàn kết với Việt Nam."
+    "explain": "Tư tưởng đoàn kết của Bác định hướng hình thành bốn tầng mặt trận: Mặt trận đại đoàn kết dân tộc, Mặt trận Việt - Miên - Lào, Mặt trận nhân dân Á - Phi và Mặt trận nhân dân thế giới."
   },
   {
     "id": 438,
@@ -6157,7 +6157,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Nguyên tắc đoàn kết \"có tình\" đòi hỏi sự tôn trọng, cảm thông và kết hợp hài hòa lợi ích dân tộc với lợi ích chung của nhân loại; quan điểm chỉ lo lợi ích quốc gia mình mà bỏ mặc dân tộc khác là chủ nghĩa vị kỷ, trái với tư tưởng này."
+    "explain": "Đoàn kết \"có tình\" đòi hỏi biết cảm thông, tôn trọng và hài hòa lợi ích dân tộc mình với lợi ích chung nhân loại; chỉ lo cho nước mình mà bỏ mặc nước khác là ích kỷ, trái tư tưởng Bác."
   },
   {
     "id": 441,
@@ -6185,7 +6185,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Tư tưởng đấu tranh vì \"hòa bình trong độc lập, tự do\" của Hồ Chí Minh bắt nguồn từ truyền thống hòa hiếu dân tộc, chủ nghĩa nhân đạo cộng sản và giá trị nhân văn nhân loại; còn đoàn kết ba nước Đông Dương là một tầng mặt trận cụ thể."
+    "explain": "Tư tưởng \"hòa bình trong độc lập, tự do\" bắt nguồn từ truyền thống hòa hiếu dân tộc, nhân đạo cộng sản và giá trị nhân văn nhân loại; đoàn kết Đông Dương chỉ là một tầng mặt trận."
   },
   {
     "id": 443,
@@ -6283,7 +6283,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Các phương án B, C, D phản ánh tiến trình phát triển đường lối đối ngoại rộng mở, đa phương hóa, đa dạng hóa của Đảng trong thời kỳ đổi mới; còn phương án A là nguyên tắc quan hệ nội bộ giữa các Đảng Cộng sản trong phong trào quốc tế."
+    "explain": "Đường lối đối ngoại thời đổi mới hướng tới hợp tác rộng mở, đa phương hóa, đa dạng hóa; còn nguyên tắc độc lập, bình đẳng giữa các Đảng là chuẩn mực trong phong trào cộng sản quốc tế."
   },
   {
     "id": 450,
@@ -6324,7 +6324,7 @@ window.QUESTIONS = [
       "D. Chỉ bao gồm các tầng lớp nhân dân lao động nghèo khổ, loại trừ hoàn toàn tầng lớp trí thức, tiểu tư sản và tư sản dân tộc."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), khái niệm \"nhân dân\" trong tư tưởng đại đoàn kết của Người vừa mang nghĩa con người Việt Nam cụ thể, vừa là tập hợp đông đảo quần chúng nhân dân (tất cả người con đất Việt yêu nước, trừ bọn Việt gian phản quốc) với mọi mối liên hệ quá khứ và hiện tại.",
+    "explain": "Khái niệm \"nhân dân\" của Bác vừa chỉ từng người Việt Nam cụ thể, vừa là tập hợp rộng lớn mọi đồng bào yêu nước, không phân biệt giai cấp, tôn giáo, ở trong nước hay ngoài nước.",
     "chapter": "chuong5"
   },
   {
@@ -6338,7 +6338,7 @@ window.QUESTIONS = [
       "D. Chỉ bảo vệ lợi ích của lực lượng nền tảng công - nông, tạm thời gác lại các lợi ích chính đáng của những tầng lớp xã hội khác."
     ],
     "correctIndex": 2,
-    "explain": "Điều kiện thứ nhất để xây dựng khối đại đoàn kết toàn dân tộc theo Giáo trình Tư tưởng Hồ Chí Minh (2021) là: phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng; tìm ra \"mẫu số chung\" cao nhất là độc lập, tự do của Tổ quốc và hạnh phúc của nhân dân.",
+    "explain": "Điều kiện đầu tiên của đại đoàn kết là lấy lợi ích chung của Tổ quốc và nhân dân làm điểm quy tụ, đồng thời tôn trọng các lợi ích riêng chính đáng của từng giai tầng, lực lượng.",
     "chapter": "chuong5"
   },
   {
@@ -6352,7 +6352,7 @@ window.QUESTIONS = [
       "D. Truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc được hun đúc qua hàng nghìn năm dựng nước và giữ nước."
     ],
     "correctIndex": 3,
-    "explain": "Điều kiện thứ hai để xây dựng khối đại đoàn kết toàn dân tộc là phải kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc — giá trị bền vững thấm sâu vào tình cảm, tâm hồn của mỗi người Việt Nam và là cội nguồn sức mạnh để dân tộc chiến thắng mọi thiên tai, địch họa.",
+    "explain": "Truyền thống yêu nước, nhân nghĩa, đoàn kết được hun đúc qua hàng nghìn năm lịch sử thấm sâu trong tâm hồn mỗi người Việt, trở thành cội nguồn sức mạnh giúp dân tộc vượt qua mọi thử thách.",
     "chapter": "chuong5"
   },
   {
@@ -6366,7 +6366,7 @@ window.QUESTIONS = [
       "D. \"Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao\"."
     ],
     "correctIndex": 0,
-    "explain": "Để giải thích về lòng khoan dung, độ lượng nhằm quy tụ mọi người Việt Nam yêu nước, Hồ Chí Minh viết trong Thư gửi đồng bào Nam Bộ (5/1946): \"Năm ngón tay cũng có ngón vắn ngón dài. Nhưng vắn dài đều họp nhau lại nơi bàn tay. Trong mấy triệu người cũng có người thế này hay thế khác, nhưng thế này hay thế khác đều dòng dõi của tổ tiên ta\".",
+    "explain": "Hình ảnh \"năm ngón tay có ngón vắn ngón dài nhưng đều họp nơi bàn tay\" trong Thư gửi đồng bào Nam Bộ (5/1946) thể hiện sâu sắc tấm lòng khoan dung, độ lượng để quy tụ toàn dân.",
     "chapter": "chuong5"
   },
   {
@@ -6380,7 +6380,7 @@ window.QUESTIONS = [
       "D. Vì đây chủ yếu là một khẩu hiệu vận động tuyên truyền tạm thời nhằm động viên tinh thần quần chúng trong thời kỳ chiến tranh."
     ],
     "correctIndex": 1,
-    "explain": "Điều kiện thứ tư để xây dựng khối đại đoàn kết toàn dân tộc là phải có niềm tin vào nhân dân. Với Hồ Chí Minh, yêu dân, tin dân, dựa vào dân là nguyên tắc tối cao; dân là gốc, là chỗ dựa vững chắc và nguồn sức mạnh vô địch quyết định mọi thắng lợi của cách mạng.",
+    "explain": "Tin vào nhân dân là điều kiện cốt lõi vì với Hồ Chí Minh, dân là gốc, là chỗ dựa vững chắc nhất và là nguồn sức mạnh vô địch quyết định mọi thắng lợi của khối đại đoàn kết dân tộc.",
     "chapter": "chuong5"
   },
   {
@@ -6394,7 +6394,7 @@ window.QUESTIONS = [
       "D. Hội Liên hiệp quốc dân Việt Nam (Liên Việt)."
     ],
     "correctIndex": 2,
-    "explain": "Ngày 18/11/1930, Ban Thường vụ Trung ương Đảng ban hành Chỉ thị thành lập Hội Phản đế đồng minh Đông Dương — hình thức đầu tiên của Mặt trận Dân tộc thống nhất Việt Nam dưới sự lãnh đạo của Đảng (ngày 18/11 trở thành Ngày truyền thống Mặt trận Tổ quốc Việt Nam).",
+    "explain": "Ngày 18/11/1930, Trung ương Đảng ra chỉ thị lập Hội Phản đế đồng minh Đông Dương — hình thức Mặt trận Dân tộc thống nhất đầu tiên dưới sự lãnh đạo của Đảng, mở đầu truyền thống Mặt trận Tổ quốc.",
     "chapter": "chuong5"
   },
   {
@@ -6408,7 +6408,7 @@ window.QUESTIONS = [
       "D. Mọi vấn đề của Mặt trận phải được tất cả thành viên bàn bạc công khai, bình đẳng để nhất trí, tránh áp đặt hay hình thức."
     ],
     "correctIndex": 3,
-    "explain": "Vì Mặt trận là tổ chức chính trị - xã hội rộng lớn gồm nhiều giai cấp, tầng lớp, đảng phái, tôn giáo nên phải hoạt động theo nguyên tắc hiệp thương dân chủ: mọi vấn đề đều được bàn bạc công khai, bình đẳng để đi đến thống nhất trên cơ sở đặt lợi ích chung của dân tộc lên trên hết.",
+    "explain": "Vì Mặt trận quy tụ nhiều giai tầng, đảng phái và tôn giáo nên phải hoạt động theo nguyên tắc hiệp thương dân chủ: bàn bạc công khai, bình đẳng để đi đến thống nhất vì lợi ích chung, không áp đặt.",
     "chapter": "chuong5"
   },
   {
@@ -6422,7 +6422,7 @@ window.QUESTIONS = [
       "D. Đảng trực tiếp làm thay toàn bộ chức năng của Mặt trận trong việc tập hợp các tôn giáo, nhân sĩ và tổ chức xã hội."
     ],
     "correctIndex": 0,
-    "explain": "Trong Mặt trận Dân tộc thống nhất, Đảng Cộng sản Việt Nam vừa là một thành viên, vừa là lực lượng lãnh đạo Mặt trận. Quyền lãnh đạo của Đảng không phải do tự phong mà được nhân dân thừa nhận qua bản lĩnh chính trị, đường lối đúng đắn và tinh thần tiên phong gương mẫu.",
+    "explain": "Trong Mặt trận Dân tộc thống nhất, Đảng vừa là thành viên bình đẳng, vừa là lực lượng lãnh đạo được nhân dân tin cậy nhờ đường lối đúng đắn, bản lĩnh chính trị và sự gương mẫu.",
     "chapter": "chuong5"
   },
   {
@@ -6436,7 +6436,7 @@ window.QUESTIONS = [
       "D. Mở rộng hợp tác kinh tế tư nhân ở các địa phương và thành lập các hiệp hội tự quản đứng ngoài sự lãnh đạo của Đảng."
     ],
     "correctIndex": 1,
-    "explain": "Giáo trình Tư tưởng Hồ Chí Minh (2021) nêu 3 phương thức xây dựng khối đại đoàn kết dân tộc: (1) làm tốt công tác vận động quần chúng (Dân vận); (2) thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng để tập hợp quần chúng; (3) các đoàn thể, tổ chức quần chúng được tập hợp và đoàn kết trong Mặt trận Dân tộc thống nhất.",
+    "explain": "Để xây dựng khối đại đoàn kết, cần kết hợp ba cách làm cơ bản: làm tốt công tác dân vận, lập các đoàn thể quần chúng phù hợp từng đối tượng và quy tụ tất cả trong Mặt trận Dân tộc thống nhất.",
     "chapter": "chuong5"
   },
   {
@@ -6450,7 +6450,7 @@ window.QUESTIONS = [
       "D. Hội Liên hiệp các dân tộc bị áp bức ở Á Đông."
     ],
     "correctIndex": 2,
-    "explain": "Năm 1921, tại Paris (Pháp), Nguyễn Ái Quốc cùng các nhà cách mạng An-giê-ri, Tuy-ni-di, Ma-rốc, Ma-đa-gát-xca... thành lập Hội Liên hiệp thuộc địa (Union Intercoloniale) và xuất bản báo Le Paria (Người cùng khổ) nhằm thức tỉnh, đoàn kết các dân tộc bị áp bức.",
+    "explain": "Năm 1921 tại Paris, Nguyễn Ái Quốc cùng các nhà yêu nước nhiều thuộc địa sáng lập Hội Liên hiệp thuộc địa và ra báo Le Paria (Người cùng khổ) để thức tỉnh, đoàn kết các dân tộc bị áp bức.",
     "chapter": "chuong5"
   },
   {
@@ -6464,7 +6464,7 @@ window.QUESTIONS = [
       "D. Hội Liên hiệp các dân tộc bị áp bức ở Á Đông."
     ],
     "correctIndex": 3,
-    "explain": "Tháng 7/1925, tại Quảng Châu (Trung Quốc), Nguyễn Ái Quốc tham gia sáng lập Hội Liên hiệp các dân tộc bị áp bức ở Á Đông cùng các nhà cách mạng Trung Quốc, Triều Tiên, Ấn Độ, In-đô-nê-xi-a..., đặt cơ sở thực tiễn sớm cho sự đoàn kết nhân dân châu Á chống đế quốc.",
+    "explain": "Tháng 7/1925 tại Quảng Châu (Trung Quốc), Nguyễn Ái Quốc tham gia lập Hội Liên hiệp các dân tộc bị áp bức ở Á Đông, đặt nền móng sớm cho sự liên kết các phong trào giải phóng dân tộc ở châu Á.",
     "chapter": "chuong5"
   },
   {
@@ -6478,7 +6478,7 @@ window.QUESTIONS = [
       "D. \"Có lý\" chỉ dùng trong quan hệ đối ngoại với các nước tư bản; \"có tình\" chỉ dùng trong quan hệ với các nước láng giềng khu vực."
     ],
     "correctIndex": 0,
-    "explain": "Theo Hồ Chí Minh, đoàn kết quốc tế phải \"có lý, có tình\": \"có lý\" là đứng vững trên nguyên tắc chủ nghĩa Mác - Lênin, lợi ích chung của cách mạng thế giới và tôn trọng độc lập, chủ quyền; \"có tình\" là sự cảm thông, tôn trọng lẫn nhau trên tinh thần đồng chí, anh em để hóa giải bất đồng.",
+    "explain": "Đoàn kết quốc tế \"có lý, có tình\" nghĩa là vừa giữ vững nguyên tắc Mác - Lênin, lợi ích chung và chủ quyền mỗi nước, vừa cư xử cảm thông, tôn trọng và thương yêu nhau như anh em.",
     "chapter": "chuong5"
   },
   {
@@ -6492,7 +6492,7 @@ window.QUESTIONS = [
       "D. Chủ trương sáng lập một liên minh quốc tế tách biệt nhằm thay thế hoàn toàn phong trào cộng sản và công nhân quốc tế."
     ],
     "correctIndex": 1,
-    "explain": "Trong Di chúc và thực tiễn hoạt động đối ngoại những năm 1960, Hồ Chí Minh vô cùng đau lòng trước sự bất hòa giữa các đảng anh em; Người kiên trì giữ vững độc lập, tự chủ, đồng thời ra sức góp phần khôi phục khối đoàn kết quốc tế trên nền tảng chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý, có tình.",
+    "explain": "Trước bất hòa giữa các đảng anh em thập niên 1960, Bác vừa giữ vững độc lập, tự chủ của Việt Nam, vừa kiên trì hòa giải để khôi phục khối đoàn kết quốc tế \"có lý, có tình\".",
     "chapter": "chuong5"
   },
   {
@@ -6506,7 +6506,7 @@ window.QUESTIONS = [
       "D. Chỉ thiết lập quan hệ đoàn kết hữu nghị với những quốc gia có trình độ phát triển kinh tế và quân sự ngang bằng Việt Nam."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh chỉ rõ: muốn tranh thủ sự ủng hộ quốc tế, Đảng phải có đường lối độc lập, tự chủ, đúng đắn; coi nội lực là nhân tố quyết định hàng đầu, còn nguồn lực ngoại sinh chỉ có thể phát huy tác dụng thông qua nguồn lực nội sinh.",
+    "explain": "Muốn tranh thủ sự ủng hộ quốc tế mà vẫn giữ quyền tự quyết, Đảng phải có đường lối độc lập, tự chủ đúng đắn; luôn coi nội lực quyết định hàng đầu, ngoại lực phát huy qua nội lực.",
     "chapter": "chuong5"
   },
   {
@@ -6520,7 +6520,7 @@ window.QUESTIONS = [
       "D. Phân biệt rõ bọn thực dân, đế quốc hiếu chiến xâm lược với nhân dân lao động và lực lượng yêu chuộng hòa bình ở chính quốc."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh luôn phân biệt rạch ròi giữa chính quyền thực dân, đế quốc xâm lược hiếu chiến với nhân dân tiến bộ yêu chuộng hòa bình ở Pháp và Mỹ; nhờ đó cách mạng Việt Nam đã tranh thủ được phong trào phản chiến mạnh mẽ ngay trong lòng nước Pháp và nước Mỹ.",
+    "explain": "Bác luôn phân biệt rạch ròi giữa chính quyền thực dân, đế quốc hiếu chiến với nhân dân yêu chuộng hòa bình ở Pháp và Mỹ, nhờ đó tranh thủ được phong trào phản chiến ngay tại chính quốc.",
     "chapter": "chuong5"
   },
   {
@@ -6534,7 +6534,7 @@ window.QUESTIONS = [
       "D. Thực hiện liên minh ngoại giao tạm thời trên các diễn đàn quốc tế mà không phối hợp chiến đấu trực tiếp trên chiến trường khu vực."
     ],
     "correctIndex": 0,
-    "explain": "Việt Nam, Lào và Campuchia có chung kẻ thù xâm lược và vận mệnh gắn bó mật thiết; Hồ Chí Minh chủ trương xây dựng Mặt trận đoàn kết Việt - Miên - Lào trên nguyên tắc bình đẳng, tôn trọng độc lập, chủ quyền, quyền tự quyết của mỗi nước với tinh thần \"giúp bạn là tự giúp mình\".",
+    "explain": "Chung kẻ thù xâm lược, Mặt trận Việt - Lào - Campuchia được xây dựng trên nguyên tắc bình đẳng, tôn trọng độc lập, chủ quyền và tinh thần \"giúp bạn là tự giúp mình\".",
     "chapter": "chuong5"
   },
   {
@@ -6645,7 +6645,7 @@ window.QUESTIONS = [
       "Lấy lợi ích chung làm điểm quy tụ đồng thời tôn trọng lợi ích khác biệt chính đáng; kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết; có lòng khoan dung, độ lượng; có niềm tin vào nhân dân."
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình 2021 hệ thống hóa bốn điều kiện xây dựng đại đoàn kết toàn dân tộc của Hồ Chí Minh: lấy lợi ích chung làm điểm quy tụ; kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết; có lòng khoan dung, độ lượng; có niềm tin sâu sắc vào nhân dân.",
+    "explain": "Bốn điều kiện xây dựng đại đoàn kết dân tộc gồm: lấy lợi ích chung làm điểm quy tụ, kế thừa truyền thống yêu nước nhân nghĩa, có lòng khoan dung độ lượng và có niềm tin vào nhân dân.",
     "id": 475,
     "chapter": "chuong5"
   },
@@ -6687,7 +6687,7 @@ window.QUESTIONS = [
       "Do quy định của các hiệp định ngoại giao quốc tế yêu cầu phải đổi tên tổ chức sau mỗi thập kỷ."
     ],
     "correctIndex": 2,
-    "explain": "Dù mang nhiều tên gọi khác nhau (Hội Phản đế đồng minh, Mặt trận Dân chủ, Việt Minh, Liên Việt, Mặt trận Tổ quốc Việt Nam...) để thích ứng với nhiệm vụ mỗi thời kỳ, bản chất của Mặt trận luôn là tổ chức chính trị - xã hội rộng lớn của khối đại đoàn kết toàn dân.",
+    "explain": "Qua các thời kỳ, Mặt trận mang nhiều tên gọi khác nhau để hợp với nhiệm vụ chính trị và yêu cầu tập hợp lực lượng từng lúc, nhưng bản chất luôn là tổ chức rộng rãi của toàn dân tộc.",
     "id": 478,
     "chapter": "chuong5"
   },
@@ -6771,7 +6771,7 @@ window.QUESTIONS = [
       "Giảm bớt trách nhiệm lãnh đạo chính trị của các tổ chức cơ sở Đảng đối với quần chúng."
     ],
     "correctIndex": 0,
-    "explain": "Các đoàn thể quần chúng (Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ...) đáp ứng nhu cầu, đặc điểm riêng của từng giới, là cầu nối quan trọng tập hợp, giáo dục quần chúng tham gia khối đại đoàn kết.",
+    "explain": "Việc lập các đoàn thể như Công đoàn, Hội Nông dân, Đoàn Thanh niên hay Hội Phụ nữ giúp đáp ứng quyền lợi đặc thù của từng giới, từ đó giáo dục và quy tụ họ hiệu quả vào Mặt trận chung.",
     "id": 484,
     "chapter": "chuong5"
   },
@@ -6799,7 +6799,7 @@ window.QUESTIONS = [
       "Nhằm thay thế vai trò của khối đại đoàn kết trong nước bằng sự ủng hộ ngoại giao của các cường quốc."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh chỉ rõ hai lý do tất yếu của đoàn kết quốc tế: kết hợp sức mạnh dân tộc với sức mạnh thời đại tạo sức mạnh tổng hợp cho cách mạng nước mình và chung tay cùng nhân dân thế giới vì mục tiêu hòa bình, độc lập, dân chủ và tiến bộ xã hội.",
+    "explain": "Đoàn kết quốc tế tất yếu vì hai mục tiêu: kết hợp sức mạnh dân tộc với sức mạnh thời đại cho cách mạng Việt Nam, và cùng nhân dân thế giới phấn đấu vì hòa bình, độc lập, tiến bộ.",
     "id": 486,
     "chapter": "chuong5"
   },
@@ -6981,7 +6981,7 @@ window.QUESTIONS = [
       "Đẩy mạnh tuyên truyền nâng cao nhận thức về đại đoàn kết; tăng cường vai trò lãnh đạo của Đảng, quản lý của Nhà nước, đổi mới hoạt động Mặt trận và giải quyết hài hòa quan hệ lợi ích trong xã hội."
     ],
     "correctIndex": 3,
-    "explain": "Phát huy khối đại đoàn kết hiện nay đòi hỏi thực hiện đồng bộ từ công tác tuyên truyền, nâng cao năng lực lãnh đạo của Đảng và quản lý của Nhà nước, đổi mới phương thức hoạt động của Mặt trận đến bảo đảm hài hòa lợi ích chính đáng giữa các tầng lớp.",
+    "explain": "Củng cố đại đoàn kết trên nền công - nông - trí thức hiện nay cần làm đồng bộ: đẩy mạnh tuyên truyền, nâng cao vai trò Đảng và Nhà nước, đổi mới Mặt trận và hài hòa lợi ích xã hội.",
     "id": 499,
     "chapter": "chuong5"
   },
@@ -6995,7 +6995,7 @@ window.QUESTIONS = [
       "Ưu tiên thiết lập quan hệ ngoại giao chỉ với các quốc gia có cùng trình độ phát triển kinh tế."
     ],
     "correctIndex": 2,
-    "explain": "Đường lối đối ngoại hiện nay của Đảng ta kế thừa trực tiếp tư tưởng Hồ Chí Minh về độc lập, tự chủ gắn với mở rộng hợp tác hòa bình, đa phương hóa, đa dạng hóa, làm bạn và đối tác tin cậy, có trách nhiệm với cộng đồng quốc tế.",
+    "explain": "Kế thừa tư tưởng Hồ Chí Minh, Việt Nam kiên trì đường lối đối ngoại độc lập, tự chủ, hòa bình, đa phương hóa, đa dạng hóa; là bạn, đối tác tin cậy và thành viên có trách nhiệm quốc tế.",
     "id": 500,
     "chapter": "chuong5"
   },
@@ -7025,7 +7025,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Trong năm điểm lớn định hướng xây dựng nền văn hóa dân tộc (8/1943), Hồ Chí Minh đặt \"Xây dựng tâm lý: tinh thần độc lập tự cường\" ở vị trí đầu tiên vì đây là nguồn động lực tinh thần cốt lõi giúp dân tộc tự giải phóng và vươn lên."
+    "explain": "Trong năm điểm lớn xây dựng nền văn hóa dân tộc (8/1943), Bác đặt \"Xây dựng tâm lý: tinh thần độc lập tự cường\" lên đầu tiên vì đây là nguồn động lực tinh thần cốt lõi giúp dân tộc tự vươn lên."
   },
   {
     "id": 503,
@@ -7039,7 +7039,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Hồ Chí Minh khẳng định ở nước thuộc địa phải giải phóng chính trị trước để mở đường cho văn hóa phát triển, đồng thời văn hóa ở trong và phục vụ chính trị; do đó cho rằng giải phóng văn hóa mở đường cho giải phóng chính trị là sai."
+    "explain": "Hồ Chí Minh khẳng định ở nước thuộc địa phải giải phóng chính trị trước để mở đường cho văn hóa phát triển, còn văn hóa phục vụ chính trị; do đó nói ngược lại là không đúng."
   },
   {
     "id": 504,
@@ -7067,7 +7067,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Kế thừa Đề cương về văn hóa Việt Nam (1943), trong kháng chiến chống thực dân Pháp, Hồ Chí Minh xác định nền văn hóa mới mang ba tính chất cơ bản là dân tộc, khoa học và đại chúng, phục vụ trực tiếp công cuộc kháng chiến kiến quốc."
+    "explain": "Trong kháng chiến chống Pháp, kế thừa Đề cương văn hóa 1943, Hồ Chí Minh xác định nền văn hóa mới mang ba tính chất cơ bản là dân tộc, khoa học và đại chúng, phục vụ kháng chiến."
   },
   {
     "id": 506,
@@ -7081,7 +7081,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Hồ Chí Minh chỉ rõ tính dân tộc của văn hóa thể hiện ở đặc tính, cốt cách Việt Nam, phải \"trau dồi cho văn hóa, văn nghệ có tinh thần thuần túy Việt Nam\" và \"lột tả cho hết tinh thần dân tộc\", chống sự nô dịch, đồng hóa ngoại lai."
+    "explain": "Tính dân tộc của văn hóa thể hiện ở bản sắc, cốt cách riêng, đòi hỏi văn nghệ giữ tinh thần thuần túy Việt Nam và \"lột tả cho hết tinh thần dân tộc\", chống sự đồng hóa ngoại lai."
   },
   {
     "id": 507,
@@ -7123,7 +7123,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Năm 1923, sau cuộc gặp tại Mátxcơva, nhà thơ Xô viết Ôxíp Manđenxtam viết bài \"Thăm một chiến sĩ quốc tế cộng sản Nguyễn Ái Quốc\", nhận xét từ Người tỏa ra một thứ văn hóa không phải văn hóa châu Âu mà là \"nền văn hóa tương lai\"."
+    "explain": "Sau cuộc gặp Nguyễn Ái Quốc ở Mátxcơva năm 1923, nhà thơ Xô viết Ôxíp Manđenxtam viết bài \"Thăm một chiến sĩ quốc tế cộng sản Nguyễn Ái Quốc\" và nhận xét từ Người tỏa ra \"nền văn hóa tương lai\"."
   },
   {
     "id": 510,
@@ -7151,7 +7151,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Lời ghi trong sổ vàng Trường Nguyễn Ái Quốc Trung ương (9/1949) \"Học để làm việc, học để làm người, học để làm cán bộ\" xác định mục đích chân chính của việc học là trau dồi năng lực, nhân cách để phụng sự nhân dân, không phải học để làm quan."
+    "explain": "Câu \"Học để làm việc, học để làm người, học để làm cán bộ\" ghi tại Trường Nguyễn Ái Quốc (9/1949) khẳng định mục đích chân chính của việc học là rèn đức, luyện tài phục vụ nhân dân."
   },
   {
     "id": 512,
@@ -7193,7 +7193,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Ví trí óc tuổi trẻ như tấm lụa trắng dễ tiếp thu ảnh hưởng tốt hoặc xấu, Hồ Chí Minh khẳng định \"sự học tập ở trong trường có ảnh hưởng rất lớn cho tương lai của thanh niên\", nhấn mạnh vai trò định hướng nhân cách của giáo dục."
+    "explain": "Ví trí óc tuổi trẻ như tấm lụa trắng dễ thấm màu tốt xấu, Bác khẳng định \"sự học tập\" ở nhà trường ảnh hưởng rất lớn đến tương lai thanh niên, nhấn mạnh vai trò giáo dục."
   },
   {
     "id": 515,
@@ -7207,7 +7207,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Năm 1987, tại khóa họp lần thứ 24, Đại hội đồng UNESCO đã thông qua Nghị quyết 24C/18.65 tôn vinh Chủ tịch Hồ Chí Minh là \"Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam\" nhân dịp kỷ niệm 100 năm ngày sinh Người."
+    "explain": "Năm 1987, Đại hội đồng UNESCO thông qua Nghị quyết 24C/18.65 tôn vinh Chủ tịch Hồ Chí Minh là \"Anh hùng giải phóng dân tộc, danh nhân văn hóa kiệt xuất\" dịp 100 năm ngày sinh Người."
   },
   {
     "id": 516,
@@ -7263,7 +7263,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Trong tác phẩm Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân (2/1969), Hồ Chí Minh chỉ rõ con người xã hội chủ nghĩa phải có đạo đức cần, kiệm, liêm, chính, chí công vô tư, một lòng một dạ phục vụ nhân dân và cách mạng."
+    "explain": "Trong bài \"Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân\" (2/1969), Bác xác định con người xã hội chủ nghĩa phải cần, kiệm, liêm, chính, chí công vô tư, hết lòng vì nhân dân."
   },
   {
     "id": 520,
@@ -7291,7 +7291,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Bằng hình ảnh tương phản \"đầu ngược xuống đất\" và \"hai chân đứng vững dưới đất, đầu ngửng lên trời\", Hồ Chí Minh so sánh sự khác biệt về bản chất giữa đạo đức phong kiến lỗi thời phục vụ thiểu số với đạo đức cách mạng mới vì nhân dân."
+    "explain": "Bằng hình ảnh tương phản \"đầu ngược xuống đất\" với \"hai chân đứng vững dưới đất, đầu ngửng lên trời\", Hồ Chí Minh làm rõ sự khác biệt bản chất giữa đạo đức cũ lỗi thời và đạo đức mới."
   },
   {
     "id": 522,
@@ -7305,7 +7305,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Theo Hồ Chí Minh, đạo đức công dân bao hàm trọn vẹn các phương diện: tuân thủ pháp luật và kỷ luật lao động, thực hiện nghĩa vụ đóng góp và bảo vệ tài sản công cộng, đồng thời yêu Tổ quốc, yêu nhân dân, yêu lao động và yêu khoa học."
+    "explain": "Đạo đức công dân theo Hồ Chí Minh bao gồm trọn vẹn ý thức tuân thủ pháp luật, kỷ luật lao động, bảo vệ tài sản công và lòng yêu Tổ quốc, yêu nhân dân, yêu lao động, yêu khoa học."
   },
   {
     "id": 523,
@@ -7333,7 +7333,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Trong bài viết Đạo đức cách mạng (1958), Hồ Chí Minh nêu yêu cầu này nhằm giáo dục đạo đức cách mạng cho người đảng viên: kiên quyết thực hiện đúng chính sách, nghị quyết của Đảng trong mọi hoàn cảnh và luôn đi đầu làm gương cho quần chúng."
+    "explain": "Trong bài \"Đạo đức cách mạng\" (1958), lời dặn kiên quyết làm đúng chính sách, nghị quyết của Đảng và gương mẫu trước quần chúng trong mọi hoàn cảnh nhằm trực tiếp rèn đạo đức đảng viên."
   },
   {
     "id": 525,
@@ -7347,7 +7347,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Tại Đại hội đại biểu toàn quốc lần thứ III của Đoàn Thanh niên Lao động Việt Nam (tháng 3/1961), Chủ tịch Hồ Chí Minh đã phát biểu nhắc nhở thanh niên thấm nhuần tinh thần làm chủ nước nhà và không ngừng rèn luyện đạo đức cách mạng."
+    "explain": "Phát biểu tại Đại hội III Đoàn Thanh niên Lao động Việt Nam (3/1961), Chủ tịch Hồ Chí Minh căn dặn thế hệ trẻ phải thấm nhuần tinh thần làm chủ đất nước và không ngừng trau dồi đạo đức cách mạng."
   },
   {
     "id": 526,
@@ -7389,7 +7389,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Trong mục \"Tư cách và đạo đức cách mạng\" của tác phẩm Sửa đổi lối làm việc (1947), Hồ Chí Minh nhấn mạnh giải phóng dân tộc là sự nghiệp to lớn nên người làm cách mạng thiếu đạo đức làm gốc, tự mình hủ hóa thì không thể hoàn thành nhiệm vụ."
+    "explain": "Trong \"Sửa đổi lối làm việc\" (1947), Bác nhấn mạnh giải phóng dân tộc là việc lớn, nên người cách mạng thiếu đạo đức làm gốc, tự mình hủ hóa thì không thể làm nổi việc gì."
   },
   {
     "id": 529,
@@ -7487,7 +7487,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Luận điểm \"quét sạch chủ nghĩa cá nhân\" (chống) đi liền với \"nâng cao đạo đức cách mạng\" (xây) thể hiện rõ nguyên tắc xây đi đôi với chống, bởi chỉ khi kiên quyết loại trừ thói xấu thì phẩm chất tốt đẹp mới được củng cố vững chắc."
+    "explain": "\"Quét sạch chủ nghĩa cá nhân\" (chống) đi liền với \"nâng cao đạo đức cách mạng\" (xây) thể hiện rõ nguyên tắc xây đi đôi với chống, bởi có loại trừ thói xấu thì phẩm chất tốt đẹp mới đứng vững."
   },
   {
     "id": 536,
@@ -7515,7 +7515,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Trong phần nói về \"Đoàn viên và thanh niên\" của bản Di chúc, Hồ Chí Minh biểu dương tinh thần xung phong của thế hệ trẻ và căn dặn Đảng rằng \"bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết\"."
+    "explain": "Ở phần nói về \"Đoàn viên và thanh niên\" trong Di chúc, Bác khen ngợi tinh thần xung phong của tuổi trẻ và căn dặn Đảng phải coi trọng việc bồi dưỡng thế hệ cách mạng cho đời sau."
   },
   {
     "id": 538,
@@ -7543,7 +7543,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Trong tư tưởng Hồ Chí Minh, \"Cần, kiệm, liêm, chính, chí công vô tư\" là chuẩn mực mang nội dung cốt lõi của đạo đức cách mạng, thể hiện trực tiếp và thường xuyên trong hoạt động lao động, công tác và sinh hoạt hằng ngày của mỗi người."
+    "explain": "\"Cần, kiệm, liêm, chính, chí công vô tư\" là chuẩn mực cốt lõi nhất của đạo đức cách mạng vì gắn trực tiếp với lời nói, việc làm, lao động và sinh hoạt hằng ngày của mỗi con người."
   },
   {
     "id": 540,
@@ -7599,7 +7599,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Tháng 4/1947, biểu dương thành tích chiến đấu xuất sắc của lực lượng pháo binh thời kỳ đầu toàn quốc kháng chiến, Chủ tịch Hồ Chí Minh đã gửi thư khen và tặng tám chữ vàng truyền thống: \"Chân đồng, vai sắt, đánh giỏi, bắn trúng\"."
+    "explain": "Tháng 4/1947, khen ngợi chiến công của bộ đội pháo binh thời kỳ đầu kháng chiến, Chủ tịch Hồ Chí Minh đã tặng tám chữ vàng truyền thống: \"Chân đồng, vai sắt, đánh giỏi, bắn trúng\"."
   },
   {
     "id": 544,
@@ -7627,7 +7627,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Giải thích \"chữ người\" theo nghĩa hẹp đến nghĩa rộng (gia đình, đồng bào cả nước, cả loài người) thể hiện quan niệm nhân văn sâu sắc và cụ thể của Hồ Chí Minh về con người trong các tầng nấc gắn kết cộng đồng."
+    "explain": "Cách hiểu \"chữ người\" từ hẹp đến rộng — gia đình, đồng bào cả nước đến cả loài người — cho thấy quan niệm cụ thể, giàu tính nhân văn của Hồ Chí Minh về con người trong cộng đồng."
   },
   {
     "id": 546,
@@ -7669,7 +7669,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Luận điểm \"muốn xây dựng chủ nghĩa xã hội, trước hết cần phải có những con người xã hội chủ nghĩa\" khẳng định con người có lý tưởng, đạo đức và năng lực mới là động lực quan trọng nhất quyết định thành công của công cuộc xây dựng chủ nghĩa xã hội."
+    "explain": "Khẳng định muốn xây dựng chủ nghĩa xã hội trước hết cần có con người xã hội chủ nghĩa thể hiện quan điểm của Bác: con người mới là động lực quan trọng nhất của sự nghiệp này."
   },
   {
     "id": 549,
@@ -7697,7 +7697,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Công tác dân vận theo tư tưởng Hồ Chí Minh được tiến hành qua bốn bước thiết thực, tôn trọng quyền làm chủ của nhân dân: giải thích rõ chủ trương, cùng dân bàn bạc thống nhất, tận tình giúp đỡ thực hiện và cùng kiểm thảo rút kinh nghiệm."
+    "explain": "Dân vận theo tư tưởng Hồ Chí Minh tôn trọng quyền làm chủ của dân qua bốn bước thiết thực: giải thích rõ chủ trương, cùng dân bàn bạc, tận tình giúp đỡ thực hiện và cùng kiểm thảo."
   },
   {
     "id": 551,
@@ -7711,7 +7711,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Năm 1949 tại chiến khu Việt Bắc, khi hay tin gia đình luật sư, Bộ trưởng Kinh tế Phan Anh sinh thêm con, Chủ tịch Hồ Chí Minh đã gửi đoạn thơ chúc mừng ấm áp này, thể hiện tình cảm thân thiết và niềm tin vào thế hệ tương lai."
+    "explain": "Năm 1949 tại chiến khu Việt Bắc, hay tin gia đình luật sư, Bộ trưởng Kinh tế Phan Anh sinh thêm con, Bác gửi đoạn thơ chúc mừng đầy ấm áp, gửi gắm tình thương và niềm tin vào thế hệ tương lai."
   },
   {
     "id": 552,
@@ -7739,7 +7739,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) tại Đại hội XI xác định xây dựng nền văn hóa phát triển toàn diện, thống nhất trong đa dạng, thấm nhuần tinh thần nhân văn, dân chủ, tiến bộ."
+    "explain": "Cương lĩnh bổ sung, phát triển năm 2011 xác định xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc, phát triển toàn diện, thống nhất trong đa dạng, giàu tính nhân văn và dân chủ."
   },
   {
     "id": 554,
@@ -7753,7 +7753,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Ngày 9/6/2014, Hội nghị Trung ương 9 khóa XI đã ban hành Nghị quyết số 33-NQ/TW với chủ đề \"Xây dựng và phát triển văn hóa, con người Việt Nam đáp ứng yêu cầu phát triển bền vững đất nước\", vận dụng sáng tạo tư tưởng Hồ Chí Minh."
+    "explain": "Ngày 9/6/2014, Hội nghị Trung ương 9 khóa XI ban hành Nghị quyết số 33-NQ/TW với chủ đề xây dựng và phát triển văn hóa, con người Việt Nam đáp ứng yêu cầu phát triển bền vững đất nước."
   },
   {
     "id": 555,
@@ -7766,7 +7766,7 @@ window.QUESTIONS = [
       "D. Xây dựng luân lý là bảo vệ quyền tự do kinh doanh cá nhân; xây dựng xã hội là quy hoạch xây dựng các đô thị công nghiệp mới."
     ],
     "correctIndex": 1,
-    "explain": "Tháng 8/1943, Hồ Chí Minh nêu 5 điểm lớn xây dựng nền văn hóa dân tộc: (1) Xây dựng tâm lý: tinh thần độc lập tự cường; (2) Xây dựng luân lý: biết hy sinh mình, làm lợi cho quần chúng; (3) Xây dựng xã hội: mọi sự nghiệp có liên quan đến phúc lợi của nhân dân trong xã hội; (4) Xây dựng chính trị: dân quyền; (5) Xây dựng kinh tế.",
+    "explain": "Trong năm điểm lớn định hướng văn hóa (8/1943), Bác xác định xây dựng luân lý là biết hy sinh mình, làm lợi cho quần chúng, còn xây dựng xã hội là mọi sự nghiệp liên quan đến phúc lợi nhân dân.",
     "chapter": "chuong6"
   },
   {
@@ -7780,7 +7780,7 @@ window.QUESTIONS = [
       "D. Văn hóa quyết định tuyệt đối phương thức sản xuất vật chất, còn kinh tế chỉ giữ vai trò phụ trợ cho hoạt động văn hóa."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh chỉ rõ văn hóa thuộc kiến trúc thượng tầng, nên những cơ sở hạ tầng của xã hội có kiến thiết rồi thì văn hóa mới kiến thiết được và có đủ điều kiện phát triển; ngược lại, văn hóa không đứng ngoài mà ở trong kinh tế, chủ động thúc đẩy kinh tế phát triển.",
+    "explain": "Hồ Chí Minh chỉ rõ kinh tế là nền tảng cơ sở để kiến thiết văn hóa; ngược lại, văn hóa không đứng ngoài mà ở trong kinh tế, góp phần định hướng và thúc đẩy kinh tế phát triển bền vững.",
     "chapter": "chuong6"
   },
   {
@@ -7794,7 +7794,7 @@ window.QUESTIONS = [
       "D. Lấy văn hóa dân tộc làm gốc, làm cơ sở để tiếp thu có chọn lọc tinh hoa văn hóa Đông - Tây làm giàu cho văn hóa Việt Nam."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh nhấn mạnh phải chăm lo cốt cách dân tộc, đồng thời mở rộng giao lưu, tiếp thu có chọn lọc những cái hay, cái tốt của văn hóa nhân loại (cả phương Đông và phương Tây) trên cơ sở lấy văn hóa dân tộc làm gốc, chống cả bảo thủ khép kín lẫn vong bản lai căng.",
+    "explain": "Trong giao lưu văn hóa, Bác chủ trương lấy văn hóa dân tộc làm gốc để tiếp thu có chọn lọc tinh hoa Đông - Tây, làm giàu văn hóa Việt Nam mà không rơi vào bảo thủ hay lai căng.",
     "chapter": "chuong6"
   },
   {
@@ -7808,7 +7808,7 @@ window.QUESTIONS = [
       "D. Văn nghệ sĩ chủ yếu đảm nhận công tác quản lý hành chính nhà nước trong thời chiến thay cho hoạt động sáng tác tác phẩm nghệ thuật."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh viết: \"Văn hóa nghệ thuật cũng là một mặt trận. Anh chị em là chiến sĩ trên mặt trận ấy\". Người yêu cầu văn nghệ sĩ gắn bó với thực tiễn đời sống nhân dân, xây dựng tư tưởng đúng đắn, lấy tác phẩm làm vũ khí sắc bén phò chính trừ tà, phục vụ Tổ quốc và nhân dân.",
+    "explain": "Khẳng định \"Văn hóa nghệ thuật cũng là một mặt trận\" trong thư năm 1951, Bác coi văn nghệ sĩ là những chiến sĩ vững lập trường, gắn bó với đời sống và dùng tác phẩm làm vũ khí \"phò chính trừ tà\".",
     "chapter": "chuong6"
   },
   {
@@ -7822,7 +7822,7 @@ window.QUESTIONS = [
       "D. Tính khoa học là sao chép nguyên mẫu giáo dục châu Âu; tính đại chúng là phổ cập các thiết chế văn hóa chủ yếu ở khu vực đô thị."
     ],
     "correctIndex": 1,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), tính khoa học đòi hỏi văn hóa phải thuận với trào lưu tiến hóa của tư tưởng hiện đại, đấu tranh chống lại cái phản khoa học, mê tín dị đoan; tính đại chúng đòi hỏi nền văn hóa phải phục vụ đông đảo nhân dân, hợp với nguyện vọng và do nhân dân sáng tạo, hưởng thụ.",
+    "explain": "Tính khoa học đòi hỏi văn hóa theo kịp trào lưu tiến bộ, chống mê tín lạc hậu; còn tính đại chúng yêu cầu văn hóa hợp nguyện vọng, do nhân dân sáng tạo và phục vụ đông đảo nhân dân.",
     "chapter": "chuong6"
   },
   {
@@ -7836,7 +7836,7 @@ window.QUESTIONS = [
       "D. Văn hóa gia đình, văn hóa dòng họ và văn hóa học đường."
     ],
     "correctIndex": 2,
-    "explain": "Trong tư tưởng Hồ Chí Minh về xây dựng nền văn hóa mới, các lĩnh vực chính được Người đặc biệt quan tâm chỉ đạo gồm ba lĩnh vực: văn hóa giáo dục, văn hóa văn nghệ và văn hóa đời sống (đạo đức mới, lối sống mới, nếp sống mới).",
+    "explain": "Khi chỉ đạo xây dựng nền văn hóa mới gắn với đời sống thực tiễn, Hồ Chí Minh đặc biệt chú trọng phát triển đồng bộ ba lĩnh vực chính: văn hóa giáo dục, văn hóa văn nghệ và văn hóa đời sống.",
     "chapter": "chuong6"
   },
   {
@@ -7850,7 +7850,7 @@ window.QUESTIONS = [
       "D. Chuyển chữ \"trung\" sang Tổ quốc và sự nghiệp cách mạng; mở rộng chữ \"hiếu\" tới toàn thể nhân dân — chủ thể của đất nước."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh đã kế thừa và cách mạng hóa phạm trù đạo đức truyền thống: từ \"trung quân\" (trung với vua) phát triển thành \"trung với nước\" (trung với Tổ quốc, với cách mạng); từ \"hiếu với cha mẹ\" mở rộng thành \"hiếu với dân\" (thương dân, tin dân, hết lòng phục vụ nhân dân).",
+    "explain": "Hồ Chí Minh đã cách mạng hóa đạo đức cũ: đổi chữ \"trung\" từ trung với vua thành trung với Tổ quốc, cách mạng; mở rộng chữ \"hiếu\" từ gia đình đến toàn thể nhân dân — chủ thể đất nước.",
     "chapter": "chuong6"
   },
   {
@@ -7864,7 +7864,7 @@ window.QUESTIONS = [
       "D. Cần và kiệm là hai phẩm chất hoàn toàn độc lập với nhau, rèn luyện tốt một trong hai phẩm chất đã bảo đảm trọn vẹn đạo đức cách mạng."
     ],
     "correctIndex": 0,
-    "explain": "Trong tác phẩm Cần, kiệm, liêm, chính (1949), Hồ Chí Minh nhấn mạnh cần và kiệm phải đi đôi với nhau như hai chân của con người: siêng năng lao động mà không tiết kiệm thì làm chừng nào xào chừng ấy như thùng không đáy; ngược lại tiết kiệm mà lười biếng thì của cải không thể sinh sôi, phát triển.",
+    "explain": "Trong \"Cần, kiệm, liêm, chính\" (1949), Bác ví cần và kiệm như hai chân: siêng năng mà không tiết kiệm như thùng không đáy, còn tiết kiệm mà lười biếng thì của cải không thể sinh sôi.",
     "chapter": "chuong6"
   },
   {
@@ -7878,7 +7878,7 @@ window.QUESTIONS = [
       "D. Chấp nhận thụ động mọi sự phân công nhiệm vụ mà không cần đóng góp ý kiến thẳng thắn vào công việc chung của tập thể."
     ],
     "correctIndex": 1,
-    "explain": "Theo Hồ Chí Minh, \"Chí công vô tư\" là hoàn toàn vì lợi ích chung, không vì tư lợi; hết sức công bằng, không chút thiên tư, thiên vị; thực hiện \"tiên thiên hạ chi ưu nhi ưu, hậu thiên hạ chi lạc nhi lạc\" (lo trước thiên hạ, vui sau thiên hạ), kiên quyết quét sạch chủ nghĩa cá nhân.",
+    "explain": "\"Chí công vô tư\" là đặt lợi ích chung lên trên hết, không chút tư lợi hay thiên vị, sống theo tinh thần \"lo trước thiên hạ, vui sau thiên hạ\" và kiên quyết loại bỏ chủ nghĩa cá nhân.",
     "chapter": "chuong6"
   },
   {
@@ -7892,7 +7892,7 @@ window.QUESTIONS = [
       "D. Tình cảm nhân đạo chủ yếu thể hiện qua các hoạt động cứu trợ từ thiện cá nhân, không gắn với đấu tranh cách mạng thay đổi chế độ."
     ],
     "correctIndex": 2,
-    "explain": "Tình thương yêu con người theo Hồ Chí Minh trước hết hướng tới người lao động nghèo khổ, bị áp bức, bóc lột; không phải thứ tình thương trừu tượng mà là tình thương mang tính cách mạng sâu sắc, gắn liền với hành động đấu tranh giải phóng con người và xây dựng cuộc sống ấm no, hạnh phúc.",
+    "explain": "Tình thương yêu con người của Bác trước hết hướng về người nghèo khổ, bị áp bức; đó là tình thương hành động, gắn chặt với sự nghiệp giải phóng con người và mang lại hạnh phúc thực sự.",
     "chapter": "chuong6"
   },
   {
@@ -7906,7 +7906,7 @@ window.QUESTIONS = [
       "D. Tôn trọng, hiểu biết, thương yêu, đoàn kết với vô sản, các dân tộc bị áp bức và nhân dân tiến bộ vì hòa bình, độc lập, tiến bộ."
     ],
     "correctIndex": 3,
-    "explain": "Tinh thần quốc tế trong sáng trong đạo đức Hồ Chí Minh là chủ nghĩa quốc tế của giai cấp công nhân, thể hiện ở sự tôn trọng, hiểu biết, thương yêu và đoàn kết với vô sản toàn thế giới, các dân tộc bị áp bức và nhân dân tiến bộ khắp năm châu; kiên quyết chống chủ nghĩa dân tộc hẹp hòi, sôvanh và phân biệt chủng tộc.",
+    "explain": "Tinh thần quốc tế trong sáng là sự tôn trọng, thương yêu và đoàn kết với người lao động, các dân tộc bị áp bức và lực lượng tiến bộ thế giới, kiên quyết chống chủ nghĩa dân tộc hẹp hòi.",
     "chapter": "chuong6"
   },
   {
@@ -7920,7 +7920,7 @@ window.QUESTIONS = [
       "D. \"Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũng xong\"."
     ],
     "correctIndex": 0,
-    "explain": "Trong nguyên tắc \"Nói đi đôi với làm, nêu gương về đạo đức\", Hồ Chí Minh đặc biệt coi trọng vai trò làm gương của cán bộ, đảng viên và khẳng định: \"Lấy gương người tốt, việc tốt để hằng ngày giáo dục lẫn nhau là một trong những cách tốt nhất... Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền\".",
+    "explain": "Đề cao sức mạnh cảm hóa của việc làm gương, Hồ Chí Minh khẳng định \"Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền\", nhấn mạnh cán bộ, đảng viên phải nói đi đôi với làm.",
     "chapter": "chuong6"
   },
   {
@@ -7934,7 +7934,7 @@ window.QUESTIONS = [
       "D. Chỉ đặt ra yêu cầu tự tu dưỡng đạo đức thường xuyên đối với những cán bộ đã từng mắc sai lầm, khuyết điểm trong công tác."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh khẳng định đạo đức cách mạng không phải tự nhiên có sẵn hay rèn luyện một lần là xong; mỗi người phải kiên trì tu dưỡng, rèn luyện bền bỉ hằng ngày trong suốt cuộc đời — \"như ngọc càng mài càng sáng, vàng càng luyện càng trong\".",
+    "explain": "Đạo đức cách mạng không tự nhiên có sẵn hay rèn một lần là xong; mỗi người phải tự giác tu dưỡng bền bỉ hằng ngày suốt cuộc đời, như Bác ví \"ngọc càng mài càng sáng, vàng càng luyện càng trong\".",
     "chapter": "chuong6"
   },
   {
@@ -7948,7 +7948,7 @@ window.QUESTIONS = [
       "D. Khẳng định trong chế độ xã hội chủ nghĩa không còn tồn tại lợi ích cá nhân mà chỉ còn tồn tại duy nhất lợi ích nhà nước."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh phân biệt rất rõ: đấu tranh chống chủ nghĩa cá nhân không phải là \"giày xéo lên lợi ích cá nhân\". Chế độ xã hội chủ nghĩa tôn trọng và bảo đảm lợi ích cá nhân chính đáng hài hòa với lợi ích tập thể; còn chủ nghĩa cá nhân là ích kỷ, việc gì cũng chỉ lo cho riêng mình, đối lập với lợi ích chung.",
+    "explain": "Bác phân biệt rất rõ: quét sạch chủ nghĩa cá nhân ích kỷ không phải là \"giày xéo lên lợi ích cá nhân\"; chế độ mới luôn tôn trọng lợi ích riêng chính đáng gắn với lợi ích tập thể.",
     "chapter": "chuong6"
   },
   {
@@ -7962,7 +7962,7 @@ window.QUESTIONS = [
       "D. Xây dựng con người là yêu cầu vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược hàng đầu nhằm đào tạo thế hệ \"vừa hồng, vừa chuyên\"."
     ],
     "correctIndex": 3,
-    "explain": "Theo Giáo trình Tư tưởng Hồ Chí Minh (2021), chiến lược \"trồng người\" là một trọng tâm, bộ phận hợp thành của chiến lược phát triển kinh tế - xã hội; đây là công việc vừa cấp bách vừa lâu dài của toàn Đảng, toàn dân nhằm đào tạo những con người xã hội chủ nghĩa \"vừa hồng, vừa chuyên\".",
+    "explain": "Câu nói \"Vì lợi ích mười năm trồng cây, vì lợi ích trăm năm trồng người\" (1958) khẳng định xây dựng con người \"vừa hồng, vừa chuyên\" là chiến lược hàng đầu, vừa cấp bách vừa lâu dài.",
     "chapter": "chuong6"
   },
   {
@@ -7976,7 +7976,7 @@ window.QUESTIONS = [
       "D. Vai trò động lực của con người chỉ có ý nghĩa trong thời kỳ đấu tranh vũ trang, giảm dần khi đất nước chuyển sang xây dựng hòa bình."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh khẳng định con người vừa là mục tiêu cao nhất (giải phóng con người, đem lại tự do, hạnh phúc) vừa là động lực quyết định của cách mạng; tuy nhiên không phải mọi con người đều tự phát thành động lực mà phải được giác ngộ lý tưởng, tổ chức chặt chẽ và có đường lối lãnh đạo đúng đắn.",
+    "explain": "Con người vừa là mục tiêu cao nhất, vừa là động lực quyết định của cách mạng; song để phát huy sức mạnh đó, con người phải được giác ngộ, tổ chức chặt chẽ và có đường lối lãnh đạo đúng.",
     "chapter": "chuong6"
   },
   {
@@ -7989,7 +7989,7 @@ window.QUESTIONS = [
       "Văn hóa cung đình; văn hóa tôn giáo; văn hóa đô thị phương Tây; và văn hóa tín ngưỡng dân gian."
     ],
     "correctIndex": 0,
-    "explain": "Giáo trình 2021 chỉ rõ Hồ Chí Minh dùng khái niệm văn hóa rất linh hoạt theo 4 cách tiếp cận: nghĩa rộng nhất về phương thức sinh hoạt, nghĩa hẹp về đời sống tinh thần, nghĩa hẹp hơn về giáo dục học vấn và theo phương thức sử dụng công cụ sinh hoạt.",
+    "explain": "Bác tiếp cận văn hóa theo bốn cách: nghĩa rộng là mọi phương thức sinh hoạt, nghĩa hẹp là đời sống tinh thần, nghĩa hẹp hơn là giáo dục học vấn và theo cách dùng công cụ sinh hoạt.",
     "id": 571,
     "chapter": "chuong6"
   },
@@ -8045,7 +8045,7 @@ window.QUESTIONS = [
       "Hoạt động văn hóa chỉ được triển khai sau khi đã hoàn tất toàn bộ mục tiêu tăng trưởng kinh tế."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh chỉ rõ sự thẩm thấu biện chứng giữa văn hóa với kinh tế và chính trị: văn hóa soi đường, tạo động lực tinh thần cho kinh tế, chính trị, và ngược lại kinh tế, chính trị phải mang đậm hàm lượng văn hóa vì con người.",
+    "explain": "Luận điểm \"Văn hóa ở trong kinh tế và chính trị\" đòi hỏi văn hóa phục vụ chính trị, thúc đẩy kinh tế, đồng thời kinh tế và chính trị phải thấm đẫm giá trị văn hóa, nhân văn.",
     "id": 575,
     "chapter": "chuong6"
   },
@@ -8073,7 +8073,7 @@ window.QUESTIONS = [
       "Duy trì nguyên trạng mọi tập quán sinh hoạt lạc hậu của xã hội nông nghiệp cổ truyền."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh nhìn nhận động lực của văn hóa trên nhiều phương diện cụ thể, trong đó văn hóa giáo dục giúp xóa mù chữ, nâng cao dân trí, bồi dưỡng nguồn nhân lực, còn văn hóa đạo đức, lối sống nâng cao phẩm giá và hướng con người tới chân - thiện - mỹ.",
+    "explain": "Bác chỉ rõ động lực của văn hóa: giáo dục giúp diệt giặc dốt và đào tạo con người có tri thức, còn văn hóa đạo đức, lối sống nâng cao phẩm giá, hướng con người tới chân - thiện - mỹ.",
     "id": 577,
     "chapter": "chuong6"
   },
@@ -8367,7 +8367,7 @@ window.QUESTIONS = [
       "Có ý thức làm chủ, tinh thần tập thể XHCN; cần kiệm xây dựng và bảo vệ Tổ quốc; lòng yêu nước nồng nàn gắn với tinh thần quốc tế trong sáng; phương pháp làm việc khoa học, phong cách quần chúng, dân chủ, nêu gương."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh đề ra mục tiêu xây dựng con người mới toàn diện cả “hồng” và “chuyên”: có ý thức làm chủ tập thể, cần kiệm xây dựng và bảo vệ Tổ quốc, yêu nước gắn với quốc tế trong sáng và có phương pháp, phong cách làm việc khoa học, dân chủ.",
+    "explain": "Con người mới xã hội chủ nghĩa phát triển toàn diện cả \"hồng\" và \"chuyên\": làm chủ tập thể, cần kiệm dựng xây Tổ quốc, yêu nước gắn quốc tế trong sáng và có phong cách khoa học, dân chủ.",
     "id": 598,
     "chapter": "chuong6"
   },
@@ -8381,7 +8381,7 @@ window.QUESTIONS = [
       "Tách biệt thế hệ trẻ khỏi các hoạt động xã hội thực tiễn để chỉ tập trung học lý thuyết trong nhà trường."
     ],
     "correctIndex": 0,
-    "explain": "Hồ Chí Minh khẳng định giáo dục và đào tạo là biện pháp cực kỳ quan trọng trong chiến lược “trồng người”, kết hợp chặt chẽ với rèn luyện trong phong trào cách mạng thực tiễn và sự chăm lo đồng bộ của Đảng, Nhà nước, các đoàn thể.",
+    "explain": "Trong chiến lược \"trồng người\", ngoài tự rèn luyện và nêu gương, Bác đề cao giáo dục - đào tạo kết hợp rèn luyện qua phong trào cách mạng cùng vai trò của Đảng, Nhà nước và đoàn thể.",
     "id": 599,
     "chapter": "chuong6"
   },

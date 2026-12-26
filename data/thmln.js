@@ -193,7 +193,7 @@ window.QUESTIONS = [
       "D. Thế giới quan nghệ thuật."
     ],
     "correctIndex": 3,
-    "explain": "Giáo trình Triết học Mác - Lênin phân chia các hình thức chủ yếu của thế giới quan gồm thế giới quan huyền thoại, thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học, không tách riêng thế giới quan nghệ thuật."
+    "explain": "Thế giới quan gồm các hình thức cơ bản là huyền thoại, tôn giáo, khoa học và triết học. Cách phân loại chuẩn không tách riêng thế giới quan nghệ thuật."
   },
   {
     "id": 15,
@@ -221,7 +221,7 @@ window.QUESTIONS = [
       "D. Bao gồm tất cả các phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "Về nguồn gốc nhận thức, triết học nảy sinh từ nhu cầu nhận thức thế giới, trải qua giai đoạn tín ngưỡng nguyên thủy và tư duy huyền thoại trước khi vươn tới trình độ khái quát hóa, trừu tượng hóa lý luận."
+    "explain": "Về mặt nhận thức, triết học nảy sinh từ nhu cầu hiểu thế giới, đi qua tư duy huyền thoại và tín ngưỡng nguyên thủy rồi đạt tới khả năng rút ra quy luật chung."
   },
   {
     "id": 17,
@@ -249,7 +249,7 @@ window.QUESTIONS = [
       "D. Những nhà hoạt động chính trị thực dụng không quan tâm lý luận."
     ],
     "correctIndex": 2,
-    "explain": "Trong tác phẩm Biện chứng của tự nhiên, Ph. Ăngghen khẳng định không ai có thể thoát khỏi sự chi phối của triết học; kẻ phỉ báng triết học nhiều nhất thực chất lại bị lệ thuộc vào những tàn tích triết học tầm thường, thông tục hóa."
+    "explain": "Ph. Ăngghen nhấn mạnh không ai thoát khỏi ảnh hưởng của triết học. Người càng bài bác triết học lại càng dễ lệ thuộc vào những quan niệm triết học cũ, tầm thường."
   },
   {
     "id": 19,
@@ -291,7 +291,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án B và C."
     ],
     "correctIndex": 3,
-    "explain": "Khác với các khoa học cụ thể đi sâu vào từng lĩnh vực bộ phận, triết học Mác - Lênin mang tính đặc thù về phương pháp và đạt trình độ khái quát hóa, trừu tượng hóa sâu sắc đối với toàn bộ hiện thực."
+    "explain": "Khác với các ngành khoa học chỉ nghiên cứu từng lĩnh vực riêng, triết học Mác - Lênin dùng phương pháp đặc thù để rút ra những quy luật chung nhất của cả thế giới."
   },
   {
     "id": 22,
@@ -347,7 +347,7 @@ window.QUESTIONS = [
       "D. Lý tưởng."
     ],
     "correctIndex": 2,
-    "explain": "Cấu trúc cơ bản của thế giới quan bao gồm tri thức (cơ sở trực tiếp), niềm tin và lý tưởng; những kinh nghiệm cá nhân rời rạc chưa được khái quát hóa không phải thành phần cấu trúc cơ bản của thế giới quan."
+    "explain": "Thế giới quan được tạo nên từ ba yếu tố cốt lõi là tri thức, niềm tin và lý tưởng. Kinh nghiệm cá nhân rời rạc chưa được đúc kết thành hệ thống nên không thuộc cấu trúc này."
   },
   {
     "id": 26,
@@ -557,7 +557,7 @@ window.QUESTIONS = [
       "D. Georg Wilhelm Friedrich Hegel."
     ],
     "correctIndex": 3,
-    "explain": "Hume, Kant và Huxley là những đại biểu nổi bật của thuyết bất khả tri (hoài nghi hoặc phủ nhận khả năng nhận thức bản chất sự vật), trong khi Hegel khẳng định con người có thể nhận thức được thế giới (khả tri luận)."
+    "explain": "Hume, Kant và Huxley đều theo thuyết bất khả tri (cho rằng con người không thể hiểu hết bản chất sự vật). Ngược lại, Hegel khẳng định con người nhận thức được thế giới."
   },
   {
     "id": 41,
@@ -613,7 +613,7 @@ window.QUESTIONS = [
       "D. Bốn mặt hợp thành."
     ],
     "correctIndex": 1,
-    "explain": "Vấn đề cơ bản của triết học gồm hai mặt: mặt thứ nhất (bản thể luận) trả lời giữa vật chất và ý thức cái nào có trước, cái nào quyết định; mặt thứ hai (nhận thức luận) trả lời con người có nhận thức được thế giới hay không."
+    "explain": "Vấn đề cơ bản của triết học có hai mặt: vật chất hay ý thức có trước và quyết định cái nào (bản thể luận), và con người có hiểu được thế giới hay không (nhận thức luận)."
   },
   {
     "id": 45,
@@ -655,7 +655,7 @@ window.QUESTIONS = [
       "D. Georg Wilhelm Friedrich Hegel."
     ],
     "correctIndex": 2,
-    "explain": "Năm 1869, nhà tự nhiên học người Anh T.H. Huxley đã đặt ra thuật ngữ \"Agnosticism\" (thuyết bất khả tri) để khái quát quan điểm cho rằng con người không thể nhận thức được bản chất sâu xa của sự vật."
+    "explain": "Năm 1869, nhà tự nhiên học người Anh T.H. Huxley đặt ra thuật ngữ thuyết bất khả tri để gọi quan điểm cho rằng con người không thể hiểu thấu bản chất của sự vật."
   },
   {
     "id": 48,
@@ -683,7 +683,7 @@ window.QUESTIONS = [
       "D. Cuộc nổi dậy của thợ dệt vùng Xilêdi (Đức)."
     ],
     "correctIndex": 1,
-    "explain": "Hai cuộc khởi nghĩa của thợ dệt Lyon (1831 và 1834) chuyển từ mục tiêu kinh tế sang khẩu hiệu chính trị, cho thấy cuộc đấu tranh giai cấp nội tại gay gắt ngay trong lòng xã hội tư bản."
+    "explain": "Hai cuộc khởi nghĩa của thợ dệt Lyon (1831 và 1834) chuyển từ đòi quyền lợi kinh tế sang mục tiêu chính trị, bộc lộ rõ mâu thuẫn giai cấp gay gắt ngay trong xã hội tư bản."
   },
   {
     "id": 50,
@@ -1005,7 +1005,7 @@ window.QUESTIONS = [
       "D. Hệ tư tưởng Đức."
     ],
     "correctIndex": 2,
-    "explain": "Với \"Lời nói đầu\" tác phẩm Góp phần phê phán triết học pháp quyền của Hêghen (1844), C. Mác lần đầu tiên chỉ rõ vai trò lịch sử của giai cấp vô sản và hoàn thành bước chuyển dứt khoát sang chủ nghĩa duy vật và chủ nghĩa cộng sản."
+    "explain": "Qua “Lời nói đầu” của tác phẩm này năm 1844, C. Mác lần đầu chỉ rõ sứ mệnh lịch sử của giai cấp vô sản, hoàn tất bước chuyển dứt khoát sang lập trường duy vật và cộng sản."
   },
   {
     "id": 73,
@@ -1285,7 +1285,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án A và B."
     ],
     "correctIndex": 3,
-    "explain": "V.I. Lênin chứng minh chủ nghĩa đế quốc là chủ nghĩa tư bản độc quyền — giai đoạn phát triển tột cùng của nó, làm gay gắt mọi mâu thuẫn nội tại và trở thành đêm trước của cách mạng xã hội chủ nghĩa."
+    "explain": "V.I. Lênin chứng minh chủ nghĩa đế quốc là chủ nghĩa tư bản độc quyền ở giai đoạn tột cùng. Nó làm mọi mâu thuẫn bên trong trở nên gay gắt và mở đường cho cách mạng vô sản."
   },
   {
     "id": 93,
@@ -1355,7 +1355,7 @@ window.QUESTIONS = [
       "D. Sự đình trệ kỹ thuật thực nghiệm của khoa học tự nhiên."
     ],
     "correctIndex": 1,
-    "explain": "V.I. Lênin chỉ rõ vật chất không hề \"tiêu tan\" mà chỉ có giới hạn nhận thức cũ bị vượt qua; cuộc khủng hoảng vật lý học thực chất là sự khủng hoảng về thế giới quan duy vật siêu hình và phương pháp luận của một số nhà khoa học."
+    "explain": "V.I. Lênin chỉ rõ vật chất không hề “biến mất”, mà chỉ có cách hiểu cũ bị vượt qua. Cuộc khủng hoảng vật lý học thực chất là sự bế tắc về thế giới quan và cách tư duy cũ."
   },
   {
     "id": 98,
@@ -1369,7 +1369,7 @@ window.QUESTIONS = [
       "D. Đó là biểu hiện cho thấy vật lý học đã rơi vào bế tắc không lối thoát."
     ],
     "correctIndex": 1,
-    "explain": "Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, V.I. Lênin chỉ rõ những phát minh lớn như tia X, hiện tượng phóng xạ hay điện tử không hề làm tiêu tan vật chất mà đánh dấu bước khởi đầu của một cuộc cách mạng khoa học, đòi hỏi mở rộng và phát triển chủ nghĩa duy vật biện chứng."
+    "explain": "Những phát minh như tia X, phóng xạ hay điện tử không làm tiêu tan vật chất mà mở ra một cuộc cách mạng khoa học mới, đòi hỏi triết học duy vật phải tiếp tục phát triển."
   },
   {
     "id": 99,
@@ -1383,7 +1383,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án nêu trên."
     ],
     "correctIndex": 3,
-    "explain": "Trong giai đoạn 1907 - 1917, V.I. Lênin vừa bảo vệ và phát triển toàn diện triết học Mác (qua Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, Bút ký triết học), vừa lãnh đạo giai cấp công nhân Nga chuẩn bị mọi mặt cho thắng lợi của Cách mạng Tháng Mười."
+    "explain": "Giai đoạn 1907 - 1917, V.I. Lênin vừa viết các tác phẩm lớn bảo vệ và phát triển triết học Mác, vừa trực tiếp lãnh đạo công nhân Nga chuẩn bị mọi mặt cho Cách mạng Tháng Mười."
   },
   {
     "id": 100,
@@ -1397,7 +1397,7 @@ window.QUESTIONS = [
       "D. Cả ba nội dung trên đều đúng."
     ],
     "correctIndex": 3,
-    "explain": "Sau Cách mạng Tháng Mười năm 1917 đến khi qua đời năm 1924, V.I. Lênin đã tổng kết thực tiễn xây dựng nhà nước Xô viết, đề ra Chính sách kinh tế mới (NEP) và tiếp tục hoàn thiện lý luận triết học Mác về thời kỳ quá độ lên chủ nghĩa xã hội."
+    "explain": "Từ sau Cách mạng Tháng Mười đến năm 1924, V.I. Lênin tổng kết thực tiễn xây dựng nhà nước Xô viết, đề ra Chính sách kinh tế mới (NEP) và phát triển lý luận về thời kỳ quá độ."
   },
   {
     "id": 101,
@@ -1411,7 +1411,7 @@ window.QUESTIONS = [
       "D. Giữa triết học Mác - Lênin và các khoa học cụ thể không tồn tại bất kỳ sự tương tác nào."
     ],
     "correctIndex": 2,
-    "explain": "Triết học Mác - Lênin và các khoa học cụ thể có mối quan hệ biện chứng: thành tựu của khoa học chuyên ngành là chất liệu để triết học khái quát, còn triết học cung cấp thế giới quan và phương pháp luận chung định hướng cho nghiên cứu khoa học."
+    "explain": "Triết học Mác - Lênin và các khoa học cụ thể luôn bổ trợ cho nhau: khoa học chuyên ngành cung cấp dữ liệu thực tế cho triết học, còn triết học định hướng cách nhìn và phương pháp chung."
   },
   {
     "id": 102,
@@ -1425,7 +1425,7 @@ window.QUESTIONS = [
       "D. Quá trình thay thế lao động thủ công bằng dây chuyền tự động hóa."
     ],
     "correctIndex": 1,
-    "explain": "Bản chất của cách mạng khoa học và công nghệ hiện đại là làm biến đổi sâu sắc về chất toàn bộ lực lượng sản xuất xã hội, trong đó tri thức khoa học thấm sâu vào mọi yếu tố của sản xuất và trở thành lực lượng sản xuất trực tiếp."
+    "explain": "Cốt lõi của cách mạng khoa học - công nghệ hiện đại là làm thay đổi tận gốc chất lượng lực lượng sản xuất, đưa tri thức khoa học trở thành sức sản xuất trực tiếp tạo ra của cải."
   },
   {
     "id": 103,
@@ -1551,7 +1551,7 @@ window.QUESTIONS = [
       "D. Dùng biện pháp cưỡng chế để thu hẹp hoạt động của các giáo hội."
     ],
     "correctIndex": 2,
-    "explain": "Vì nguồn gốc sâu xa của tôn giáo bắt nguồn từ sự áp bức, bất công xã hội và trình độ phát triển thấp, nên muốn khắc phục mặt tiêu cực của tôn giáo phải cải tạo xã hội cũ, xây dựng xã hội mới công bằng, không có áp bức bóc lột."
+    "explain": "Tôn giáo bắt nguồn sâu xa từ bất công xã hội và sự bất lực trước tự nhiên, xã hội. Vì thế, cách khắc phục căn bản nhất là xây dựng xã hội mới công bằng, không còn áp bức bóc lột."
   },
   {
     "id": 112,
@@ -1649,7 +1649,7 @@ window.QUESTIONS = [
       "D. Do chủ nghĩa tư bản đã hoàn toàn chấm dứt sự tồn tại."
     ],
     "correctIndex": 0,
-    "explain": "Những đặc điểm phức tạp cùng các xu thế vận động lớn của thời đại ngày nay (cách mạng khoa học - công nghệ, toàn cầu hóa, xung đột xã hội...) đòi hỏi một nền tảng lý luận khoa học để nhận thức và định hướng, qua đó nâng cao vai trò của triết học Mác - Lênin."
+    "explain": "Trước những biến động lớn như cách mạng công nghệ, toàn cầu hóa và xung đột xã hội, thời đại ngày nay càng cần nền tảng lý luận khoa học để nhìn nhận đúng và định hướng hành động."
   },
   {
     "id": 119,
@@ -1817,7 +1817,7 @@ window.QUESTIONS = [
       "D. Nguồn gốc tự nhiên và nguồn gốc tư duy."
     ],
     "correctIndex": 0,
-    "explain": "Triết học ra đời khi hội tụ hai điều kiện: nguồn gốc nhận thức (tư duy con người đạt trình độ khái quát hóa, trừu tượng hóa cao) và nguồn gốc xã hội (xuất hiện phân công lao động trí óc - chân tay và phân hóa giai cấp)."
+    "explain": "Triết học ra đời khi hội tụ hai điều kiện: tư duy con người đủ sức rút ra quy luật chung (nguồn gốc nhận thức) và xã hội xuất hiện lao động trí óc cùng giai cấp (nguồn gốc xã hội)."
   },
   {
     "id": 131,
@@ -1971,7 +1971,7 @@ window.QUESTIONS = [
       "D. 5 hình thức cơ bản."
     ],
     "correctIndex": 0,
-    "explain": "Chủ nghĩa duy tâm gồm 2 hình thức cơ bản là chủ nghĩa duy tâm chủ quan (thừa nhận tính thứ nhất của ý thức cá nhân) và chủ nghĩa duy tâm khách quan (thừa nhận tính thứ nhất của tinh thần khách quan tồn tại độc lập bên ngoài con người)."
+    "explain": "Chủ nghĩa duy tâm gồm 2 hình thức: duy tâm chủ quan (coi ý thức cá nhân quyết định mọi thứ) và duy tâm khách quan (coi có một lực lượng tinh thần bên ngoài sinh ra thế giới)."
   },
   {
     "id": 142,
@@ -2013,7 +2013,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án nêu trên."
     ],
     "correctIndex": 2,
-    "explain": "Mặt thứ hai của vấn đề cơ bản của triết học hỏi con người có nhận thức được thế giới không; đa số các nhà duy vật (đặc biệt là chủ nghĩa duy vật biện chứng) đứng trên lập trường khả tri luận, khẳng định con người hoàn toàn nhận thức được thế giới."
+    "explain": "Mặt thứ hai đặt câu hỏi con người có hiểu được thế giới hay không. Chủ nghĩa duy vật (nhất là duy vật biện chứng) đứng trên lập trường khả tri, khẳng định con người nhận thức được."
   },
   {
     "id": 145,
@@ -2041,7 +2041,7 @@ window.QUESTIONS = [
       "D. Mối quan hệ giữa tư duy với tồn tại gắn với khả năng nhận thức của thế giới động vật."
     ],
     "correctIndex": 2,
-    "explain": "Theo Ph. Ăngghen, vấn đề cơ bản của mọi triết học là mối quan hệ giữa tư duy và tồn tại (hay vật chất và ý thức, tinh thần và tự nhiên), bao gồm hai mặt: cái nào có trước quyết định cái nào và con người có khả năng nhận thức thế giới không."
+    "explain": "Theo Ph. Ăngghen, vấn đề cơ bản của mọi triết học là quan hệ giữa vật chất và ý thức, gồm hai câu hỏi: cái nào có trước quyết định cái nào, và con người có nhận thức được thế giới không."
   },
   {
     "id": 147,
@@ -2209,7 +2209,7 @@ window.QUESTIONS = [
       "D. Phương pháp biện chứng là công cụ phương pháp luận mang tính khoa học cho nhận thức."
     ],
     "correctIndex": 0,
-    "explain": "Coi nguyên nhân biến đổi chỉ nằm bên ngoài sự vật là đặc trưng của phương pháp siêu hình; trái lại, phương pháp biện chứng khẳng định nguồn gốc vận động, phát triển nằm ngay trong mâu thuẫn nội tại của chính đối tượng."
+    "explain": "Cho rằng sự vật chỉ biến đổi do tác động bên ngoài là lối nhìn cứng nhắc, siêu hình. Trái lại, phương pháp biện chứng chỉ ra động lực phát triển nằm ngay trong mâu thuẫn bên trong sự vật."
   },
   {
     "id": 159,
@@ -2223,7 +2223,7 @@ window.QUESTIONS = [
       "D. Phép biện chứng duy tâm khách quan."
     ],
     "correctIndex": 3,
-    "explain": "Trong triết học cổ điển Đức (đỉnh cao là G.W.Ph. Hêghen), phép biện chứng duy tâm khách quan coi \"ý niệm tuyệt đối\" tự vận động biện chứng rồi tha hóa thành giới tự nhiên và xã hội, tức biện chứng ý niệm sinh ra biện chứng sự vật."
+    "explain": "Phép biện chứng duy tâm khách quan (tiêu biểu là Hêghen) coi “ý niệm tuyệt đối” có trước, tự vận động rồi sinh ra giới tự nhiên và xã hội, tức là tinh thần tạo nên vật chất."
   },
   {
     "id": 160,
@@ -2237,7 +2237,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy tâm và bất khả tri luận."
     ],
     "correctIndex": 1,
-    "explain": "Giải quyết câu hỏi con người có nhận thức được thế giới không đã chia các nhà triết học thành hai khuynh hướng đối lập là khả tri luận (khẳng định nhận thức được) và bất khả tri luận (phủ nhận khả năng nhận thức bản chất thế giới)."
+    "explain": "Trả lời câu hỏi con người có hiểu được thế giới không đã chia triết học thành hai phía: khả tri luận (tin rằng con người nhận thức được) và bất khả tri luận (phủ nhận khả năng đó)."
   },
   {
     "id": 161,
@@ -2265,7 +2265,7 @@ window.QUESTIONS = [
       "D. chủ nghĩa duy vật."
     ],
     "correctIndex": 1,
-    "explain": "Trong tiến trình phát triển nhận thức, phương pháp siêu hình thế kỷ XVII - XVIII đã vượt qua tính mộc mạc của phép biện chứng cổ đại để đi sâu phân tích từng bộ phận, nhưng sau đó lại bị phép biện chứng hiện đại phủ định biện chứng."
+    "explain": "Phương pháp siêu hình thế kỷ XVII - XVIII từng vượt qua lối nhìn mộc mạc của phép biện chứng cổ đại để đi sâu phân tích chi tiết, nhưng sau đó lại bị phép biện chứng hiện đại vượt qua."
   },
   {
     "id": 163,
@@ -2307,7 +2307,7 @@ window.QUESTIONS = [
       "D. Vì Hêghen coi giới tự nhiên và xã hội chỉ là sản phẩm phái sinh từ quá trình vận động của tinh thần, của ý niệm."
     ],
     "correctIndex": 3,
-    "explain": "Hêghen đã đảo ngược mối quan hệ thực tế giữa vật chất và ý thức khi cho rằng ý niệm tuyệt đối có trước và sáng tạo ra tự nhiên, xã hội; vì vậy C. Mác và Ph. Ăngghen phải cải tạo, \"đặt nó đứng lại trên đôi chân hiện thực\" bằng lập trường duy vật."
+    "explain": "Hêghen đảo ngược thực tế khi cho rằng tinh thần có trước và sinh ra tự nhiên, xã hội. Vì thế, C. Mác và Ph. Ăngghen đã cải tạo lại trên nền tảng duy vật để đặt nó đúng với hiện thực."
   },
   {
     "id": 166,
@@ -2335,7 +2335,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa duy kinh tế tầm thường."
     ],
     "correctIndex": 2,
-    "explain": "Do C. Mác và Ph. Ăngghen sáng lập và V.I. Lênin phát triển, chủ nghĩa duy vật biện chứng đã khắc phục hạn chế trực quan, siêu hình của các hình thức trước, thống nhất hữu cơ chủ nghĩa duy vật với phép biện chứng nên là hình thức cao nhất."
+    "explain": "Chủ nghĩa duy vật biện chứng do C. Mác, Ph. Ăngghen sáng lập và V.I. Lênin phát triển đã kết hợp nhuần nhuyễn thế giới quan duy vật với tư duy vận động biện chứng, vượt hẳn các hình thức cũ."
   },
   {
     "id": 168,
@@ -2349,7 +2349,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án A và C."
     ],
     "correctIndex": 3,
-    "explain": "Phép biện chứng duy vật do C. Mác và Ph. Ăngghen sáng lập (và được V.I. Lênin phát triển) trên lập trường chủ nghĩa duy vật triệt để, nghiên cứu những quy luật vận động, phát triển phổ biến nhất của tự nhiên, xã hội và tư duy."
+    "explain": "Phép biện chứng duy vật do C. Mác, Ph. Ăngghen sáng lập trên nền tảng duy vật triệt để, chuyên nghiên cứu các quy luật vận động và phát triển chung nhất của tự nhiên, xã hội và tư duy."
   },
   {
     "id": 169,
@@ -2363,7 +2363,7 @@ window.QUESTIONS = [
       "D. C. Mác, Ph. Ăngghen và V.I. Lênin."
     ],
     "correctIndex": 3,
-    "explain": "C. Mác và Ph. Ăngghen là những người trực tiếp sáng lập chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, còn V.I. Lênin là người bảo vệ, vận dụng sáng tạo và phát triển học thuyết ấy trong thời đại đế quốc chủ nghĩa và cách mạng vô sản."
+    "explain": "C. Mác và Ph. Ăngghen là hai người đặt nền móng sáng lập học thuyết, còn V.I. Lênin đã bảo vệ, vận dụng sáng tạo và phát triển hoàn chỉnh hệ thống triết học này trong thời đại mới."
   },
   {
     "id": 170,
@@ -2377,7 +2377,7 @@ window.QUESTIONS = [
       "D. Phương pháp tư duy nhị nguyên."
     ],
     "correctIndex": 1,
-    "explain": "Khác với tư duy siêu hình chỉ biết đến sự đối lập tuyệt đối \"hoặc là... hoặc là...\", phương pháp biện chứng nhận thức sự vật trong sự thống nhất và đấu tranh của các mặt đối lập, phản ánh đúng tính mềm dẻo và chuyển hóa của hiện thực."
+    "explain": "Khác với tư duy siêu hình tách bạch cứng nhắc hai mặt đối lập, tư duy biện chứng nhìn thấy sự vật luôn chứa đựng các mặt trái ngược vừa đấu tranh vừa chuyển hóa lẫn nhau."
   },
   {
     "id": 171,
@@ -2629,7 +2629,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "Dù mang vỏ bọc duy tâm, phép biện chứng cổ điển Đức (đỉnh cao là Hêghen) lần đầu tiên trình bày phép biện chứng thành một hệ thống lôgic chặt chẽ, sâu sắc, cung cấp \"hạt nhân hợp lý\" làm tiền đề lý luận trực tiếp cho triết học Mác."
+    "explain": "Dù còn đứng trên lập trường duy tâm, phép biện chứng cổ điển Đức (đỉnh cao là Hêghen) đã trình bày phép biện chứng thành hệ thống chặt chẽ, tạo tiền đề lý luận trực tiếp cho triết học Mác."
   },
   {
     "id": 189,
@@ -2657,7 +2657,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án A và B."
     ],
     "correctIndex": 3,
-    "explain": "Biện chứng chủ quan là biện chứng của tư duy, ý thức, đồng thời xét về nguồn gốc và nội dung, nó chính là hình ảnh phản ánh biện chứng khách quan của thế giới vật chất vào bộ óc con người."
+    "explain": "Biện chứng chủ quan là sự vận động, liên hệ trong tư duy và ý thức con người. Thực chất, đó là hình ảnh phản ánh thế giới vật chất đang vận động (biện chứng khách quan) vào trong bộ óc."
   },
   {
     "id": 191,
@@ -2699,7 +2699,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba điều kiện nêu trên."
     ],
     "correctIndex": 3,
-    "explain": "Triết học Mác ra đời là tất yếu lịch sử khi phương thức sản xuất tư bản chủ nghĩa phát triển bộc lộ rõ mâu thuẫn, giai cấp vô sản bước lên vũ đài chính trị độc lập và thực tiễn đấu tranh của họ cấp bách cần một học thuyết khoa học dẫn đường."
+    "explain": "Triết học Mác ra đời khi xã hội tư bản bộc lộ rõ mâu thuẫn sâu sắc, giai cấp công nhân bước lên vũ đài chính trị độc lập và rất cần một học thuyết khoa học dẫn đường cho cuộc đấu tranh."
   },
   {
     "id": 194,
@@ -2755,7 +2755,7 @@ window.QUESTIONS = [
       "D. Không có phương án nào nêu trên chính xác."
     ],
     "correctIndex": 0,
-    "explain": "Phong trào Hiến chương Anh (1836–1848), cùng khởi nghĩa công nhân dệt Li-ông (Pháp) và Xilêdi (Đức), đánh dấu sự trưởng thành của giai cấp vô sản với tư cách lực lượng chính trị độc lập — điều kiện xã hội trực tiếp cho sự ra đời của triết học Mác."
+    "explain": "Phong trào Hiến chương Anh (1836–1848), cùng khởi nghĩa công nhân Pháp và Đức, đánh dấu giai cấp vô sản trở thành lực lượng chính trị độc lập, đặt ra nhu cầu thực tiễn cho triết học Mác."
   },
   {
     "id": 198,
@@ -2769,7 +2769,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án A và C."
     ],
     "correctIndex": 3,
-    "explain": "Biện chứng khách quan là biện chứng của bản thân thế giới vật chất, bao gồm các mối liên hệ phổ biến và sự vận động, biến đổi, phát triển không ngừng tồn tại độc lập với ý thức con người."
+    "explain": "Biện chứng khách quan là sự liên hệ, vận động và phát triển diễn ra ngay trong bản thân thế giới vật chất, hoàn toàn tồn tại độc lập bên ngoài ý muốn hay suy nghĩ của con người."
   },
   {
     "id": 199,
@@ -2797,7 +2797,7 @@ window.QUESTIONS = [
       "D. Tất cả các phương án trên đều không chính xác."
     ],
     "correctIndex": 1,
-    "explain": "Các nhà kinh tế chính trị học cổ điển Anh như A. Xmít và Đ. Ricácđô dù đặt nền móng cho lý luận giá trị lao động nhưng vẫn mang tính siêu hình, chưa phân biệt rõ các hình thái biểu hiện của giá trị và giá trị thặng dư trong phương thức sản xuất tư bản chủ nghĩa."
+    "explain": "Các nhà kinh tế cổ điển Anh như A. Xmít và Đ. Ricácđô đặt nền móng cho lý luận giá trị lao động, nhưng còn nhìn nhận thiếu lịch sử nên chưa làm rõ các hình thái giá trị và giá trị thặng dư."
   },
   {
     "id": 201,
@@ -2811,7 +2811,7 @@ window.QUESTIONS = [
       "D. Không có phương án nào ở trên là đúng."
     ],
     "correctIndex": 2,
-    "explain": "Chủ nghĩa xã hội không tưởng Anh và Pháp (Xanh Ximông, Phuriê, Ôoen) đã phê phán sâu sắc xã hội tư bản nhưng chưa vạch rõ bản chất bóc lột và quy luật vận động khách quan của chủ nghĩa tư bản, do đó chưa tìm ra con đường cải tạo xã hội hiện thực."
+    "explain": "Chủ nghĩa xã hội không tưởng phê phán sâu sắc xã hội tư bản, nhưng chưa chỉ ra được quy luật vận động và bản chất bóc lột của nó nên không tìm thấy lực lượng hiện thực để cải tạo xã hội."
   },
   {
     "id": 202,
@@ -2825,7 +2825,7 @@ window.QUESTIONS = [
       "D. Phép biện chứng duy vật đi cùng quan niệm duy tâm về đời sống xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Thực chất cuộc cách mạng trong triết học của C. Mác và Ph. Ăngghen là hợp nhất hữu cơ giữa chủ nghĩa duy vật với phép biện chứng, tạo nên phép biện chứng duy vật và mở rộng sang lĩnh vực xã hội thành chủ nghĩa duy vật lịch sử."
+    "explain": "C. Mác và Ph. Ăngghen đã kết hợp chặt chẽ chủ nghĩa duy vật với phép biện chứng thành phép biện chứng duy vật, rồi mở rộng sang lĩnh vực xã hội thành chủ nghĩa duy vật lịch sử."
   },
   {
     "id": 203,
@@ -2853,7 +2853,7 @@ window.QUESTIONS = [
       "D. Học thuyết tế bào."
     ],
     "correctIndex": 2,
-    "explain": "Ba phát minh khoa học tự nhiên thế kỷ XIX làm tiền đề trực tiếp cho triết học Mác là định luật bảo toàn và chuyển hóa năng lượng, học thuyết tế bào và thuyết tiến hóa; còn nguyên tử luận đã xuất hiện từ thời cổ đại và được phát triển ở thế kỷ XVII–XVIII."
+    "explain": "Ba phát minh khoa học tự nhiên thế kỷ XIX mở đường cho triết học Mác là bảo toàn và chuyển hóa năng lượng, học thuyết tế bào và thuyết tiến hóa. Nguyên tử luận đã có từ thời cổ đại."
   },
   {
     "id": 205,
@@ -2937,7 +2937,7 @@ window.QUESTIONS = [
       "D. Biện chứng khách quan chỉ là hình thức biểu hiện ra bên ngoài của biện chứng chủ quan."
     ],
     "correctIndex": 2,
-    "explain": "Biện chứng khách quan (của thế giới vật chất) có trước và quyết định biện chứng chủ quan (biện chứng của tư duy); biện chứng chủ quan chính là sự phản ánh biện chứng khách quan trong đầu óc con người."
+    "explain": "Thế giới vật chất luôn vận động khách quan (biện chứng khách quan), còn cách tư duy linh hoạt của con người (biện chứng chủ quan) chỉ là sự phản ánh thế giới đó vào bộ óc."
   },
   {
     "id": 211,
@@ -2951,7 +2951,7 @@ window.QUESTIONS = [
       "D. Hội tụ đầy đủ cả ba nội dung nêu trên."
     ],
     "correctIndex": 3,
-    "explain": "Bước ngoặt cách mạng của triết học Mác thể hiện đồng bộ ở việc thống nhất chủ nghĩa duy vật với phép biện chứng, sáng lập chủ nghĩa duy vật lịch sử và xác định đúng đắn đối tượng nghiên cứu cùng vai trò cải tạo thế giới của triết học."
+    "explain": "Bước ngoặt của triết học Mác là thống nhất duy vật với biện chứng, sáng lập chủ nghĩa duy vật lịch sử và khẳng định sứ mệnh triết học không chỉ giải thích mà còn cải tạo thế giới."
   },
   {
     "id": 212,
@@ -2979,7 +2979,7 @@ window.QUESTIONS = [
       "D. Tất cả các khẳng định trên đều đúng."
     ],
     "correctIndex": 2,
-    "explain": "Thế giới quan bao gồm nhiều hình thức (thần thoại, tôn giáo, triết học, kinh nghiệm...), trong đó triết học đóng vai trò là hạt nhân lý luận vì nó khái quát thế giới bằng hệ thống khái niệm, phạm trù và quy luật có tính chặt chẽ."
+    "explain": "Thế giới quan có nhiều dạng như huyền thoại, tôn giáo hay kinh nghiệm, nhưng triết học là hạt nhân lý luận vì nó khái quát thế giới bằng hệ thống khái niệm và quy luật chặt chẽ."
   },
   {
     "id": 214,
@@ -3007,7 +3007,7 @@ window.QUESTIONS = [
       "D. Bao gồm trọn vẹn cả ba đóng góp nêu trên."
     ],
     "correctIndex": 3,
-    "explain": "V.I. Lênin không chỉ bảo vệ sự trong sáng của chủ nghĩa Mác trước các trào lưu cơ hội, duy tâm mới mà còn phát triển toàn diện lý luận cách mạng vô sản và hiện thực hóa học thuyết ấy bằng Cách mạng tháng Mười Nga, mở ra giai đoạn Lênin trong triết học Mác."
+    "explain": "V.I. Lênin vừa bảo vệ chủ nghĩa Mác trước các trào lưu sai lệch, vừa phát triển toàn diện lý luận cách mạng vô sản và biến nó thành hiện thực qua thắng lợi của Cách mạng Tháng Mười Nga."
   },
   {
     "id": 216,
@@ -3021,7 +3021,7 @@ window.QUESTIONS = [
       "D. Triết học Mác ra đời nhằm thực thi một kịch bản tiền định có sẵn từ trước."
     ],
     "correctIndex": 0,
-    "explain": "Triết học Mác ra đời vào những năm 40 của thế kỷ XIX là kết quả tất yếu của sự chín muồi về điều kiện kinh tế - xã hội, tiền đề khoa học tự nhiên và nguồn gốc lý luận, kết hợp với thiên tài và hoạt động thực tiễn của C. Mác và Ph. Ăngghen."
+    "explain": "Triết học Mác ra đời vào những năm 1840 không phải do ngẫu nhiên, mà là kết quả tất yếu khi điều kiện kinh tế - xã hội, khoa học tự nhiên và tiền đề lý luận cùng hội tụ chín muồi."
   },
   {
     "id": 217,
@@ -3091,7 +3091,7 @@ window.QUESTIONS = [
       "D. Coi vật chất là một bản thể đơn nhất, vô định, vô hạn và trường tồn."
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa duy vật cổ đại mang tính chất phác, trực quan nên thường quy vật chất nói chung về một hay vài dạng vật thể cụ thể (như nước, lửa, không khí, ngũ hành...) và xem chúng là khởi nguyên của thế giới."
+    "explain": "Chủ nghĩa duy vật cổ đại còn mộc mạc và dựa vào quan sát trực tiếp, nên thường đồng nhất vật chất nói chung với một vài dạng vật thể cụ thể như nước, lửa, không khí hay ngũ hành."
   },
   {
     "id": 222,
@@ -3176,7 +3176,7 @@ window.QUESTIONS = [
       "E. Cả ba phương án A, B và C đều đúng."
     ],
     "correctIndex": 2,
-    "explain": "Vượt lên cách đồng nhất vật chất với một dạng vật thể cụ thể (như nước của Talét hay lửa của Hêraclít), Anaximăngđrơ đã tiến tới trình độ trừu tượng hóa cao hơn khi cho rằng bản nguyên thế giới là Apeirôn — chất vật chất vô định và vô hạn."
+    "explain": "Vượt khỏi cách gắn vật chất với một thứ cụ thể như nước hay lửa, Anaximăngđrơ đã suy nghĩ khái quát hơn khi cho rằng cội nguồn thế giới là Apeirôn — một dạng vật chất vô định và vô hạn."
   },
   {
     "id": 228,
@@ -3204,7 +3204,7 @@ window.QUESTIONS = [
       "D. Bao hàm đầy đủ cả ba ý nghĩa nêu trên."
     ],
     "correctIndex": 3,
-    "explain": "Định nghĩa vật chất của V.I. Lênin không chỉ khắc phục cuộc khủng hoảng vật lý học và đánh bại chủ nghĩa duy tâm, thuyết bất khả tri mà còn đặt nền móng xác định yếu tố vật chất (tồn tại xã hội) trong nghiên cứu xã hội."
+    "explain": "Định nghĩa vật chất của V.I. Lênin giúp tháo gỡ khủng hoảng vật lý học, bác bỏ chủ nghĩa duy tâm cùng thuyết không thể biết, đồng thời mở ra cơ sở nhận diện mặt vật chất trong xã hội."
   },
   {
     "id": 230,
@@ -3232,7 +3232,7 @@ window.QUESTIONS = [
       "D. Tách rời khái niệm vật chất khỏi thuộc tính thực tại khách quan."
     ],
     "correctIndex": 1,
-    "explain": "Vì vật chất là phạm trù rộng nhất nên không thể quy vào một khái niệm rộng hơn; V.I. Lênin đã định nghĩa nó bằng cách đối lập với cái đối lập của nó là ý thức trên phương diện nhận thức luận cơ bản (xác định cái nào có trước, cái nào có sau, cái nào quyết định cái nào)."
+    "explain": "Vì vật chất là khái niệm rộng nhất không thể xếp vào khái niệm nào lớn hơn, V.I. Lênin định nghĩa nó bằng cách đối lập trực tiếp với ý thức: vật chất có trước, độc lập và sinh ra cảm giác."
   },
   {
     "id": 232,
@@ -3302,7 +3302,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba cách hiểu nêu trên."
     ],
     "correctIndex": 2,
-    "explain": "Trong tác phẩm \"Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán\", V.I. Lênin chỉ rõ khách quan trong xã hội không có nghĩa là xã hội không có sinh vật có ý thức, mà có nghĩa tồn tại xã hội tồn tại khách quan, độc lập với ý thức xã hội."
+    "explain": "Tính khách quan trong xã hội không có nghĩa là xã hội không có con người có ý thức, mà nghĩa là đời sống vật chất của xã hội (tồn tại xã hội) vận động độc lập với ý thức xã hội."
   },
   {
     "id": 237,
@@ -3345,7 +3345,7 @@ window.QUESTIONS = [
       "E. Cả ba phương án A, B và C đều đúng."
     ],
     "correctIndex": 1,
-    "explain": "Ph. Ăngghen phân biệt rành mạch giữa vật chất với tư cách phạm trù khái quát (một sự trừu tượng hóa thuần túy của tư duy rút ra từ đặc tính chung của vạn vật) với các dạng vật thể cụ thể, cảm tính mà giác quan trực tiếp tiếp xúc."
+    "explain": "Ph. Ăngghen phân biệt rõ các vật thể cụ thể ta chạm vào được với khái niệm “vật chất nói chung” — vốn là kết quả tư duy đúc rút điểm chung nhất từ muôn vàn sự vật cảm tính."
   },
   {
     "id": 240,
@@ -3387,7 +3387,7 @@ window.QUESTIONS = [
       "D. Là tên gọi chỉ giới hạn ở những vật thể rắn, hữu hình mà mắt thường nhìn thấy."
     ],
     "correctIndex": 1,
-    "explain": "Ph. Ăngghen chỉ ra rằng bằng con đường trừu tượng hóa, tư duy gạt bỏ những khác biệt riêng lẻ giữa vô vàn sự vật cảm tính để giữ lại thuộc tính chung nhất của chúng, từ đó hình thành phạm trù vật chất."
+    "explain": "Theo Ph. Ăngghen, khái niệm vật chất hình thành khi tư duy gạt bỏ các nét khác biệt riêng lẻ giữa vô số sự vật cảm nhận được, chỉ giữ lại thuộc tính chung nhất của tất cả chúng."
   },
   {
     "id": 243,
@@ -3401,7 +3401,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án nêu trên."
     ],
     "correctIndex": 2,
-    "explain": "V.I. Lênin chỉ rõ vật chất không hề \"tiêu tan\" mà chỉ có giới hạn nhận thức cũ về vật chất tiêu tan; bản chất cuộc khủng hoảng vật lý học nằm ở việc nhiều nhà khoa học rơi vào chủ nghĩa tương đối, thay thế chủ nghĩa duy vật bằng chủ nghĩa duy tâm và bất khả tri."
+    "explain": "Vật chất không hề biến mất mà chỉ có hiểu biết cũ bị phá vỡ. Do tư duy siêu hình cứng nhắc trước các phát minh mới, nhiều nhà vật lý đã trượt sang chủ nghĩa duy tâm và thuyết không thể biết."
   },
   {
     "id": 244,
@@ -3485,7 +3485,7 @@ window.QUESTIONS = [
       "D. Cả hai trường phái đều thống nhất lấy ý thức làm nền tảng hợp nhất thế giới."
     ],
     "correctIndex": 2,
-    "explain": "Cả chủ nghĩa duy vật và chủ nghĩa duy tâm nhất nguyên đều thừa nhận thế giới thống nhất, nhưng khác nhau căn bản về cơ sở thống nhất: chủ nghĩa duy vật khẳng định thế giới thống nhất ở tính vật chất, còn chủ nghĩa duy tâm quy về ý thức hay tinh thần."
+    "explain": "Cả duy vật lẫn duy tâm đều có thể thừa nhận thế giới thống nhất, nhưng khác nhau ở gốc rễ: duy vật khẳng định thế giới thống nhất ở tính vật chất, còn duy tâm quy về ý thức hay tinh thần."
   },
   {
     "id": 250,
@@ -3499,7 +3499,7 @@ window.QUESTIONS = [
       "D. Bao gồm đầy đủ cả ba phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "Tính thống nhất vật chất của thế giới thể hiện ở chỗ chỉ có một thế giới duy nhất là thế giới vật chất; mọi bộ phận đều là dạng cụ thể hoặc sản phẩm của vật chất, liên hệ chuyển hóa lẫn nhau và tuân theo những quy luật khách quan chung."
+    "explain": "Thế giới thống nhất ở tính vật chất thể hiện ở chỗ chỉ có một thế giới vật chất duy nhất; mọi bộ phận đều là dạng tồn tại của vật chất, liên hệ chuyển hóa lẫn nhau theo quy luật khách quan."
   },
   {
     "id": 251,
@@ -3541,7 +3541,7 @@ window.QUESTIONS = [
       "D. Cả hai phương án A và B đều sai."
     ],
     "correctIndex": 2,
-    "explain": "Khẳng định không gian và thời gian là hình thức tồn tại khách quan gắn liền với vật chất vận động giúp bác bỏ đồng thời quan niệm duy tâm chủ quan (Cantơ, Makhơ) và quan niệm siêu hình tách rời không - thời gian khỏi vật chất (Niu-tơn)."
+    "explain": "Coi không gian và thời gian là hình thức tồn tại khách quan gắn liền với vật chất vận động giúp bác bỏ cả quan niệm duy tâm chủ quan lẫn cách nhìn siêu hình tách chúng khỏi vật chất."
   },
   {
     "id": 254,
@@ -3639,7 +3639,7 @@ window.QUESTIONS = [
       "D. Khẳng định vai trò quyết định của đấu tranh giai cấp đối với tiến bộ xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Chủ nghĩa Đác-uyn xã hội mắc sai lầm quy hình thức vận động xã hội (bậc cao) về hình thức vận động sinh học (bậc thấp), đem quy luật đấu tranh sinh tồn của động vật biện hộ cho bất công xã hội và hạ thấp bản chất xã hội của con người."
+    "explain": "Chủ nghĩa Đác-uyn xã hội mắc lỗi đem quy luật sinh tồn của động vật áp đặt cho xã hội loài người, hạ thấp con người xuống ngang loài vật và ngụy biện cho bất công xã hội."
   },
   {
     "id": 261,
@@ -4087,7 +4087,7 @@ window.QUESTIONS = [
       "D. Ý thức bắt nguồn từ một thực thể tinh thần siêu nhiên ngoài thế giới vật chất."
     ],
     "correctIndex": 2,
-    "explain": "Theo chủ nghĩa duy vật biện chứng, ý thức là sản phẩm của một dạng vật chất có tổ chức cao là bộ óc người, chỉ xuất hiện khi con người ra đời cùng lao động và ngôn ngữ. Do đó, sự hình thành của ý thức hoàn toàn do các tiền đề vật chất quy định."
+    "explain": "Ý thức là sản phẩm của bộ óc người — một dạng vật chất phát triển cao — và chỉ xuất hiện khi con người hình thành cùng lao động, ngôn ngữ, nên nguồn gốc của nó do vật chất quyết định."
   },
   {
     "id": 293,
@@ -4115,7 +4115,7 @@ window.QUESTIONS = [
       "D. Máy tính có khả năng tự giác sáng tạo lại hiện thực khách quan một cách độc lập."
     ],
     "correctIndex": 1,
-    "explain": "Máy tính hay trí tuệ nhân tạo là kết quả của lao động trí óc con người, vận hành dựa trên thuật toán và chương trình được thiết lập sẵn. Nó không có bản chất xã hội và tính năng động sáng tạo tự giác như ý thức của con người."
+    "explain": "Máy tính hay AI chỉ là công cụ vật chất do con người chế tạo và chạy theo chương trình lập sẵn. Nó không có đời sống xã hội và khả năng sáng tạo tự giác như ý thức con người."
   },
   {
     "id": 295,
@@ -4255,7 +4255,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "V.I. Lênin đã khái quát phép biện chứng là học thuyết về sự phát triển dưới hình thức hoàn bị nhất, đồng thời là học thuyết về sự thống nhất của các mặt đối lập và tính tương đối của nhận thức con người."
+    "explain": "V.I. Lênin đúc kết phép biện chứng là học thuyết hoàn chỉnh nhất về sự phát triển, đồng thời làm rõ sự thống nhất giữa các mặt đối lập và tính tương đối trong nhận thức của con người."
   },
   {
     "id": 305,
@@ -4311,7 +4311,7 @@ window.QUESTIONS = [
       "D. Là hệ thống tư tưởng thiên về ý chí chủ quan của cá nhân."
     ],
     "correctIndex": 0,
-    "explain": "V.I. Lênin khẳng định phép biện chứng duy vật là học thuyết về sự phát triển dưới hình thức hoàn bị nhất, sâu sắc nhất và không phiến diện, vượt trội hẳn so với quan điểm siêu hình và biện chứng duy tâm."
+    "explain": "V.I. Lênin khẳng định phép biện chứng duy vật là học thuyết về sự phát triển hoàn chỉnh, sâu sắc và toàn diện nhất, vượt trội hẳn so với lối nhìn cứng nhắc siêu hình hay biện chứng duy tâm."
   },
   {
     "id": 309,
@@ -4451,7 +4451,7 @@ window.QUESTIONS = [
       "D. Biện chứng chủ quan quyết định và sản sinh ra biện chứng khách quan."
     ],
     "correctIndex": 2,
-    "explain": "Biện chứng khách quan là biện chứng của bản thân thế giới vật chất, còn biện chứng chủ quan là sự phản ánh biện chứng khách quan vào tư duy; do đó biện chứng khách quan quyết định biện chứng chủ quan."
+    "explain": "Biện chứng khách quan là sự vận động tự thân của thế giới vật chất, còn biện chứng chủ quan là cách tư duy phản ánh lại thế giới ấy, nên biện chứng khách quan có trước và quyết định."
   },
   {
     "id": 319,
@@ -4661,7 +4661,7 @@ window.QUESTIONS = [
       "D. Những yếu tố ngẫu nhiên thuần túy không lặp lại."
     ],
     "correctIndex": 1,
-    "explain": "Trong nhận thức các hiện tượng xã hội phức tạp, cái phổ biến tương đối — tức những nét lặp lại ở phạm vi rộng trong một giai đoạn hoặc nhóm hiện tượng — thường dễ quan sát và nhận diện hơn so với cái đơn nhất hay đặc thù sâu kín."
+    "explain": "Giữa muôn vàn hiện tượng xã hội phức tạp, những đặc điểm lặp lại rộng rãi ở nhiều trường hợp (cái phổ biến tương đối) luôn dễ quan sát và nắm bắt hơn so với nét riêng biệt, kín đáo."
   },
   {
     "id": 334,
@@ -4703,7 +4703,7 @@ window.QUESTIONS = [
       "D. Hoạt động con người đơn thuần là hệ quả tất định không có vai trò kiểm nghiệm."
     ],
     "correctIndex": 1,
-    "explain": "Trong Biện chứng của tự nhiên, Ph. Ăngghen khẳng định hoạt động của con người là hòn đá thử vàng của tính nhân quả: khi con người tái tạo được một hiện tượng bằng cách tạo ra điều kiện của nó, quan hệ nhân quả được chứng minh vững chắc."
+    "explain": "Ph. Ăngghen ví thực tiễn là “hòn đá thử vàng” kiểm chứng tính nhân quả: khi ta chủ động tạo đúng điều kiện để hiện tượng xảy ra như dự đoán, quan hệ nguyên nhân - kết quả được xác thực."
   },
   {
     "id": 337,
@@ -4717,7 +4717,7 @@ window.QUESTIONS = [
       "D. Không thể xác lập mối quan hệ giữa cái phổ biến và cái chung hình thức."
     ],
     "correctIndex": 2,
-    "explain": "Mọi cái phổ biến đều là cái chung theo nghĩa hình thức vì nó bao gồm những thuộc tính giống nhau lặp lại ở mọi đối tượng trong phạm vi xét tới; tuy nhiên, chiều ngược lại không nhất thiết đúng vì không phải mọi cái chung hình thức đều mang tính phổ biến bản chất."
+    "explain": "Mọi cái phổ biến đều là cái chung theo nghĩa hình thức vì chứa những nét lặp lại ở mọi đối tượng đang xét, nhưng không phải cái chung bề ngoài nào cũng là cái phổ biến bản chất."
   },
   {
     "id": 338,
@@ -4857,7 +4857,7 @@ window.QUESTIONS = [
       "D. Học thuyết phản ánh năng động, sáng tạo của chủ nghĩa duy vật biện chứng."
     ],
     "correctIndex": 0,
-    "explain": "Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, V.I. Lênin kiên quyết phê phán quan điểm siêu hình và thuyết không thể biết (bất khả tri luận), khẳng định con người hoàn toàn có khả năng nhận thức thế giới."
+    "explain": "V.I. Lênin kiên quyết phê phán lối nhìn cứng nhắc siêu hình và thuyết bất khả tri (cho rằng con người không thể hiểu bản chất sự vật), khẳng định con người hoàn toàn nhận thức được thế giới."
   },
   {
     "id": 348,
@@ -4913,7 +4913,7 @@ window.QUESTIONS = [
       "D. Bao gồm tất cả các phương án A, B và C."
     ],
     "correctIndex": 1,
-    "explain": "Quy luật lượng - chất chỉ rõ cách thức chung nhất của sự vận động, phát triển: những thay đổi dần dần về lượng vượt quá giới hạn độ đến điểm nút sẽ dẫn tới bước nhảy làm thay đổi về chất, và chất mới lại tác động trở lại lượng mới."
+    "explain": "Quy luật lượng - chất giải thích cách thức phát triển của sự vật: tích lũy dần về lượng vượt qua giới hạn (độ) tới điểm nút sẽ tạo bước nhảy đổi chất, rồi chất mới lại thúc đẩy lượng mới."
   },
   {
     "id": 352,
@@ -4997,7 +4997,7 @@ window.QUESTIONS = [
       "D. Cú hích ban đầu đến từ một tác nhân siêu nhiên bên ngoài."
     ],
     "correctIndex": 0,
-    "explain": "Phép biện chứng duy vật khẳng định nguồn gốc và động lực của sự tự vận động, phát triển là mâu thuẫn nội tại — tức sự thống nhất và đấu tranh giữa các mặt đối lập bên trong bản thân sự vật."
+    "explain": "Động lực sâu xa giúp mọi sự vật tự vận động và phát triển không đến từ bên ngoài, mà nằm ngay ở mâu thuẫn bên trong — tức sự thống nhất và đấu tranh giữa các mặt đối lập của chính nó."
   },
   {
     "id": 358,
@@ -5137,7 +5137,7 @@ window.QUESTIONS = [
       "D. Các xu hướng xã hội cùng theo đuổi một mục tiêu tiến bộ chung."
     ],
     "correctIndex": 0,
-    "explain": "Mâu thuẫn đối kháng nảy sinh giữa các giai cấp, tập đoàn người có lợi ích cơ bản đối lập nhau không thể điều hòa (như giữa giai cấp bóc lột và giai cấp bị bóc lột), đòi hỏi phải giải quyết bằng đấu tranh giai cấp và cách mạng xã hội."
+    "explain": "Mâu thuẫn đối kháng nảy sinh giữa các giai cấp có lợi ích cơ bản trái ngược không thể dung hòa (như chủ và người bị bóc lột), đòi hỏi giải quyết bằng đấu tranh giai cấp và cách mạng."
   },
   {
     "id": 368,
@@ -5431,7 +5431,7 @@ window.QUESTIONS = [
       "D. Từ nhận thức cảm tính sang nhận thức lý tính, rồi quay lại cảm tính thuần túy."
     ],
     "correctIndex": 1,
-    "explain": "Trong Bút ký triết học, V.I. Lênin đúc kết con đường biện chứng của sự nhận thức chân lý: “Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn”, tạo thành chu trình vận động không ngừng hướng tới chân lý sâu sắc hơn."
+    "explain": "V.I. Lênin khái quát con đường nhận thức chân lý đi từ quan sát cảm tính trực tiếp đến phân tích lý luận sâu sắc, rồi quay về thực tiễn kiểm chứng để tiến gần hơn tới chân lý."
   },
   {
     "id": 389,
@@ -5543,7 +5543,7 @@ window.QUESTIONS = [
       "D. Phương pháp quy khái niệm cần định nghĩa về giống gần nhất và chỉ ra khác biệt về loài."
     ],
     "correctIndex": 0,
-    "explain": "Vì vật chất là phạm trù rộng lớn nhất không thể quy vào một khái niệm rộng hơn, V.I. Lênin đã định nghĩa nó bằng phương pháp đặc biệt là đặt nó trong quan hệ đối lập nhận thức luận với ý thức."
+    "explain": "Vì vật chất là khái niệm rộng nhất không thể quy vào khái niệm nào bao trùm hơn, V.I. Lênin đã định nghĩa nó bằng cách đặt đối lập trực tiếp với ý thức trong quan hệ nhận thức."
   },
   {
     "id": 397,
@@ -5599,7 +5599,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai phương án B và C."
     ],
     "correctIndex": 3,
-    "explain": "Các hình thức vận động của vật chất có mối liên hệ biện chứng mật thiết: chúng không tách rời nhau mà có thể chuyển hóa lẫn nhau trong những điều kiện nhất định, đồng thời tồn tại những hình thức trung gian như lý - hóa hay sinh - hóa."
+    "explain": "Các hình thức vận động của vật chất không đứng tách rời nhau mà liên hệ chặt chẽ, có thể chuyển hóa cho nhau trong điều kiện nhất định và tồn tại nhiều dạng trung gian như lý - hóa, sinh - hóa."
   },
   {
     "id": 401,
@@ -5613,7 +5613,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "Trong thực tế, một sự vật có thể tồn tại nhiều hình thức vận động nhưng được đặc trưng bởi hình thức cao nhất, và hình thức cao hơn bao hàm hình thức thấp hơn (ví dụ vận động sinh học bao hàm vận động hóa học, vật lý, cơ học)."
+    "explain": "Một sự vật có thể mang nhiều hình thức vận động nhưng đặc trưng bởi hình thức cao nhất, và bậc cao luôn bao hàm bậc thấp (vận động sinh học bao gồm cả hóa học, vật lý, cơ học)."
   },
   {
     "id": 402,
@@ -5683,7 +5683,7 @@ window.QUESTIONS = [
       "D. Khắc phục tính trực quan siêu hình, giải quyết khủng hoảng vật lý học, phê phán chủ nghĩa duy tâm và khích lệ khoa học tự nhiên tiếp tục khám phá thế giới."
     ],
     "correctIndex": 3,
-    "explain": "Định nghĩa vật chất của V.I. Lênin có ý nghĩa tổng hợp to lớn: vừa khắc phục hạn chế của duy vật cũ và cuộc khủng hoảng vật lý học, vừa bác bỏ chủ nghĩa duy tâm, đồng thời mở đường cho khoa học tự nhiên đi sâu nghiên cứu cấu trúc vật chất."
+    "explain": "Định nghĩa vật chất của V.I. Lênin khắc phục hạn chế của duy vật cũ, giải quyết khủng hoảng vật lý học, bác bỏ chủ nghĩa duy tâm và cổ vũ khoa học tự nhiên tiếp tục khám phá thế giới."
   },
   {
     "id": 407,
@@ -5837,7 +5837,7 @@ window.QUESTIONS = [
       "D. Định nghĩa vật chất bằng cách quy về các khái niệm siêu hình."
     ],
     "correctIndex": 0,
-    "explain": "Thay vì dùng phương pháp định nghĩa thông thường vốn bất khả thi với phạm trù rộng nhất, V.I. Lênin đã sáng tạo khi định nghĩa vật chất thông qua đối lập nhận thức luận trực tiếp với ý thức."
+    "explain": "Thay vì định nghĩa theo kiểu xếp vào một khái niệm rộng hơn (vốn bất khả thi với phạm trù rộng nhất), V.I. Lênin đã sáng tạo khi định nghĩa vật chất bằng cách đối lập trực tiếp nó với ý thức."
   },
   {
     "id": 418,
@@ -5851,7 +5851,7 @@ window.QUESTIONS = [
       "D. Cái riêng và cái chung tồn tại song song, độc lập và không phụ thuộc lẫn nhau."
     ],
     "correctIndex": 2,
-    "explain": "Chủ nghĩa duy vật biện chứng khẳng định cái chung và cái riêng đều tồn tại khách quan: cái chung chỉ tồn tại trong cái riêng, thông qua cái riêng để biểu hiện sự tồn tại của mình, còn cái riêng chỉ tồn tại trong mối liên hệ dẫn tới cái chung."
+    "explain": "Cái riêng và cái chung đều có thật và gắn bó chặt chẽ: cái chung chỉ tồn tại ngay trong từng cái riêng cụ thể, còn mỗi cái riêng luôn liên hệ và mang trong mình những nét chung."
   },
   {
     "id": 419,
@@ -5935,7 +5935,7 @@ window.QUESTIONS = [
       "D. Là tập hợp những thuộc tính ngẫu nhiên, không cơ bản của sự vật."
     ],
     "correctIndex": 2,
-    "explain": "Chất là phạm trù triết học chỉ tính quy định khách quan vốn có của sự vật, hiện tượng, là sự thống nhất hữu cơ của các thuộc tính cơ bản cấu thành sự vật và phân biệt nó với các sự vật khác."
+    "explain": "Chất là tổng hòa các thuộc tính cơ bản vốn có của sự vật, tạo nên bản sắc riêng giúp sự vật là chính nó và phân biệt rõ ràng với những sự vật khác."
   },
   {
     "id": 425,
@@ -5963,7 +5963,7 @@ window.QUESTIONS = [
       "D. Tư tưởng."
     ],
     "correctIndex": 1,
-    "explain": "Trong tác phẩm *Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán*, V.I. Lênin sử dụng thuật ngữ “cảm giác” cho cả ba vị trí nhằm khẳng định vật chất tồn tại độc lập với cảm giác nhưng con người có thể nhận thức được nó thông qua cảm giác."
+    "explain": "V.I. Lênin lặp lại từ “cảm giác” ở cả ba chỗ để khẳng định hai điều cốt lõi: vật chất tồn tại khách quan bên ngoài cảm giác, nhưng con người vẫn nhận biết được nó qua cảm giác."
   },
   {
     "id": 427,
@@ -6257,7 +6257,7 @@ window.QUESTIONS = [
       "D. Không đủ cơ sở triết học để kết luận rõ ràng."
     ],
     "correctIndex": 1,
-    "explain": "Cả chủ nghĩa duy vật nhất nguyên lẫn chủ nghĩa duy tâm nhất nguyên đều thừa nhận thế giới thống nhất; sự khác biệt căn bản nằm ở chỗ duy vật khẳng định thế giới thống nhất ở tính vật chất, còn duy tâm cho rằng nó thống nhất ở tính tinh thần."
+    "explain": "Cả duy vật lẫn duy tâm đều có thể khẳng định thế giới thống nhất. Điểm khác biệt thật sự là duy vật coi thế giới thống nhất ở vật chất, còn duy tâm lại quy về tinh thần hay ý thức."
   },
   {
     "id": 448,
@@ -6271,7 +6271,7 @@ window.QUESTIONS = [
       "D. Được thể hiện đầy đủ qua cả ba phương án A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "Tính thống nhất vật chất của thế giới bao hàm đồng thời ba phương diện: tính duy nhất của thế giới vật chất, sự liên hệ phổ biến theo quy luật khách quan giữa mọi bộ phận của thế giới, và tính vĩnh viễn, vô hạn, vô tận của nó."
+    "explain": "Tính thống nhất vật chất của thế giới gồm ba ý lớn: chỉ có một thế giới vật chất duy nhất, mọi bộ phận đều liên hệ theo quy luật khách quan, và thế giới ấy tồn tại vĩnh viễn, vô tận."
   },
   {
     "id": 449,
@@ -6313,7 +6313,7 @@ window.QUESTIONS = [
       "D. Là thuộc tính phổ biến có ở mọi dạng tổ chức vật chất."
     ],
     "correctIndex": 3,
-    "explain": "Mọi dạng vật chất đều có thuộc tính phản ánh — năng lực tái tạo những đặc điểm của hệ thống vật chất này ở hệ thống vật chất khác khi chúng tác động qua lại lẫn nhau, phát triển từ phản ánh vật lý, hóa học đến phản ánh sinh học và ý thức."
+    "explain": "Mọi dạng vật chất đều có khả năng phản ánh — tức ghi nhận và tái tạo dấu vết khi tác động qua lại với nhau, tiến hóa dần từ phản ánh vật lý, hóa học lên sinh học và cao nhất là ý thức."
   },
   {
     "id": 452,
@@ -6341,7 +6341,7 @@ window.QUESTIONS = [
       "D. Một thực thể tồn tại khách quan nhưng chỉ là sản phẩm trừu tượng không thể nhận thức được."
     ],
     "correctIndex": 2,
-    "explain": "Định nghĩa vật chất của V.I. Lênin giải quyết trọn vẹn cả hai mặt vấn đề cơ bản của triết học: vật chất là thực tại khách quan tồn tại độc lập với ý thức, đồng thời có thể tác động vào giác quan gây nên cảm giác nên con người nhận thức được nó."
+    "explain": "Định nghĩa của V.I. Lênin giải quyết gọn cả hai mặt vấn đề cơ bản của triết học: vật chất tồn tại khách quan độc lập với ý thức, và có thể tác động lên giác quan để con người nhận biết."
   },
   {
     "id": 454,
@@ -6509,7 +6509,7 @@ window.QUESTIONS = [
       "D. Cả hai phương án A và B đều sai."
     ],
     "correctIndex": 2,
-    "explain": "Tự thân vận động có nghĩa là nguyên nhân của mọi sự biến đổi nằm ngay trong sự tương tác, mâu thuẫn nội tại giữa các yếu tố của bản thân thế giới vật chất chứ không do lực lượng thần bí bên ngoài tạo ra."
+    "explain": "“Tự thân vận động” có nghĩa là nguồn gốc mọi biến đổi bắt nguồn từ chính sự tương tác và mâu thuẫn bên trong thế giới vật chất, hoàn toàn không cần lực lượng siêu nhiên nào tác động từ ngoài."
   },
   {
     "id": 466,
@@ -6537,7 +6537,7 @@ window.QUESTIONS = [
       "D. Cả ba phương án A, B và C đều không chính xác."
     ],
     "correctIndex": 0,
-    "explain": "Dù chọn các bản nguyên cụ thể khác nhau (nước, lửa, khí, ngũ hành, nguyên tử…), điểm chung của các nhà duy vật cổ đại là đều quy vật chất về những dạng vật thể cụ thể cảm tính hoặc thuộc tính riêng lẻ của chúng."
+    "explain": "Dù chọn bản nguyên khác nhau như nước, lửa, khí, ngũ hành hay nguyên tử, các nhà duy vật cổ đại đều có chung cách hiểu giản đơn là đồng nhất vật chất với một vài vật thể cụ thể cảm nhận được."
   },
   {
     "id": 468,
@@ -6593,7 +6593,7 @@ window.QUESTIONS = [
       "D. Tổng hợp cả ba quan điểm A, B và C."
     ],
     "correctIndex": 0,
-    "explain": "Phép biện chứng duy vật coi phát triển là khuynh hướng vận động tiến lên từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn thông qua việc giải quyết mâu thuẫn bên trong, diễn ra theo đường xoáy ốc với những bước quanh co."
+    "explain": "Phát triển là xu hướng vận động đi lên từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn nhờ giải quyết mâu thuẫn bên trong, diễn ra quanh co theo đường xoáy ốc chứ không thẳng tắp."
   },
   {
     "id": 472,
@@ -6733,7 +6733,7 @@ window.QUESTIONS = [
       "D. Các mối liên hệ luôn luôn tách biệt tuyệt đối về vai trò trong mọi hoàn cảnh."
     ],
     "correctIndex": 2,
-    "explain": "Do tính đa dạng, phong phú của các mối liên hệ (bên trong - bên ngoài, chủ yếu - thứ yếu, cơ bản - không cơ bản…), mỗi mối liên hệ có vai trò khác nhau và thay đổi tùy theo từng điều kiện lịch sử - cụ thể."
+    "explain": "Các mối liên hệ rất đa dạng (bên trong - bên ngoài, chủ yếu - thứ yếu), nên mỗi mối liên hệ đóng vai trò khác nhau và có thể thay đổi vị trí tùy theo từng hoàn cảnh cụ thể."
   },
   {
     "id": 482,
@@ -6775,7 +6775,7 @@ window.QUESTIONS = [
       "D. Thủ thuật ngụy biện."
     ],
     "correctIndex": 0,
-    "explain": "Tách rời sự vật khỏi tổng thể các mối liên hệ và chỉ tuyệt đối hóa một mặt riêng lẻ là đặc trưng điển hình của tư duy phiến diện, siêu hình, đối lập với nguyên tắc toàn diện của phép biện chứng."
+    "explain": "Tách rời sự vật khỏi các mối liên hệ xung quanh rồi chỉ nhìn vào một khía cạnh đơn lẻ là biểu hiện rõ của tư duy siêu hình, một chiều — hoàn toàn trái ngược với cách nhìn toàn diện."
   },
   {
     "id": 485,
@@ -6803,7 +6803,7 @@ window.QUESTIONS = [
       "D. Kết hợp đồng thời nguyên tắc toàn diện và lịch sử - cụ thể."
     ],
     "correctIndex": 2,
-    "explain": "Nguyên lý về mối liên hệ phổ biến khẳng định mọi sự vật, hiện tượng đều tồn tại trong sự ràng buộc, tác động qua lại lẫn nhau. Từ đó, phép biện chứng duy vật rút ra nguyên tắc phương pháp luận trực tiếp và cốt lõi là quan điểm toàn diện."
+    "explain": "Vì mọi sự vật đều gắn kết và tác động qua lại nhau, nguyên lý về mối liên hệ phổ biến đòi hỏi phải có cái nhìn toàn diện, xem xét nhiều mặt thay vì đánh giá tách rời một phía."
   },
   {
     "id": 487,
@@ -6901,7 +6901,7 @@ window.QUESTIONS = [
       "D. Tư tưởng bảo thủ, trì trệ."
     ],
     "correctIndex": 0,
-    "explain": "Quan điểm toàn diện yêu cầu xem xét sự vật trong tất cả các mặt, các mối liên hệ bản chất và không bản chất của nó, qua đó khắc phục lối nhận thức phiến diện chỉ thấy một khía cạnh tách rời."
+    "explain": "Quan điểm toàn diện yêu cầu xem xét đầy đủ các mặt và mối liên hệ quan trọng của sự vật, nhờ đó tránh được lối suy nghĩ phiến diện, chỉ thấy một góc nhỏ mà đánh giá sai bản chất."
   },
   {
     "id": 494,
@@ -7251,7 +7251,7 @@ window.QUESTIONS = [
       "D. Các loại hình nghệ thuật."
     ],
     "correctIndex": 1,
-    "explain": "Nhà nước là thiết chế đặc biệt có bộ máy cưỡng chế chuyên nghiệp (quân đội, cảnh sát, pháp luật, nhà tù), nên nắm giữ quyền lực mạnh nhất và tác động trực tiếp nhất trong kiến trúc thượng tầng."
+    "explain": "Nhà nước giữ quyền lực mạnh nhất và tác động trực tiếp nhất trong kiến trúc thượng tầng vì nắm giữ hệ thống pháp luật cùng bộ máy cưỡng chế chuyên nghiệp như quân đội, công an, tòa án."
   },
   {
     "id": 519,
@@ -7363,7 +7363,7 @@ window.QUESTIONS = [
       "D. Phương thức sản xuất."
     ],
     "correctIndex": 2,
-    "explain": "Lực lượng sản xuất, quan hệ sản xuất và phương thức sản xuất thuộc phạm vi cơ sở kinh tế - vật chất, còn nhà nước là thiết chế chính trị - pháp lý tiêu biểu thuộc kiến trúc thượng tầng."
+    "explain": "Lực lượng sản xuất, quan hệ sản xuất và phương thức sản xuất đều thuộc lĩnh vực kinh tế - vật chất. Chỉ có nhà nước là tổ chức chính trị - pháp lý thuộc kiến trúc thượng tầng."
   },
   {
     "id": 527,
@@ -7405,7 +7405,7 @@ window.QUESTIONS = [
       "D. Quy mô dân số và cơ cấu nguồn nhân lực xã hội."
     ],
     "correctIndex": 0,
-    "explain": "Kiến trúc thượng tầng bao gồm hệ thống hình thái ý thức xã hội (chính trị, pháp quyền, triết học, đạo đức, tôn giáo, nghệ thuật...), các thiết chế tương ứng (nhà nước, đảng phái, giáo hội...) và quan hệ nội tại giữa chúng."
+    "explain": "Kiến trúc thượng tầng gồm toàn bộ các quan điểm tư tưởng (chính trị, pháp luật, đạo đức, tôn giáo), các tổ chức tương ứng (nhà nước, đảng phái, giáo hội) và mối liên hệ qua lại giữa chúng."
   },
   {
     "id": 530,
@@ -7601,7 +7601,7 @@ window.QUESTIONS = [
       "D. Hai yếu tố có vai trò quyết định ngang bằng nhau trong mọi giai đoạn."
     ],
     "correctIndex": 0,
-    "explain": "Đây là quy luật cơ bản của chủ nghĩa duy vật lịch sử: cơ sở hạ tầng sinh ra và quyết định tính chất, sự biến đổi của kiến trúc thượng tầng, nhưng kiến trúc thượng tầng có tính độc lập tương đối và tác động trở lại theo hai chiều hướng thúc đẩy hoặc kìm hãm."
+    "explain": "Cơ sở hạ tầng (nền tảng kinh tế) quyết định kiến trúc thượng tầng (chính trị, pháp luật, tư tưởng), nhưng kiến trúc thượng tầng vẫn tác động ngược lại để thúc đẩy hoặc kìm hãm kinh tế."
   },
   {
     "id": 544,
@@ -7657,7 +7657,7 @@ window.QUESTIONS = [
       "D. Một mô hình kinh tế thiên lệch chỉ phát triển ngành công nghiệp nặng."
     ],
     "correctIndex": 1,
-    "explain": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu và thành phần kinh tế là mô hình tổng quát phản ánh sự vận dụng đúng đắn quy luật quan hệ sản xuất phù hợp với trình độ phát triển không đồng đều của lực lượng sản xuất ở Việt Nam."
+    "explain": "Kinh tế thị trường định hướng XHCN với nhiều thành phần kinh tế là cách vận dụng sáng tạo quy luật quan hệ sản xuất phải phù hợp với trình độ chưa đồng đều của lực lượng sản xuất ở Việt Nam."
   },
   {
     "id": 548,
@@ -7713,7 +7713,7 @@ window.QUESTIONS = [
       "D. Tất cả các yếu tố nêu trên."
     ],
     "correctIndex": 0,
-    "explain": "Nhu cầu con người không ngừng phát triển thúc đẩy sản xuất cải tiến công cụ và nâng cao năng suất, và khi nhu cầu cũ được thỏa mãn lại nảy sinh nhu cầu mới cao hơn; chính biện chứng giữa sản xuất và nhu cầu quyết định sự phát triển liên tục của lực lượng sản xuất."
+    "explain": "Nhu cầu con người không ngừng tăng thúc đẩy cải tiến công cụ và kỹ thuật sản xuất; sản xuất phát triển lại làm nảy sinh nhu cầu mới cao hơn, tạo động lực thúc đẩy lực lượng sản xuất đi lên."
   },
   {
     "id": 552,
@@ -7895,7 +7895,7 @@ window.QUESTIONS = [
       "D. Hoạt động phê phán xã hội của tầng lớp trí thức, khoa học."
     ],
     "correctIndex": 2,
-    "explain": "C. Mác và Ph. Ăngghen chỉ rõ mâu thuẫn đối kháng giữa giai cấp vô sản và giai cấp tư sản là trung tâm của thời đại tư bản chủ nghĩa, làm cho cuộc đấu tranh giữa hai giai cấp này trở thành đòn bẩy mạnh mẽ của cách mạng xã hội."
+    "explain": "Mâu thuẫn đối kháng giữa giai cấp vô sản và giai cấp tư sản là mâu thuẫn trung tâm của xã hội tư bản, khiến cuộc đấu tranh giữa họ trở thành đòn bẩy mạnh mẽ thúc đẩy cách mạng xã hội."
   },
   {
     "id": 565,
@@ -7923,7 +7923,7 @@ window.QUESTIONS = [
       "D. Tính tất yếu về chuẩn mực đạo đức."
     ],
     "correctIndex": 1,
-    "explain": "Đấu tranh giai cấp không bắt nguồn từ ý muốn chủ quan mà có tính tất yếu kinh tế, xuất phát trực tiếp từ mâu thuẫn giữa lực lượng sản xuất phát triển với quan hệ sản xuất lỗi thời và sự đối lập lợi ích kinh tế giữa các giai cấp."
+    "explain": "Đấu tranh giai cấp không do ý muốn chủ quan tạo ra mà bắt nguồn từ mâu thuẫn kinh tế khách quan giữa lực lượng sản xuất mới với quan hệ sản xuất cũ cùng sự xung đột lợi ích giữa các giai cấp."
   },
   {
     "id": 567,
@@ -8077,7 +8077,7 @@ window.QUESTIONS = [
       "D. Nền kinh tế phụ thuộc hoàn toàn vào nguồn vốn đầu tư nước ngoài."
     ],
     "correctIndex": 1,
-    "explain": "Kinh tế thị trường nhiều thành phần bên cạnh mặt tích cực thúc đẩy lực lượng sản xuất cũng tiềm ẩn mặt trái và khuynh hướng tư bản chủ nghĩa tự phát, đòi hỏi phải quản lý, định hướng và đấu tranh giữ vững mục tiêu xã hội chủ nghĩa."
+    "explain": "Kinh tế thị trường nhiều thành phần tuy thúc đẩy sản xuất nhưng cũng tiềm ẩn khuynh hướng tư bản tự phát, đòi hỏi phải quản lý tốt để giữ vững định hướng xã hội chủ nghĩa."
   },
   {
     "id": 578,
@@ -8119,7 +8119,7 @@ window.QUESTIONS = [
       "D. Tự lực giải quyết riêng rẽ vấn đề của từng nước mà không cần liên kết."
     ],
     "correctIndex": 0,
-    "explain": "Phát triển khẩu hiệu của C. Mác và Ph. Ăngghen trong thời đại đế quốc chủ nghĩa, V.I. Lênin nêu lời kêu gọi “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại!” nhằm liên kết hai dòng thác cách mạng chống chủ nghĩa tư bản - đế quốc."
+    "explain": "Trong thời đại đế quốc chủ nghĩa, V.I. Lênin nêu khẩu hiệu “Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại!” nhằm liên kết hai lực lượng cách mạng cùng chống tư bản và đế quốc."
   },
   {
     "id": 581,
@@ -8147,7 +8147,7 @@ window.QUESTIONS = [
       "D. Những tập đoàn bộ lạc riêng biệt trong xã hội cổ đại."
     ],
     "correctIndex": 2,
-    "explain": "Theo nghĩa rộng, dân tộc (nation) chỉ một cộng đồng người ổn định hợp thành nhân dân của một quốc gia có lãnh thổ, nền kinh tế, ngôn ngữ, văn hóa và nhà nước thống nhất. Cách hiểu này phân biệt với nghĩa hẹp vốn chỉ các tộc người (ethnies) cùng sinh sống trong một quốc gia đa tộc người."
+    "explain": "Theo nghĩa rộng, dân tộc (nation) chỉ nhân dân của cả một quốc gia có lãnh thổ, kinh tế, ngôn ngữ, văn hóa và nhà nước chung — khác với nghĩa hẹp chỉ từng tộc người trong một nước."
   },
   {
     "id": 583,
@@ -8161,7 +8161,7 @@ window.QUESTIONS = [
       "D. Sự khác nhau về tín ngưỡng và niềm tin tôn giáo."
     ],
     "correctIndex": 2,
-    "explain": "Chủ nghĩa Mác - Lênin khẳng định áp bức giai cấp là nguồn gốc trực tiếp và sâu xa của áp bức dân tộc. Vì vậy, muốn xóa bỏ triệt để tình trạng dân tộc này áp bức dân tộc khác thì trước hết phải thủ tiêu chế độ người bóc lột người."
+    "explain": "Áp bức dân tộc bắt nguồn sâu xa từ chế độ áp bức, bóc lột giai cấp. Vì vậy, muốn xóa bỏ tận gốc cảnh dân tộc này thống trị dân tộc khác thì trước hết phải xóa bỏ chế độ người bóc lột người."
   },
   {
     "id": 584,
@@ -8175,7 +8175,7 @@ window.QUESTIONS = [
       "D. Cộng đồng cư dân rời rạc, thiếu mối liên kết kinh tế thống nhất."
     ],
     "correctIndex": 1,
-    "explain": "Dân tộc được hình thành và tồn tại bền vững trên cơ sở một lãnh thổ thống nhất, tạo nên không gian sinh tồn và chủ quyền chung. Bên cạnh lãnh thổ, dân tộc còn đặc trưng bởi sự thống nhất về kinh tế, ngôn ngữ, văn hóa và nhà nước."
+    "explain": "Một cộng đồng dân tộc luôn gắn bó bền vững trên một vùng lãnh thổ thống nhất tạo nên chủ quyền chung, bên cạnh sự thống nhất về đời sống kinh tế, ngôn ngữ, văn hóa và nhà nước."
   },
   {
     "id": 585,
@@ -8189,7 +8189,7 @@ window.QUESTIONS = [
       "D. Sự tập hợp ngẫu nhiên của các thị tộc khác biệt về huyết thống."
     ],
     "correctIndex": 2,
-    "explain": "Ph. Ăngghen chỉ ra rằng bộ lạc là bước phát triển cao hơn của xã hội nguyên thủy, hình thành từ sự liên kết giữa nhiều thị tộc cùng huyết thống (hoặc có quan hệ hôn nhân gắn bó lâu dài). Bộ lạc có tên gọi riêng, lãnh thổ cư trú tương đối ổn định và ngôn ngữ chung."
+    "explain": "Bộ lạc là bước phát triển cao hơn trong xã hội nguyên thủy, hình thành khi nhiều thị tộc có cùng nguồn gốc huyết thống hoặc quan hệ hôn nhân gắn bó liên kết lại trên một địa bàn chung."
   },
   {
     "id": 586,
@@ -8217,7 +8217,7 @@ window.QUESTIONS = [
       "D. Một cánh rừng rộng lớn và hoang sơ."
     ],
     "correctIndex": 1,
-    "explain": "Văn hóa kết tinh toàn bộ giá trị vật chất, tinh thần và tâm lý truyền thống giúp nhận diện và phân biệt dân tộc này với dân tộc khác. Bởi vậy, văn hóa được xem như bộ gen hay căn cước quy định bản sắc bền vững của mỗi dân tộc."
+    "explain": "Văn hóa kết tinh các giá trị vật chất, tinh thần và truyền thống giúp nhận diện từng dân tộc, nên được ví như “bộ gen” hay tấm căn cước tạo nên bản sắc riêng không thể nhầm lẫn."
   },
   {
     "id": 588,
@@ -8231,7 +8231,7 @@ window.QUESTIONS = [
       "D. Yếu tố phong tục và văn hóa."
     ],
     "correctIndex": 1,
-    "explain": "Nếu thị tộc và bộ lạc gắn kết chủ yếu dựa trên quan hệ huyết thống thì sự phát triển của lực lượng sản xuất và trao đổi hàng hóa đã làm yếu tố kinh tế ngày càng giữ vai trò chi phối. Đến giai đoạn dân tộc, sự thống nhất về đời sống kinh tế trở thành sợi dây liên kết bền chặt nhất."
+    "explain": "Nếu thị tộc và bộ lạc gắn kết chủ yếu bằng quan hệ huyết thống, thì khi sản xuất và giao thương phát triển, sự thống nhất về kinh tế trở thành sợi dây gắn bó bền chặt nhất của dân tộc."
   },
   {
     "id": 589,
@@ -8245,7 +8245,7 @@ window.QUESTIONS = [
       "D. Chương trình liên kết và hợp tác về quốc phòng."
     ],
     "correctIndex": 1,
-    "explain": "Trong bối cảnh hội nhập quốc tế, giữ vững chủ quyền kinh tế quốc gia là điều kiện cốt lõi để bảo đảm độc lập chính trị và phát triển bền vững. Các quốc gia đều chú trọng bảo vệ lợi ích kinh tế dân tộc trước nguy cơ phụ thuộc từ bên ngoài."
+    "explain": "Khi hội nhập quốc tế ngày càng sâu rộng, bảo vệ quyền tự chủ và chủ quyền kinh tế là điều kiện sống còn để mỗi quốc gia giữ vững độc lập chính trị, tránh rơi vào lệ thuộc bên ngoài."
   },
   {
     "id": 590,
@@ -8259,7 +8259,7 @@ window.QUESTIONS = [
       "D. Chỉ là những biến động mang tính cục bộ ở từng địa phương."
     ],
     "correctIndex": 1,
-    "explain": "Theo V.I. Lênin và Hồ Chí Minh, trong thời đại đế quốc chủ nghĩa, cách mạng giải phóng dân tộc ở các nước thuộc địa trở thành một bộ phận khăng khít của cách mạng vô sản thế giới. Nó góp phần trực tiếp làm suy yếu chủ nghĩa đế quốc và thúc đẩy thắng lợi của sự nghiệp giải phóng giai cấp."
+    "explain": "Trong thời đại đế quốc chủ nghĩa, cách mạng giải phóng dân tộc ở thuộc địa gắn chặt với cách mạng vô sản thế giới, góp phần trực tiếp đánh đổ và làm suy yếu chủ nghĩa đế quốc."
   },
   {
     "id": 591,
@@ -8273,7 +8273,7 @@ window.QUESTIONS = [
       "D. Diễn ra ở giai đoạn lịch sử muộn hơn đáng kể so với các quốc gia phương Tây."
     ],
     "correctIndex": 1,
-    "explain": "Khác với nhiều nước phương Tây vốn hình thành dân tộc gắn với sự phát triển của chủ nghĩa tư bản, dân tộc Việt Nam ra đời rất sớm từ yêu cầu liên kết cộng đồng để làm thủy lợi, phát triển nông nghiệp và chống giặc ngoại xâm. Chính điều kiện lịch sử này đã hun đúc tinh thần đoàn kết và lòng yêu nước nồng nàn."
+    "explain": "Khác với phương Tây gắn liền với chủ nghĩa tư bản, dân tộc Việt Nam hình thành từ rất sớm nhờ nhu cầu chung sức trị thủy, làm nông nghiệp và đoàn kết chống giặc ngoại xâm."
   },
   {
     "id": 592,
@@ -8287,7 +8287,7 @@ window.QUESTIONS = [
       "D. Ưu tiên xây dựng một lực lượng quân đội chính quy hiện đại."
     ],
     "correctIndex": 1,
-    "explain": "Hồ Chí Minh khẳng định muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản. Sự lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản và định hướng xã hội chủ nghĩa là điều kiện tiên quyết để giải phóng dân tộc gắn liền với giải phóng con người."
+    "explain": "Hồ Chí Minh khẳng định muốn cứu nước và giải phóng dân tộc phải đi theo con đường cách mạng vô sản, dưới sự lãnh đạo của Đảng của giai cấp công nhân và hướng lên chủ nghĩa xã hội."
   },
   {
     "id": 593,
@@ -8301,7 +8301,7 @@ window.QUESTIONS = [
       "D. Luôn duy trì nguyên vẹn quy mô ban đầu mà không hề biến đổi."
     ],
     "correctIndex": 2,
-    "explain": "Do tác động của tăng trưởng dân số, điều kiện sinh tồn và giao lưu giữa các cộng đồng, bộ lạc không tồn tại bất biến. Một bộ lạc lớn có thể chia tách thành các bộ lạc mới, đồng thời nhiều bộ lạc gần gũi cũng có thể liên minh, hợp nhất thành liên minh bộ lạc."
+    "explain": "Do dân số tăng, điều kiện sống thay đổi và nhu cầu giao lưu, một bộ lạc lớn có thể tách ra thành nhiều bộ lạc mới, hoặc nhiều bộ lạc gần gũi có thể liên minh, hợp nhất lại với nhau."
   },
   {
     "id": 594,
@@ -8315,7 +8315,7 @@ window.QUESTIONS = [
       "D. Việc chia sẻ những giá trị và tập quán văn hóa chung."
     ],
     "correctIndex": 2,
-    "explain": "Cả tộc người và quốc gia - dân tộc đều có thể sở hữu ngôn ngữ, văn hóa hay địa bàn cư trú riêng, nhưng chỉ dân tộc - quốc gia mới có một nhà nước độc lập và hệ thống pháp luật thống nhất quản lý toàn xã hội. Đây là dấu hiệu chính trị - pháp lý căn bản để phân biệt hai nghĩa của khái niệm dân tộc."
+    "explain": "Cả tộc người lẫn quốc gia - dân tộc đều có thể có ngôn ngữ hay văn hóa riêng, nhưng chỉ dân tộc - quốc gia mới có một nhà nước độc lập và hệ thống pháp luật thống nhất quản lý toàn xã hội."
   },
   {
     "id": 595,
@@ -8343,7 +8343,7 @@ window.QUESTIONS = [
       "D. Một liên minh hay định chế quốc tế bên ngoài."
     ],
     "correctIndex": 1,
-    "explain": "Theo chủ nghĩa duy vật lịch sử, trong xã hội có giai cấp, dân tộc không tách rời kết cấu giai cấp mà luôn do giai cấp thống trị hoặc giai cấp đại diện cho phương thức sản xuất tiên tiến của thời đại làm đại diện. Giai cấp đó chi phối xu hướng chính trị, kinh tế và bản chất của dân tộc."
+    "explain": "Trong xã hội có giai cấp, dân tộc luôn gắn với kết cấu giai cấp và thường do giai cấp đứng ở vị trí trung tâm, đại diện cho phương thức sản xuất tiến bộ nhất thời đại đó làm đại diện."
   },
   {
     "id": 597,
@@ -8357,7 +8357,7 @@ window.QUESTIONS = [
       "D. Sự giống nhau về nghề nghiệp mưu sinh."
     ],
     "correctIndex": 1,
-    "explain": "Ngôn ngữ chung là một trong những đặc trưng cơ bản của dân tộc, giúp duy trì giao tiếp thường xuyên về kinh tế, xã hội và lưu truyền bản sắc văn hóa qua các thế hệ. Trong khi đó, huyết thống, tôn giáo hay nghề nghiệp không phải là điều kiện bắt buộc thống nhất của một dân tộc."
+    "explain": "Ngôn ngữ giao tiếp chung là đặc trưng cơ bản giúp các thành viên dân tộc gắn kết kinh tế, xã hội và truyền nối văn hóa. Huyết thống, tôn giáo hay nghề nghiệp không bắt buộc phải đồng nhất."
   },
   {
     "id": 598,
@@ -8371,7 +8371,7 @@ window.QUESTIONS = [
       "D. Bộ tộc chưa hình thành danh xưng hay tên gọi riêng biệt."
     ],
     "correctIndex": 1,
-    "explain": "Thị tộc và bộ lạc được tổ chức trên nền tảng quan hệ huyết thống trong xã hội nguyên thủy. Ngược lại, bộ tộc ra đời khi xã hội có giai cấp, phá vỡ tính khép kín của dòng máu để liên kết dân cư chủ yếu theo lãnh thổ và quan hệ kinh tế."
+    "explain": "Thị tộc và bộ lạc trong xã hội nguyên thủy gắn kết với nhau chủ yếu theo dòng máu huyết thống. Đến bộ tộc trong xã hội có giai cấp, dân cư bắt đầu liên kết chủ yếu theo lãnh thổ và kinh tế."
   },
   {
     "id": 599,
@@ -8385,7 +8385,7 @@ window.QUESTIONS = [
       "D. Loại trừ mọi giá trị văn hóa truyền thống để tiếp thu văn hóa ngoại lai."
     ],
     "correctIndex": 1,
-    "explain": "Hội nhập quốc tế mở ra cơ hội giao lưu, tiếp thu tinh hoa văn hóa nhân loại nhưng cũng đặt ra nguy cơ xói mòn bản sắc. Vì vậy, mỗi dân tộc phải biết hòa nhập mà không hòa tan, vừa bảo vệ vừa phát triển sáng tạo nền văn hóa truyền thống của mình."
+    "explain": "Hội nhập quốc tế giúp tiếp thu tinh hoa nhân loại nhưng cũng dễ làm phai nhạt truyền thống, vì thế mỗi dân tộc cần “hòa nhập mà không hòa tan”, chủ động gìn giữ và phát huy bản sắc mình."
   },
   {
     "id": 600,
@@ -8399,7 +8399,7 @@ window.QUESTIONS = [
       "D. Các mối liên hệ cộng đồng đã đạt tới trình độ phát triển cao và chặt chẽ."
     ],
     "correctIndex": 3,
-    "explain": "Bộ tộc đã có tên gọi riêng, lãnh thổ ổn định và ngôn ngữ chung, song do trình độ kinh tế tự cung tự cấp còn phổ biến trong xã hội chiếm hữu nô lệ và phong kiến nên mối liên hệ cộng đồng vẫn lỏng lẻo. Chỉ đến hình thức dân tộc, các mối liên hệ kinh tế và xã hội mới đạt mức phát triển cao."
+    "explain": "Bộ tộc đã có lãnh thổ và ngôn ngữ chung, nhưng do kinh tế tự cung tự cấp nên liên kết vẫn còn lỏng lẻo. Phải đến hình thức dân tộc thì các mối liên hệ cộng đồng mới phát triển chặt chẽ."
   },
   {
     "id": 601,
@@ -8413,7 +8413,7 @@ window.QUESTIONS = [
       "D. Sự kết hợp nội bộ của những bộ lạc có chung huyết thống."
     ],
     "correctIndex": 1,
-    "explain": "Bộ tộc hình thành cùng với sự tan rã của chế độ công xã nguyên thủy và sự ra đời của chế độ chiếm hữu nô lệ cũng như phong kiến. Đây là hình thức cộng đồng người đầu tiên gắn liền với xã hội có phân chia giai cấp và có nhà nước."
+    "explain": "Bộ tộc xuất hiện khi chế độ công xã nguyên thủy tan rã và xã hội chuyển sang thời kỳ chiếm hữu nô lệ, phong kiến. Đây là cộng đồng người đầu tiên gắn với sự phân chia giai cấp và nhà nước."
   },
   {
     "id": 602,
@@ -8427,7 +8427,7 @@ window.QUESTIONS = [
       "D. Xã hội phong kiến cát cứ và phân quyền triệt để."
     ],
     "correctIndex": 2,
-    "explain": "Dân tộc là sản phẩm của một giai đoạn phát triển cao trong lịch sử loài người, không thể tách rời cơ cấu giai cấp, nhà nước và các thiết chế chính trị - pháp lý. Các thiết chế này giữ vai trò tổ chức, quản lý lãnh thổ và điều tiết đời sống chung của cả cộng đồng dân tộc."
+    "explain": "Dân tộc ra đời ở trình độ phát triển cao của lịch sử, luôn gắn liền với cơ cấu giai cấp, nhà nước và các tổ chức chính trị - pháp lý đảm nhiệm việc quản lý lãnh thổ và đời sống chung."
   },
   {
     "id": 603,
@@ -8441,7 +8441,7 @@ window.QUESTIONS = [
       "D. Hoàn cảnh địa lý và các điều kiện tự nhiên thuần túy."
     ],
     "correctIndex": 2,
-    "explain": "Trong Lời tựa cuốn Góp phần phê phán khoa kinh tế chính trị, C. Mác khẳng định: 'Phương thức sản xuất đời sống vật chất quyết định các quá trình sinh hoạt xã hội, chính trị và tinh thần nói chung'. Đây là luận điểm cốt lõi của chủ nghĩa duy vật lịch sử về vai trò quyết định của sản xuất vật chất."
+    "explain": "C. Mác khẳng định phương thức sản xuất ra đời sống vật chất quyết định các quá trình sinh hoạt xã hội, chính trị và tinh thần nói chung — đây là nền tảng của chủ nghĩa duy vật lịch sử."
   },
   {
     "id": 604,
@@ -8455,7 +8455,7 @@ window.QUESTIONS = [
       "D. Cơ chế bảo toàn và giữ vững trạng thái cân bằng của chế độ hiện hành."
     ],
     "correctIndex": 1,
-    "explain": "Cách mạng xã hội theo nghĩa rộng là sự thay đổi căn bản về chất toàn bộ các lĩnh vực của đời sống xã hội, đưa xã hội chuyển từ hình thái kinh tế - xã hội lỗi thời lên hình thái mới tiến bộ hơn. Theo nghĩa hẹp, nó là đỉnh cao của đấu tranh giai cấp nhằm lật đổ chính quyền cũ và thiết lập chính quyền mới."
+    "explain": "Theo nghĩa rộng, cách mạng xã hội là bước chuyển đổi căn bản về chất của toàn bộ đời sống xã hội, thay thế một chế độ kinh tế - xã hội đã lỗi thời bằng một chế độ mới tiến bộ hơn."
   },
   {
     "id": 605,
@@ -8469,7 +8469,7 @@ window.QUESTIONS = [
       "D. Là lực lượng tích lũy được nhiều kinh nghiệm đấu tranh lâu đời nhất."
     ],
     "correctIndex": 1,
-    "explain": "Vai trò lãnh đạo cách mạng không do số lượng quyết định mà thuộc về giai cấp đại diện cho lực lượng sản xuất và phương thức sản xuất tiến bộ nhất của thời đại. Nhờ có hệ tư tưởng khoa học hoặc tiến bộ, giai cấp này đủ khả năng đề ra đường lối và tập hợp quần chúng thực hiện mục tiêu cách mạng."
+    "explain": "Giai cấp lãnh đạo cách mạng không nhất thiết đông nhất, mà phải là giai cấp đại diện cho phương thức sản xuất mới, có tư tưởng tiến bộ để đề ra đường lối và quy tụ quần chúng."
   },
   {
     "id": 606,
@@ -8483,7 +8483,7 @@ window.QUESTIONS = [
       "D. Sự xuất hiện của các đợt phân công lao động xã hội lớn."
     ],
     "correctIndex": 2,
-    "explain": "Ph. Ăngghen coi sự thay thế hình thái kinh tế - xã hội cộng sản nguyên thủy bằng hình thái chiếm hữu nô lệ là một cuộc cách mạng thực sự về chất trong lịch sử loài người. Bước chuyển này làm thay đổi căn bản cơ cấu kinh tế, quan hệ sở hữu và tổ chức xã hội."
+    "explain": "Ph. Ăngghen coi bước chuyển từ chế độ cộng sản nguyên thủy sang chiếm hữu nô lệ là một cuộc cách mạng xã hội thực sự, bởi nó thay đổi tận gốc cơ cấu kinh tế, sở hữu và tổ chức xã hội."
   },
   {
     "id": 607,
@@ -8497,7 +8497,7 @@ window.QUESTIONS = [
       "D. Công tác huấn luyện và chuẩn bị chu đáo về lực lượng vũ trang."
     ],
     "correctIndex": 1,
-    "explain": "Điều kiện khách quan là những nhân tố kinh tế, chính trị, xã hội tồn tại độc lập với ý muốn chủ quan của lực lượng cách mạng, trực tiếp tạo nên tình thế cách mạng. Khi điều kiện khách quan chín muồi, cách mạng xã hội mới có tiền đề thực tế để bùng nổ."
+    "explain": "Điều kiện khách quan là những yếu tố kinh tế, chính trị, xã hội có sẵn ngoài ý muốn chủ quan của con người, trực tiếp tạo ra tình thế cách mạng làm tiền đề thực tế để cách mạng nổ ra."
   },
   {
     "id": 608,
@@ -8511,7 +8511,7 @@ window.QUESTIONS = [
       "D. Chủ trương nhân nhượng từng bước trước sức ép của chính quyền cũ."
     ],
     "correctIndex": 1,
-    "explain": "Phương pháp cách mạng bạo lực là hình thức phổ biến trong lịch sử khi giai cấp thống trị dùng bộ máy nhà nước và quân đội để đàn áp phong trào quần chúng. Khi đó, lực lượng cách mạng buộc phải sử dụng bạo lực cách mạng (kết hợp đấu tranh chính trị và vũ trang) để đập tan chính quyền lỗi thời."
+    "explain": "Khi giai cấp thống trị dùng nhà nước và quân đội để đàn áp, quần chúng buộc phải dùng bạo lực cách mạng (kết hợp đấu tranh chính trị và vũ trang) để đánh đổ chính quyền lỗi thời."
   },
   {
     "id": 609,
@@ -8525,7 +8525,7 @@ window.QUESTIONS = [
       "D. Chỉ cần nhận được sự hậu thuẫn ngoại giao từ các quốc gia xã hội chủ nghĩa."
     ],
     "correctIndex": 1,
-    "explain": "Phương pháp hòa bình là khả năng quý giá nhưng rất hiếm gặp trong lịch sử vì giai cấp thống trị hiếm khi tự nguyện từ bỏ quyền lực. Nó chỉ có thể trở thành hiện thực khi lực lượng cách mạng lớn mạnh vượt trội, khiến kẻ thù không còn đủ sức mạnh hay ý chí dùng bạo lực đàn áp."
+    "explain": "Giành chính quyền bằng con đường hòa bình rất hiếm gặp, chỉ xảy ra khi lực lượng cách mạng áp đảo hoàn toàn khiến giai cấp thống trị không còn đủ sức mạnh hay ý chí để dùng bạo lực đàn áp."
   },
   {
     "id": 610,
@@ -8539,7 +8539,7 @@ window.QUESTIONS = [
       "D. Chỉ cần phong trào đấu tranh tự phát của quần chúng có biểu hiện tăng mạnh."
     ],
     "correctIndex": 0,
-    "explain": "V.I. Lênin chỉ rõ ba dấu hiệu khách quan đồng thời của tình thế cách mạng: giai cấp thống trị không thể thống trị như cũ nữa; nỗi cùng khổ của giai cấp bị áp bức trở nên gay gắt hơn bình thường; và do đó tính tích cực của quần chúng tăng lên đáng kể, lôi cuốn họ vào hành động lịch sử độc lập."
+    "explain": "V.I. Lênin chỉ ra ba dấu hiệu của tình thế cách mạng: kẻ thống trị khủng hoảng không thể cai trị như cũ, dân chúng thêm cùng cực và phong trào đấu tranh của quần chúng bùng lên mạnh mẽ."
   },
   {
     "id": 611,
@@ -8553,7 +8553,7 @@ window.QUESTIONS = [
       "D. Sự sao chép cơ học, thụ động những biến đổi của tồn tại xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Ý thức xã hội là phương diện tinh thần của đời sống xã hội, bao gồm tâm lý xã hội và hệ tư tưởng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội ở từng giai đoạn lịch sử nhất định. Đó là sự tự ý thức của xã hội về chính sự tồn tại và thực tiễn của mình."
+    "explain": "Ý thức xã hội là toàn bộ đời sống tinh thần của xã hội (gồm tâm lý xã hội và các hệ tư tưởng), nảy sinh từ đời sống vật chất và phản ánh cách xã hội tự nhận thức về chính mình."
   },
   {
     "id": 612,
@@ -8567,7 +8567,7 @@ window.QUESTIONS = [
       "D. Chỉ bao gồm tầng lớp trí thức và những người có trình độ học vấn cao."
     ],
     "correctIndex": 2,
-    "explain": "Lực lượng cách mạng xã hội được xác định dựa trên lợi ích căn bản gắn bó với sự thay đổi chế độ xã hội cũ. Tùy theo tính chất và nhiệm vụ của từng cuộc cách mạng mà thành phần giai cấp, tầng lớp tham gia có thể mở rộng hay thu hẹp khác nhau."
+    "explain": "Lực lượng cách mạng gồm mọi giai cấp, tầng lớp có lợi ích gắn chặt với việc xóa bỏ chế độ cũ và trực tiếp tham gia đấu tranh; quy mô rộng hay hẹp tùy thuộc vào nhiệm vụ từng cuộc cách mạng."
   },
   {
     "id": 613,
@@ -8581,7 +8581,7 @@ window.QUESTIONS = [
       "D. Sự viện trợ vật chất và ngoại giao từ các nước xã hội chủ nghĩa."
     ],
     "correctIndex": 1,
-    "explain": "Tình thế cách mạng là điều kiện khách quan, nhưng cách mạng chỉ có thể nổ ra và giành thắng lợi khi có nhân tố chủ quan chín muồi. Đó là sự giác ngộ chính trị, quyết tâm đấu tranh, năng lực lãnh đạo và trình độ tổ chức tập hợp lực lượng của giai cấp tiên phong cùng chính đảng của nó."
+    "explain": "Điều kiện khách quan mới chỉ tạo tình thế, còn cách mạng chỉ thắng lợi khi nhân tố chủ quan chín muồi: quần chúng có giác ngộ, ý chí đấu tranh và giai cấp lãnh đạo có đường lối, tổ chức vững."
   },
   {
     "id": 614,
@@ -8595,7 +8595,7 @@ window.QUESTIONS = [
       "D. Dung hòa mâu thuẫn lợi ích giữa giai cấp thống trị và giai cấp bị trị."
     ],
     "correctIndex": 1,
-    "explain": "Vấn đề chính quyền nhà nước là vấn đề cơ bản của mọi cuộc cách mạng xã hội. Chỉ khi lật đổ được chính quyền của giai cấp bảo thủ và nắm lấy chính quyền vào tay giai cấp tiến bộ, cách mạng mới có công cụ để cải tạo xã hội cũ và xây dựng chế độ mới."
+    "explain": "Giành chính quyền nhà nước là vấn đề cốt lõi của mọi cuộc cách mạng xã hội. Chỉ khi nắm được chính quyền trong tay, giai cấp tiến bộ mới có công cụ cải tạo xã hội cũ và xây dựng chế độ mới."
   },
   {
     "id": 615,
@@ -8609,7 +8609,7 @@ window.QUESTIONS = [
       "D. Hai quá trình này vận động biệt lập và không có sự liên hệ qua lại."
     ],
     "correctIndex": 1,
-    "explain": "Tiến hóa xã hội là sự phát triển dần dần về lượng hoặc cải biến cục bộ trong khuôn khổ một hình thái kinh tế - xã hội nhất định. Ngược lại, cách mạng xã hội là bước nhảy đột biến làm thay đổi căn bản về chất toàn bộ chế độ xã hội."
+    "explain": "Tiến hóa xã hội là sự thay đổi dần dần về lượng ngay trong khuôn khổ chế độ hiện tại, còn cách mạng xã hội là bước nhảy vọt làm thay đổi tận gốc bản chất của cả chế độ xã hội."
   },
   {
     "id": 616,
@@ -8623,7 +8623,7 @@ window.QUESTIONS = [
       "D. Đảo chính thuần túy là hoạt động quân sự tách rời khỏi lĩnh vực chính trị."
     ],
     "correctIndex": 1,
-    "explain": "Đảo chính thường do một nhóm chính trị hay quân sự tiến hành nhằm thay đổi cá nhân hoặc phe phái nắm giữ bộ máy nhà nước mà vẫn duy trì nguyên vẹn bản chất giai cấp của chế độ cũ. Trái lại, cách mạng xã hội là sự nghiệp của quần chúng nhằm thay thế chế độ xã hội lỗi thời bằng chế độ tiến bộ hơn."
+    "explain": "Đảo chính chỉ do một nhóm người thực hiện để đổi phe cầm quyền mà giữ nguyên chế độ cũ, còn cách mạng xã hội do quần chúng tiến hành nhằm thay thế hẳn bằng một chế độ mới tiến bộ hơn."
   },
   {
     "id": 617,
@@ -8637,7 +8637,7 @@ window.QUESTIONS = [
       "D. Mối quan hệ tác động thuần túy về mặt sinh học giữa người và tự nhiên."
     ],
     "correctIndex": 1,
-    "explain": "Tồn tại xã hội là phạm trù chỉ toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội, bao gồm các yếu tố cơ bản: phương thức sản xuất vật chất, điều kiện tự nhiên - hoàn cảnh địa lý và dân số, mật độ dân cư. Trong đó, phương thức sản xuất vật chất là yếu tố giữ vai trò quyết định nhất."
+    "explain": "Tồn tại xã hội là toàn bộ đời sống vật chất và điều kiện sinh hoạt vật chất của xã hội, gồm phương thức sản xuất (quan trọng nhất), điều kiện tự nhiên - địa lý và dân số, mật độ dân cư."
   },
   {
     "id": 618,
@@ -8651,7 +8651,7 @@ window.QUESTIONS = [
       "D. Tiến hóa xã hội chỉ có thể xuất hiện sau khi cách mạng xã hội đã kết thúc hoàn toàn."
     ],
     "correctIndex": 1,
-    "explain": "Tiến hóa xã hội và cách mạng xã hội là hai hình thức vận động gắn bó hữu cơ của lịch sử, tương ứng với quy luật lượng - chất. Tiến hóa tích lũy dần những tiền đề vật chất và tinh thần để dẫn tới bước nhảy cách mạng, và thắng lợi của cách mạng lại tạo không gian mới cho sự tiến hóa tiếp theo."
+    "explain": "Tiến hóa xã hội và cách mạng xã hội gắn bó chặt chẽ theo quy luật lượng - chất: tiến hóa tích lũy dần tiền đề cho bước nhảy cách mạng, và cách mạng thắng lợi lại mở đường cho tiến hóa cao hơn."
   },
   {
     "id": 619,
@@ -8665,7 +8665,7 @@ window.QUESTIONS = [
       "D. Hoàn toàn không đóng góp bất kỳ giá trị nào cho sự tiến bộ xã hội."
     ],
     "correctIndex": 1,
-    "explain": "Cải cách xã hội là những thay đổi có tính chất bộ phận, từng phần trong các lĩnh vực riêng biệt mà không làm thay đổi căn bản bản chất giai cấp của chế độ xã hội đang tồn tại. Dù vậy, những cải cách tiến bộ vẫn góp phần thúc đẩy phát triển xã hội và tạo điều kiện thuận lợi cho phong trào quần chúng."
+    "explain": "Cải cách xã hội chỉ điều chỉnh từng phần trong các lĩnh vực riêng lẻ mà không thay đổi bản chất giai cấp của chế độ hiện tại, nhưng cải cách tiến bộ vẫn giúp thúc đẩy phát triển xã hội."
   },
   {
     "id": 620,
@@ -8679,7 +8679,7 @@ window.QUESTIONS = [
       "D. Hoạt động cảm giác trực tiếp."
     ],
     "correctIndex": 1,
-    "explain": "Tồn tại xã hội và ý thức xã hội là cặp phạm trù trung tâm của chủ nghĩa duy vật lịch sử, cụ thể hóa mối quan hệ giữa vật chất và ý thức trong lĩnh vực xã hội. Chúng phản ánh hai mặt vật chất và tinh thần cơ bản của đời sống xã hội."
+    "explain": "Tồn tại xã hội và ý thức xã hội là cặp khái niệm trung tâm của chủ nghĩa duy vật lịch sử, phản ánh hai mặt vật chất và tinh thần cơ bản của đời sống xã hội trong mối quan hệ gắn bó với nhau."
   },
   {
     "id": 621,
@@ -8693,7 +8693,7 @@ window.QUESTIONS = [
       "D. Tình huống xuất hiện sự can thiệp chính trị hay quân sự từ bên ngoài."
     ],
     "correctIndex": 1,
-    "explain": "Tình thế cách mạng hình thành khi mâu thuẫn cơ bản giữa lực lượng sản xuất và quan hệ sản xuất trở nên hết sức gay gắt, khiến khủng hoảng chính trị - xã hội lan rộng và cuộc đấu tranh giai cấp đạt đến cao trào. Đây là điều kiện khách quan cần thiết để cách mạng xã hội có thể bùng nổ."
+    "explain": "Tình thế cách mạng xuất hiện khi mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất trở nên cực kỳ gay gắt, dẫn tới khủng hoảng xã hội sâu rộng và đẩy đấu tranh giai cấp lên cao trào."
   },
   {
     "id": 622,
@@ -8707,7 +8707,7 @@ window.QUESTIONS = [
       "D. Tiến hành can thiệp vũ trang trực diện vào nội bộ đất nước."
     ],
     "correctIndex": 1,
-    "explain": "Trong bối cảnh hòa bình và hội nhập hiện nay, các thế lực thù địch tập trung triển khai chiến lược 'diễn biến hòa bình' kết hợp bạo loạn lật đổ nhằm tác động từ bên trong về tư tưởng, chính trị, văn hóa và kinh tế để làm suy yếu vai trò lãnh đạo của Đảng và chế độ xã hội chủ nghĩa ở Việt Nam."
+    "explain": "Trong bối cảnh hòa bình và hội nhập, các thế lực thù địch chủ yếu dùng chiến lược “diễn biến hòa bình” tác động từ bên trong về tư tưởng, văn hóa, kinh tế nhằm làm suy yếu chế độ ở Việt Nam."
   },
   {
     "id": 623,
@@ -8721,7 +8721,7 @@ window.QUESTIONS = [
       "D. Thời khắc giai cấp cầm quyền bộc lộ dấu hiệu suy yếu đơn lẻ về mặt quản trị."
     ],
     "correctIndex": 1,
-    "explain": "Thời cơ cách mạng là sự hội tụ ở mức độ cao nhất giữa tình thế cách mạng (khách quan) và sự sẵn sàng, trưởng thành của lực lượng cùng chính đảng lãnh đạo (chủ quan). Nhận diện đúng và chớp kịp thời cơ có ý nghĩa quyết định đối với thành bại của cuộc cách mạng."
+    "explain": "Thời cơ cách mạng là thời điểm vàng khi cả tình thế khách quan lẫn sự chuẩn bị chủ quan của lực lượng lãnh đạo và quần chúng đều chín muồi, quyết định trực tiếp đến thắng lợi của cách mạng."
   },
   {
     "id": 624,
@@ -8735,7 +8735,7 @@ window.QUESTIONS = [
       "D. Mức độ hỗ trợ về ngoại giao và vật chất từ các lực lượng bên ngoài."
     ],
     "correctIndex": 1,
-    "explain": "Tính chất của cách mạng xã hội (như cách mạng tư sản, cách mạng dân tộc dân chủ nhân dân hay cách mạng xã hội chủ nghĩa) được quy định khách quan bởi mâu thuẫn kinh tế - xã hội cần giải quyết và nhiệm vụ chính trị của nó: đánh đổ chế độ nào, xóa bỏ quan hệ sản xuất nào và xác lập chính quyền của giai cấp nào."
+    "explain": "Tính chất của một cuộc cách mạng (như tư sản hay xã hội chủ nghĩa) được quyết định bởi mâu thuẫn cơ bản nó cần giải quyết, chế độ cũ nó xóa bỏ và chính quyền của giai cấp mới nó thiết lập."
   },
   {
     "id": 625,
@@ -8749,7 +8749,7 @@ window.QUESTIONS = [
       "D. Đồng nhất hoàn toàn vai trò và bản chất của cải cách xã hội với cách mạng xã hội."
     ],
     "correctIndex": 2,
-    "explain": "V.I. Lênin nhấn mạnh cần phân biệt rõ bản chất giữa cải cách và cách mạng nhưng không đối lập siêu hình hai hình thức này. Phải biết kết hợp đấu tranh đòi cải cách tiến bộ để tập hợp lực lượng và phục vụ mục tiêu cách mạng, tránh rơi vào chủ nghĩa cải lương (hữu khuynh) hoặc phủ nhận cải cách (tả khuynh)."
+    "explain": "V.I. Lênin yêu cầu phân biệt rõ cải cách với cách mạng nhưng biết dùng cải cách tiến bộ để phục vụ cách mạng, tránh cực đoan hữu khuynh (chỉ muốn cải cách) hay tả khuynh (phủ nhận cải cách)."
   },
   {
     "id": 626,
@@ -8763,7 +8763,7 @@ window.QUESTIONS = [
       "D. Toàn bộ các giai cấp và tầng lớp đang hiện diện trong xã hội thuộc địa."
     ],
     "correctIndex": 2,
-    "explain": "Cách mạng Tháng Tám năm 1945 là cuộc cách mạng giải phóng dân tộc mang tính dân chủ nhân dân sâu sắc. Đối tượng của cuộc cách mạng là ách thống trị của thực dân, phát xít và chế độ phong kiến phản động, qua đó lập nên Nhà nước Việt Nam Dân chủ Cộng hòa."
+    "explain": "Cách mạng Tháng Tám 1945 vừa giải phóng dân tộc vừa có tính dân chủ nhân dân, đánh đổ cả ách thống trị thực dân, phát xít lẫn chế độ phong kiến để lập Nhà nước Việt Nam Dân chủ Cộng hòa."
   },
   {
     "id": 627,
@@ -8777,7 +8777,7 @@ window.QUESTIONS = [
       "D. Chỉ bùng phát khi có sự kích động hoặc can thiệp trực tiếp từ bên ngoài."
     ],
     "correctIndex": 0,
-    "explain": "Theo C. Mác, cách mạng xã hội là đỉnh cao của cuộc đấu tranh giai cấp trong xã hội có đối kháng giai cấp, nhằm giải quyết mâu thuẫn giữa lực lượng sản xuất mới với quan hệ sản xuất đã lỗi thời. Khi xã hội không còn phân chia giai cấp đối kháng, các biến đổi xã hội sẽ không còn mang hình thức cách mạng chính trị lật đổ chính quyền."
+    "explain": "Theo nghĩa hẹp, cách mạng xã hội là đỉnh cao của đấu tranh giai cấp nhằm lật đổ chính quyền cũ. Do đó, nó chỉ xuất hiện trong xã hội còn phân chia giai cấp đối kháng."
   },
   {
     "id": 628,
@@ -8791,7 +8791,7 @@ window.QUESTIONS = [
       "D. Các phản xạ và bản năng sinh tồn tự nhiên."
     ],
     "correctIndex": 1,
-    "explain": "Ngôn ngữ và tư duy không phải là sản phẩm sinh học thuần túy mà hình thành và phát triển thông qua lao động và giao tiếp cộng đồng. Chúng là dấu hiệu điển hình thể hiện bản chất xã hội và năng lực nhận thức sáng tạo của con người."
+    "explain": "Ngôn ngữ và tư duy ý thức không phải bẩm sinh thuần túy về mặt sinh học mà hình thành nhờ lao động và giao tiếp cộng đồng, nên chúng thể hiện rõ nét nhất bản chất xã hội của con người."
   },
   {
     "id": 629,
@@ -8805,7 +8805,7 @@ window.QUESTIONS = [
       "D. Tính giai cấp và tính nhân loại tồn tại trong sự thống nhất biện chứng, đồng thời bao hàm mâu thuẫn."
     ],
     "correctIndex": 3,
-    "explain": "Trong xã hội có giai cấp, lợi ích và giá trị nhân loại luôn biểu hiện qua những hình thức giai cấp cụ thể, đồng thời có thể xung đột với lợi ích ích kỷ của giai cấp thống trị phản động. Tuy nhiên, ở các giai cấp tiến bộ (đặc biệt là giai cấp công nhân), lợi ích giai cấp thống nhất căn bản với xu thế và lợi ích chung của nhân loại."
+    "explain": "Tính giai cấp và tính nhân loại vừa thống nhất vừa mâu thuẫn: lợi ích giai cấp bảo thủ thường đối lập với nhân loại, còn giai cấp tiến bộ lại thống nhất với xu thế chung của nhân loại."
   },
   {
     "id": 630,
@@ -8819,7 +8819,7 @@ window.QUESTIONS = [
       "D. Tồn tại xã hội quyết định ý thức xã hội, song hai yếu tố này có quan hệ biện chứng và tác động qua lại lẫn nhau."
     ],
     "correctIndex": 3,
-    "explain": "Theo chủ nghĩa duy vật lịch sử, tồn tại xã hội giữ vai trò quyết định đối với nguồn gốc, nội dung và sự biến đổi của ý thức xã hội. Đồng thời, ý thức xã hội có tính độc lập tương đối và có thể tác động ngược trở lại thúc đẩy hoặc kìm hãm sự phát triển của tồn tại xã hội."
+    "explain": "Tồn tại xã hội quyết định nguồn gốc, nội dung của ý thức xã hội; ngược lại, ý thức xã hội có tính độc lập tương đối và có thể tác động trở lại thúc đẩy hoặc kìm hãm tồn tại xã hội."
   },
   {
     "id": 631,
@@ -8833,7 +8833,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả ba phương diện được nêu ở A, B và C."
     ],
     "correctIndex": 3,
-    "explain": "C. Mác và Ph. Ăngghen chỉ ra rằng có thể phân biệt con người với súc vật bằng ý thức, bằng tôn giáo hay bất cứ điều gì khác, nhưng chính bản thân con người bắt đầu tự phân biệt với súc vật ngay khi họ bắt đầu sản xuất ra những tư liệu sinh hoạt của mình. Cả ba phương diện trên đều là những dấu hiệu riêng có của con người, trong đó lao động sản xuất là nền tảng quyết định."
+    "explain": "Con người khác loài vật ở cả ý thức, tôn giáo lẫn hành vi xã hội, nhưng dấu mốc căn bản nhất theo C. Mác là khi con người bắt đầu tự lao động sản xuất ra tư liệu sinh hoạt của mình."
   },
   {
     "id": 632,
@@ -8847,7 +8847,7 @@ window.QUESTIONS = [
       "D. Xây dựng một nền kinh tế thị trường vận hành tự do hoàn toàn."
     ],
     "correctIndex": 2,
-    "explain": "Giải phóng dân tộc và giải phóng giai cấp là những nấc thang lịch sử tất yếu hướng tới mục tiêu cao nhất của chủ nghĩa Mác - Lênin: giải phóng con người một cách toàn diện. Khi đó, sự phát triển tự do của mỗi cá nhân trở thành điều kiện cho sự phát triển tự do của tất cả mọi người."
+    "explain": "Giải phóng dân tộc và giải phóng giai cấp đều hướng tới đích cuối cùng là giải phóng toàn diện từng cá nhân khỏi áp bức, bóc lột và tha hóa, để mọi người được tự do phát triển."
   },
   {
     "id": 633,
@@ -8861,7 +8861,7 @@ window.QUESTIONS = [
       "D. Do bản chất của ý thức xã hội vốn thiếu khả năng dự báo xu hướng tương lai."
     ],
     "correctIndex": 1,
-    "explain": "Tính vượt trước là một biểu hiện quan trọng của tính độc lập tương đối của ý thức xã hội. Khi nắm bắt được quy luật vận động nội tại và bản chất khách quan của hiện thực, các tư tưởng khoa học tiên tiến có thể dự báo chính xác tương lai và định hướng cho hoạt động thực tiễn."
+    "explain": "Ý thức xã hội có thể đi trước thực tại khi các tư tưởng khoa học nắm trúng bản chất và quy luật vận động tất yếu của đời sống, từ đó dự báo chính xác tương lai và định hướng hành động."
   },
   {
     "id": 634,
@@ -8875,7 +8875,7 @@ window.QUESTIONS = [
       "D. Khả năng thích ứng linh hoạt với biến đổi của môi trường tự nhiên."
     ],
     "correctIndex": 2,
-    "explain": "Động vật chỉ thu lượm những gì sẵn có trong tự nhiên, còn con người chủ động cải biến giới tự nhiên bằng công cụ lao động để sản xuất ra của cải vật chất phục vụ đời sống. Chính hoạt động sản xuất vật chất là bước ngoặt quyết định hình thành con người và xã hội loài người."
+    "explain": "Động vật chỉ khai thác những gì sẵn có trong tự nhiên, còn con người biết chế tạo công cụ và lao động sáng tạo để sản xuất của cải vật chất. Đó là ranh giới căn bản nhất giữa người và vật."
   },
   {
     "id": 635,
@@ -8889,7 +8889,7 @@ window.QUESTIONS = [
       "D. Sự buông lỏng vai trò điều tiết và quản lý từ phía nhà nước."
     ],
     "correctIndex": 1,
-    "explain": "C. Mác chỉ ra rằng chế độ tư hữu về tư liệu sản xuất cùng sự phân công lao động gắn với bóc lột đã tách người lao động khỏi tư liệu sản xuất và sản phẩm của chính mình. Do đó, muốn khắc phục triệt để sự tha hóa lao động thì phải xóa bỏ chế độ tư hữu tư bản chủ nghĩa."
+    "explain": "Chế độ tư hữu về tư liệu sản xuất tách người lao động khỏi công cụ và sản phẩm họ tạo ra, làm nảy sinh tha hóa lao động. Muốn khắc phục tận gốc phải xóa bỏ chế độ chiếm hữu tư nhân ấy."
   },
   {
     "id": 636,
@@ -8903,7 +8903,7 @@ window.QUESTIONS = [
       "D. Vì ý thức xã hội hoàn toàn tách rời lợi ích của các giai cấp và tập đoàn người."
     ],
     "correctIndex": 2,
-    "explain": "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội do ba nguyên nhân chủ yếu: tồn tại xã hội biến đổi nhanh hơn khả năng phản ánh của ý thức; sức mạnh bảo thủ của thói quen, tập quán, truyền thống; và sự duy trì có chủ đích của các giai cấp lạc hậu nhằm bảo vệ lợi ích của mình."
+    "explain": "Ý thức xã hội thường lạc hậu hơn đời sống vật chất do thực tế thay đổi nhanh, sức ỳ lớn từ thói quen, tập quán lâu đời, và sự cố tình duy trì tư tưởng cũ của các lực lượng bảo thủ."
   },
   {
     "id": 637,
@@ -8917,7 +8917,7 @@ window.QUESTIONS = [
       "D. Khuynh hướng chỉ chú trọng lĩnh vực chính trị mà xem nhẹ giá trị nhân văn."
     ],
     "correctIndex": 1,
-    "explain": "Ý thức xã hội luôn vận động trên cơ sở kế thừa có chọn lọc những giá trị tư tưởng và văn hóa của các thế hệ trước. Vận dụng nguyên lý này giúp chúng ta giữ gìn, phát huy tinh hoa truyền thống dân tộc kết hợp tiếp thu văn hóa tiên tiến của nhân loại để xây dựng nền văn hóa mới."
+    "explain": "Ý thức xã hội phát triển dựa trên sự kế thừa có chọn lọc. Vận dụng nguyên lý này giúp ta phát huy tinh hoa truyền thống dân tộc kết hợp tiếp thu văn hóa tiên tiến để xây dựng văn hóa mới."
   },
   {
     "id": 638,
@@ -8931,7 +8931,7 @@ window.QUESTIONS = [
       "D. Chủ nghĩa xã hội khoa học sẽ không thể ra đời."
     ],
     "correctIndex": 3,
-    "explain": "Các nhà kinh điển Mác - Lênin khẳng định triết học cổ điển Đức (đặc biệt là phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc) là tiền đề lý luận trực tiếp vô cùng quan trọng; nếu không kế thừa có phê phán di sản này thì không thể có chủ nghĩa xã hội khoa học."
+    "explain": "Triết học cổ điển Đức với phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc là tiền đề lý luận trực tiếp; thiếu nó thì chủ nghĩa xã hội khoa học không thể ra đời."
   },
   {
     "id": 639,
@@ -8945,7 +8945,7 @@ window.QUESTIONS = [
       "D. Con người vừa là sản phẩm vừa là chủ thể sáng tạo ra lịch sử."
     ],
     "correctIndex": 1,
-    "explain": "Triết học Mác - Lênin phê phán chủ nghĩa duy vật tự nhiên khi quy bản chất con người về yếu tố sinh học thuần túy. Dù có tiền đề tự nhiên - sinh học, con người khác biệt căn bản với động vật nhờ lao động, quan hệ xã hội và vai trò chủ thể tích cực cải biến tự nhiên, xã hội."
+    "explain": "Con người tuy có nền tảng sinh học tự nhiên, nhưng không chỉ sống theo bản năng như loài vật. Lao động, ý thức và các mối quan hệ xã hội mới là yếu tố làm nên bản chất thật sự của con người."
   },
   {
     "id": 640,
@@ -8959,7 +8959,7 @@ window.QUESTIONS = [
       "D. Xã hội đơn giản chỉ là phép cộng cơ học của từng cá thể riêng lẻ."
     ],
     "correctIndex": 2,
-    "explain": "Cá nhân không thể tồn tại và phát triển ngoài các quan hệ xã hội, ngược lại xã hội chỉ hiện hữu và vận động thông qua hoạt động của các cá nhân cụ thể. Do đó, cá nhân và xã hội có mối quan hệ biện chứng, hài hòa lợi ích giữa hai mặt là động lực phát triển chung."
+    "explain": "Cá nhân không thể tồn tại tách rời các quan hệ xã hội, ngược lại xã hội chỉ vận động nhờ hoạt động của từng cá nhân. Hai mặt này gắn bó mật thiết và cùng phát triển khi lợi ích được hài hòa."
   },
   {
     "id": 641,
@@ -8973,7 +8973,7 @@ window.QUESTIONS = [
       "D. Toàn bộ nền văn hóa truyền thống sẽ tự động bị thủ tiêu."
     ],
     "correctIndex": 2,
-    "explain": "Tính kế thừa của ý thức xã hội trong xã hội có giai cấp luôn mang tính giai cấp rõ rệt. Các giai cấp tiến bộ thường kế thừa tinh hoa nhân văn, khoa học của quá khứ để mở đường phát triển, trong khi các giai cấp bảo thủ có xu hướng khôi phục những tư tưởng lỗi thời có lợi cho sự thống trị của chúng."
+    "explain": "Trong xã hội có giai cấp, sự kế thừa luôn mang tính giai cấp: giai cấp tiến bộ chắt lọc tinh hoa nhân văn, khoa học, còn giai cấp bảo thủ thường níu giữ tư tưởng cũ có lợi cho mình."
   },
   {
     "id": 642,
@@ -8987,7 +8987,7 @@ window.QUESTIONS = [
       "D. Bảo lưu và củng cố những định kiến tư tưởng bảo thủ, lạc hậu."
     ],
     "correctIndex": 1,
-    "explain": "Ý thức triết học, đặc biệt là triết học duy vật biện chứng, khái quát những quy luật phổ biến nhất của tự nhiên, xã hội và tư duy. Nó giữ vai trò hạt nhân lý luận của thế giới quan khoa học, cung cấp phương pháp luận đúng đắn cho nhận thức và thực tiễn."
+    "explain": "Triết học duy vật biện chứng đúc kết những quy luật chung nhất của tự nhiên, xã hội và tư duy, đóng vai trò hạt nhân của thế giới quan khoa học giúp con người nhận thức và hành động đúng."
   },
   {
     "id": 643,
@@ -9001,7 +9001,7 @@ window.QUESTIONS = [
       "D. Chỉ khảo sát đơn lẻ trên góc độ sinh hoạt văn hóa."
     ],
     "correctIndex": 2,
-    "explain": "Con người là thực thể sinh học - xã hội, trong đó mặt sinh học là tiền đề vật chất tất yếu còn mặt xã hội giữ vai trò quy định bản chất người. Vì vậy, nghiên cứu và phát triển con người phải gắn kết hài hòa cả hai phương diện, tránh phiến diện sinh vật hóa hoặc xã hội hóa cực đoan."
+    "explain": "Con người thống nhất cả hai mặt sinh học và xã hội (trong đó mặt xã hội quyết định bản chất), nên đánh giá con người phải toàn diện, tránh tuyệt đối hóa bản năng hay xem nhẹ nhu cầu tự nhiên."
   },
   {
     "id": 644,
@@ -9015,7 +9015,7 @@ window.QUESTIONS = [
       "D. Chỉ có phạm vi áp dụng hạn hẹp ở một vài quốc gia hoặc khu vực nhất định."
     ],
     "correctIndex": 2,
-    "explain": "Nhờ bản chất khoa học, cách mạng và tinh thần mở luôn tự bổ sung từ thực tiễn và thành tựu khoa học hiện đại, chủ nghĩa Mác - Lênin vẫn là thế giới quan và phương pháp luận chung nhất, cung cấp công cụ sắc bén để nhận thức và cải tạo thế giới hiện nay."
+    "explain": "Vì mang bản chất khoa học, cách mạng và luôn tự bổ sung từ thực tiễn mới, chủ nghĩa Mác - Lênin vẫn là thế giới quan và phương pháp luận chung nhất giúp nhận thức và cải tạo thế giới hiện nay."
   },
   {
     "id": 645,
@@ -9029,7 +9029,7 @@ window.QUESTIONS = [
       "D. Khoa học nảy sinh trực tiếp từ tôn giáo và chỉ là bước mở rộng của niềm tin tôn giáo."
     ],
     "correctIndex": 2,
-    "explain": "Khoa học phản ánh hiện thực bằng hệ thống tri thức khách quan, có kiểm chứng thực nghiệm và tư duy lôgích, trong khi tôn giáo phản ánh hư ảo các lực lượng tự nhiên và xã hội bằng niềm tin vào sức mạnh siêu nhiên. Do đó, xét về bản chất nhận thức, khoa học và tôn giáo đối lập nhau."
+    "explain": "Khoa học nhận thức thế giới bằng thực nghiệm và logic khách quan, còn tôn giáo phản ánh hiện thực qua niềm tin siêu nhiên, nên hai lĩnh vực này đối lập nhau về bản chất nhận thức."
   },
   {
     "id": 646,
@@ -9043,7 +9043,7 @@ window.QUESTIONS = [
       "D. Lịch sử loài người đơn thuần phong phú hơn về số lượng loài so với động vật."
     ],
     "correctIndex": 2,
-    "explain": "Lịch sử của loài vật là quá trình thích nghi thụ động theo quy luật sinh học tự phát. Ngược lại, con người thông qua lao động sản xuất và hoạt động thực tiễn có mục đích đã chủ động cải biến tự nhiên, cải tạo xã hội và tự làm nên lịch sử của chính mình."
+    "explain": "Loài vật chỉ thích nghi thụ động theo quy luật sinh học tự phát. Ngược lại, con người có ý thức và biết lao động nên chủ động cải tạo tự nhiên, xã hội để tự sáng tạo nên lịch sử của mình."
   },
   {
     "id": 647,
@@ -9057,7 +9057,7 @@ window.QUESTIONS = [
       "D. Đẩy mạnh đầu tư vào nghiên cứu khoa học và ứng dụng công nghệ cao."
     ],
     "correctIndex": 2,
-    "explain": "Vì chế độ tư hữu về tư liệu sản xuất và sự đối kháng giai cấp là cội nguồn của bóc lột, áp bức và tha hóa con người, nên xóa bỏ tận gốc chúng là điều kiện tiên quyết để giải phóng con người một cách triệt để. Trên nền tảng đó, các điều kiện kinh tế, khoa học và văn hóa mới thực sự phục vụ tự do của mọi người."
+    "explain": "Vì chế độ tư hữu về tư liệu sản xuất và sự đối kháng giai cấp là gốc rễ của áp bức, bóc lột và tha hóa, nên xóa bỏ tận gốc chúng là điều kiện quyết định để giải phóng con người triệt để."
   },
   {
     "id": 648,
@@ -9071,7 +9071,7 @@ window.QUESTIONS = [
       "D. Những đặc trưng di truyền bẩm sinh qua các thế hệ."
     ],
     "correctIndex": 2,
-    "explain": "C. Mác khẳng định bản chất con người không phải là một cái trừu tượng cố hữu của cá nhân riêng biệt; trong tính hiện thực, nó là tổng hòa các quan hệ xã hội. Chính các quan hệ kinh tế, chính trị, văn hóa - xã hội trong từng giai đoạn lịch sử quy định bản chất cụ thể của con người."
+    "explain": "Bản chất con người không phải thứ trừu tượng có sẵn trong từng cá nhân tách biệt, mà được hình thành và quy định bởi toàn bộ các mối quan hệ kinh tế, chính trị, văn hóa mà họ tham gia."
   },
   {
     "id": 649,
@@ -9085,7 +9085,7 @@ window.QUESTIONS = [
       "D. Toàn bộ các biểu hiện nêu trên đều phản ánh đúng sự tha hóa lao động."
     ],
     "correctIndex": 3,
-    "explain": "C. Mác phân tích sự tha hóa lao động trên nhiều mặt gắn bó mật thiết: người lao động bị tha hóa khỏi sản phẩm lao động, khỏi chính quá trình lao động (lao động trở thành khổ sai), khỏi bản chất loài sáng tạo của mình và dẫn tới sự tha hóa giữa con người với con người."
+    "explain": "Tha hóa lao động bộc lộ toàn diện: người lao động bị tách khỏi sản phẩm mình làm ra, thấy công việc như khổ sai, đánh mất bản chất sáng tạo và trở nên xa lạ với chính đồng loại."
   },
   {
     "id": 650,
@@ -9099,7 +9099,7 @@ window.QUESTIONS = [
       "D. Hình thái ý thức đạo đức."
     ],
     "correctIndex": 0,
-    "explain": "Ý thức chính trị phản ánh trực tiếp các quan hệ kinh tế và lợi ích giai cấp, định hướng hoạt động của nhà nước, chính đảng và các phong trào xã hội. Trong bối cảnh biến động sâu sắc của thời đại ngày nay, ý thức chính trị tiến bộ giữ vai trò ngày càng quan trọng trong việc dẫn dắt sự phát triển xã hội."
+    "explain": "Ý thức chính trị phản ánh trực tiếp lợi ích kinh tế và giai cấp, định hướng đường lối của nhà nước cùng các tổ chức xã hội, nên ngày càng giữ vai trò nổi bật trước những biến động thời đại."
   },
   {
     "id": 651,
@@ -9113,7 +9113,7 @@ window.QUESTIONS = [
       "D. Cả ba phương án nêu trên đều không chính xác."
     ],
     "correctIndex": 3,
-    "explain": "Ph. Ăngghen khẳng định rằng sự phát triển của chính trị, pháp luật, triết học, tôn giáo, văn học và nghệ thuật đều dựa trên nền tảng của sự phát triển kinh tế, đồng thời chúng tác động qua lại với nhau và tác động ngược lại cơ sở kinh tế. Do đó, không có lĩnh vực nào nêu trên đứng ngoài sự quy định xét đến cùng của kinh tế."
+    "explain": "Ph. Ăngghen khẳng định mọi lĩnh vực tinh thần như chính trị, pháp luật, triết học, tôn giáo hay nghệ thuật xét đến cùng đều bắt nguồn từ kinh tế, nên không lĩnh vực nào đứng ngoài quy định đó."
   },
   {
     "id": 652,
@@ -9127,7 +9127,7 @@ window.QUESTIONS = [
       "D. Do đời sống tư tưởng vận động biệt lập, không chịu ảnh hưởng từ kinh tế."
     ],
     "correctIndex": 1,
-    "explain": "Do tính độc lập tương đối và tính kế thừa của ý thức xã hội, một quốc gia có trình độ kinh tế chưa cao vẫn có thể đạt đỉnh cao về triết học hay nghệ thuật nhờ kế thừa di sản tư tưởng của các thời đại trước. Vì vậy, khi phân tích một tư tưởng, bên cạnh cơ sở kinh tế phải xét đến mạch nguồn kế thừa lịch sử của nó."
+    "explain": "Vì ý thức xã hội có tính kế thừa, các học thuyết mới luôn tiếp nối tiền đề tư tưởng đi trước chứ không chỉ phụ thuộc thẳng vào trình độ kinh tế, nên cần xét cả mạch nguồn lịch sử của nó."
   },
   {
     "id": 653,
@@ -9141,7 +9141,7 @@ window.QUESTIONS = [
       "D. Là thực thể tinh thần chủ quan tồn tại tách biệt khỏi cộng đồng."
     ],
     "correctIndex": 1,
-    "explain": "Trong Luận cương về Phoiơbắc (luận cương thứ 6), C. Mác khẳng định: 'Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội'. Điều này có nghĩa bản chất con người hình thành, biến đổi và bộc lộ thông qua toàn bộ các quan hệ xã hội lịch sử - cụ thể."
+    "explain": "C. Mác khẳng định trong tính hiện thực, bản chất con người là tổng hòa các quan hệ xã hội — tức bản chất ấy hình thành, biến đổi và bộc lộ qua toàn bộ mạng lưới quan hệ xã hội cụ thể."
   },
   {
     "id": 654,
@@ -9155,7 +9155,7 @@ window.QUESTIONS = [
       "D. Chỉ nhờ tiếp thu sách vở và học thuộc lòng lý luận suông."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh dạy rằng: 'Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hằng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong'. Điều đó nhấn mạnh vai trò quyết định của thực tiễn tu dưỡng thường xuyên."
+    "explain": "Hồ Chí Minh dạy đạo đức cách mạng không tự nhiên mà có, mà được nuôi dưỡng qua đấu tranh và rèn luyện bền bỉ hằng ngày, giống như “ngọc càng mài càng sáng, vàng càng luyện càng trong”."
   },
   {
     "id": 655,
@@ -9169,7 +9169,7 @@ window.QUESTIONS = [
       "D. Không mang lại giá trị thực tế nào cho đời sống nhân dân."
     ],
     "correctIndex": 0,
-    "explain": "Theo tư tưởng Hồ Chí Minh, giành được độc lập, tự do cho dân tộc mới chỉ là điều kiện cần; điều kiện đủ là phải đem lại cuộc sống ấm no, hạnh phúc thực sự cho nhân dân. Chỉ khi đó độc lập dân tộc mới trọn vẹn ý nghĩa nhân văn sâu sắc."
+    "explain": "Theo Hồ Chí Minh, giành độc lập, tự do cho đất nước mới là điều kiện cần; điều kiện đủ là phải mang lại cuộc sống ấm no, hạnh phúc thật sự cho nhân dân thì độc lập mới trọn vẹn ý nghĩa."
   },
   {
     "id": 656,
@@ -9183,7 +9183,7 @@ window.QUESTIONS = [
       "D. Các chính khách chuyên hoạt động trên chính trường."
     ],
     "correctIndex": 0,
-    "explain": "Quần chúng nhân dân là một phạm trù lịch sử bao gồm nhiều giai cấp, tầng lớp thúc đẩy tiến bộ xã hội, nhưng hạt nhân căn bản nhất luôn là những người lao động sản xuất ra của cải vật chất và tinh thần. Chính hoạt động sản xuất của họ bảo đảm sự tồn tại và phát triển liên tục của xã hội."
+    "explain": "Quần chúng nhân dân gồm nhiều giai cấp, tầng lớp thúc đẩy xã hội tiến lên, nhưng nòng cốt nhất luôn là lực lượng trực tiếp lao động tạo ra của cải vật chất và tinh thần nuôi sống xã hội."
   },
   {
     "id": 657,
@@ -9197,7 +9197,7 @@ window.QUESTIONS = [
       "D. Cổ vũ lối sống thực dụng, vị kỷ và thiên về hưởng thụ."
     ],
     "correctIndex": 2,
-    "explain": "Đảng Cộng sản Việt Nam chủ trương xây dựng con người Việt Nam phát triển toàn diện, trong đó tinh thần yêu nước, lòng tự hào, ý chí tự lực tự cường dân tộc và tinh thần trách nhiệm với cộng đồng là những giá trị nền tảng, xuyên suốt."
+    "explain": "Chiến lược xây dựng con người Việt Nam phát triển toàn diện luôn đặt tinh thần yêu nước nồng nàn, lòng tự hào, ý chí tự cường dân tộc và trách nhiệm với cộng đồng làm nền tảng cốt lõi."
   },
   {
     "id": 658,
@@ -9211,7 +9211,7 @@ window.QUESTIONS = [
       "D. Bao quát đa chiều từ cá nhân, gia đình, cộng đồng đến giai cấp, dân tộc và toàn nhân loại."
     ],
     "correctIndex": 3,
-    "explain": "Hồ Chí Minh nhìn nhận con người một cách lịch sử - cụ thể và giàu tính nhân văn, vừa chú trọng từng cá nhân cụ thể với hoàn cảnh riêng, vừa đặt họ trong các mối liên hệ rộng mở của gia đình, cộng đồng, giai cấp, dân tộc và nhân loại."
+    "explain": "Hồ Chí Minh tiếp cận con người rất cụ thể và nhân văn, vừa chú trọng từng cá nhân riêng biệt, vừa đặt họ trong mối liên hệ rộng mở từ gia đình, cộng đồng đến giai cấp, dân tộc và nhân loại."
   },
   {
     "id": 659,
@@ -9225,7 +9225,7 @@ window.QUESTIONS = [
       "D. Nguyên tắc đánh giá dựa theo cảm tính chủ quan."
     ],
     "correctIndex": 2,
-    "explain": "Vì bản chất con người là tổng hòa các quan hệ xã hội luôn vận động trong từng giai đoạn lịch sử nhất định, nên việc xem xét con người phải tuân thủ nguyên tắc toàn diện và lịch sử - cụ thể. Cách tiếp cận này giúp tránh nhìn nhận con người một cách trừu tượng, phi lịch sử hoặc phiến diện."
+    "explain": "Vì bản chất con người gắn với các quan hệ xã hội luôn đổi thay qua từng thời kỳ, việc đánh giá con người phải vừa toàn diện vừa đặt trong hoàn cảnh lịch sử cụ thể, tránh nhìn nhận chung chung."
   },
   {
     "id": 660,
@@ -9239,7 +9239,7 @@ window.QUESTIONS = [
       "D. Đội ngũ chuyên gia hoạch định và quản lý kinh tế."
     ],
     "correctIndex": 2,
-    "explain": "Công cụ lao động hay khoa học công nghệ dù hiện đại đến đâu cũng đều do con người chế tạo ra và vận hành. Vì vậy, quần chúng nhân dân lao động chính là nhân tố hàng đầu, giữ vai trò quyết định sự vận động và phát triển của lực lượng sản xuất."
+    "explain": "Máy móc hay công nghệ dù hiện đại đến đâu cũng do con người sáng chế và vận hành. Vì thế, quần chúng nhân dân lao động với tri thức và kỹ năng mới là yếu tố quyết định lực lượng sản xuất."
   },
   {
     "id": 661,
@@ -9253,7 +9253,7 @@ window.QUESTIONS = [
       "D. Đội ngũ các nhà nghiên cứu khoa học."
     ],
     "correctIndex": 2,
-    "explain": "Cách mạng xã hội là ngày hội của quần chúng bị áp bức; không có sự tham gia đông đảo và quyết tâm của quần chúng nhân dân thì không một cuộc cách mạng nào có thể lật đổ được chính quyền thống trị lỗi thời. Do đó, quần chúng nhân dân là động lực cơ bản của mọi cuộc cách mạng xã hội."
+    "explain": "Không có sự tham gia đông đảo của quần chúng nhân dân thì không cuộc cách mạng nào có thể lật đổ chính quyền lỗi thời, nên nhân dân luôn là động lực cơ bản tạo nên thắng lợi."
   },
   {
     "id": 662,
@@ -9267,7 +9267,7 @@ window.QUESTIONS = [
       "D. Lãnh tụ và quần chúng nhân dân tồn tại rời rạc, không tác động qua lại với nhau."
     ],
     "correctIndex": 2,
-    "explain": "Quần chúng nhân dân là lực lượng trực tiếp sáng tạo ra lịch sử và quyết định thắng lợi của phong trào xã hội. Tuy nhiên, phong trào chỉ phát huy tối đa sức mạnh tự giác khi được dẫn dắt bởi những tổ chức và cá nhân lãnh tụ kiệt xuất có tầm nhìn và năng lực tổ chức."
+    "explain": "Quần chúng nhân dân là lực lượng trực tiếp làm nên lịch sử và quyết định thắng lợi, nhưng phong trào chỉ phát huy hết sức mạnh tự giác khi có tổ chức và cá nhân lãnh tụ sáng suốt dẫn đường."
   },
   {
     "id": 663,
@@ -9281,7 +9281,7 @@ window.QUESTIONS = [
       "D. Trạng thái tồn tại tự do tuyệt đối bên ngoài các quan hệ xã hội."
     ],
     "correctIndex": 2,
-    "explain": "Nếu 'con người' chỉ tính phổ biến của loài thì 'cá nhân' chỉ từng con người cụ thể với những đặc điểm nhân cách, năng lực, vai trò và vị thế xã hội riêng biệt. Khái niệm này nhấn mạnh tính đơn nhất, đặc thù về mặt xã hội của mỗi thành viên trong cộng đồng."
+    "explain": "Nếu “con người” nói về đặc điểm chung của cả loài, thì “cá nhân” chỉ từng con người cụ thể với tính cách, năng lực và vai trò xã hội riêng biệt, nhấn mạnh nét độc đáo của mỗi thành viên."
   },
   {
     "id": 664,
@@ -9295,7 +9295,7 @@ window.QUESTIONS = [
       "D. Nhóm nhân vật kiệt xuất tạo ra ảnh hưởng sâu rộng đến tư tưởng thời đại."
     ],
     "correctIndex": 1,
-    "explain": "Quần chúng nhân dân là một cộng đồng xã hội có tính lịch sử, bao gồm tập hợp đông đảo những con người hoạt động thực tiễn trong một không gian và thời gian xác định, có lợi ích cơ bản thống nhất và đóng góp vào sự phát triển tiến bộ của xã hội."
+    "explain": "Quần chúng nhân dân là cộng đồng đông đảo những con người cùng hoạt động trong không gian và thời gian lịch sử xác định, có lợi ích cơ bản thống nhất và đóng góp vào sự tiến bộ xã hội."
   },
   {
     "id": 665,
@@ -9309,7 +9309,7 @@ window.QUESTIONS = [
       "D. Không thể xác định vai trò nào giữ vị trí quyết định hơn."
     ],
     "correctIndex": 1,
-    "explain": "Lãnh tụ giữ vai trò rất quan trọng trong việc định hướng, tổ chức và thúc đẩy tiến trình lịch sử, nhưng suy cho cùng quần chúng nhân dân mới là lực lượng quyết định. Không có quần chúng nhân dân thì lãnh tụ không thể thực hiện được sứ mệnh lịch sử của mình."
+    "explain": "Lãnh tụ giữ vai trò rất quan trọng trong định hướng và tổ chức, nhưng quần chúng nhân dân mới là lực lượng quyết định lịch sử. Không có nhân dân, lãnh tụ không thể hoàn thành sứ mệnh."
   },
   {
     "id": 666,
@@ -9323,7 +9323,7 @@ window.QUESTIONS = [
       "D. Phong trào sẽ dễ dàng thu hút sự quan tâm ủng hộ rộng rãi hơn."
     ],
     "correctIndex": 2,
-    "explain": "Dù quần chúng là lực lượng quyết định, nhưng nếu thiếu lãnh tụ và tổ chức lãnh đạo đủ năng lực đề ra đường lối đúng đắn, quy tụ sức mạnh thì phong trào dễ phân tán, mất phương hướng và bị đàn áp dẫn đến thất bại. Điều này cho thấy vai trò quan trọng của nhân tố lãnh tụ đối với thành bại của phong trào."
+    "explain": "Dù quần chúng có sức mạnh quyết định, nhưng nếu thiếu lãnh tụ và tổ chức đủ tầm vạch đường lối, quy tụ lực lượng thì phong trào rất dễ tự phát, rời rạc, mất phương hướng và thất bại."
   },
   {
     "id": 667,
@@ -9337,7 +9337,7 @@ window.QUESTIONS = [
       "D. Được an bài và chỉ định bởi ý chí của các thế lực siêu nhiên."
     ],
     "correctIndex": 2,
-    "explain": "Chính phong trào thực tiễn sôi nổi của quần chúng nhân dân là môi trường rèn luyện, sàng lọc và sản sinh ra những cá nhân ưu tú đại diện cho lợi ích và khát vọng của số đông. Lãnh tụ thực thụ luôn gắn bó máu thịt với nhân dân chứ không đứng trên hay đứng ngoài quần chúng."
+    "explain": "Chính phong trào thực tiễn sôi nổi của nhân dân đã rèn luyện, sàng lọc và tạo nên những cá nhân ưu tú đại diện cho nguyện vọng số đông. Lãnh tụ thực thụ luôn trưởng thành từ lòng nhân dân."
   },
   {
     "id": 668,
@@ -9351,7 +9351,7 @@ window.QUESTIONS = [
       "D. Bao gồm cả hai khuynh hướng cực đoan nêu ở phương án A và B."
     ],
     "correctIndex": 3,
-    "explain": "Cá nhân và xã hội thống nhất biện chứng, vì vậy cần kết hợp hài hòa lợi ích cá nhân với lợi ích tập thể và xã hội. Đề cao quá mức xã hội sẽ triệt tiêu động lực sáng tạo cá nhân, còn đề cao quá mức cá nhân sẽ phá vỡ sự đoàn kết và lợi ích chung của cộng đồng."
+    "explain": "Cá nhân và xã hội luôn gắn bó mật thiết nên cần hài hòa lợi ích hai bên: tuyệt đối hóa tập thể sẽ triệt tiêu sáng tạo cá nhân, còn đề cao cá nhân quá mức sẽ phá vỡ lợi ích chung của cộng đồng."
   },
   {
     "id": 669,
@@ -9365,7 +9365,7 @@ window.QUESTIONS = [
       "D. Tiềm lực dồi dào về nguồn vốn vật chất và ngân sách tài chính."
     ],
     "correctIndex": 1,
-    "explain": "Mối liên hệ sống còn giữa lãnh tụ và quần chúng được xây dựng trên nền tảng thống nhất về mục tiêu và lợi ích cơ bản. Khi lãnh tụ trung thành với lợi ích của nhân dân và được nhân dân tin tưởng ủng hộ, phong trào mới quy tụ được sức mạnh tổng hợp để đi đến thắng lợi."
+    "explain": "Sợi dây sống còn gắn kết lãnh tụ với quần chúng là sự đồng nhất về mục đích và lợi ích cơ bản. Khi lãnh tụ hết lòng vì dân và được dân tin ủng hộ, phong trào sẽ tạo ra sức mạnh chiến thắng."
   },
   {
     "id": 670,
@@ -9379,7 +9379,7 @@ window.QUESTIONS = [
       "D. Năng khiếu bẩm sinh tách rời khỏi hoàn cảnh lịch sử."
     ],
     "correctIndex": 1,
-    "explain": "Triết học Mác - Lênin khẳng định chính nhu cầu khách quan của thời đại, cộng đồng và phong trào đấu tranh đã tạo ra lãnh tụ để giải quyết những nhiệm vụ lịch sử chín muồi. Tài năng cá nhân chỉ phát huy giá trị khi gắn liền với đòi hỏi thực tiễn của thời đại."
+    "explain": "Nhu cầu khách quan của thời đại, cộng đồng và phong trào quần chúng đã tạo ra lãnh tụ để gánh vác nhiệm vụ lịch sử. Tài năng cá nhân chỉ phát huy giá trị khi gắn với đòi hỏi thực tiễn ấy."
   },
   {
     "id": 671,
@@ -9393,7 +9393,7 @@ window.QUESTIONS = [
       "D. Chỉ lưu giữ như một giá trị lịch sử gắn với các cuộc kháng chiến trước đây."
     ],
     "correctIndex": 2,
-    "explain": "Tư tưởng Hồ Chí Minh về phát huy nhân tố con người vừa mang giá trị bền vững vừa cần được vận dụng linh hoạt, sáng tạo vào bối cảnh kinh tế tri thức và hội nhập quốc tế hiện nay. Điều này giúp biến con người thực sự trở thành mục tiêu và động lực trung tâm của sự phát triển đất nước."
+    "explain": "Tư tưởng Hồ Chí Minh về con người mang giá trị bền vững nhưng cần được vận dụng linh hoạt, sáng tạo vào bối cảnh hội nhập và kinh tế tri thức để con người thật sự là trung tâm của phát triển."
   },
   {
     "id": 672,
@@ -9407,7 +9407,7 @@ window.QUESTIONS = [
       "D. Một số ít các nhà triết học kiệt xuất qua các thời kỳ."
     ],
     "correctIndex": 2,
-    "explain": "Quần chúng nhân dân vừa trực tiếp tạo ra văn hóa dân gian, ngôn ngữ, phong tục tập quán, vừa cung cấp chất liệu thực tiễn và điều kiện vật chất để các văn nghệ sĩ, nhà khoa học sáng tạo nên những tác phẩm đỉnh cao. Đồng thời, quần chúng cũng là người thẩm định, lưu truyền và phát huy các giá trị tinh thần đó."
+    "explain": "Quần chúng nhân dân vừa trực tiếp tạo ra ngôn ngữ, văn hóa dân gian, vừa cung cấp chất liệu và điều kiện sống cho nghệ sĩ, nhà khoa học sáng tác, đồng thời là người lưu giữ các giá trị ấy."
   },
   {
     "id": 673,
@@ -9421,7 +9421,7 @@ window.QUESTIONS = [
       "D. Chỉ cần bảo đảm thể lực dồi dào và sức khỏe tốt."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh đặc biệt nhấn mạnh sự thống nhất giữa đức và tài: có tài mà không có đức là người vô dụng, có đức mà không có tài thì làm việc gì cũng khó. Xây dựng con người mới xã hội chủ nghĩa phải bảo đảm cả bản lĩnh đạo đức cách mạng lẫn năng lực chuyên môn vững vàng."
+    "explain": "Hồ Chí Minh nhấn mạnh sự thống nhất giữa đức và tài: có tài mà thiếu đức là vô dụng, có đức mà thiếu tài thì làm gì cũng khó. Con người toàn diện cần vừa giữ đạo đức vừa giỏi chuyên môn."
   },
   {
     "id": 674,
@@ -9435,7 +9435,7 @@ window.QUESTIONS = [
       "D. Bản sắc dân tộc và những giá trị chung của nhân loại."
     ],
     "correctIndex": 1,
-    "explain": "Các nhà kinh điển Mác - Lênin nhận định tính giai cấp và ranh giới biệt lập dân tộc là những phạm trù lịch sử, sẽ từng bước mất đi khi xã hội cộng sản chủ nghĩa đạt tới trình độ phát triển cao trên phạm vi toàn cầu. Ngược lại, tính nhân loại và sự phát triển phong phú của mỗi cá nhân sẽ ngày càng được khẳng định."
+    "explain": "Tính giai cấp đối kháng và sự biệt lập dân tộc chỉ mang tính lịch sử. Khi xã hội phát triển đến trình độ cộng sản chủ nghĩa rất cao, chúng sẽ dần tiêu vong để giá trị nhân loại tỏa sáng."
   },
   {
     "id": 675,
@@ -9449,7 +9449,7 @@ window.QUESTIONS = [
       "D. Địa vị và quyền lực chính trị tuyệt đối."
     ],
     "correctIndex": 0,
-    "explain": "Tháng 10 năm 1945, Chủ tịch Hồ Chí Minh đã nhấn mạnh: 'Nếu nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì'. Luận điểm này khẳng định mục tiêu nhân văn tối thượng của cách mạng Việt Nam là vì tự do và hạnh phúc của nhân dân."
+    "explain": "Chủ tịch Hồ Chí Minh từng khẳng định: “Nếu nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì”, nhấn mạnh mục tiêu cao nhất của cách mạng là vì nhân dân."
   },
   {
     "id": 676,
@@ -9463,7 +9463,7 @@ window.QUESTIONS = [
       "D. Chỉ phục vụ quyền lợi kinh tế của riêng giai cấp công nhân."
     ],
     "correctIndex": 2,
-    "explain": "Hồ Chí Minh khẳng định bản chất của chế độ dân chủ là nhân dân làm chủ và mọi quyền hành, lực lượng đều ở nơi dân. Vì vậy, mọi chủ trương, chính sách và công việc của nhà nước đều phải xuất phát từ lợi ích của nhân dân và vì lợi ích của nhân dân."
+    "explain": "Trong chế độ dân chủ, nhân dân là chủ và mọi quyền lực đều thuộc về dân. Vì thế, Hồ Chí Minh khẳng định mọi chủ trương, chính sách và công việc của nhà nước đều phải vì lợi ích của nhân dân."
   },
   {
     "id": 677,
@@ -9477,6 +9477,6 @@ window.QUESTIONS = [
       "D. Hệ thống mã gen di truyền từ thế hệ trước."
     ],
     "correctIndex": 2,
-    "explain": "Mặc dù yếu tố sinh học và di truyền tạo tiền đề tự nhiên cho mỗi cá thể, nhưng chính yếu tố xã hội thông qua giáo dục, lao động và giao tiếp cộng đồng mới hình thành nhân cách, ý thức và vai trò xã hội của cá nhân. Thiếu môi trường xã hội, con người không thể phát triển thành một cá nhân theo đúng nghĩa."
+    "explain": "Dù di truyền sinh học là nền tảng tự nhiên ban đầu, chính môi trường xã hội cùng giáo dục, lao động và giao tiếp mới hình thành nhân cách, ý thức và vai trò xã hội của từng cá nhân."
   }
 ];

@@ -77,7 +77,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Chủ nghĩa trọng thương hình thành và phát triển gắn liền với thời kì tích luỹ nguyên thuỷ tư bản chủ nghĩa (thế kỉ XV – XVII), khi ngoại thương và thương mại hàng hải đóng vai trò trung tâm trong việc tập trung của cải tiền tệ."
+    "explain": "Chủ nghĩa trọng thương ra đời gắn liền với thời kỳ tích lũy nguyên thủy tư bản chủ nghĩa (thế kỷ XV–XVII), khi ngoại thương đóng vai trò trung tâm tích tụ tiền tệ."
   },
   {
     "id": 6,
@@ -221,7 +221,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Bộ tác phẩm Tư bản của C. Mác (và sự biên tập, hoàn chỉnh của Ph. Ăngghen) trình bày tập trung, hệ thống và cô đọng nhất toàn bộ học thuyết kinh tế chính trị mácxít về quy luật vận động của phương thức sản xuất tư bản chủ nghĩa."
+    "explain": "Bộ \"Tư bản\" của C. Mác (được Ph. Ăngghen biên tập, hoàn chỉnh) trình bày tập trung và cô đọng nhất toàn bộ lý luận kinh tế chính trị mácxít."
   },
   {
     "id": 15,
@@ -413,7 +413,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d1",
     "chapter": "chuong1",
-    "explain": "Kinh tế chính trị Mác – Lênin thực hiện bốn chức năng cơ bản gồm nhận thức (cung cấp tri thức quy luật), thực tiễn (định hướng hành động), tư tưởng (củng cố lập trường khoa học) và phương pháp luận cho các ngành kinh tế khác."
+    "explain": "Kinh tế chính trị Mác – Lênin có bốn chức năng cơ bản là nhận thức, thực tiễn, tư tưởng và phương pháp luận, làm nền tảng cho các ngành kinh tế khác."
   },
   {
     "id": 27,
@@ -495,8 +495,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Đóng góp nổi bật của V.I. Lênin là chỉ ra những đặc điểm kinh tế của độc quyền, độc quyền nhà nước trong chủ nghĩa tư bản...",
-    "explain": "Đóng góp nổi bật của V.I. Lênin là chỉ ra những đặc điểm kinh tế của độc quyền, độc quyền nhà nước trong chủ nghĩa tư bản..."
+    "explain": "Cuối thế kỷ XIX đầu thế kỷ XX, đóng góp nổi bật nhất của V.I. Lênin là nghiên cứu và chỉ ra những đặc điểm kinh tế của độc quyền và độc quyền nhà nước."
   },
   {
     "id": 32,
@@ -563,8 +562,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Các quan điểm của chủ nghĩa xã hội không tưởng dựa trên cơ sở tình cảm cá nhân, chịu ảnh hưởng của chủ nghĩa nhân đạo, không chỉ ra được các quy luật kinh tế cơ bản... do đó không luận chứng được vai trò lịch sử...\"",
-    "explain": "Các quan điểm của chủ nghĩa xã hội không tưởng dựa trên cơ sở tình cảm cá nhân, chịu ảnh hưởng của chủ nghĩa nhân đạo, không chỉ ra được các quy luật kinh tế cơ bản... do đó không luận chứng được vai trò lịch sử...\""
+    "explain": "Chủ nghĩa xã hội không tưởng chỉ dựa vào tình cảm nhân đạo mà không khám phá được quy luật kinh tế khách quan, nên không luận chứng được vai trò lịch sử của chủ nghĩa tư bản."
   },
   {
     "id": 36,
@@ -597,8 +595,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Các trường phái kinh tế chính trị ở giai đoạn sau đều có sự kế thừa một cách sáng tạo trên cơ sở những tiền đề lý luận đã được khám phá ở giai đoạn trước đó, đồng thời, dựa trên cơ sở kết quả tổng kết thực tiễn...\"",
-    "explain": "Các trường phái kinh tế chính trị ở giai đoạn sau đều có sự kế thừa một cách sáng tạo trên cơ sở những tiền đề lý luận đã được khám phá ở giai đoạn trước đó, đồng thời, dựa trên cơ sở kết quả tổng kết thực tiễn...\""
+    "explain": "Mỗi trường phái kinh tế chính trị sau đều kế thừa sáng tạo những tiền đề lý luận trước đó, đồng thời bổ sung dựa trên kết quả tổng kết thực tiễn kinh tế – xã hội."
   },
   {
     "id": 38,
@@ -631,8 +628,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Nhà nghiên cứu này đang vận dụng đúng đặc trưng của dòng thứ nhất sau A. Smith: \"không tiếp tục đi sâu vào phân tích, luận giải các quan hệ xã hội... tạo cơ sở cho việc xây dựng các lý thuyết kinh tế về hành vi...\"",
-    "explain": "Nhà nghiên cứu này đang vận dụng đúng đặc trưng của dòng thứ nhất sau A. Smith: \"không tiếp tục đi sâu vào phân tích, luận giải các quan hệ xã hội... tạo cơ sở cho việc xây dựng các lý thuyết kinh tế về hành vi...\""
+    "explain": "Sau A. Smith xuất hiện dòng lý thuyết khai thác yếu tố tâm lý, hành vi cá nhân mà không đi sâu phân tích các quan hệ xã hội trong sản xuất."
   },
   {
     "id": 40,
@@ -648,8 +644,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Kinh tế chính trị Mác - Lênin... được hình thành, xây dựng bởi C. Mác, Ph. Ăngghen và V.I. Lênin, dựa trên cơ sở kế thừa và phát triển những giá trị khoa học... trực tiếp là kinh tế chính trị tư sản cổ điển Anh.",
-    "explain": "Kinh tế chính trị Mác - Lênin... được hình thành, xây dựng bởi C. Mác, Ph. Ăngghen và V.I. Lênin, dựa trên cơ sở kế thừa và phát triển những giá trị khoa học... trực tiếp là kinh tế chính trị tư sản cổ điển Anh."
+    "explain": "Kinh tế chính trị Mác – Lênin ra đời trên cơ sở kế thừa trực tiếp và phát triển có phê phán những giá trị khoa học của kinh tế chính trị tư sản cổ điển Anh."
   },
   {
     "id": 41,
@@ -699,8 +694,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Theo nghĩa hẹp, đối tượng nghiên cứu của bộ \"Tư bản\" được C. Mác xác định: \"...đối tượng nghiên cứu của bộ Tư bản là các quan hệ sản xuất và trao đổi của phương thức sản xuất tư bản chủ nghĩa\".",
-    "explain": "Theo nghĩa hẹp, đối tượng nghiên cứu của bộ \"Tư bản\" được C. Mác xác định: \"...đối tượng nghiên cứu của bộ Tư bản là các quan hệ sản xuất và trao đổi của phương thức sản xuất tư bản chủ nghĩa\"."
+    "explain": "Theo nghĩa hẹp, C. Mác xác định đối tượng nghiên cứu của bộ \"Tư bản\" là các quan hệ sản xuất và trao đổi của phương thức sản xuất tư bản chủ nghĩa."
   },
   {
     "id": 44,
@@ -767,8 +761,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Trường phái trọng nông chuyển đối tượng nghiên cứu trong các quan hệ kinh tế ở lĩnh vực nông nghiệp; kinh tế chính trị cổ điển xác định đối tượng nghiên cứu trong nền sản xuất. Đây là bước tiến so với việc chỉ nghiên cứu lưu thông của trường phái trọng thương.",
-    "explain": "Trường phái trọng nông chuyển đối tượng nghiên cứu trong các quan hệ kinh tế ở lĩnh vực nông nghiệp; kinh tế chính trị cổ điển xác định đối tượng nghiên cứu trong nền sản xuất. Đây là bước tiến so với việc chỉ nghiên cứu lưu thông của trường phái trọng thương."
+    "explain": "So với chủ nghĩa trọng thương chỉ xem xét lĩnh vực lưu thông, trường phái trọng nông đã tiến một bước khi chuyển đối tượng nghiên cứu sang lĩnh vực nông nghiệp."
   },
   {
     "id": 48,
@@ -784,8 +777,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Sự phát triển trong lý luận của C. Mác và Ph. Ăngghen so với các nhà tư tưởng trước đó khi xác định đối tượng nghiên cứu của kinh tế chính trị thể hiện ở chỗ: lần đầu tiên trong lịch sử... đối tượng nghiên cứu của kinh tế chính trị được xác định một cách khoa học, toàn diện ở mức độ khái quát cao, thống nhất biện chứng giữa sản xuất và lưu thông.",
-    "explain": "Sự phát triển trong lý luận của C. Mác và Ph. Ăngghen so với các nhà tư tưởng trước đó khi xác định đối tượng nghiên cứu của kinh tế chính trị thể hiện ở chỗ: lần đầu tiên trong lịch sử... đối tượng nghiên cứu của kinh tế chính trị được xác định một cách khoa học, toàn diện ở mức độ khái quát cao, thống nhất biện chứng giữa sản xuất và lưu thông."
+    "explain": "C. Mác và Ph. Ăngghen đã xác định đối tượng kinh tế chính trị một cách khoa học, toàn diện, đặt sản xuất và lưu thông trong sự thống nhất biện chứng."
   },
   {
     "id": 49,
@@ -801,8 +793,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "V.I. Lênin: “Chính trị kinh tế học tuyệt nhiên không nghiên cứu “sự sản xuất” mà nghiên cứu những quan hệ xã hội giữa người với người trong sản xuất...”.",
-    "explain": "V.I. Lênin: “Chính trị kinh tế học tuyệt nhiên không nghiên cứu “sự sản xuất” mà nghiên cứu những quan hệ xã hội giữa người với người trong sản xuất...”."
+    "explain": "V.I. Lênin nhấn mạnh kinh tế chính trị không nghiên cứu kỹ thuật sản xuất thuần túy mà nghiên cứu các quan hệ xã hội giữa người với người trong quá trình sản xuất."
   },
   {
     "id": 50,
@@ -818,8 +809,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Quy luật kinh tế \"tác động vào các động cơ lợi ích và quan hệ lợi ích của con người\" và \"Chính sách kinh tế cũng tác động vào các quan hệ lợi ích...\".",
-    "explain": "Quy luật kinh tế \"tác động vào các động cơ lợi ích và quan hệ lợi ích của con người\" và \"Chính sách kinh tế cũng tác động vào các quan hệ lợi ích...\"."
+    "explain": "Cả quy luật kinh tế và chính sách kinh tế đều có điểm chung là cùng tác động trực tiếp đến các động cơ và quan hệ lợi ích kinh tế trong xã hội."
   },
   {
     "id": 51,
@@ -835,8 +825,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Ph. Ăngghen: \"...môn kinh tế chính trị, về thực chất là một môn khoa học có tính chất lịch sử...; do đó không thể có cùng một môn kinh tế chính trị duy nhất cho tất cả mọi nước và tất cả mọi thời đại lịch sử\".",
-    "explain": "Ph. Ăngghen: \"...môn kinh tế chính trị, về thực chất là một môn khoa học có tính chất lịch sử...; do đó không thể có cùng một môn kinh tế chính trị duy nhất cho tất cả mọi nước và tất cả mọi thời đại lịch sử\"."
+    "explain": "Ph. Ăngghen chỉ rõ kinh tế chính trị là khoa học mang tính lịch sử, gắn với điều kiện từng thời đại và quốc gia, nên không thể có một khuôn mẫu duy nhất cho mọi nơi."
   },
   {
     "id": 52,
@@ -852,8 +841,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d2",
     "chapter": "chuong1",
-    "explanation": "Trừu tượng hóa khoa học là phương pháp được tiến hành bằng cách nhận ra và gạt bỏ khỏi quá trình nghiên cứu những yếu tố ngẫu nhiên... trên cơ sở đó tách ra được những dấu hiệu điển hình, bền vững.",
-    "explain": "Trừu tượng hóa khoa học là phương pháp được tiến hành bằng cách nhận ra và gạt bỏ khỏi quá trình nghiên cứu những yếu tố ngẫu nhiên... trên cơ sở đó tách ra được những dấu hiệu điển hình, bền vững."
+    "explain": "Phương pháp trừu tượng hóa khoa học giúp gạt bỏ các yếu tố ngẫu nhiên, tạm thời để tách ra và nắm bắt những dấu hiệu điển hình, bản chất, bền vững."
   },
   {
     "id": 53,
@@ -869,8 +857,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Cách hiểu này phù hợp với điều kiện nền kinh tế kế hoạch hóa tập trung, không sát với quan điểm của các nhà kinh điển... và không thực sự phù hợp với điều kiện phát triển kinh tế thị trường.\"",
-    "explain": "Cách hiểu này phù hợp với điều kiện nền kinh tế kế hoạch hóa tập trung, không sát với quan điểm của các nhà kinh điển... và không thực sự phù hợp với điều kiện phát triển kinh tế thị trường.\""
+    "explain": "Cách hiểu cũ chỉ bó hẹp quan hệ sản xuất vào sở hữu, quản lý và phân phối vốn gắn với kinh tế kế hoạch hóa, nên không còn phù hợp với kinh tế thị trường."
   },
   {
     "id": 54,
@@ -886,8 +873,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Các quan hệ của sản xuất và trao đổi chịu sự tác động biện chứng không chỉ bởi trình độ của lực lượng sản xuất mà còn cả kiến trúc thượng tầng tương ứng. Do vậy, khi xác định đối tượng nghiên cứu, kinh tế chính trị Mác - Lênin tất yếu đặt các quan hệ xã hội... trong mối liên hệ biện chứng.",
-    "explain": "Các quan hệ của sản xuất và trao đổi chịu sự tác động biện chứng không chỉ bởi trình độ của lực lượng sản xuất mà còn cả kiến trúc thượng tầng tương ứng. Do vậy, khi xác định đối tượng nghiên cứu, kinh tế chính trị Mác - Lênin tất yếu đặt các quan hệ xã hội... trong mối liên hệ biện chứng."
+    "explain": "Quan hệ sản xuất và trao đổi luôn chịu sự tác động qua lại từ lực lượng sản xuất và kiến trúc thượng tầng, nên phải đặt chúng trong mối liên hệ biện chứng khách quan."
   },
   {
     "id": 55,
@@ -937,8 +923,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Để nghiên cứu tìm ra bản chất của quan hệ lợi ích kinh tế... có thể gạt bỏ đi yếu tố mang tính tình cảm cá nhân giữa hai chủ thể này...\". Đây chính là việc xác định đúng giới hạn của sự trừu tượng hóa.",
-    "explain": "Để nghiên cứu tìm ra bản chất của quan hệ lợi ích kinh tế... có thể gạt bỏ đi yếu tố mang tính tình cảm cá nhân giữa hai chủ thể này...\". Đây chính là việc xác định đúng giới hạn của sự trừu tượng hóa."
+    "explain": "Gạt bỏ yếu tố tình cảm cá nhân để tập trung phân tích quan hệ lợi ích giữa người lao động và chủ doanh nghiệp là vận dụng đúng giới hạn của trừu tượng hóa khoa học."
   },
   {
     "id": 58,
@@ -971,8 +956,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Đối tượng nghiên cứu của kinh tế chính trị là \"chỉnh thể thống nhất của các quan hệ sản xuất và trao đổi... với tư cách là sự thống nhất biện chứng của sản xuất và thị trường.\"",
-    "explain": "Đối tượng nghiên cứu của kinh tế chính trị là \"chỉnh thể thống nhất của các quan hệ sản xuất và trao đổi... với tư cách là sự thống nhất biện chứng của sản xuất và thị trường.\""
+    "explain": "Kết hợp phân tích cung cầu thị trường với sở hữu đất đai và phân chia lợi nhuận thể hiện đúng cách tiếp cận đối tượng nghiên cứu là chỉnh thể thống nhất của sản xuất và trao đổi."
   },
   {
     "id": 60,
@@ -1056,8 +1040,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Kinh tế chính trị Mác - Lênin cung cấp hệ thống tri thức mở về những quy luật chi phối sự phát triển của sản xuất và trao đổi gắn với phương thức sản xuất...\" Đây chính là khía cạnh của chức năng nhận thức.",
-    "explain": "Kinh tế chính trị Mác - Lênin cung cấp hệ thống tri thức mở về những quy luật chi phối sự phát triển của sản xuất và trao đổi gắn với phương thức sản xuất...\" Đây chính là khía cạnh của chức năng nhận thức."
+    "explain": "Chức năng nhận thức giúp cung cấp hệ thống tri thức khoa học mở về các quy luật kinh tế chi phối sự phát triển của sản xuất và trao đổi qua các thời kỳ."
   },
   {
     "id": 65,
@@ -1073,8 +1056,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Kinh tế chính trị Mác - Lênin: \"...củng cố niềm tin cho sự phấn đấu vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.\"",
-    "explain": "Kinh tế chính trị Mác - Lênin: \"...củng cố niềm tin cho sự phấn đấu vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.\""
+    "explain": "Thông qua chức năng tư tưởng, kinh tế chính trị Mác – Lênin củng cố niềm tin khoa học để người lao động phấn đấu vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
   },
   {
     "id": 66,
@@ -1090,8 +1072,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Trên cơ sở nhận thức... người lao động cũng như những nhà hoạch định chính sách hình thành được năng lực, kỹ năng vận dụng các quy luật kinh tế vào thực tiễn...\". Đây là chức năng thực tiễn.",
-    "explain": "Trên cơ sở nhận thức... người lao động cũng như những nhà hoạch định chính sách hình thành được năng lực, kỹ năng vận dụng các quy luật kinh tế vào thực tiễn...\". Đây là chức năng thực tiễn."
+    "explain": "Chức năng thực tiễn thể hiện ở việc người lao động và nhà hoạch định chính sách hình thành năng lực vận dụng quy luật kinh tế để điều chỉnh hành vi hiệu quả."
   },
   {
     "id": 67,
@@ -1124,8 +1105,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Kinh tế chính trị Mác - Lênin thể hiện chức năng phương pháp luận, nền tảng lý luận khoa học cho việc nhận diện sâu hơn nội hàm khoa học của các khái niệm, phạm trù của các khoa học kinh tế chuyên ngành.",
-    "explain": "Kinh tế chính trị Mác - Lênin thể hiện chức năng phương pháp luận, nền tảng lý luận khoa học cho việc nhận diện sâu hơn nội hàm khoa học của các khái niệm, phạm trù của các khoa học kinh tế chuyên ngành."
+    "explain": "Chức năng phương pháp luận đóng vai trò nền tảng lý luận khoa học giúp làm sáng tỏ sâu sắc hơn nội hàm các khái niệm, phạm trù của các môn kinh tế chuyên ngành."
   },
   {
     "id": 69,
@@ -1158,8 +1138,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Để hiểu cội nguồn bản chất của tiền, mối quan hệ của tiền với thế giới hàng hóa phản ánh bản chất nào... thì \"đòi hỏi phải dựa trên nền tảng lý luận của kinh tế chính trị Mác - Lênin. Do vậy, chức năng phương pháp luận cần được kết hợp khi nghiên cứu các khoa học kinh tế chuyên ngành.\"",
-    "explain": "Để hiểu cội nguồn bản chất của tiền, mối quan hệ của tiền với thế giới hàng hóa phản ánh bản chất nào... thì \"đòi hỏi phải dựa trên nền tảng lý luận của kinh tế chính trị Mác - Lênin. Do vậy, chức năng phương pháp luận cần được kết hợp khi nghiên cứu các khoa học kinh tế chuyên ngành.\""
+    "explain": "Dùng kinh tế chính trị để lý giải nguồn gốc và bản chất của tiền thay vì chỉ xem kỹ thuật tiền tệ là biểu hiện rõ nét của chức năng phương pháp luận."
   },
   {
     "id": 71,
@@ -1175,8 +1154,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Kinh tế chính trị Mác - Lênin... thực hiện chức năng cải tạo thực tiễn... giải quyết hài hòa các quan hệ lợi ích trong quá trình phát triển, tạo động lực thúc đẩy từng cá nhân và toàn xã hội sáng tạo.",
-    "explain": "Kinh tế chính trị Mác - Lênin... thực hiện chức năng cải tạo thực tiễn... giải quyết hài hòa các quan hệ lợi ích trong quá trình phát triển, tạo động lực thúc đẩy từng cá nhân và toàn xã hội sáng tạo."
+    "explain": "Ban hành chính sách giải quyết hài hòa các quan hệ lợi ích để tạo động lực phát triển xã hội là biểu hiện trực tiếp của chức năng thực tiễn."
   },
   {
     "id": 72,
@@ -1192,8 +1170,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Trên cơ sở nhận thức được mở rộng, phong phú, và ngày càng sâu sắc\", việc vận dụng đúng quy luật tạo ra hướng tiến bộ; ngược lại, nếu nhận thức sai sẽ dẫn đến việc điều chỉnh hành vi và chính sách mang tính chủ quan, đi ngược quy luật khách quan.",
-    "explain": "Trên cơ sở nhận thức được mở rộng, phong phú, và ngày càng sâu sắc\", việc vận dụng đúng quy luật tạo ra hướng tiến bộ; ngược lại, nếu nhận thức sai sẽ dẫn đến việc điều chỉnh hành vi và chính sách mang tính chủ quan, đi ngược quy luật khách quan."
+    "explain": "Nhận thức đúng quy luật là cơ sở cho hành động hiệu quả; ngược lại, không hiểu quy luật khách quan sẽ khiến chính sách mang tính chủ quan và kìm hãm thực tiễn."
   },
   {
     "id": 73,
@@ -1209,8 +1186,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "Kinh tế học chuyên ngành chỉ nghiên cứu về tiền và chỉ ra chức năng của tiền. Kinh tế chính trị Mác - Lênin giúp hiểu sâu xa vì sao tiền có các chức năng khách quan ấy \"mà không phải do tâm lý chủ quan thừa nhận\", thể hiện vai trò phương pháp luận sâu sắc hơn.",
-    "explain": "Kinh tế học chuyên ngành chỉ nghiên cứu về tiền và chỉ ra chức năng của tiền. Kinh tế chính trị Mác - Lênin giúp hiểu sâu xa vì sao tiền có các chức năng khách quan ấy \"mà không phải do tâm lý chủ quan thừa nhận\", thể hiện vai trò phương pháp luận sâu sắc hơn."
+    "explain": "Kinh tế chính trị Mác – Lênin không chỉ nêu chức năng kỹ thuật mà còn làm rõ cội nguồn khách quan của tiền trong sản xuất hàng hóa, thay vì xem đó là quy ước tâm lý."
   },
   {
     "id": 74,
@@ -1226,8 +1202,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "…Toàn bộ những quan hệ sản xuất đó tạo thành cơ cấu kinh tế của xã hội, tức là cái cơ sở hiện thực trên đó xây dựng lên một kiến trúc thượng tầng chính trị và pháp lý…",
-    "explain": "…Toàn bộ những quan hệ sản xuất đó tạo thành cơ cấu kinh tế của xã hội, tức là cái cơ sở hiện thực trên đó xây dựng lên một kiến trúc thượng tầng chính trị và pháp lý…"
+    "explain": "Theo quan điểm của V.I. Lênin, toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế, tức là cơ sở hiện thực để xây dựng nên kiến trúc thượng tầng chính trị và pháp lý."
   },
   {
     "id": 75,
@@ -1243,8 +1218,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "…Những quan hệ sản xuất là những quan hệ cơ bản, ban đầu và quyết định tất cả mọi quan hệ xã hội khác…",
-    "explain": "…Những quan hệ sản xuất là những quan hệ cơ bản, ban đầu và quyết định tất cả mọi quan hệ xã hội khác…"
+    "explain": "Trong hệ thống quan hệ xã hội, quan hệ sản xuất là quan hệ cơ bản, giữ vai trò nền tảng và quyết định tất cả các quan hệ xã hội khác."
   },
   {
     "id": 76,
@@ -1260,8 +1234,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c1_d3",
     "chapter": "chuong1",
-    "explanation": "…Theo V.I. Lê-nin, cơ cấu kinh tế của xã hội sinh ra chính trị, cơ cấu kinh tế này là do toàn bộ những quan hệ sản xuất của xã hội tạo nên…",
-    "explain": "…Theo V.I. Lê-nin, cơ cấu kinh tế của xã hội sinh ra chính trị, cơ cấu kinh tế này là do toàn bộ những quan hệ sản xuất của xã hội tạo nên…"
+    "explain": "Đổi mới sở hữu và phân phối kinh tế để củng cố ổn định chính trị là sự vận dụng trực tiếp nguyên lý kinh tế giữ vai trò quyết định đối với chính trị."
   },
   {
     "id": 77,
@@ -1726,7 +1699,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d1",
     "chapter": "chuong2",
-    "explain": "Tăng cường độ lao động thực chất là tăng mức độ khẩn trương, hao phí sức lao động trong một đơn vị thời gian tương tự kéo dài ngày làm việc, nên tổng sản phẩm tăng tỉ lệ thuận với tổng giá trị còn giá trị đơn vị hàng hoá không đổi."
+    "explain": "Tăng cường độ lao động là tăng mức khẩn trương làm việc trong cùng thời gian, nên tổng sản phẩm và tổng giá trị tăng theo tỷ lệ, còn giá trị một đơn vị hàng hóa không đổi."
   },
   {
     "id": 106,
@@ -2494,7 +2467,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d3",
     "chapter": "chuong2",
-    "explain": "Cơ chế thị trường là phương thức vận hành khách quan do chính các quy luật kinh tế nội tại chi phối (\"bàn tay vô hình\"), không phụ thuộc vào ý muốn chủ quan của từng cá nhân hay nhà nước."
+    "explain": "Cơ chế thị trường vận hành mang tính khách quan dưới sự chi phối của các quy luật kinh tế nội tại, không phụ thuộc vào ý muốn chủ quan của bất kỳ cá nhân nào."
   },
   {
     "id": 154,
@@ -3246,8 +3219,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 1.a: \"Theo C. Mác, sản xuất hàng hóa là kiểu tổ chức hoạt động kinh tế mà ở đó, những người sản xuất ra sản phẩm nhằm mục đích trao đổi, mua bán.\"",
-    "explain": "Mục 1.a: \"Theo C. Mác, sản xuất hàng hóa là kiểu tổ chức hoạt động kinh tế mà ở đó, những người sản xuất ra sản phẩm nhằm mục đích trao đổi, mua bán.\""
+    "explain": "Theo C. Mác, sản xuất hàng hóa là kiểu tổ chức kinh tế trong đó người sản xuất tạo ra sản phẩm không để tự tiêu dùng mà nhằm mục đích trao đổi, mua bán."
   },
   {
     "id": 201,
@@ -3263,8 +3235,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 1.b: \"Nền kinh tế hàng hóa có thể hình thành và phát triển khi có các điều kiện: Một là, phân công lao động xã hội.\"",
-    "explain": "Mục 1.b: \"Nền kinh tế hàng hóa có thể hình thành và phát triển khi có các điều kiện: Một là, phân công lao động xã hội.\""
+    "explain": "Sản xuất hàng hóa chỉ ra đời khi hội đủ hai điều kiện khách quan là phân công lao động xã hội và sự tách biệt về mặt kinh tế giữa các chủ thể sản xuất."
   },
   {
     "id": 202,
@@ -3280,8 +3251,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Giá trị sử dụng của hàng hóa là công dụng của sản phẩm, có thể thỏa mãn nhu cầu nào đó của con người.\"",
-    "explain": "Mục 2.a: \"Giá trị sử dụng của hàng hóa là công dụng của sản phẩm, có thể thỏa mãn nhu cầu nào đó của con người.\""
+    "explain": "Giá trị sử dụng của hàng hóa chính là công dụng của sản phẩm, giúp thỏa mãn một nhu cầu vật chất hoặc tinh thần nào đó của con người."
   },
   {
     "id": 203,
@@ -3297,8 +3267,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Lao động cụ thể là lao động có ích dưới một hình thức cụ thể của những nghề nghiệp chuyên môn nhất định.\"",
-    "explain": "Mục 2.b: \"Lao động cụ thể là lao động có ích dưới một hình thức cụ thể của những nghề nghiệp chuyên môn nhất định.\""
+    "explain": "Lao động cụ thể là lao động có ích diễn ra dưới hình thức riêng của từng nghề nghiệp chuyên môn nhất định, trực tiếp tạo ra giá trị sử dụng của hàng hóa."
   },
   {
     "id": 204,
@@ -3314,8 +3283,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Thời gian lao động xã hội cần thiết là thời gian đòi hỏi để sản xuất ra một giá trị sử dụng nào đó trong những điều kiện bình thường của xã hội với trình độ thành thạo trung bình, cường độ lao động trung bình.\"",
-    "explain": "Mục 2.c: \"Thời gian lao động xã hội cần thiết là thời gian đòi hỏi để sản xuất ra một giá trị sử dụng nào đó trong những điều kiện bình thường của xã hội với trình độ thành thạo trung bình, cường độ lao động trung bình.\""
+    "explain": "Thời gian lao động xã hội cần thiết là thời gian trung bình để sản xuất một hàng hóa trong điều kiện bình thường về kỹ thuật, tay nghề và cường độ lao động."
   },
   {
     "id": 205,
@@ -3331,8 +3299,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 3.a: \"Về bản chất, tiền là một loại hàng hóa đặc biệt, là kết quả của quá trình phát triển của sản xuất và trao đổi hàng hóa, tiền xuất hiện là yếu tố ngang giá chung cho thế giới hàng hóa.\"",
-    "explain": "Mục 3.a: \"Về bản chất, tiền là một loại hàng hóa đặc biệt, là kết quả của quá trình phát triển của sản xuất và trao đổi hàng hóa, tiền xuất hiện là yếu tố ngang giá chung cho thế giới hàng hóa.\""
+    "explain": "Về bản chất, tiền tệ là một loại hàng hóa đặc biệt được tách ra từ thế giới hàng hóa để làm vật ngang giá chung thống nhất trong trao đổi."
   },
   {
     "id": 206,
@@ -3348,8 +3315,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 4.a: \"Khác với hàng hóa thông thường, dịch vụ là hàng hóa không thể cất trữ. Việc sản xuất và tiêu dùng dịch vụ được diễn ra đồng thời.\"",
-    "explain": "Mục 4.a: \"Khác với hàng hóa thông thường, dịch vụ là hàng hóa không thể cất trữ. Việc sản xuất và tiêu dùng dịch vụ được diễn ra đồng thời.\""
+    "explain": "Khác với hàng hóa hữu hình có thể lưu kho, dịch vụ là loại hàng hóa không thể cất trữ vì quá trình sản xuất và tiêu dùng diễn ra đồng thời."
   },
   {
     "id": 207,
@@ -3365,8 +3331,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 1.b: Giải thích rõ khi phân công lao động, mỗi người sản xuất một số sản phẩm nhất định nhưng nhu cầu lại đa dạng, tất yếu phải trao đổi sản phẩm với nhau.",
-    "explain": "Mục 1.b: Giải thích rõ khi phân công lao động, mỗi người sản xuất một số sản phẩm nhất định nhưng nhu cầu lại đa dạng, tất yếu phải trao đổi sản phẩm với nhau."
+    "explain": "Phân công lao động xã hội khiến mỗi người chỉ làm ra một vài sản phẩm nhưng lại cần tiêu dùng nhiều thứ khác nhau, từ đó nảy sinh nhu cầu trao đổi tất yếu."
   },
   {
     "id": 208,
@@ -3382,8 +3347,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 1.b: \"Việc cố tình xóa bỏ nền sản xuất hàng hóa sẽ làm cho xã hội đi tới chỗ khan hiếm và khủng hoảng.\"",
-    "explain": "Mục 1.b: \"Việc cố tình xóa bỏ nền sản xuất hàng hóa sẽ làm cho xã hội đi tới chỗ khan hiếm và khủng hoảng.\""
+    "explain": "Khi các điều kiện khách quan của sản xuất hàng hóa vẫn tồn tại, việc dùng ý chí chủ quan để xóa bỏ nó sẽ phá vỡ lưu thông, dẫn tới khan hiếm và khủng hoảng."
   },
   {
     "id": 209,
@@ -3399,8 +3363,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Giá trị sử dụng chỉ được thực hiện trong việc sử dụng hay tiêu dùng.\"",
-    "explain": "Mục 2.a: \"Giá trị sử dụng chỉ được thực hiện trong việc sử dụng hay tiêu dùng.\""
+    "explain": "Công dụng của hàng hóa chỉ phát huy tác dụng thực tế khi con người trực tiếp đưa sản phẩm đó vào sử dụng hoặc tiêu dùng."
   },
   {
     "id": 210,
@@ -3416,8 +3379,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Giá trị trao đổi là hình thức biểu hiện ra bên ngoài của giá trị; giá trị là nội dung, là cơ sở của trao đổi.\"",
-    "explain": "Mục 2.a: \"Giá trị trao đổi là hình thức biểu hiện ra bên ngoài của giá trị; giá trị là nội dung, là cơ sở của trao đổi.\""
+    "explain": "Trong trao đổi hàng hóa, giá trị là nội dung cốt lõi làm cơ sở bên trong, còn giá trị trao đổi là hình thức biểu hiện ra bên ngoài của giá trị đó."
   },
   {
     "id": 211,
@@ -3433,8 +3395,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"C. Mác phát hiện ra rằng, sở dĩ hàng hóa có hai thuộc tính là do lao động của người sản xuất hàng hóa có tính hai mặt: mặt cụ thể và mặt trừu tượng\".",
-    "explain": "Mục 2.b: \"C. Mác phát hiện ra rằng, sở dĩ hàng hóa có hai thuộc tính là do lao động của người sản xuất hàng hóa có tính hai mặt: mặt cụ thể và mặt trừu tượng\"."
+    "explain": "Phát hiện về tính hai mặt của lao động sản xuất hàng hóa (lao động cụ thể và trừu tượng) giúp C. Mác giải thích khoa học nguồn gốc hai thuộc tính của hàng hóa."
   },
   {
     "id": 212,
@@ -3450,8 +3411,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Năng suất lao động tăng lên sẽ làm giảm lượng thời gian hao phí lao động cần thiết trong một đơn vị hàng hóa. Do vậy, năng suất lao động tăng lên sẽ làm cho lượng giá trị trong một đơn vị hàng hóa giảm xuống.\"",
-    "explain": "Mục 2.c: \"Năng suất lao động tăng lên sẽ làm giảm lượng thời gian hao phí lao động cần thiết trong một đơn vị hàng hóa. Do vậy, năng suất lao động tăng lên sẽ làm cho lượng giá trị trong một đơn vị hàng hóa giảm xuống.\""
+    "explain": "Năng suất lao động tăng giúp tạo ra nhiều sản phẩm hơn trong cùng thời gian, nên thời gian hao phí và lượng giá trị trong mỗi đơn vị hàng hóa giảm xuống."
   },
   {
     "id": 213,
@@ -3467,8 +3427,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: Tăng năng suất làm giảm lượng giá trị trong một đơn vị hàng hóa. Còn tăng cường độ lao động làm tổng sản phẩm tăng, tổng giá trị tăng nhưng lượng giá trị trong một đơn vị hàng hóa không đổi.",
-    "explain": "Mục 2.c: Tăng năng suất làm giảm lượng giá trị trong một đơn vị hàng hóa. Còn tăng cường độ lao động làm tổng sản phẩm tăng, tổng giá trị tăng nhưng lượng giá trị trong một đơn vị hàng hóa không đổi."
+    "explain": "Tăng năng suất lao động làm giảm lượng giá trị trong một đơn vị sản phẩm, còn tăng cường độ lao động chỉ làm tăng tổng sản phẩm nhưng giá trị mỗi đơn vị giữ nguyên."
   },
   {
     "id": 214,
@@ -3484,8 +3443,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Trong cùng một đơn vị thời gian lao động như nhau, lao động phức tạp tạo ra nhiều giá trị hơn so với lao động giản đơn. Lao động phức tạp là lao động giản đơn được nhân bội lên.\"",
-    "explain": "Mục 2.c: \"Trong cùng một đơn vị thời gian lao động như nhau, lao động phức tạp tạo ra nhiều giá trị hơn so với lao động giản đơn. Lao động phức tạp là lao động giản đơn được nhân bội lên.\""
+    "explain": "Lao động phức tạp đòi hỏi đào tạo chuyên môn nên trong cùng một đơn vị thời gian sẽ tạo ra nhiều giá trị hơn, bằng bội số của lao động giản đơn."
   },
   {
     "id": 215,
@@ -3501,8 +3459,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 3.a: Khi lực lượng sản xuất và thị trường mở rộng, việc có nhiều vật ngang giá chung gây trở ngại, đòi hỏi khách quan cần có một loại hàng hóa làm vật ngang giá chung thống nhất (Vàng/Tiền).",
-    "explain": "Mục 3.a: Khi lực lượng sản xuất và thị trường mở rộng, việc có nhiều vật ngang giá chung gây trở ngại, đòi hỏi khách quan cần có một loại hàng hóa làm vật ngang giá chung thống nhất (Vàng/Tiền)."
+    "explain": "Khi sản xuất và thị trường mở rộng, việc có nhiều vật ngang giá gây trở ngại trao đổi, tất yếu đòi hỏi xuất hiện một hàng hóa làm vật ngang giá chung thống nhất là tiền."
   },
   {
     "id": 216,
@@ -3518,8 +3475,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 3.b: \"Giá cả của hàng hóa có thể lên xuống do tác động bởi nhiều yếu tố như: giá trị của hàng hóa, giá trị của tiền, ảnh hưởng của quan hệ cung - cầu.\"",
-    "explain": "Mục 3.b: \"Giá cả của hàng hóa có thể lên xuống do tác động bởi nhiều yếu tố như: giá trị của hàng hóa, giá trị của tiền, ảnh hưởng của quan hệ cung - cầu.\""
+    "explain": "Giá cả là biểu hiện bằng tiền của giá trị hàng hóa, nhưng trên thực tế luôn biến động lên xuống tùy thuộc giá trị hàng hóa, giá trị của tiền và quan hệ cung – cầu."
   },
   {
     "id": 217,
@@ -3535,8 +3491,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"Quyền sử dụng đất có giá trị sử dụng, có giá cả nhưng không do hao phí lao động tạo ra theo cách như các hàng hóa thông thường.\"",
-    "explain": "Mục 4.b: \"Quyền sử dụng đất có giá trị sử dụng, có giá cả nhưng không do hao phí lao động tạo ra theo cách như các hàng hóa thông thường.\""
+    "explain": "Quyền sử dụng đất vẫn có giá trị sử dụng và giá cả rất cao trên thị trường, nhưng bản thân đất đai là tài nguyên tự nhiên chứ không do hao phí lao động tạo ra."
   },
   {
     "id": 218,
@@ -3552,8 +3507,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"Thương hiệu hay danh tiếng là kết quả của sự nỗ lực của sự hao phí sức lao động của người nắm giữ thương hiệu, thậm chí của nhiều người.\"",
-    "explain": "Mục 4.b: \"Thương hiệu hay danh tiếng là kết quả của sự nỗ lực của sự hao phí sức lao động của người nắm giữ thương hiệu, thậm chí của nhiều người.\""
+    "explain": "Thương hiệu hay danh tiếng có giá cả trao đổi vì nó kết tinh từ quá trình nỗ lực, sáng tạo và hao phí sức lao động lâu dài của cá nhân hoặc cả tập thể."
   },
   {
     "id": 219,
@@ -3569,8 +3523,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"C. Mác gọi những hàng hóa này là tư bản giả, để phân biệt với tư bản tham gia quá trình sản xuất, trao đổi hàng hóa thực...\"",
-    "explain": "Mục 4.b: \"C. Mác gọi những hàng hóa này là tư bản giả, để phân biệt với tư bản tham gia quá trình sản xuất, trao đổi hàng hóa thực...\""
+    "explain": "C. Mác gọi chứng khoán, chứng quyền và các giấy tờ có giá là tư bản giả để phân biệt với tư bản thực đang trực tiếp tham gia sản xuất, lưu thông hàng hóa."
   },
   {
     "id": 220,
@@ -3603,8 +3556,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Trong thực hành sản xuất, người sản xuất thường phải tích cực đổi mới, sáng tạo nhằm giảm thời gian hao phí lao động cá biệt tại đơn vị sản xuất của mình xuống mức thấp hơn mức hao phí trung bình cần thiết. Khi đó sẽ có được ưu thế trong cạnh tranh.\"",
-    "explain": "Mục 2.c: \"Trong thực hành sản xuất, người sản xuất thường phải tích cực đổi mới, sáng tạo nhằm giảm thời gian hao phí lao động cá biệt tại đơn vị sản xuất của mình xuống mức thấp hơn mức hao phí trung bình cần thiết. Khi đó sẽ có được ưu thế trong cạnh tranh.\""
+    "explain": "Vì thời gian lao động cá biệt (2 giờ) thấp hơn mức xã hội cần thiết (3 giờ), xí nghiệp có chi phí thấp hơn mặt bằng chung nên chiếm ưu thế lớn khi cạnh tranh."
   },
   {
     "id": 222,
@@ -3620,8 +3572,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Mâu thuẫn giữa lao động cụ thể và lao động trừu tượng xuất hiện khi sản phẩm do những người sản xuất hàng hóa riêng biệt tạo ra không phù hợp với nhu cầu xã hội... Khi đó, sẽ có một số hàng hóa không bán được.\"",
-    "explain": "Mục 2.b: \"Mâu thuẫn giữa lao động cụ thể và lao động trừu tượng xuất hiện khi sản phẩm do những người sản xuất hàng hóa riêng biệt tạo ra không phù hợp với nhu cầu xã hội... Khi đó, sẽ có một số hàng hóa không bán được.\""
+    "explain": "Khi sản phẩm làm ra không phù hợp nhu cầu thị trường và không bán được, đó là biểu hiện mâu thuẫn giữa lao động cụ thể mang tính tư nhân và lao động trừu tượng mang tính xã hội."
   },
   {
     "id": 223,
@@ -3637,8 +3588,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Lượng giá trị của một đơn vị hàng hóa được sản xuất ra bao hàm: hao phí lao động quá khứ... + hao phí lao động mới kết tinh thêm.\" Do đó 10 + 5 = 15 USD.",
-    "explain": "Mục 2.c: \"Lượng giá trị của một đơn vị hàng hóa được sản xuất ra bao hàm: hao phí lao động quá khứ... + hao phí lao động mới kết tinh thêm.\" Do đó 10 + 5 = 15 USD."
+    "explain": "Lượng giá trị của một đơn vị hàng hóa bằng lao động quá khứ (10 USD) cộng thêm lao động mới kết tinh (5 USD), nên tổng lượng giá trị là 15 USD."
   },
   {
     "id": 224,
@@ -3654,8 +3604,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Tăng cường độ lao động làm cho tổng số sản phẩm tăng lên. Tổng lượng giá trị của tất cả hàng hóa gộp lại tăng lên. Song, lượng thời gian lao động xã hội cần thiết hao phí để sản xuất ra một đơn vị hàng hóa không thay đổi.\"",
-    "explain": "Mục 2.c: \"Tăng cường độ lao động làm cho tổng số sản phẩm tăng lên. Tổng lượng giá trị của tất cả hàng hóa gộp lại tăng lên. Song, lượng thời gian lao động xã hội cần thiết hao phí để sản xuất ra một đơn vị hàng hóa không thay đổi.\""
+    "explain": "Tăng cường độ lao động làm công nhân hao phí nhiều sức hơn để tạo thêm sản phẩm trong cùng thời gian, nên tổng sản phẩm và tổng giá trị tăng nhưng giá trị một đơn vị không đổi."
   },
   {
     "id": 225,
@@ -3671,8 +3620,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: Trình độ khéo léo và khoa học công nghệ là các nhân tố ảnh hưởng trực tiếp làm tăng năng suất lao động, từ đó làm đại lượng giá trị của một hàng hóa giảm xuống.",
-    "explain": "Mục 2.c: Trình độ khéo léo và khoa học công nghệ là các nhân tố ảnh hưởng trực tiếp làm tăng năng suất lao động, từ đó làm đại lượng giá trị của một hàng hóa giảm xuống."
+    "explain": "Trình độ tay nghề và khoa học công nghệ là những nhân tố trực tiếp giúp nâng cao năng suất lao động, qua đó làm giảm lượng giá trị của từng đơn vị hàng hóa."
   },
   {
     "id": 226,
@@ -3688,8 +3636,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 3.b: \"Trong thực hiện chức năng phương tiện lưu thông, tiền không nhất thiết phải có đủ giá trị. Đây là cơ sở cho các quốc gia công nhận và phát hành các loại tiền giấy khác nhau.\"",
-    "explain": "Mục 3.b: \"Trong thực hiện chức năng phương tiện lưu thông, tiền không nhất thiết phải có đủ giá trị. Đây là cơ sở cho các quốc gia công nhận và phát hành các loại tiền giấy khác nhau.\""
+    "explain": "Khi làm phương tiện lưu thông, tiền chỉ đóng vai trò môi giới trao đổi nên không cần đủ giá trị thực, tạo cơ sở để các quốc gia phát hành tiền giấy."
   },
   {
     "id": 227,
@@ -3705,8 +3652,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d5",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"Giá cả trong các vụ chuyển nhượng như vậy vừa phản ánh giá trị hoạt động lao động đá bóng, vừa phản ánh yếu tố tài năng, vừa phản ánh quan hệ khan hiếm, vừa phản ánh lợi ích kỳ vọng...\"",
-    "explain": "Mục 4.b: \"Giá cả trong các vụ chuyển nhượng như vậy vừa phản ánh giá trị hoạt động lao động đá bóng, vừa phản ánh yếu tố tài năng, vừa phản ánh quan hệ khan hiếm, vừa phản ánh lợi ích kỳ vọng...\""
+    "explain": "Mức phí chuyển nhượng cầu thủ cao không chỉ phản ánh hao phí lao động thể thao mà còn tính đến tài năng đặc biệt, sự khan hiếm và lợi ích kỳ vọng của câu lạc bộ."
   },
   {
     "id": 228,
@@ -3722,8 +3668,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"Xét về bản chất, số lượng tiền đó chính là hệ quả của việc tiền từ túi chủ thể này chuyển sang túi chủ thể khác. Trong trường hợp như vậy tiền là phương tiện thanh toán, không phải là thước đo giá trị.\"",
-    "explain": "Mục 4.b: \"Xét về bản chất, số lượng tiền đó chính là hệ quả của việc tiền từ túi chủ thể này chuyển sang túi chủ thể khác. Trong trường hợp như vậy tiền là phương tiện thanh toán, không phải là thước đo giá trị.\""
+    "explain": "Làm giàu nhanh nhờ sốt đất không tạo thêm của cải thực cho xã hội mà bản chất chỉ là sự dịch chuyển tiền từ túi người này sang túi người khác qua chức năng thanh toán."
   },
   {
     "id": 229,
@@ -3739,8 +3684,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 4.b: \"Sự giàu có của các cá nhân... thực chất là sự chuyển tiền từ người khác vào trong túi của họ... Xã hội cần phải dựa trên một nền sản xuất có thực mới có thể giàu có được. Toàn thể xã hội không thể giàu có được bằng con đường duy nhất là buôn bán chứng khoán...\"",
-    "explain": "Mục 4.b: \"Sự giàu có của các cá nhân... thực chất là sự chuyển tiền từ người khác vào trong túi của họ... Xã hội cần phải dựa trên một nền sản xuất có thực mới có thể giàu có được. Toàn thể xã hội không thể giàu có được bằng con đường duy nhất là buôn bán chứng khoán...\""
+    "explain": "Giao dịch chứng khoán chỉ làm dịch chuyển dòng tiền giữa các nhà đầu tư chứ không tự tạo ra của cải vật chất; toàn xã hội chỉ có thể giàu bền vững nhờ nền sản xuất thực."
   },
   {
     "id": 230,
@@ -3756,8 +3700,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Giá trị sử dụng của hàng hóa là giá trị sử dụng nhằm đáp ứng yêu cầu của người mua. Vì vậy, người sản xuất phải chú ý hoàn thiện giá trị sử dụng...\"",
-    "explain": "Mục 2.a: \"Giá trị sử dụng của hàng hóa là giá trị sử dụng nhằm đáp ứng yêu cầu của người mua. Vì vậy, người sản xuất phải chú ý hoàn thiện giá trị sử dụng...\""
+    "explain": "Đầu tư cải tiến công dụng và mẫu mã chứng tỏ doanh nghiệp hiểu rõ giá trị sử dụng phải đáp ứng tốt nhu cầu người mua và được thị trường chấp nhận."
   },
   {
     "id": 231,
@@ -3773,8 +3716,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: \"Trong thực hành sản xuất, người sản xuất thường phải tích cực đổi mới, sáng tạo nhằm giảm thời gian hao phí lao động cá biệt tại đơn vị sản xuất của mình xuống mức thấp hơn mức hao phí trung bình cần thiết.\"",
-    "explain": "Mục 2.c: \"Trong thực hành sản xuất, người sản xuất thường phải tích cực đổi mới, sáng tạo nhằm giảm thời gian hao phí lao động cá biệt tại đơn vị sản xuất của mình xuống mức thấp hơn mức hao phí trung bình cần thiết.\""
+    "explain": "Để khắc phục tình trạng hàng hóa khó tiêu thụ do chi phí cao, giải pháp bền vững nhất là thúc đẩy doanh nghiệp đổi mới công nghệ nhằm hạ thấp hao phí lao động cá biệt."
   },
   {
     "id": 232,
@@ -3790,8 +3732,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 3.b: Tiền điện tử/tài khoản là biểu hiện chức năng phương tiện thanh toán. \"Thực hiện chức năng phương tiện lưu thông/thanh toán... làm cho hành vi mua, hành vi bán tách rời về không gian và thời gian. Do đó, có thể tiềm ẩn khả năng khủng hoảng.\"",
-    "explain": "Mục 3.b: Tiền điện tử/tài khoản là biểu hiện chức năng phương tiện thanh toán. \"Thực hiện chức năng phương tiện lưu thông/thanh toán... làm cho hành vi mua, hành vi bán tách rời về không gian và thời gian. Do đó, có thể tiềm ẩn khả năng khủng hoảng.\""
+    "explain": "Thanh toán không dùng tiền mặt phát triển chức năng phương tiện thanh toán gắn với tín dụng, giúp giao dịch nhanh gọn nhưng cũng làm mua – bán tách rời về thời gian, dễ tiềm ẩn rủi ro."
   },
   {
     "id": 233,
@@ -3807,8 +3748,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.c: Đào tạo chuyên sâu làm tăng tính chất phức tạp của lao động. \"Lao động phức tạp tạo ra nhiều giá trị hơn so với lao động giản đơn... Đây là cơ sở lý luận quan trọng để xác định mức thù lao phù hợp...\"",
-    "explain": "Mục 2.c: Đào tạo chuyên sâu làm tăng tính chất phức tạp của lao động. \"Lao động phức tạp tạo ra nhiều giá trị hơn so với lao động giản đơn... Đây là cơ sở lý luận quan trọng để xác định mức thù lao phù hợp...\""
+    "explain": "Đầu tư vào giáo dục đại học và đào tạo nghề giúp nâng lao động giản đơn lên lao động phức tạp, từ đó tạo ra nhiều giá trị hơn trong cùng một đơn vị thời gian."
   },
   {
     "id": 234,
@@ -3841,8 +3781,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 1.a: \"Thị trường là tổng hòa những quan hệ kinh tế, trong đó nhu cầu của các chủ thể được đáp ứng thông qua việc trao đổi, mua bán...\"",
-    "explain": "Mục 1.a: \"Thị trường là tổng hòa những quan hệ kinh tế, trong đó nhu cầu của các chủ thể được đáp ứng thông qua việc trao đổi, mua bán...\""
+    "explain": "Ở cấp độ trừu tượng, thị trường không chỉ là nơi mua bán cụ thể mà là tổng hòa các quan hệ kinh tế nhằm đáp ứng nhu cầu của các chủ thể thông qua trao đổi."
   },
   {
     "id": 236,
@@ -3858,8 +3797,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 1.b: \"Cơ chế thị trường là hệ thống các quan hệ mang tính tự điều chỉnh tuân theo yêu cầu của các quy luật kinh tế.\"",
-    "explain": "Mục 1.b: \"Cơ chế thị trường là hệ thống các quan hệ mang tính tự điều chỉnh tuân theo yêu cầu của các quy luật kinh tế.\""
+    "explain": "Cơ chế thị trường là hệ thống các quan hệ kinh tế có khả năng tự điều chỉnh một cách khách quan theo yêu cầu của các quy luật kinh tế thị trường."
   },
   {
     "id": 237,
@@ -3875,8 +3813,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: Một trong các đặc trưng chung là \"giá cả được hình thành theo nguyên tắc thị trường; cạnh tranh vừa là môi trường, vừa là động lực...\"",
-    "explain": "Mục 2.a: Một trong các đặc trưng chung là \"giá cả được hình thành theo nguyên tắc thị trường; cạnh tranh vừa là môi trường, vừa là động lực...\""
+    "explain": "Một đặc trưng phổ biến của nền kinh tế thị trường là giá cả được hình thành linh hoạt theo nguyên tắc thị trường, gắn liền với cạnh tranh và quan hệ cung – cầu."
   },
   {
     "id": 238,
@@ -3892,8 +3829,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Quy luật giá trị là quy luật kinh tế cơ bản của sản xuất hàng hóa. Ở đâu có sản xuất và trao đổi hàng hoá thì ở đó có sự hoạt động của quy luật giá trị.\"",
-    "explain": "Mục 2.b: \"Quy luật giá trị là quy luật kinh tế cơ bản của sản xuất hàng hóa. Ở đâu có sản xuất và trao đổi hàng hoá thì ở đó có sự hoạt động của quy luật giá trị.\""
+    "explain": "Quy luật giá trị là quy luật kinh tế cơ bản nhất của sản xuất hàng hóa; ở đâu có sản xuất và trao đổi hàng hóa thì ở đó quy luật này tất yếu phát huy tác dụng."
   },
   {
     "id": 239,
@@ -3909,8 +3845,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Theo nguyên lý của quy luật lưu thông tiền tệ, số lượng tiền cần thiết cho lưu thông được xác định bằng công thức: M = (P x Q)/V",
-    "explain": "Mục 2.b: Theo nguyên lý của quy luật lưu thông tiền tệ, số lượng tiền cần thiết cho lưu thông được xác định bằng công thức: M = (P x Q)/V"
+    "explain": "Theo quy luật lưu thông tiền tệ, lượng tiền cần thiết cho lưu thông tính bằng tổng giá cả hàng hóa chia cho số vòng quay trung bình của tiền: M = (P × Q) / V."
   },
   {
     "id": 240,
@@ -3926,8 +3861,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Cạnh tranh là sự ganh đua giữa những chủ thể kinh tế với nhau nhằm có được những ưu thế về sản xuất cũng như tiêu thụ và thông qua đó thu được lợi ích tối đa.\"",
-    "explain": "Mục 2.b: \"Cạnh tranh là sự ganh đua giữa những chủ thể kinh tế với nhau nhằm có được những ưu thế về sản xuất cũng như tiêu thụ và thông qua đó thu được lợi ích tối đa.\""
+    "explain": "Cạnh tranh là sự ganh đua giữa các chủ thể kinh tế nhằm giành lấy ưu thế trong sản xuất và tiêu thụ hàng hóa, qua đó thu được lợi ích kinh tế tối đa."
   },
   {
     "id": 241,
@@ -3943,8 +3877,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 1.a: \"Căn cứ vào vai trò của các yếu tố được trao đổi, mua bán, có thị trường tư liệu tiêu dùng và thị trường tư liệu sản xuất.\"",
-    "explain": "Mục 1.a: \"Căn cứ vào vai trò của các yếu tố được trao đổi, mua bán, có thị trường tư liệu tiêu dùng và thị trường tư liệu sản xuất.\""
+    "explain": "Căn cứ vào vai trò của các yếu tố được mua bán trong quá trình tái sản xuất, thị trường được chia thành thị trường tư liệu sản xuất và thị trường tư liệu tiêu dùng."
   },
   {
     "id": 242,
@@ -3960,8 +3893,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 1.b: \"Giá trị hàng hóa được thực hiện thông qua trao đổi. Việc trao đổi phải được diễn ra ở thị trường. Thị trường là môi trường để các chủ thể thực hiện giá trị hàng hóa.\"",
-    "explain": "Mục 1.b: \"Giá trị hàng hóa được thực hiện thông qua trao đổi. Việc trao đổi phải được diễn ra ở thị trường. Thị trường là môi trường để các chủ thể thực hiện giá trị hàng hóa.\""
+    "explain": "Giá trị hàng hóa chỉ được hiện thực hóa khi hàng hóa bán được qua trao đổi, vì vậy thị trường là môi trường và điều kiện không thể thiếu để thực hiện giá trị."
   },
   {
     "id": 243,
@@ -3977,8 +3909,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Sự hình thành kinh tế thị trường là khách quan trong lịch sử: từ kinh tế tự nhiên, tự túc, kinh tế hàng hóa, rồi từ kinh tế hàng hóa phát triển thành kinh tế thị trường.\"",
-    "explain": "Mục 2.a: \"Sự hình thành kinh tế thị trường là khách quan trong lịch sử: từ kinh tế tự nhiên, tự túc, kinh tế hàng hóa, rồi từ kinh tế hàng hóa phát triển thành kinh tế thị trường.\""
+    "explain": "Sự ra đời của kinh tế thị trường là quá trình phát triển tất yếu khách quan trong lịch sử: từ kinh tế tự nhiên tự túc lên kinh tế hàng hóa rồi phát triển thành kinh tế thị trường."
   },
   {
     "id": 244,
@@ -3994,8 +3925,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Ưu thế của nền kinh tế thị trường... Hai là, nền kinh tế thị trường luôn phát huy tốt nhất tiềm năng của mọi chủ thể, các vùng, miền cũng như lợi thế quốc gia.\"",
-    "explain": "Mục 2.a: \"Ưu thế của nền kinh tế thị trường... Hai là, nền kinh tế thị trường luôn phát huy tốt nhất tiềm năng của mọi chủ thể, các vùng, miền cũng như lợi thế quốc gia.\""
+    "explain": "Một ưu thế lớn của kinh tế thị trường là khả năng huy động và phát huy tối đa tiềm năng của mọi chủ thể kinh tế, các vùng miền cũng như lợi thế so sánh quốc gia."
   },
   {
     "id": 245,
@@ -4011,8 +3941,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Khuyết tật của nền kinh tế thị trường... Hai là, nền kinh tế thị trường không tự khắc phục được xu hướng cạn kiệt tài nguyên không thể tái tạo, suy thoái môi trường tự nhiên, môi trường xã hội.\"",
-    "explain": "Mục 2.a: \"Khuyết tật của nền kinh tế thị trường... Hai là, nền kinh tế thị trường không tự khắc phục được xu hướng cạn kiệt tài nguyên không thể tái tạo, suy thoái môi trường tự nhiên, môi trường xã hội.\""
+    "explain": "Vì chạy theo lợi nhuận tối đa, bản thân kinh tế thị trường mang khuyết tật cố hữu là không thể tự ngăn chặn tình trạng cạn kiệt tài nguyên không tái tạo và suy thoái môi trường."
   },
   {
     "id": 246,
@@ -4028,8 +3957,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Quy luật giá trị yêu cầu việc sản xuất và trao đổi hàng hóa phải được tiến hành trên cơ sở của hao phí lao động xã hội cần thiết.\"",
-    "explain": "Mục 2.b: \"Quy luật giá trị yêu cầu việc sản xuất và trao đổi hàng hóa phải được tiến hành trên cơ sở của hao phí lao động xã hội cần thiết.\""
+    "explain": "Quy luật giá trị yêu cầu việc sản xuất và trao đổi hàng hóa đều phải dựa trên cơ sở hao phí lao động xã hội cần thiết, bảo đảm nguyên tắc trao đổi ngang giá."
   },
   {
     "id": 247,
@@ -4045,8 +3973,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Quy luật giá trị hoạt động và phát huy tác dụng thông qua sự vận động của giá cả xung quanh giá trị, dưới sự tác động của quan hệ cung - cầu.\"",
-    "explain": "Mục 2.b: \"Quy luật giá trị hoạt động và phát huy tác dụng thông qua sự vận động của giá cả xung quanh giá trị, dưới sự tác động của quan hệ cung - cầu.\""
+    "explain": "Trên thị trường, quy luật giá trị phát huy tác dụng thông qua sự vận động lên xuống của giá cả thị trường xoay quanh trục giá trị dưới tác động của cung – cầu."
   },
   {
     "id": 248,
@@ -4062,8 +3989,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Theo quy luật cung - cầu: \"ngược lại, nếu cung nhỏ hơn cầu thì giá cả cao hơn giá trị; nếu cung bằng cầu thì giá cả bằng với giá trị.\"",
-    "explain": "Mục 2.b: Theo quy luật cung - cầu: \"ngược lại, nếu cung nhỏ hơn cầu thì giá cả cao hơn giá trị; nếu cung bằng cầu thì giá cả bằng với giá trị.\""
+    "explain": "Theo quy luật cung – cầu, khi cung nhỏ hơn cầu (hàng hóa khan hiếm), người mua cạnh tranh nhau đẩy giá cả thị trường tăng lên cao hơn giá trị hàng hóa."
   },
   {
     "id": 249,
@@ -4079,8 +4005,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Khi tiền giấy ra đời, nếu được phát hành quá nhiều sẽ làm cho đồng tiền bị mất giá trị, giá cả hàng hóa tăng lên dẫn đến lạm phát.\"",
-    "explain": "Mục 2.b: \"Khi tiền giấy ra đời, nếu được phát hành quá nhiều sẽ làm cho đồng tiền bị mất giá trị, giá cả hàng hóa tăng lên dẫn đến lạm phát.\""
+    "explain": "Theo quy luật lưu thông tiền tệ, nếu phát hành tiền giấy vượt quá nhu cầu lưu thông hàng hóa, đồng tiền sẽ mất giá và kéo theo giá cả tăng vọt, gây ra lạm phát."
   },
   {
     "id": 250,
@@ -4096,8 +4021,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Biện pháp cạnh tranh [trong nội bộ ngành] là các doanh nghiệp ra sức cải tiến kỹ thuật, đổi mới công nghệ, hợp lý hóa sản xuất, tăng năng suất lao động để hạ thấp giá trị cá biệt của hàng hóa...\"",
-    "explain": "Mục 2.b: \"Biện pháp cạnh tranh [trong nội bộ ngành] là các doanh nghiệp ra sức cải tiến kỹ thuật, đổi mới công nghệ, hợp lý hóa sản xuất, tăng năng suất lao động để hạ thấp giá trị cá biệt của hàng hóa...\""
+    "explain": "Trong cạnh tranh nội bộ ngành, doanh nghiệp thường cải tiến kỹ thuật, đổi mới công nghệ và hợp lý hóa sản xuất nhằm hạ giá trị cá biệt xuống thấp hơn giá trị xã hội."
   },
   {
     "id": 251,
@@ -4113,8 +4037,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Cạnh tranh giữa các ngành là cạnh tranh giữa các chủ thể sản xuất kinh doanh giữa các ngành khác nhau... Mục đích của cạnh tranh giữa các ngành là nhằm tìm nơi đầu tư có lợi nhất.\"",
-    "explain": "Mục 2.b: \"Cạnh tranh giữa các ngành là cạnh tranh giữa các chủ thể sản xuất kinh doanh giữa các ngành khác nhau... Mục đích của cạnh tranh giữa các ngành là nhằm tìm nơi đầu tư có lợi nhất.\""
+    "explain": "Cạnh tranh giữa các ngành diễn ra thông qua việc tự do di chuyển nguồn lực từ ngành lãi thấp sang ngành lãi cao nhằm tìm kiếm nơi đầu tư sinh lời tốt nhất."
   },
   {
     "id": 252,
@@ -4130,8 +4053,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Tác động tích cực của cạnh tranh... Thứ ba, cạnh tranh là cơ chế điều chỉnh linh hoạt trong việc phân bổ các nguồn lực.\"",
-    "explain": "Mục 2.b: \"Tác động tích cực của cạnh tranh... Thứ ba, cạnh tranh là cơ chế điều chỉnh linh hoạt trong việc phân bổ các nguồn lực.\""
+    "explain": "Một tác động tích cực quan trọng của cạnh tranh là đóng vai trò cơ chế linh hoạt giúp phân bổ nguồn lực xã hội vào những chủ thể sử dụng hiệu quả nhất."
   },
   {
     "id": 253,
@@ -4147,8 +4069,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Người sản xuất có giá trị cá biệt lớn hơn giá trị xã hội sẽ gặp bất lợi hoặc thua lỗ. Để đứng vững... phải luôn tìm cách làm cho giá trị cá biệt nhỏ hơn hoặc bằng giá trị xã hội.\"",
-    "explain": "Mục 2.b: \"Người sản xuất có giá trị cá biệt lớn hơn giá trị xã hội sẽ gặp bất lợi hoặc thua lỗ. Để đứng vững... phải luôn tìm cách làm cho giá trị cá biệt nhỏ hơn hoặc bằng giá trị xã hội.\""
+    "explain": "Do thời gian lao động cá biệt (4 giờ) cao hơn mức xã hội cần thiết (3 giờ), chi phí sản xuất cao hơn giá thị trường chấp nhận nên doanh nghiệp sẽ bất lợi hoặc thua lỗ."
   },
   {
     "id": 254,
@@ -4164,8 +4085,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Thứ nhất, điều tiết sản xuất và lưu thông hàng hóa... Trong sản xuất, thông qua sự biến động của giá cả, người sản xuất sẽ biết được tình hình cung - cầu... và quyết định phương án sản xuất.\"",
-    "explain": "Mục 2.b: \"Thứ nhất, điều tiết sản xuất và lưu thông hàng hóa... Trong sản xuất, thông qua sự biến động của giá cả, người sản xuất sẽ biết được tình hình cung - cầu... và quyết định phương án sản xuất.\""
+    "explain": "Khi giá nông sản tăng cao, người sản xuất tự mở rộng quy mô và thu hút thêm nguồn lực vào ngành; đó chính là tác động điều tiết sản xuất và lưu thông của quy luật giá trị."
   },
   {
     "id": 255,
@@ -4181,8 +4101,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Quy luật giá trị điều tiết lưu thông hàng hóa từ nơi giá thấp đến nơi giá cao thông qua mệnh lệnh giá cả thị trường; kết hợp quy luật cung - cầu điều tiết quan hệ giữa bên bán và bên mua.",
-    "explain": "Mục 2.b: Quy luật giá trị điều tiết lưu thông hàng hóa từ nơi giá thấp đến nơi giá cao thông qua mệnh lệnh giá cả thị trường; kết hợp quy luật cung - cầu điều tiết quan hệ giữa bên bán và bên mua."
+    "explain": "Việc chuyển hàng từ nơi thừa (giá thấp) đến nơi thiếu (giá cao) chịu sự điều tiết trực tiếp của quy luật giá trị thông qua giá cả kết hợp với quy luật cung – cầu."
   },
   {
     "id": 256,
@@ -4198,8 +4117,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Áp dụng công thức khi có thanh toán không dùng tiền mặt: M = [P x Q - (G1 + G2) + G3 ]/V = [100 - (20 + 10) + 30]/5 = [100 - 30 + 30] /5 = 100/5 = 20.",
-    "explain": "Mục 2.b: Áp dụng công thức khi có thanh toán không dùng tiền mặt: M = [P x Q - (G1 + G2) + G3 ]/V = [100 - (20 + 10) + 30]/5 = [100 - 30 + 30] /5 = 100/5 = 20."
+    "explain": "Áp dụng công thức M = [P × Q - (G1 + G2) + G3] / V, ta có M = [100 - (20 + 10) + 30] / 5 = 100 / 5 = 20 tỷ đồng."
   },
   {
     "id": 257,
@@ -4215,8 +4133,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d6",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Thứ nhất, cạnh tranh thúc đẩy sự phát triển lực lượng sản xuất... các chủ thể... ứng dụng tiến bộ kỹ thuật, công nghệ mới... Kết quả là, cạnh tranh thúc đẩy lực lượng sản xuất xã hội phát triển nhanh hơn.\"",
-    "explain": "Mục 2.b: \"Thứ nhất, cạnh tranh thúc đẩy sự phát triển lực lượng sản xuất... các chủ thể... ứng dụng tiến bộ kỹ thuật, công nghệ mới... Kết quả là, cạnh tranh thúc đẩy lực lượng sản xuất xã hội phát triển nhanh hơn.\""
+    "explain": "Áp lực cạnh tranh buộc doanh nghiệp liên tục ứng dụng công nghệ hiện đại và nâng cao trình độ lao động, qua đó thúc đẩy lực lượng sản xuất xã hội phát triển nhanh hơn."
   },
   {
     "id": 258,
@@ -4232,8 +4149,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Hai là, cạnh tranh không lành mạnh gây lãng phí nguồn lực xã hội. Để giành ưu thế... có chủ thể chiếm giữ các nguồn lực mà không phát huy vai trò... Ba là, cạnh tranh không lành mạnh sẽ làm tổn hại phúc lợi của xã hội.\"",
-    "explain": "Mục 2.b: \"Hai là, cạnh tranh không lành mạnh gây lãng phí nguồn lực xã hội. Để giành ưu thế... có chủ thể chiếm giữ các nguồn lực mà không phát huy vai trò... Ba là, cạnh tranh không lành mạnh sẽ làm tổn hại phúc lợi của xã hội.\""
+    "explain": "Việc thâu tóm tài nguyên rồi bỏ hoang để triệt hạ đối thủ là biểu hiện cạnh tranh không lành mạnh, gây lãng phí nguồn lực và làm tổn hại phúc lợi chung của xã hội."
   },
   {
     "id": 259,
@@ -4249,8 +4165,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a & 1.b: nền kinh tế thị trường vận hành theo cơ chế thị trường; và vai trò của thị trường luôn không tách rời cơ chế thị trường, thị trường sống động bởi có sự vận hành của cơ chế thị trường.",
-    "explain": "Mục 2.a & 1.b: nền kinh tế thị trường vận hành theo cơ chế thị trường; và vai trò của thị trường luôn không tách rời cơ chế thị trường, thị trường sống động bởi có sự vận hành của cơ chế thị trường."
+    "explain": "Nền kinh tế thị trường là nền kinh tế vận hành theo cơ chế thị trường, đồng thời chính cơ chế tự điều chỉnh này làm cho mọi hoạt động thị trường trở nên sống động."
   },
   {
     "id": 260,
@@ -4266,8 +4181,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: \"Do những khuyết tật của kinh tế thị trường nên trong thực tế không tồn tại một nền kinh tế thị trường thuần túy, mà thường có sự can thiệp của nhà nước để sửa chữa những thất bại của cơ chế thị trường.\"",
-    "explain": "Mục 2.a: \"Do những khuyết tật của kinh tế thị trường nên trong thực tế không tồn tại một nền kinh tế thị trường thuần túy, mà thường có sự can thiệp của nhà nước để sửa chữa những thất bại của cơ chế thị trường.\""
+    "explain": "Do kinh tế thị trường có những khuyết tật tự thân không thể sửa chữa như độc quyền hay ô nhiễm, các nước hiện đại đều xây dựng kinh tế hỗn hợp có sự điều tiết của nhà nước."
   },
   {
     "id": 261,
@@ -4283,8 +4197,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Thông qua sự vận động của giá cả thị trường xoay quanh giá trị dưới tác động cung - cầu sẽ thấy được sự hoạt động khách quan của các quy luật, nhà nước nhận thức để điều tiết lành mạnh.",
-    "explain": "Mục 2.b: Thông qua sự vận động của giá cả thị trường xoay quanh giá trị dưới tác động cung - cầu sẽ thấy được sự hoạt động khách quan của các quy luật, nhà nước nhận thức để điều tiết lành mạnh."
+    "explain": "Việc nhà nước theo dõi biến động giá cả và cung – cầu để điều chỉnh thuế, tín dụng thể hiện sự nhận thức và vận dụng quy luật giá trị, cung – cầu nhằm điều tiết kinh tế lành mạnh."
   },
   {
     "id": 262,
@@ -4300,8 +4213,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: \"Nhà nước không thể in và phát hành tiền giấy một cách tùy tiện mà phải tuân theo nguyên lý của quy luật lưu thông tiền tệ... phát hành quá nhiều sẽ làm cho đồng tiền bị mất giá trị... dẫn đến lạm phát.\"",
-    "explain": "Mục 2.b: \"Nhà nước không thể in và phát hành tiền giấy một cách tùy tiện mà phải tuân theo nguyên lý của quy luật lưu thông tiền tệ... phát hành quá nhiều sẽ làm cho đồng tiền bị mất giá trị... dẫn đến lạm phát.\""
+    "explain": "Nhà nước không thể in tiền tùy tiện; phát hành tiền giấy vượt quá yêu cầu khách quan của lưu thông hàng hóa là vi phạm quy luật lưu thông tiền tệ, dẫn đến lạm phát phi mã."
   },
   {
     "id": 263,
@@ -4317,8 +4229,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.a: Khuyết tật thứ hai chỉ ra, vì động cơ lợi nhuận tối đa, các chủ thể có thể gây cạn kiệt tài nguyên, suy thoái môi trường, vi phạm nguyên tắc đạo đức gây xói mòn đạo đức kinh doanh và đạo đức xã hội.",
-    "explain": "Mục 2.a: Khuyết tật thứ hai chỉ ra, vì động cơ lợi nhuận tối đa, các chủ thể có thể gây cạn kiệt tài nguyên, suy thoái môi trường, vi phạm nguyên tắc đạo đức gây xói mòn đạo đức kinh doanh và đạo đức xã hội."
+    "explain": "Nếu buông lỏng quản lý để chủ thể kinh doanh chạy theo lợi nhuận bằng mọi giá, nền kinh tế dễ đối mặt với cạn kiệt tài nguyên, ô nhiễm môi trường và xói mòn đạo đức xã hội."
   },
   {
     "id": 264,
@@ -4334,8 +4245,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2.b: Tóm tắt tác động quy luật giá trị: \"vừa có tác dụng đào thải cái lạc hậu... kích thích sự tiến bộ, làm cho lực lượng sản xuất phát triển mạnh mẽ; vừa có tác dụng... phân hoá những người sản xuất thành những người giàu, người nghèo...\"",
-    "explain": "Mục 2.b: Tóm tắt tác động quy luật giá trị: \"vừa có tác dụng đào thải cái lạc hậu... kích thích sự tiến bộ, làm cho lực lượng sản xuất phát triển mạnh mẽ; vừa có tác dụng... phân hoá những người sản xuất thành những người giàu, người nghèo...\""
+    "explain": "Quy luật giá trị mang lại hai tác động song song: vừa kích thích cải tiến kỹ thuật phát triển lực lượng sản xuất, vừa tự phát phân hóa người sản xuất thành giàu và nghèo."
   },
   {
     "id": 265,
@@ -4351,8 +4261,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 1 nêu rõ: \"Người sản xuất bao gồm các nhà sản xuất, đầu tư, kinh doanh hàng hóa, dịch vụ...\"",
-    "explain": "Mục 1 nêu rõ: \"Người sản xuất bao gồm các nhà sản xuất, đầu tư, kinh doanh hàng hóa, dịch vụ...\""
+    "explain": "Trên thị trường, người sản xuất là những chủ thể trực tiếp tạo ra và cung ứng sản phẩm, bao gồm các nhà sản xuất, nhà đầu tư và doanh nghiệp kinh doanh hàng hóa, dịch vụ."
   },
   {
     "id": 266,
@@ -4368,8 +4277,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 3 định nghĩa: \"Chủ thể trung gian là những cá nhân, tổ chức đảm nhiệm vai trò cầu nối giữa các chủ thể sản xuất, tiêu dùng...\"",
-    "explain": "Mục 3 định nghĩa: \"Chủ thể trung gian là những cá nhân, tổ chức đảm nhiệm vai trò cầu nối giữa các chủ thể sản xuất, tiêu dùng...\""
+    "explain": "Chủ thể trung gian là các cá nhân hoặc tổ chức làm cầu nối giữa bên sản xuất và bên tiêu dùng, giúp quá trình trao đổi hàng hóa, dịch vụ diễn ra thông suốt hơn."
   },
   {
     "id": 267,
@@ -4385,8 +4293,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 1 nêu mục tiêu của người sản xuất là: \"đạt lợi nhuận tối đa trong điều kiện nguồn lực có hạn.\"",
-    "explain": "Mục 1 nêu mục tiêu của người sản xuất là: \"đạt lợi nhuận tối đa trong điều kiện nguồn lực có hạn.\""
+    "explain": "Trong điều kiện nguồn lực khan hiếm, mục tiêu kinh tế cao nhất của người sản xuất khi quyết định mặt hàng và sản lượng là thu về mức lợi nhuận tối đa."
   },
   {
     "id": 268,
@@ -4402,8 +4309,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2 khẳng định: \"Sức mua của người tiêu dùng là yếu tố quyết định sự phát triển bền vững của người sản xuất.\"",
-    "explain": "Mục 2 khẳng định: \"Sức mua của người tiêu dùng là yếu tố quyết định sự phát triển bền vững của người sản xuất.\""
+    "explain": "Hàng hóa chỉ bán được khi có người mua, vì vậy sức mua của người tiêu dùng là yếu tố then chốt quyết định sự tồn tại và phát triển bền vững của người sản xuất."
   },
   {
     "id": 269,
@@ -4419,8 +4325,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 3 chỉ rõ nguyên nhân: \"Do sự phát triển của sản xuất và trao đổi dưới tác động của phân công lao động xã hội, làm cho sự tách biệt tương đối giữa sản xuất và trao đổi ngày càng sâu sắc; trên cơ sở đó xuất hiện những chủ thể trung gian...\"",
-    "explain": "Mục 3 chỉ rõ nguyên nhân: \"Do sự phát triển của sản xuất và trao đổi dưới tác động của phân công lao động xã hội, làm cho sự tách biệt tương đối giữa sản xuất và trao đổi ngày càng sâu sắc; trên cơ sở đó xuất hiện những chủ thể trung gian...\""
+    "explain": "Phân công lao động xã hội ngày càng sâu sắc khiến sản xuất và trao đổi tách biệt nhau hơn, từ đó tất yếu hình thành các chủ thể trung gian chuyên kết nối thị trường."
   },
   {
     "id": 270,
@@ -4436,8 +4341,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 4 xác định chức năng: \"nhà nước thực hiện chức năng quản lý nhà nước về kinh tế, đồng thời thực hiện những biện pháp để khắc phục những khuyết tật của thị trường.\"",
-    "explain": "Mục 4 xác định chức năng: \"nhà nước thực hiện chức năng quản lý nhà nước về kinh tế, đồng thời thực hiện những biện pháp để khắc phục những khuyết tật của thị trường.\""
+    "explain": "Trong nền kinh tế thị trường, nhà nước giữ hai chức năng kinh tế cốt lõi: thực hiện quản lý vĩ mô nền kinh tế và can thiệp khắc phục những khuyết tật của thị trường."
   },
   {
     "id": 271,
@@ -4453,8 +4357,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 1 quy định trách nhiệm đạo đức của người sản xuất: \"trách nhiệm cung cấp những hàng hóa, dịch vụ không làm tổn hại tới sức khỏe và lợi ích của con người trong xã hội.\"",
-    "explain": "Mục 1 quy định trách nhiệm đạo đức của người sản xuất: \"trách nhiệm cung cấp những hàng hóa, dịch vụ không làm tổn hại tới sức khỏe và lợi ích của con người trong xã hội.\""
+    "explain": "Đầu tư kiểm định chất lượng nghiêm ngặt để bảo vệ người dùng thể hiện trách nhiệm xã hội của người sản xuất: không cung cấp sản phẩm gây hại cho sức khỏe và lợi ích con người."
   },
   {
     "id": 272,
@@ -4470,8 +4373,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 4 phân tích: \"Việc tạo ra các rào cản đối với hoạt động sản xuất kinh doanh từ phía nhà nước sẽ kìm hãm động lực sáng tạo... Các rào cản như vậy phải được loại bỏ.\"",
-    "explain": "Mục 4 phân tích: \"Việc tạo ra các rào cản đối với hoạt động sản xuất kinh doanh từ phía nhà nước sẽ kìm hãm động lực sáng tạo... Các rào cản như vậy phải được loại bỏ.\""
+    "explain": "Việc xóa bỏ các giấy phép con rườm rà giúp cắt giảm rào cản hành chính, qua đó khơi thông nguồn lực và thúc đẩy động lực sáng tạo của các chủ thể kinh doanh."
   },
   {
     "id": 273,
@@ -4487,8 +4389,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 2 phần Lưu ý có ghi: \"Việc phân chia người sản xuất, người tiêu dùng chỉ có tính chất tương đối để thấy được chức năng chính... Trên thực tế, doanh nghiệp luôn đóng vai trò vừa là người mua cũng vừa là người bán.\"",
-    "explain": "Mục 2 phần Lưu ý có ghi: \"Việc phân chia người sản xuất, người tiêu dùng chỉ có tính chất tương đối để thấy được chức năng chính... Trên thực tế, doanh nghiệp luôn đóng vai trò vừa là người mua cũng vừa là người bán.\""
+    "explain": "Vì doanh nghiệp vừa mua đầu vào vừa bán đầu ra, sự phân chia giữa người sản xuất và người tiêu dùng chỉ mang tính tương đối nhằm làm rõ vai trò chính trong từng giao dịch."
   },
   {
     "id": 274,
@@ -4504,8 +4405,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục 4 khẳng định trực tiếp: \"Việc tạo ra các rào cản đối với hoạt động sản xuất kinh doanh từ phía nhà nước sẽ kìm hãm động lực sáng tạo của các chủ thể sản xuất kinh doanh.\"",
-    "explain": "Mục 4 khẳng định trực tiếp: \"Việc tạo ra các rào cản đối với hoạt động sản xuất kinh doanh từ phía nhà nước sẽ kìm hãm động lực sáng tạo của các chủ thể sản xuất kinh doanh.\""
+    "explain": "Khi bộ máy nhà nước đặt ra thêm các rào cản hành chính bất hợp lý, chi phí tuân thủ sẽ tăng lên và trực tiếp kìm hãm động lực sáng tạo của doanh nghiệp."
   },
   {
     "id": 275,
@@ -4521,8 +4421,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục I.1.b chỉ ra sản xuất hàng hóa ra đời khi có 2 điều kiện: phân công lao động xã hội (tương ứng chia ngành nghề) và sự tách biệt kinh tế (tương ứng tư hữu). Bộ tộc này không có cả hai nên thiếu cả hai điều kiện khách quan.",
-    "explain": "Mục I.1.b chỉ ra sản xuất hàng hóa ra đời khi có 2 điều kiện: phân công lao động xã hội (tương ứng chia ngành nghề) và sự tách biệt kinh tế (tương ứng tư hữu). Bộ tộc này không có cả hai nên thiếu cả hai điều kiện khách quan."
+    "explain": "Sản xuất hàng hóa chỉ nảy sinh khi có phân công lao động xã hội và sự tách biệt về kinh tế giữa người sản xuất; bộ tộc này không có cả hai nên thiếu đủ điều kiện khách quan."
   },
   {
     "id": 276,
@@ -4555,8 +4454,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục I.2.b phân tích: mâu thuẫn giữa lao động cụ thể và lao động trừu tượng xuất hiện khi sản phẩm do những người sản xuất hàng hóa riêng biệt (tính chất tư nhân) tạo ra không phù hợp với nhu cầu xã hội (tính chất xã hội), dẫn đến hàng hóa không bán được.",
-    "explain": "Mục I.2.b phân tích: mâu thuẫn giữa lao động cụ thể và lao động trừu tượng xuất hiện khi sản phẩm do những người sản xuất hàng hóa riêng biệt (tính chất tư nhân) tạo ra không phù hợp với nhu cầu xã hội (tính chất xã hội), dẫn đến hàng hóa không bán được."
+    "explain": "Sản phẩm tự làm theo ý chủ quan bị ế ẩm phản ánh mâu thuẫn giữa lao động cụ thể mang tính tư nhân với lao động trừu tượng mang tính xã hội khi hàng hóa không khớp nhu cầu thị trường."
   },
   {
     "id": 278,
@@ -4572,8 +4470,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục II.2.b (Quy luật giá trị) yêu cầu việc sản xuất và trao đổi phải tiến hành trên cơ sở hao phí lao động xã hội cần thiết (thời gian 4 giờ). Người sản xuất có hao phí cá biệt nhỏ hơn (2 giờ) khi bán theo giá trị xã hội sẽ có ưu thế và thu nhiều lợi nhuận.",
-    "explain": "Mục II.2.b (Quy luật giá trị) yêu cầu việc sản xuất và trao đổi phải tiến hành trên cơ sở hao phí lao động xã hội cần thiết (thời gian 4 giờ). Người sản xuất có hao phí cá biệt nhỏ hơn (2 giờ) khi bán theo giá trị xã hội sẽ có ưu thế và thu nhiều lợi nhuận."
+    "explain": "Theo quy luật giá trị, hàng hóa trao đổi dựa trên thời gian lao động xã hội cần thiết (4 giờ); bán theo mức này giúp doanh nghiệp A (chỉ tốn 2 giờ) thu lợi thế và lãi cao nhất."
   },
   {
     "id": 279,
@@ -4623,8 +4520,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục I.4.b giải thích bản chất trao đổi quyền sử dụng đất: quyền sử dụng đất không do hao phí lao động trực tiếp tạo ra. Sự giàu có của cá nhân thực chất là tiền từ túi chủ thể này chuyển sang túi chủ thể khác (chức năng thanh toán), xã hội không tự giàu lên.",
-    "explain": "Mục I.4.b giải thích bản chất trao đổi quyền sử dụng đất: quyền sử dụng đất không do hao phí lao động trực tiếp tạo ra. Sự giàu có của cá nhân thực chất là tiền từ túi chủ thể này chuyển sang túi chủ thể khác (chức năng thanh toán), xã hội không tự giàu lên."
+    "explain": "Đất đai không do lao động trực tiếp tạo ra nên khoản chênh lệch 3 tỷ đồng thực chất chỉ là sự chuyển tiền từ người mua sang người bán qua chức năng thanh toán."
   },
   {
     "id": 282,
@@ -4640,8 +4536,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục I.4.b phân tích: chứng khoán được C. Mác gọi là tư bản giả. Người ta mua bán chứng khoán dựa trên cơ sở sự tồn tại của một tổ chức sản xuất kinh doanh có thực, nó là yếu tố phái sinh, giao dịch trên thị trường chuyên biệt.",
-    "explain": "Mục I.4.b phân tích: chứng khoán được C. Mác gọi là tư bản giả. Người ta mua bán chứng khoán dựa trên cơ sở sự tồn tại của một tổ chức sản xuất kinh doanh có thực, nó là yếu tố phái sinh, giao dịch trên thị trường chuyên biệt."
+    "explain": "C. Mác gọi cổ phiếu, chứng khoán là tư bản giả vì chúng là yếu tố phái sinh giao dịch trên thị trường riêng, nhưng vẫn phải dựa trên nền tảng một doanh nghiệp sản xuất có thực."
   },
   {
     "id": 283,
@@ -4691,8 +4586,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c2_d7",
     "chapter": "chuong2",
-    "explanation": "Mục II.2.b (Quy luật cạnh tranh) nêu rõ: Biện pháp cạnh tranh trong nội bộ ngành là các doanh nghiệp cải tiến kỹ thuật, đổi mới công nghệ để hạ thấp giá trị cá biệt của hàng hóa xuống thấp hơn giá trị xã hội (giá trị thị trường).",
-    "explain": "Mục II.2.b (Quy luật cạnh tranh) nêu rõ: Biện pháp cạnh tranh trong nội bộ ngành là các doanh nghiệp cải tiến kỹ thuật, đổi mới công nghệ để hạ thấp giá trị cá biệt của hàng hóa xuống thấp hơn giá trị xã hội (giá trị thị trường)."
+    "explain": "Đầu tư dây chuyền hiện đại giúp công ty A tăng năng suất để hạ giá trị cá biệt xuống dưới giá trị thị trường, qua đó giành lợi thế cạnh tranh nội bộ ngành và tăng lợi nhuận."
   },
   {
     "id": 286,
@@ -5381,7 +5275,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d2",
     "chapter": "chuong3",
-    "explain": "Khi tỉ lệ tích luỹ – tiêu dùng không đổi, tăng năng suất lao động xã hội làm giảm giá trị tư liệu sinh hoạt và tư liệu sản xuất, vừa tăng khối lượng giá trị thặng dư vừa giúp cùng một lượng tích luỹ mua được nhiều yếu tố sản xuất hơn."
+    "explain": "Khi tỷ lệ tích lũy và tiêu dùng cố định, tăng năng suất lao động xã hội vừa giúp tạo thêm nhiều giá trị thặng dư vừa giảm giá yếu tố đầu vào, mở rộng quy mô tích lũy."
   },
   {
     "id": 329,
@@ -5861,7 +5755,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Theo lí luận địa tô chênh lệch II, người trực tiếp canh tác chỉ yên tâm bỏ vốn thâm canh cải tạo đất khi được hưởng thành quả lâu dài, do đó Nhà nước ta thực hiện chính sách giao quyền sử dụng đất ổn định, lâu dài cho nông dân."
+    "explain": "Theo lý luận địa tô chênh lệch II, nông dân chỉ yên tâm đầu tư thâm canh cải tạo đất khi được hưởng thành quả lâu dài, nên Nhà nước thực hiện giao đất ổn định dài hạn."
   },
   {
     "id": 359,
@@ -5909,7 +5803,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Sản xuất giá trị thặng dư tuyệt đối thực hiện bằng cách kéo dài ngày lao động hoặc tăng cường độ lao động trong điều kiện thời gian lao động tất yếu (cần thiết) giữ nguyên, nên khẳng định thời gian lao động cần thiết thay đổi là sai."
+    "explain": "Sản xuất giá trị thặng dư tuyệt đối được thực hiện bằng cách kéo dài ngày lao động hoặc tăng cường độ lao động trong khi thời gian lao động tất yếu giữ nguyên, không thay đổi."
   },
   {
     "id": 362,
@@ -5957,7 +5851,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Về bản chất, giá trị thặng dư chỉ do lao động sống của công nhân (tư bản khả biến v) tạo ra chứ không phải do toàn bộ tư bản ứng trước (c + v) sinh ra. Cách nhìn coi lợi nhuận là con đẻ của tư bản ứng trước chỉ là hình thức biểu hiện bề ngoài che giấu nguồn gốc thực sự của bóc lột."
+    "explain": "Giá trị thặng dư thực chất chỉ do lao động sống (tư bản khả biến v) tạo ra; coi lợi nhuận là con đẻ của toàn bộ tư bản ứng trước chỉ là biểu hiện bề ngoài che giấu bản chất."
   },
   {
     "id": 365,
@@ -5973,7 +5867,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Giá trị thặng dư tương đối dựa trên tăng năng suất lao động xã hội, còn giá trị thặng dư siêu ngạch dựa trên tăng năng suất lao động cá biệt. Vì vậy, điểm chung cốt lõi làm cơ sở hình thành cả hai phương pháp này đều là tăng năng suất lao động."
+    "explain": "Cả giá trị thặng dư tương đối (tăng năng suất xã hội) và giá trị thặng dư siêu ngạch (tăng năng suất cá biệt) đều dựa trên cơ sở chung cốt lõi là tăng năng suất lao động."
   },
   {
     "id": 366,
@@ -5989,7 +5883,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Xã hội không thể ngừng tiêu dùng nên cũng không thể ngừng sản xuất; quá trình sản xuất được lặp đi lặp lại và đổi mới không ngừng được gọi là tái sản xuất. Các cách hiểu như sự khôi phục hay tái chế sản phẩm chỉ phản ánh những hoạt động cục bộ, không phải bản chất tái sản xuất xã hội."
+    "explain": "Vì nhu cầu tiêu dùng không bao giờ dừng lại nên sản xuất phải diễn ra liên tục; quá trình sản xuất được lặp đi lặp lại và đổi mới không ngừng đó gọi là tái sản xuất."
   },
   {
     "id": 367,
@@ -6005,7 +5899,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Bản chất của tích lũy tư bản là tư bản hóa giá trị thặng dư, tức biến một phần giá trị thặng dư thành tư bản phụ thêm để mở rộng sản xuất. Do đó, đồng nhất tích lũy tư bản với sự tiết kiệm tư bản đơn thuần là nhận định sai về nguồn gốc và động cơ tích lũy."
+    "explain": "Bản chất của tích lũy tư bản là tư bản hóa giá trị thặng dư để mở rộng sản xuất chứ không phải đơn thuần là sự tiết kiệm tư bản."
   },
   {
     "id": 368,
@@ -6021,7 +5915,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Tích tụ tư bản làm tăng quy mô tư bản cá biệt bằng tư bản hóa giá trị thặng dư (đồng thời tăng tư bản xã hội), còn tập trung tư bản hợp nhất các tư bản sẵn có (không làm tăng tư bản xã hội). Điểm giống nhau giữa hai quá trình này là đều làm tăng quy mô tư bản cá biệt."
+    "explain": "Tích tụ tư bản làm tăng cả tư bản cá biệt lẫn tư bản xã hội, còn tập trung tư bản chỉ hợp nhất tư bản sẵn có; điểm chung của cả hai là đều làm tăng quy mô tư bản cá biệt."
   },
   {
     "id": 369,
@@ -6037,7 +5931,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d3",
     "chapter": "chuong3",
-    "explain": "Khi cấu tạo hữu cơ của tư bản (c/v) tăng lên cùng sự tiến bộ kỹ thuật, tư bản bất biến (c) tăng cả tuyệt đối lẫn tương đối, còn tư bản khả biến (v) vẫn tăng về mặt tuyệt đối và chỉ giảm về mặt tương đối. Vì vậy, khẳng định v không tăng là không chính xác."
+    "explain": "Khi cấu tạo hữu cơ của tư bản (c/v) tăng lên, tư bản bất biến (c) tăng nhanh hơn còn tư bản khả biến (v) vẫn tăng về tuyệt đối và chỉ giảm về tỷ trọng tương đối."
   },
   {
     "id": 370,
@@ -6069,7 +5963,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "C. Mác phân chia tư bản thành tư bản bất biến (c) và tư bản khả biến (v) căn cứ vào vai trò khác nhau của từng bộ phận trong quá trình tạo ra giá trị thặng dư: c chỉ là điều kiện và bảo toàn giá trị, còn v là nguồn gốc trực tiếp sinh ra giá trị thặng dư."
+    "explain": "C. Mác chia tư bản thành tư bản bất biến (c) và khả biến (v) dựa vào vai trò tạo giá trị thặng dư: c chỉ bảo toàn giá trị cũ, còn v là nguồn gốc sinh ra giá trị thặng dư."
   },
   {
     "id": 372,
@@ -6085,7 +5979,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Sự phân chia tư bản cố định và tư bản lưu động dựa vào phương thức chu chuyển giá trị của các bộ phận tư bản vào sản phẩm: tư bản cố định chuyển giá trị từng phần qua nhiều chu kỳ sản xuất, còn tư bản lưu động chuyển toàn bộ giá trị một lần trong một chu kỳ."
+    "explain": "Tư bản cố định và tư bản lưu động được phân chia theo cách chuyển giá trị sang sản phẩm: cố định chuyển dần từng phần qua nhiều chu kỳ, còn lưu động chuyển hết trong một chu kỳ."
   },
   {
     "id": 373,
@@ -6101,7 +5995,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Hao mòn hữu hình là sự suy giảm giá trị sử dụng và giá trị của máy móc, thiết bị do quá trình sử dụng cơ học hoặc tác động tự nhiên (ăn mòn, gỉ sét). Khấu hao nhanh là biện pháp kế toán – tài chính nhằm sớm thu hồi vốn để đối phó với hao mòn vô hình, không phải dấu hiệu hao mòn hữu hình."
+    "explain": "Hao mòn hữu hình là sự hư hỏng vật chất của máy móc do sử dụng hoặc tác động tự nhiên; còn khấu hao nhanh chỉ là biện pháp tài chính thu hồi vốn nhằm tránh hao mòn vô hình."
   },
   {
     "id": 374,
@@ -6117,7 +6011,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Lợi nhuận, lợi tức và địa tô đều là các hình thức phân chia và biểu hiện cụ thể của giá trị thặng dư trong các lĩnh vực công nghiệp, thương nghiệp, ngân hàng và nông nghiệp. Ngược lại, tiền lương là giá cả của hàng hóa sức lao động, phản ánh bộ phận tư bản khả biến (v)."
+    "explain": "Lợi nhuận, lợi tức và địa tô đều là hình thức biểu hiện của giá trị thặng dư, còn tiền lương là giá cả của hàng hóa sức lao động (thuộc tư bản khả biến v)."
   },
   {
     "id": 375,
@@ -6133,7 +6027,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Lợi nhuận là hình thức biến tướng của giá trị thặng dư nên có cùng nguồn gốc từ lao động thặng dư không được trả công của công nhân làm thuê. Lao động quá khứ kết tinh trong tư liệu sản xuất hay lao động cụ thể chỉ bảo toàn và dịch chuyển giá trị cũ sang sản phẩm."
+    "explain": "Lợi nhuận là hình thức biến tướng của giá trị thặng dư nên có chung nguồn gốc từ phần lao động thặng dư không được trả công của người công nhân làm thuê."
   },
   {
     "id": 376,
@@ -6149,7 +6043,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Giá trị hàng hóa gồm chi phí sản xuất và giá trị thặng dư (G = k + m), còn lợi nhuận là phần chênh lệch giữa giá bán hàng hóa và chi phí sản xuất (p = giá bán - k). Khi hàng hóa được bán đúng bằng giá trị, phần chênh lệch đó đúng bằng giá trị thặng dư nên p = m."
+    "explain": "Vì giá trị hàng hóa G = k + m còn lợi nhuận p = giá bán - k, nên khi hàng hóa được bán đúng bằng giá trị (giá bán = G) thì lợi nhuận bằng đúng giá trị thặng dư (p = m)."
   },
   {
     "id": 377,
@@ -6181,7 +6075,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Lợi nhuận thương nghiệp thực chất là một phần giá trị thặng dư do công nhân trong sản xuất tạo ra được nhà tư bản công nghiệp nhượng lại. Nhà tư bản thương nghiệp thu lợi nhuận nhờ mua hàng hóa thấp hơn giá trị và bán ra đúng bằng giá trị của nó trên thị trường."
+    "explain": "Nhà tư bản thương nghiệp thu lợi nhuận nhờ mua hàng hóa thấp hơn giá trị từ nhà sản xuất (phần m được nhượng lại) rồi bán ra thị trường đúng bằng giá trị."
   },
   {
     "id": 379,
@@ -6197,7 +6091,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Lợi tức là khoản tiền người đi vay trả cho người cho vay để được quyền sử dụng tư bản tiền tệ trong một thời gian nhất định. Về thực chất, lợi tức là một phần của lợi nhuận bình quân mà nhà tư bản đi vay thu được trong quá trình kinh doanh."
+    "explain": "Lợi tức là khoản tiền người đi vay trả cho người cho vay để sử dụng vốn, và về bản chất nó được trích ra từ một phần của lợi nhuận bình quân."
   },
   {
     "id": 380,
@@ -6213,7 +6107,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Trong nông nghiệp tư bản chủ nghĩa, giá trị thặng dư do công nhân nông nghiệp tạo ra được chia thành hai phần: lợi nhuận bình quân thuộc về nhà tư bản kinh doanh nông nghiệp, còn phần dôi ra sau khi khấu trừ lợi nhuận bình quân chính là địa tô nộp cho địa chủ."
+    "explain": "Trong nông nghiệp tư bản chủ nghĩa, phần giá trị thặng dư dôi ra sau khi khấu trừ lợi nhuận bình quân của nhà tư bản kinh doanh ruộng đất chính là địa tô nộp cho địa chủ."
   },
   {
     "id": 381,
@@ -6229,7 +6123,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Do đất đai có hạn và nhu cầu nông sản của xã hội đòi hỏi phải canh tác cả trên ruộng đất xấu, nhà tư bản thuê đất xấu vẫn phải thu được lợi nhuận bình quân để duy trì sản xuất. Vì thế, giá cả sản xuất chung của nông phẩm do điều kiện sản xuất trên loại đất xấu nhất quyết định."
+    "explain": "Do đất đai có hạn và xã hội buộc phải canh tác cả trên ruộng đất xấu để đủ lương thực, giá cả sản xuất chung của nông phẩm do điều kiện sản xuất trên loại đất xấu quyết định."
   },
   {
     "id": 382,
@@ -6245,7 +6139,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Địa tô chênh lệch II phát sinh từ chênh lệch năng suất do đầu tư thêm tư bản để thâm canh, cải tạo kỹ thuật trên cùng một diện tích đất. Trong khi đó, địa tô chênh lệch I gắn với độ màu mỡ tự nhiên và vị trí địa lý thuận lợi vốn có của ruộng đất."
+    "explain": "Địa tô chênh lệch II phát sinh nhờ đầu tư thêm vốn để thâm canh, cải tạo làm tăng độ phì nhiêu của đất, khác với địa tô chênh lệch I dựa vào điều kiện tự nhiên sẵn có."
   },
   {
     "id": 383,
@@ -6261,7 +6155,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Tốc độ chu chuyển của tư bản càng nhanh thì trong một năm, tư bản khả biến quay vòng càng nhiều lần, làm khối lượng giá trị thặng dư thu được hàng năm tăng lên. Nhờ đó, tỉ suất lợi nhuận tính theo năm (p') cũng tăng tỉ lệ thuận với tốc độ chu chuyển."
+    "explain": "Tốc độ chu chuyển tư bản càng nhanh thì tư bản khả biến quay vòng càng nhiều lần trong năm, làm khối lượng giá trị thặng dư và tỷ suất lợi nhuận hằng năm tăng lên."
   },
   {
     "id": 384,
@@ -6277,7 +6171,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Lợi nhuận bình quân được xác định bằng tích giữa tỉ suất lợi nhuận bình quân và lượng tư bản ứng trước (P̄ = p̄' × K). Với cùng một quy mô tư bản đầu tư ở các ngành khác nhau, mức lợi nhuận bình quân mà mỗi ngành nhận được phụ thuộc trực tiếp vào tỉ suất lợi nhuận bình quân chung của xã hội."
+    "explain": "Lợi nhuận bình quân tính bằng P̄ = p̄' × K, nên với cùng lượng tư bản ứng trước đầu tư vào các ngành khác nhau, lợi nhuận bình quân phụ thuộc trực tiếp vào tỷ suất lợi nhuận bình quân."
   },
   {
     "id": 385,
@@ -6293,7 +6187,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Tỉ suất lợi nhuận chịu ảnh hưởng trực tiếp của bốn nhân tố: tỉ suất giá trị thặng dư (m'), cấu tạo hữu cơ của tư bản (c/v), tốc độ chu chuyển tư bản và tiết kiệm tư bản bất biến. Cạnh tranh chỉ là cơ chế điều tiết và bình quân hóa lợi nhuận giữa các ngành."
+    "explain": "Tỷ suất lợi nhuận chịu tác động trực tiếp của m', cấu tạo hữu cơ c/v, tốc độ chu chuyển và tiết kiệm tư bản bất biến; còn cạnh tranh chỉ là cơ chế điều tiết giữa các ngành."
   },
   {
     "id": 386,
@@ -6309,7 +6203,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Trong giai đoạn chủ nghĩa tư bản độc quyền, hoạt động xuất khẩu hàng hóa vẫn được các tập đoàn độc quyền đẩy mạnh gắn với phân chia thị trường thế giới, dù về phân kỳ cổ điển của V.I. Lênin xuất khẩu hàng hóa đặc trưng cho chủ nghĩa tư bản tự do cạnh tranh còn xuất khẩu tư bản đặc trưng cho giai đoạn độc quyền."
+    "explain": "Trong chủ nghĩa tư bản độc quyền, xuất khẩu hàng hóa vẫn được đẩy mạnh gắn với phân chia thị trường thế giới, dù theo V.I. Lênin xuất khẩu tư bản mới là đặc trưng tiêu biểu nhất."
   },
   {
     "id": 387,
@@ -6325,7 +6219,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Giá trị thặng dư tuyệt đối được sản xuất bằng cách kéo dài độ dài ngày lao động vượt quá thời gian lao động tất yếu trong khi năng suất lao động và thời gian lao động tất yếu không đổi. Cách làm này trực tiếp làm tăng thời gian lao động thặng dư của công nhân."
+    "explain": "Sản xuất giá trị thặng dư tuyệt đối được thực hiện bằng cách kéo dài độ dài ngày lao động trong khi thời gian lao động tất yếu và năng suất lao động giữ nguyên."
   },
   {
     "id": 388,
@@ -6341,7 +6235,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Giá trị thặng dư tương đối thu được nhờ rút ngắn thời gian lao động tất yếu để kéo dài tương ứng thời gian lao động thặng dư, trong điều kiện độ dài ngày lao động không đổi hoặc thậm chí rút ngắn. Điều này đạt được thông qua tăng năng suất lao động xã hội nhằm hạ thấp giá trị sức lao động."
+    "explain": "Sản xuất giá trị thặng dư tương đối thu được nhờ tăng năng suất lao động xã hội để rút ngắn thời gian lao động tất yếu, trong khi độ dài ngày lao động giữ nguyên hoặc rút ngắn."
   },
   {
     "id": 389,
@@ -6373,7 +6267,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Cạnh tranh giữa các ngành thông qua quá trình tự do di chuyển tư bản từ ngành có tỉ suất lợi nhuận thấp sang ngành có tỉ suất lợi nhuận cao đã làm thay đổi quan hệ cung – cầu và giá cả. Kết quả của quá trình này là hình thành tỉ suất lợi nhuận bình quân chung cho toàn xã hội."
+    "explain": "Cạnh tranh giữa các ngành thúc đẩy tư bản tự do di chuyển từ nơi lãi thấp sang nơi lãi cao, làm thay đổi cung – cầu và giá cả, từ đó hình thành tỷ suất lợi nhuận bình quân."
   },
   {
     "id": 391,
@@ -6389,7 +6283,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Tư bản bất biến (c) là bộ phận tư bản tồn tại dưới hình thái tư liệu sản xuất, trong quá trình sản xuất không làm thay đổi đại lượng giá trị mà chỉ được lao động cụ thể chuyển nguyên vẹn sang sản phẩm mới. Khái niệm này rộng hơn tư bản cố định vì còn bao gồm cả nguyên nhiên vật liệu."
+    "explain": "Tư bản bất biến (c) là bộ phận tồn tại dưới dạng tư liệu sản xuất, không thay đổi lượng giá trị mà được lao động cụ thể chuyển nguyên vẹn sang sản phẩm mới."
   },
   {
     "id": 392,
@@ -6405,7 +6299,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Tư bản cố định (máy móc, thiết bị, nhà xưởng) thuộc tư bản bất biến nên chỉ chuyển dần giá trị cũ sang sản phẩm qua khấu hao chứ không tự tạo ra giá trị mới. Nguồn gốc duy nhất của giá trị thặng dư là lao động sống của công nhân (tư bản khả biến v), nên khẳng định A là sai."
+    "explain": "Tư bản cố định thuộc tư bản bất biến nên chỉ chuyển dần giá trị cũ sang sản phẩm qua khấu hao; chỉ lao động sống (tư bản khả biến v) mới là nguồn gốc tạo ra giá trị thặng dư."
   },
   {
     "id": 393,
@@ -6421,7 +6315,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Hàng hóa sức lao động có giá trị bằng giá trị các tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động (v), nhưng khi sử dụng lại tạo ra lượng giá trị mới lớn hơn (v + m). Do đó, cho rằng giá cả sức lao động bằng toàn bộ giá trị mới do nó tạo ra là sai bản chất bóc lột tư bản chủ nghĩa."
+    "explain": "Sức lao động có giá trị bằng chi phí tư liệu sinh hoạt tái sản xuất ra nó (v), nhưng khi sử dụng lại tạo ra lượng giá trị mới lớn hơn (v + m), nên giá cả không thể bằng toàn bộ giá trị mới."
   },
   {
     "id": 394,
@@ -6437,7 +6331,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explain": "Cơ chế sản xuất giá trị thặng dư tương đối dựa trên việc tăng năng suất lao động trong các ngành sản xuất tư liệu sinh hoạt nhằm hạ thấp giá trị sức lao động, qua đó rút ngắn thời gian lao động tất yếu. Vì vậy, khẳng định giá trị sức lao động không đổi là không đúng."
+    "explain": "Sản xuất giá trị thặng dư tương đối đòi hỏi tăng năng suất lao động để hạ thấp giá trị sức lao động, qua đó rút ngắn thời gian lao động tất yếu, nên giá trị sức lao động không thể giữ nguyên."
   },
   {
     "id": 395,
@@ -6453,8 +6347,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a: \"Do vậy, tư bản vận động theo công thức: T-H-T’ (đây là công thức chung của tư bản).\"",
-    "explain": "Mục 1.a: \"Do vậy, tư bản vận động theo công thức: T-H-T’ (đây là công thức chung của tư bản).\""
+    "explain": "Theo C. Mác, mọi tư bản đều vận động theo công thức chung T – H – T', trong đó T' = T + Δt nhằm mục đích thu về giá trị lớn hơn ban đầu."
   },
   {
     "id": 396,
@@ -6470,8 +6363,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b: Tài liệu nêu rõ 2 điều kiện: \"Người lao động được tự do về thân thể\" và \"Người lao động không có đủ các tư liệu sản xuất cần thiết...\".",
-    "explain": "Mục 1.b: Tài liệu nêu rõ 2 điều kiện: \"Người lao động được tự do về thân thể\" và \"Người lao động không có đủ các tư liệu sản xuất cần thiết...\"."
+    "explain": "Sức lao động chỉ trở thành hàng hóa khi hội đủ hai điều kiện: người lao động được tự do về thân thể và không có đủ tư liệu sản xuất để tự làm chủ sản xuất."
   },
   {
     "id": 397,
@@ -6487,8 +6379,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d4",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b: \"Giá trị của hàng hóa sức lao động do các bộ phận sau đây hợp thành: Một là, giá trị tư liệu sinh hoạt... Hai là, phí tổn đào tạo... Ba là, giá trị những tư liệu sinh hoạt... để nuôi con...\".",
-    "explain": "Mục 1.b: \"Giá trị của hàng hóa sức lao động do các bộ phận sau đây hợp thành: Một là, giá trị tư liệu sinh hoạt... Hai là, phí tổn đào tạo... Ba là, giá trị những tư liệu sinh hoạt... để nuôi con...\"."
+    "explain": "Giá trị hàng hóa sức lao động gồm ba bộ phận: tư liệu sinh hoạt để duy trì bản thân người lao động, phí tổn đào tạo chuyên môn và tư liệu sinh hoạt nuôi con cái họ."
   },
   {
     "id": 398,
@@ -6504,8 +6395,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c: \"Quá trình sản xuất giá trị thặng dư là sự thống nhất của quá trình tạo ra và làm tăng giá trị.\"",
-    "explain": "Mục 1.c: \"Quá trình sản xuất giá trị thặng dư là sự thống nhất của quá trình tạo ra và làm tăng giá trị.\""
+    "explain": "Quá trình sản xuất giá trị thặng dư là sự thống nhất giữa hai quá trình: tạo ra giá trị sử dụng và làm tăng thêm giá trị cho nhà tư bản."
   },
   {
     "id": 399,
@@ -6521,8 +6411,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d: \"Bộ phận tư bản tồn tại dưới hình thái tư liệu sản xuất mà giá trị được lao động cụ thể của công nhân làm thuê bảo toàn và chuyển nguyên vẹn... được C. Mác gọi là tư bản bất biến\".",
-    "explain": "Mục 1.d: \"Bộ phận tư bản tồn tại dưới hình thái tư liệu sản xuất mà giá trị được lao động cụ thể của công nhân làm thuê bảo toàn và chuyển nguyên vẹn... được C. Mác gọi là tư bản bất biến\"."
+    "explain": "Tư bản bất biến (c) tồn tại dưới dạng tư liệu sản xuất, giá trị của nó không biến đổi về lượng mà được lao động cụ thể của công nhân chuyển nguyên vẹn vào sản phẩm."
   },
   {
     "id": 400,
@@ -6538,8 +6427,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 2: \"...giá trị thặng dư trong nền kinh tế thị trường tư bản chủ nghĩa mang bản chất kinh tế - xã hội là quan hệ giai cấp; trong đó, giai cấp các nhà tư bản làm giàu dựa trên cơ sở thuê mướn lao động...\".",
-    "explain": "Mục 2: \"...giá trị thặng dư trong nền kinh tế thị trường tư bản chủ nghĩa mang bản chất kinh tế - xã hội là quan hệ giai cấp; trong đó, giai cấp các nhà tư bản làm giàu dựa trên cơ sở thuê mướn lao động...\"."
+    "explain": "Trong kinh tế thị trường tư bản chủ nghĩa, giá trị thặng dư mang bản chất kinh tế – xã hội là quan hệ giai cấp, nơi giai cấp tư sản làm giàu dựa trên thuê mướn lao động."
   },
   {
     "id": 401,
@@ -6555,8 +6443,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"Giá trị thặng dư tuyệt đối là giá trị thặng dư thu được do kéo dài ngày lao động vượt quá thời gian lao động tất yếu, trong khi năng suất lao động, giá trị sức lao động... không thay đổi.\"",
-    "explain": "Mục 3: \"Giá trị thặng dư tuyệt đối là giá trị thặng dư thu được do kéo dài ngày lao động vượt quá thời gian lao động tất yếu, trong khi năng suất lao động, giá trị sức lao động... không thay đổi.\""
+    "explain": "Giá trị thặng dư tuyệt đối thu được bằng cách kéo dài ngày lao động vượt quá thời gian lao động tất yếu, trong điều kiện năng suất và giá trị sức lao động không đổi."
   },
   {
     "id": 402,
@@ -6572,8 +6459,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a: \"Mục đích trong lưu thông hàng hóa giản đơn là giá trị sử dụng. Mục đích trong lưu thông tư bản là giá trị lớn hơn...\".",
-    "explain": "Mục 1.a: \"Mục đích trong lưu thông hàng hóa giản đơn là giá trị sử dụng. Mục đích trong lưu thông tư bản là giá trị lớn hơn...\"."
+    "explain": "Lưu thông hàng hóa giản đơn (H – T – H) hướng đến giá trị sử dụng để thỏa mãn nhu cầu, còn lưu thông tư bản (T – H – T') nhằm thu về giá trị lớn hơn."
   },
   {
     "id": 403,
@@ -6589,8 +6475,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a: \"Trong nền kinh tế thị trường, mỗi người đều đóng vai trò là người bán và đồng thời cũng là người mua. Do đó, nếu được lợi khi bán thì lại bị thiệt khi mua. Lưu thông... không tạo ra giá trị tăng thêm xét trên phạm vi xã hội.\"",
-    "explain": "Mục 1.a: \"Trong nền kinh tế thị trường, mỗi người đều đóng vai trò là người bán và đồng thời cũng là người mua. Do đó, nếu được lợi khi bán thì lại bị thiệt khi mua. Lưu thông... không tạo ra giá trị tăng thêm xét trên phạm vi xã hội.\""
+    "explain": "Trên phạm vi toàn xã hội, mỗi chủ thể vừa là người bán vừa là người mua nên cái lợi khi bán sẽ bị bù trừ bằng cái thiệt khi mua; do đó lưu thông thuần túy không tạo thêm giá trị mới."
   },
   {
     "id": 404,
@@ -6606,8 +6491,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b: \"Giá trị sử dụng của hàng hóa sức lao động có tính năng đặc biệt... đó là trong khi sử dụng nó, không những giá trị của nó được bảo tồn mà còn tạo ra được lượng giá trị lớn hơn.\"",
-    "explain": "Mục 1.b: \"Giá trị sử dụng của hàng hóa sức lao động có tính năng đặc biệt... đó là trong khi sử dụng nó, không những giá trị của nó được bảo tồn mà còn tạo ra được lượng giá trị lớn hơn.\""
+    "explain": "Hàng hóa sức lao động đặc biệt ở chỗ khi đem vào sử dụng, nó không chỉ bảo tồn giá trị cũ mà còn tạo ra một lượng giá trị mới lớn hơn chính giá trị của bản thân nó."
   },
   {
     "id": 405,
@@ -6623,8 +6507,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b: \"Do vậy, thời gian lao động xã hội cần thiết để tái sản xuất ra sức lao động sẽ được quy thành thời gian lao động xã hội cần thiết để sản xuất ra những tư liệu sinh hoạt ấy.\"",
-    "explain": "Mục 1.b: \"Do vậy, thời gian lao động xã hội cần thiết để tái sản xuất ra sức lao động sẽ được quy thành thời gian lao động xã hội cần thiết để sản xuất ra những tư liệu sinh hoạt ấy.\""
+    "explain": "Vì sức lao động chỉ tồn tại trong cơ thể sống cần được nuôi dưỡng, thời gian lao động xã hội cần thiết để tái sản xuất sức lao động được quy về thời gian sản xuất các tư liệu sinh hoạt đó."
   },
   {
     "id": 406,
@@ -6640,8 +6523,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c: \"...người lao động phải làm việc trong sự quản lý của người mua hàng hóa sức lao động và sản phẩm làm ra thuộc sở hữu của nhà tư bản, thời gian đó là thời gian lao động thặng dư.\"",
-    "explain": "Mục 1.c: \"...người lao động phải làm việc trong sự quản lý của người mua hàng hóa sức lao động và sản phẩm làm ra thuộc sở hữu của nhà tư bản, thời gian đó là thời gian lao động thặng dư.\""
+    "explain": "Thời gian lao động thặng dư là phần thời gian làm việc vượt quá thời gian tất yếu dưới sự quản lý của chủ, trong đó công nhân tạo ra giá trị thặng dư thuộc về nhà tư bản."
   },
   {
     "id": 407,
@@ -6657,8 +6539,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d: \"Tư bản bất biến không tạo ra giá trị thặng dư nhưng là điều kiện cần thiết để quá trình tạo ra giá trị thặng dư được diễn ra.\"",
-    "explain": "Mục 1.d: \"Tư bản bất biến không tạo ra giá trị thặng dư nhưng là điều kiện cần thiết để quá trình tạo ra giá trị thặng dư được diễn ra.\""
+    "explain": "Tuy tư bản bất biến (c) không tự sinh ra giá trị mới, nhưng nó là điều kiện vật chất cần thiết để lao động sống hoạt động và tạo ra giá trị thặng dư."
   },
   {
     "id": 408,
@@ -6674,8 +6555,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ: \"Tiền công là giá cả của hàng hóa sức lao động... Trái lại, nguồn gốc của tiền công chính là do hao phí sức lao động của người lao động làm thuê tự trả cho mình...\".",
-    "explain": "Mục 1.đ: \"Tiền công là giá cả của hàng hóa sức lao động... Trái lại, nguồn gốc của tiền công chính là do hao phí sức lao động của người lao động làm thuê tự trả cho mình...\"."
+    "explain": "Về bản chất, tiền công là giá cả của hàng hóa sức lao động chứ không phải giá cả của lao động, và thực chất do chính hao phí lao động của công nhân tự trả cho mình."
   },
   {
     "id": 409,
@@ -6691,8 +6571,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: \"Tuần hoàn của tư bản là sự vận động của tư bản lần lượt trải qua ba giai đoạn dưới ba hình thái kế tiếp nhau (tư bản tiền tệ, tư bản sản xuất, tư bản hàng hóa)...\".",
-    "explain": "Mục 1.e: \"Tuần hoàn của tư bản là sự vận động của tư bản lần lượt trải qua ba giai đoạn dưới ba hình thái kế tiếp nhau (tư bản tiền tệ, tư bản sản xuất, tư bản hàng hóa)...\"."
+    "explain": "Tuần hoàn của tư bản là quá trình vận động liên tục qua ba giai đoạn dưới ba hình thái kế tiếp nhau: tư bản tiền tệ, tư bản sản xuất và tư bản hàng hóa."
   },
   {
     "id": 410,
@@ -6708,8 +6587,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: \"Thời gian chu chuyển của tư bản bao gồm thời gian sản xuất và thời gian lưu thông.\"",
-    "explain": "Mục 1.e: \"Thời gian chu chuyển của tư bản bao gồm thời gian sản xuất và thời gian lưu thông.\""
+    "explain": "Thời gian chu chuyển của tư bản là toàn bộ thời gian để tư bản hoàn thành một vòng tuần hoàn, gồm thời gian sản xuất cộng với thời gian lưu thông."
   },
   {
     "id": 411,
@@ -6725,8 +6603,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: Tư bản cố định \"giá trị của nó chỉ chuyển dần từng phần\", còn tư bản lưu động \"giá trị của nó được chuyển một lần, toàn phần vào giá trị sản phẩm khi kết thúc từng quá trình sản xuất.\"",
-    "explain": "Mục 1.e: Tư bản cố định \"giá trị của nó chỉ chuyển dần từng phần\", còn tư bản lưu động \"giá trị của nó được chuyển một lần, toàn phần vào giá trị sản phẩm khi kết thúc từng quá trình sản xuất.\""
+    "explain": "Tư bản cố định (máy móc, nhà xưởng) chuyển dần từng phần giá trị qua khấu hao, còn tư bản lưu động (nguyên liệu, tiền công) chuyển toàn bộ một lần vào giá trị sản phẩm."
   },
   {
     "id": 412,
@@ -6742,8 +6619,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: \"...hao mòn vô hình (sự mất giá thuần túy) do sự tăng lên của năng suất lao động sản xuất tư liệu lao động và sự xuất hiện của những thế hệ tư liệu lao động mới có năng suất cao hơn.\"",
-    "explain": "Mục 1.e: \"...hao mòn vô hình (sự mất giá thuần túy) do sự tăng lên của năng suất lao động sản xuất tư liệu lao động và sự xuất hiện của những thế hệ tư liệu lao động mới có năng suất cao hơn.\""
+    "explain": "Hao mòn vô hình là sự mất giá thuần túy của máy móc thiết bị do năng suất sản xuất máy móc tăng lên hoặc sự xuất hiện của công nghệ mới hiện đại, năng suất cao hơn."
   },
   {
     "id": 413,
@@ -6759,8 +6635,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 2: \"Tỷ suất giá trị thặng dư phản ánh trình độ khai thác sức lao động làm thuê...\".",
-    "explain": "Mục 2: \"Tỷ suất giá trị thặng dư phản ánh trình độ khai thác sức lao động làm thuê...\"."
+    "explain": "Tỷ suất giá trị thặng dư (m') cho biết tỷ lệ giữa giá trị thặng dư và tư bản khả biến, qua đó phản ánh trực tiếp trình độ khai thác sức lao động làm thuê."
   },
   {
     "id": 414,
@@ -6776,8 +6651,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"Giá trị thặng dư tương đối là giá trị thặng dư thu được nhờ rút ngắn thời gian lao động tất yếu; do đó kéo dài thời gian lao động thặng dư trong khi độ dài ngày lao động không đổi...\".",
-    "explain": "Mục 3: \"Giá trị thặng dư tương đối là giá trị thặng dư thu được nhờ rút ngắn thời gian lao động tất yếu; do đó kéo dài thời gian lao động thặng dư trong khi độ dài ngày lao động không đổi...\"."
+    "explain": "Giá trị thặng dư tương đối thu được nhờ rút ngắn thời gian lao động tất yếu để tăng tương ứng thời gian lao động thặng dư khi độ dài ngày lao động không đổi."
   },
   {
     "id": 415,
@@ -6793,8 +6667,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"...làm cho hàng hoá do các xí nghiệp ấy sản xuất ra có giá trị cá biệt thấp hơn giá trị xã hội, do đó, sẽ thu được một số giá trị thặng dư trội hơn so với các xí nghiệp khác. Phần giá trị thặng dư trội hơn đó là giá trị thặng dư siêu ngạch.\"",
-    "explain": "Mục 3: \"...làm cho hàng hoá do các xí nghiệp ấy sản xuất ra có giá trị cá biệt thấp hơn giá trị xã hội, do đó, sẽ thu được một số giá trị thặng dư trội hơn so với các xí nghiệp khác. Phần giá trị thặng dư trội hơn đó là giá trị thặng dư siêu ngạch.\""
+    "explain": "Do cải tiến kỹ thuật làm giá trị cá biệt thấp hơn giá trị xã hội, nhà tư bản thu được phần giá trị thặng dư trội hơn gọi là giá trị thặng dư siêu ngạch, tạo động lực đổi mới mạnh mẽ."
   },
   {
     "id": 416,
@@ -6810,8 +6683,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"Vì vậy, giá trị thặng dư siêu ngạch là hình thái biến tướng của giá trị thặng dư tương đối.\"",
-    "explain": "Mục 3: \"Vì vậy, giá trị thặng dư siêu ngạch là hình thái biến tướng của giá trị thặng dư tương đối.\""
+    "explain": "Vì cùng dựa trên cơ sở tăng năng suất lao động để hạ giá trị hàng hóa, C. Mác xác định giá trị thặng dư siêu ngạch là hình thái biến tướng của giá trị thặng dư tương đối."
   },
   {
     "id": 417,
@@ -6827,8 +6699,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"Cùng với toàn cầu hóa kinh tế, khoa học và công nghệ ngày càng trở thành nhân tố quan trọng của sản xuất giá trị thặng dư trong nền kinh tế thị trường trên thế giới hiện nay.\"",
-    "explain": "Mục 3: \"Cùng với toàn cầu hóa kinh tế, khoa học và công nghệ ngày càng trở thành nhân tố quan trọng của sản xuất giá trị thặng dư trong nền kinh tế thị trường trên thế giới hiện nay.\""
+    "explain": "Trong bối cảnh toàn cầu hóa hiện nay, khoa học và công nghệ ngày càng giữ vai trò động lực quan trọng nhất thúc đẩy sản xuất giá trị thặng dư trên thế giới."
   },
   {
     "id": 418,
@@ -6844,8 +6715,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d và Tổng kết: Tư bản bất biến (máy móc, nguyên liệu) không tự tăng giá trị. Giá trị thặng dư chỉ sinh ra từ tư bản khả biến (sức lao động sống của con người bằng lao động trừu tượng).",
-    "explain": "Mục 1.d và Tổng kết: Tư bản bất biến (máy móc, nguyên liệu) không tự tăng giá trị. Giá trị thặng dư chỉ sinh ra từ tư bản khả biến (sức lao động sống của con người bằng lao động trừu tượng)."
+    "explain": "Máy móc và nguyên liệu thuộc tư bản bất biến nên chỉ chuyển nguyên giá trị sẵn có sang sản phẩm; nếu không thuê lao động sống thì không thể sinh ra giá trị thặng dư."
   },
   {
     "id": 419,
@@ -6861,8 +6731,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c và Ví dụ kéo sợi: 3 giờ đầu tạo ra giá trị mới bằng giá trị sức lao động là thời gian tất yếu; 5 giờ làm việc tiếp theo là thời gian dôi ra tạo giá trị thặng dư cho chủ sở hữu.",
-    "explain": "Mục 1.c và Ví dụ kéo sợi: 3 giờ đầu tạo ra giá trị mới bằng giá trị sức lao động là thời gian tất yếu; 5 giờ làm việc tiếp theo là thời gian dôi ra tạo giá trị thặng dư cho chủ sở hữu."
+    "explain": "Trong 8 giờ làm việc, 3 giờ đầu công nhân tạo ra giá trị ngang với tiền lương (20 USD) gọi là thời gian tất yếu; 5 giờ sau là thời gian thặng dư tạo lợi ích cho chủ."
   },
   {
     "id": 420,
@@ -6878,8 +6747,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 2: Từ công thức M = m' x V, để tăng M thì phải tăng tỷ suất giá trị thặng dư (m') bằng các phương pháp sản xuất m hoặc mở rộng quy mô tổng tư bản khả biến (V) bằng cách thuê thêm công nhân.",
-    "explain": "Mục 2: Từ công thức M = m' x V, để tăng M thì phải tăng tỷ suất giá trị thặng dư (m') bằng các phương pháp sản xuất m hoặc mở rộng quy mô tổng tư bản khả biến (V) bằng cách thuê thêm công nhân."
+    "explain": "Theo công thức M = m' × V, để tăng khối lượng giá trị thặng dư (M), doanh nghiệp có thể nâng cao tỷ suất giá trị thặng dư (m') hoặc mở rộng quy mô tư bản khả biến (V)."
   },
   {
     "id": 421,
@@ -6895,8 +6763,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: Việc tăng năng suất lao động trong các ngành sản xuất tư liệu sinh hoạt làm giảm giá trị sức lao động, rút ngắn thời gian lao động tất yếu khi ngày lao động không đổi chính là sản xuất giá trị thặng dư tương đối.",
-    "explain": "Mục 3: Việc tăng năng suất lao động trong các ngành sản xuất tư liệu sinh hoạt làm giảm giá trị sức lao động, rút ngắn thời gian lao động tất yếu khi ngày lao động không đổi chính là sản xuất giá trị thặng dư tương đối."
+    "explain": "Việc ứng dụng công nghệ giúp hạ giá trị tư liệu sinh hoạt và giảm giá trị sức lao động, rút ngắn thời gian lao động tất yếu, chính là phương pháp sản xuất giá trị thặng dư tương đối."
   },
   {
     "id": 422,
@@ -6912,8 +6779,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: \"Để thu được hiệu quả sản xuất kinh doanh cao, các nhà tư bản phải nỗ lực rút ngắn thời gian chu chuyển hay đẩy nhanh tốc độ chu chuyển tư bản...\". Tốc độ chu chuyển của A (n=4) cao hơn B (n=2) mang lại hiệu quả cao hơn.",
-    "explain": "Mục 1.e: \"Để thu được hiệu quả sản xuất kinh doanh cao, các nhà tư bản phải nỗ lực rút ngắn thời gian chu chuyển hay đẩy nhanh tốc độ chu chuyển tư bản...\". Tốc độ chu chuyển của A (n=4) cao hơn B (n=2) mang lại hiệu quả cao hơn."
+    "explain": "Cùng lượng tư bản đầu tư nhưng xí nghiệp A quay vòng 4 lần/năm (nhanh gấp đôi B), nên thời gian chu chuyển ngắn hơn, giúp tạo nhiều giá trị thặng dư và hiệu quả cao hơn."
   },
   {
     "id": 423,
@@ -6929,8 +6795,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 3: Khi một xí nghiệp cá biệt tăng năng suất, làm giá trị cá biệt thấp hơn giá trị xã hội thì thu được phần chênh lệch trội hơn, tài liệu gọi đó là \"giá trị thặng dư siêu ngạch\".",
-    "explain": "Mục 3: Khi một xí nghiệp cá biệt tăng năng suất, làm giá trị cá biệt thấp hơn giá trị xã hội thì thu được phần chênh lệch trội hơn, tài liệu gọi đó là \"giá trị thặng dư siêu ngạch\"."
+    "explain": "Nhờ cải tiến công nghệ đạt năng suất cao vượt trội so với ngành, giá trị cá biệt thấp hơn giá trị xã hội giúp công ty thu được phần chênh lệch gọi là giá trị thặng dư siêu ngạch."
   },
   {
     "id": 424,
@@ -6946,8 +6811,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d5",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ: \"Nếu tự khởi nghiệp, lập doanh nghiệp và mua hàng hóa sức lao động thì cũng cần phải đối xử với người lao động thật trách nhiệm vì người lao động đang là nguồn gốc cho sự giàu có của mình.\"",
-    "explain": "Mục 1.đ: \"Nếu tự khởi nghiệp, lập doanh nghiệp và mua hàng hóa sức lao động thì cũng cần phải đối xử với người lao động thật trách nhiệm vì người lao động đang là nguồn gốc cho sự giàu có của mình.\""
+    "explain": "Vì hao phí sức lao động của công nhân là nguồn gốc tạo ra giá trị mới và sự giàu có cho doanh nghiệp, người khởi nghiệp cần đối xử công bằng và trách nhiệm với người lao động."
   },
   {
     "id": 425,
@@ -6963,8 +6827,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: Dây chuyền bị mất giá thuần túy do thị trường xuất hiện thế hệ máy mới có năng suất cao hơn chính là hiện tượng \"hao mòn vô hình\" của tư bản cố định.",
-    "explain": "Mục 1.e: Dây chuyền bị mất giá thuần túy do thị trường xuất hiện thế hệ máy mới có năng suất cao hơn chính là hiện tượng \"hao mòn vô hình\" của tư bản cố định."
+    "explain": "Dù dây chuyền chưa hỏng về mặt vật chất nhưng bị mất giá do xuất hiện thế hệ máy mới năng suất cao hơn và rẻ hơn, đó chính là hiện tượng hao mòn vô hình."
   },
   {
     "id": 426,
@@ -6980,8 +6843,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a & Mục 2: C. Mác giải thích nhà tư bản tuân thủ quy luật giá trị (trao đổi ngang giá trên hợp đồng), nhưng hàng hóa sức lao động mua được có giá trị sử dụng đặc biệt: khi tiêu dùng tạo ra giá trị mới lớn hơn giá trị bản thân nó.",
-    "explain": "Mục 1.a & Mục 2: C. Mác giải thích nhà tư bản tuân thủ quy luật giá trị (trao đổi ngang giá trên hợp đồng), nhưng hàng hóa sức lao động mua được có giá trị sử dụng đặc biệt: khi tiêu dùng tạo ra giá trị mới lớn hơn giá trị bản thân nó."
+    "explain": "Nhà tư bản vẫn tuân thủ nguyên tắc trao đổi ngang giá khi trả đúng giá trị sức lao động, nhưng giá trị thặng dư nảy sinh vì khi sử dụng, sức lao động tạo ra giá trị mới lớn hơn bản thân nó."
   },
   {
     "id": 427,
@@ -6997,8 +6859,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c: \"Trong trường hợp việc quản lý doanh nghiệp cũng do người lao động được thuê thì giá trị mới là thuần tuý do lao động làm thuê tạo ra.\"",
-    "explain": "Mục 1.c: \"Trong trường hợp việc quản lý doanh nghiệp cũng do người lao động được thuê thì giá trị mới là thuần tuý do lao động làm thuê tạo ra.\""
+    "explain": "Khi cả lao động sản xuất trực tiếp lẫn lao động quản lý đều do người làm thuê đảm nhiệm, toàn bộ giá trị mới tạo ra thuần túy bắt nguồn từ hao phí lao động làm thuê."
   },
   {
     "id": 428,
@@ -7014,8 +6875,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ (Lưu ý): \"để thu được giá trị thặng dư dưới hình thái tiền, gọi là thực hiện giá trị thặng dư, thì hàng hóa được sản xuất ra ấy phải được bán đi, nghĩa là nó phải được thị trường chấp nhận.\"",
-    "explain": "Mục 1.đ (Lưu ý): \"để thu được giá trị thặng dư dưới hình thái tiền, gọi là thực hiện giá trị thặng dư, thì hàng hóa được sản xuất ra ấy phải được bán đi, nghĩa là nó phải được thị trường chấp nhận.\""
+    "explain": "Giá trị thặng dư được tạo ra trong khâu sản xuất, nhưng chỉ được thực hiện dưới hình thái tiền khi hàng hóa được thị trường chấp nhận và bán thành công."
   },
   {
     "id": 429,
@@ -7031,8 +6891,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: \"đối với việc thực hiện quá trình đó... cần tới sự hỗ trợ tích cực của nhà nước thông qua kiến tạo môi trường kinh doanh thuận lợi\" giúp các hoạt động kết hợp nhịp nhàng, tăng tốc độ chu chuyển.",
-    "explain": "Mục 1.e: \"đối với việc thực hiện quá trình đó... cần tới sự hỗ trợ tích cực của nhà nước thông qua kiến tạo môi trường kinh doanh thuận lợi\" giúp các hoạt động kết hợp nhịp nhàng, tăng tốc độ chu chuyển."
+    "explain": "Môi trường kinh doanh thuận lợi do nhà nước kiến tạo giúp các khâu sản xuất và lưu thông vận hành nhịp nhàng, rút ngắn thời gian chu chuyển và nâng cao hiệu quả kinh doanh."
   },
   {
     "id": 430,
@@ -7048,8 +6907,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2: \"Trong điều kiện ngày nay, quan hệ đó vẫn đang diễn ra nhưng với trình độ và mức độ rất khác, rất tinh vi và dưới hình thức văn minh hơn so với thế kỷ XIX\" nhưng không làm mất đi bản chất quan hệ giai cấp.",
-    "explain": "Mục 2: \"Trong điều kiện ngày nay, quan hệ đó vẫn đang diễn ra nhưng với trình độ và mức độ rất khác, rất tinh vi và dưới hình thức văn minh hơn so với thế kỷ XIX\" nhưng không làm mất đi bản chất quan hệ giai cấp."
+    "explain": "Những phương thức quản trị văn minh, tinh vi hiện đại chỉ làm thay đổi mức độ và hình thức khai thác chứ không làm mất đi bản chất quan hệ giai cấp của giá trị thặng dư."
   },
   {
     "id": 431,
@@ -7065,8 +6923,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3: Phân tích giới hạn ngày lao động chịu biên độ sinh lý/thể chất/đấu tranh của công nhân (tuyệt đối), trong khi tương đối dựa vào cách mạng công nghệ nâng cao năng suất lao động xã hội nên có dư địa phát triển mạnh mẽ.",
-    "explain": "Mục 3: Phân tích giới hạn ngày lao động chịu biên độ sinh lý/thể chất/đấu tranh của công nhân (tuyệt đối), trong khi tương đối dựa vào cách mạng công nghệ nâng cao năng suất lao động xã hội nên có dư địa phát triển mạnh mẽ."
+    "explain": "Kéo dài ngày lao động bị giới hạn bởi sức chịu đựng sinh lý, ngày tự nhiên và sự đấu tranh của công nhân, nên nhà tư bản phải chuyển sang tăng năng suất để thu giá trị thặng dư tương đối."
   },
   {
     "id": 432,
@@ -7082,8 +6939,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3: \"Xét trong từng trường hợp... giá trị thặng dư siêu ngạch là một hiện tượng tạm thời... Hoạt động riêng lẻ đó... dẫn đến kết quả làm tăng năng suất lao động xã hội, hình thành giá trị thặng dư tương đối\".",
-    "explain": "Mục 3: \"Xét trong từng trường hợp... giá trị thặng dư siêu ngạch là một hiện tượng tạm thời... Hoạt động riêng lẻ đó... dẫn đến kết quả làm tăng năng suất lao động xã hội, hình thành giá trị thặng dư tương đối\"."
+    "explain": "Giá trị thặng dư siêu ngạch chỉ là hiện tượng tạm thời ở từng xí nghiệp; khi cả ngành đều đổi mới công nghệ ngang nhau, nó mất đi và chuyển hóa thành giá trị thặng dư tương đối toàn xã hội."
   },
   {
     "id": 433,
@@ -7099,8 +6955,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1.e: Các chủ thể trung gian giúp đẩy nhanh lưu thông hàng hóa, tức là rút ngắn thời gian lưu thông, đẩy nhanh tốc độ chu chuyển tư bản, tăng cơ hội thực hiện giá trị thặng dư bằng tiền (T').",
-    "explain": "Mục 1.e: Các chủ thể trung gian giúp đẩy nhanh lưu thông hàng hóa, tức là rút ngắn thời gian lưu thông, đẩy nhanh tốc độ chu chuyển tư bản, tăng cơ hội thực hiện giá trị thặng dư bằng tiền (T')."
+    "explain": "Các chủ thể trung gian giúp hàng hóa xuất khẩu tiêu thụ nhanh hơn, trực tiếp rút ngắn thời gian lưu thông, đẩy nhanh tốc độ chu chuyển tư bản và sớm hiện thực hóa giá trị thặng dư."
   },
   {
     "id": 434,
@@ -7116,8 +6971,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1 nêu rõ: \"Thực chất, nguồn gốc duy nhất của tích lũy tư bản là giá trị thặng dư.\"",
-    "explain": "Mục 1 nêu rõ: \"Thực chất, nguồn gốc duy nhất của tích lũy tư bản là giá trị thặng dư.\""
+    "explain": "Tích lũy tư bản là việc chuyển hóa một phần giá trị thặng dư thành tư bản phụ thêm, vì vậy nguồn gốc duy nhất của tích lũy tư bản chính là giá trị thặng dư."
   },
   {
     "id": 435,
@@ -7133,8 +6987,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1 định nghĩa: \"Tái sản xuất giản đơn là sự lặp lại quá trình sản xuất với quy mô như cũ. Trong trường hợp này... toàn bộ giá trị thặng dư đã được nhà tư bản tiêu dùng cho cá nhân.\"",
-    "explain": "Mục 1 định nghĩa: \"Tái sản xuất giản đơn là sự lặp lại quá trình sản xuất với quy mô như cũ. Trong trường hợp này... toàn bộ giá trị thặng dư đã được nhà tư bản tiêu dùng cho cá nhân.\""
+    "explain": "Tái sản xuất giản đơn là quá trình sản xuất lặp lại với quy mô như cũ do toàn bộ giá trị thặng dư đã được nhà tư bản đem tiêu dùng hết cho cá nhân."
   },
   {
     "id": 436,
@@ -7150,8 +7003,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ nhất) định nghĩa: \"Cấu tạo hữu cơ của tư bản là cấu tạo giá trị được quyết định bởi cấu tạo kỹ thuật và phản ánh sự biến đổi của cấu tạo kỹ thuật...\"",
-    "explain": "Mục 3 (Hệ quả thứ nhất) định nghĩa: \"Cấu tạo hữu cơ của tư bản là cấu tạo giá trị được quyết định bởi cấu tạo kỹ thuật và phản ánh sự biến đổi của cấu tạo kỹ thuật...\""
+    "explain": "Cấu tạo hữu cơ của tư bản (c/v) là cấu tạo giá trị do cấu tạo kỹ thuật quyết định và phản ánh trực tiếp những biến đổi của cấu tạo kỹ thuật trong sản xuất."
   },
   {
     "id": 437,
@@ -7167,8 +7019,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ hai) định nghĩa: \"Tích tụ tư bản là sự tăng thêm quy mô của tư bản cá biệt bằng cách tư bản hóa giá trị thặng dư.\"",
-    "explain": "Mục 3 (Hệ quả thứ hai) định nghĩa: \"Tích tụ tư bản là sự tăng thêm quy mô của tư bản cá biệt bằng cách tư bản hóa giá trị thặng dư.\""
+    "explain": "Tích tụ tư bản là quá trình mở rộng quy mô của tư bản cá biệt bằng cách tư bản hóa một phần giá trị thặng dư, đồng thời làm tăng quy mô tư bản xã hội."
   },
   {
     "id": 438,
@@ -7184,8 +7035,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba) định nghĩa: \"Bần cùng hoá tuyệt đối thể hiện sự sụt giảm tuyệt đối về mức sống của giai cấp công nhân làm thuê.\"",
-    "explain": "Mục 3 (Hệ quả thứ ba) định nghĩa: \"Bần cùng hoá tuyệt đối thể hiện sự sụt giảm tuyệt đối về mức sống của giai cấp công nhân làm thuê.\""
+    "explain": "Bần cùng hóa tuyệt đối là hiện tượng mức sống vật chất và tinh thần của giai cấp công nhân làm thuê bị sụt giảm trực tiếp về mặt tuyệt đối."
   },
   {
     "id": 439,
@@ -7201,8 +7051,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1 nêu rõ: \"Bản chất của tích lũy tư bản là quá trình tái sản xuất mở rộng... thông qua việc chuyển hóa giá trị thặng dư thành tư bản phụ thêm để tiếp tục mở rộng sản xuất kinh doanh\".",
-    "explain": "Mục 1 nêu rõ: \"Bản chất của tích lũy tư bản là quá trình tái sản xuất mở rộng... thông qua việc chuyển hóa giá trị thặng dư thành tư bản phụ thêm để tiếp tục mở rộng sản xuất kinh doanh\"."
+    "explain": "Về bản chất, tích lũy tư bản là quá trình tái sản xuất mở rộng thông qua việc chuyển hóa một phần giá trị thặng dư thành tư bản phụ thêm."
   },
   {
     "id": 440,
@@ -7218,8 +7067,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 nêu rõ: \"Nếu tỷ lệ giữa tích lũy và tiêu dùng đã được xác định thì quy mô tích lũy tư bản phụ thuộc vào khối lượng giá trị thặng dư.\"",
-    "explain": "Mục 2 nêu rõ: \"Nếu tỷ lệ giữa tích lũy và tiêu dùng đã được xác định thì quy mô tích lũy tư bản phụ thuộc vào khối lượng giá trị thặng dư.\""
+    "explain": "Khi tỷ lệ phân chia giữa tích lũy và tiêu dùng đã được ấn định cố định, quy mô tích lũy tư bản phụ thuộc trực tiếp vào khối lượng giá trị thặng dư thu được."
   },
   {
     "id": 441,
@@ -7235,8 +7083,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ hai): \"Năng suất lao động tăng làm cho giá trị tư liệu sinh hoạt giảm xuống, giá trị sức lao động giảm giúp cho nhà tư bản thu được nhiều giá trị thặng dư hơn, góp phần tăng quy mô tích lũy.\"",
-    "explain": "Mục 2 (Nhân tố thứ hai): \"Năng suất lao động tăng làm cho giá trị tư liệu sinh hoạt giảm xuống, giá trị sức lao động giảm giúp cho nhà tư bản thu được nhiều giá trị thặng dư hơn, góp phần tăng quy mô tích lũy.\""
+    "explain": "Năng suất lao động xã hội tăng làm giảm giá trị tư liệu sinh hoạt và giá trị sức lao động, giúp nhà tư bản thu được nhiều giá trị thặng dư hơn để mở rộng tích lũy."
   },
   {
     "id": 442,
@@ -7252,8 +7099,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ ba): C. Mác gọi việc sử dụng hiệu quả máy móc là chênh lệch giữa tư bản sử dụng và tư bản tiêu dùng.",
-    "explain": "Mục 2 (Nhân tố thứ ba): C. Mác gọi việc sử dụng hiệu quả máy móc là chênh lệch giữa tư bản sử dụng và tư bản tiêu dùng."
+    "explain": "Chênh lệch giữa tư bản sử dụng và tư bản tiêu dùng thể hiện rõ nhất ở máy móc, thiết bị vì chúng hoạt động toàn bộ trong sản xuất nhưng chỉ chuyển dần từng phần giá trị."
   },
   {
     "id": 443,
@@ -7269,8 +7115,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ ba): \"Đồng thời, sự lớn lên không ngừng của quỹ khấu hao trong khi chưa cần thiết phải đổi mới tư bản cố định cũng trở thành nguồn tài chính có thể sử dụng cho mở rộng sản xuất.\"",
-    "explain": "Mục 2 (Nhân tố thứ ba): \"Đồng thời, sự lớn lên không ngừng của quỹ khấu hao trong khi chưa cần thiết phải đổi mới tư bản cố định cũng trở thành nguồn tài chính có thể sử dụng cho mở rộng sản xuất.\""
+    "explain": "Khi chưa đến kỳ thay mới máy móc, quỹ khấu hao tích tụ ngày càng lớn có thể được doanh nghiệp tạm sử dụng như một nguồn vốn tài chính để mở rộng sản xuất."
   },
   {
     "id": 444,
@@ -7286,8 +7131,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ nhất): \"Cấu tạo hữu cơ luôn có xu hướng tăng do cấu tạo kỹ thuật cũng vận động theo xu hướng tăng lên về lượng.\"",
-    "explain": "Mục 3 (Hệ quả thứ nhất): \"Cấu tạo hữu cơ luôn có xu hướng tăng do cấu tạo kỹ thuật cũng vận động theo xu hướng tăng lên về lượng.\""
+    "explain": "Trong quá trình tích lũy tư bản gắn với tiến bộ công nghệ, cấu tạo kỹ thuật ngày càng tăng khiến cấu tạo hữu cơ của tư bản (c/v) cũng luôn có xu hướng tăng lên."
   },
   {
     "id": 445,
@@ -7303,8 +7147,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ hai): \"Tích tụ tư bản làm tăng quy mô tư bản cá biệt đồng thời làm tăng quy mô tư bản xã hội... Tập trung tư bản là sự tăng lên của quy mô tư bản cá biệt mà không làm tăng quy mô tư bản xã hội...\"",
-    "explain": "Mục 3 (Hệ quả thứ hai): \"Tích tụ tư bản làm tăng quy mô tư bản cá biệt đồng thời làm tăng quy mô tư bản xã hội... Tập trung tư bản là sự tăng lên của quy mô tư bản cá biệt mà không làm tăng quy mô tư bản xã hội...\""
+    "explain": "Tích tụ tư bản làm tăng thêm giá trị mới nên tăng cả tư bản cá biệt lẫn tư bản xã hội, còn tập trung tư bản chỉ sáp nhập vốn sẵn có nên không làm tăng tư bản xã hội."
   },
   {
     "id": 446,
@@ -7320,8 +7163,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba): \"Do đó, quá trình tích lũy tư bản có tính hai mặt, một mặt thể hiện tích lũy sự giàu sang về phía giai cấp tư sản; mặt khác tích lũy sự bần cùng về phía giai cấp công nhân làm thuê.\"",
-    "explain": "Mục 3 (Hệ quả thứ ba): \"Do đó, quá trình tích lũy tư bản có tính hai mặt, một mặt thể hiện tích lũy sự giàu sang về phía giai cấp tư sản; mặt khác tích lũy sự bần cùng về phía giai cấp công nhân làm thuê.\""
+    "explain": "Tích lũy tư bản mang tính hai mặt đối lập: một cực tích lũy sự giàu sang về phía giai cấp tư sản, còn cực kia tích lũy sự bần cùng về phía giai cấp công nhân."
   },
   {
     "id": 447,
@@ -7337,8 +7179,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba): \"Bần cùng hoá tương đối là cùng với đà tăng trưởng lực lượng sản xuất, phần sản phẩm phân phối cho giai cấp công nhân làm thuê tuy có tăng tuyệt đối, nhưng lại giảm tương đối...\"",
-    "explain": "Mục 3 (Hệ quả thứ ba): \"Bần cùng hoá tương đối là cùng với đà tăng trưởng lực lượng sản xuất, phần sản phẩm phân phối cho giai cấp công nhân làm thuê tuy có tăng tuyệt đối, nhưng lại giảm tương đối...\""
+    "explain": "Bần cùng hóa tương đối xảy ra khi thu nhập của công nhân có tăng về số lượng tuyệt đối, nhưng tỷ trọng phân phối cho họ lại giảm đi so với phần thuộc về giai cấp tư sản."
   },
   {
     "id": 448,
@@ -7354,8 +7195,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ tư): \"Thị trường thuận lợi, hàng hóa luôn bán được, tư bản ứng trước càng lớn sẽ là tiền đề cho tăng quy mô tích luỹ.\"",
-    "explain": "Mục 2 (Nhân tố thứ tư): \"Thị trường thuận lợi, hàng hóa luôn bán được, tư bản ứng trước càng lớn sẽ là tiền đề cho tăng quy mô tích luỹ.\""
+    "explain": "Khi thị trường tiêu thụ thuận lợi và hàng hóa bán chạy, đại lượng tư bản ứng trước càng lớn sẽ càng tạo ra nhiều giá trị thặng dư làm tiền đề mở rộng tích lũy."
   },
   {
     "id": 449,
@@ -7371,8 +7211,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ nhất): Để nâng cao tỷ suất m', nhà tư bản sử dụng biện pháp \"cắt giảm tiền công, tăng ca, tăng cường độ lao động\" thuộc nhân tố \"trình độ khai thác sức lao động\".",
-    "explain": "Mục 2 (Nhân tố thứ nhất): Để nâng cao tỷ suất m', nhà tư bản sử dụng biện pháp \"cắt giảm tiền công, tăng ca, tăng cường độ lao động\" thuộc nhân tố \"trình độ khai thác sức lao động\"."
+    "explain": "Các biện pháp như cắt giảm tiền công, tăng ca hay tăng cường độ lao động đều nhằm nâng tỷ suất giá trị thặng dư (m'), thuộc nhân tố trình độ khai thác sức lao động."
   },
   {
     "id": 450,
@@ -7388,8 +7227,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 1: Việc mua thêm máy móc, thuê công nhân từ một phần m chính là việc \"biến một bộ phận giá trị thặng dư thành tư bản phụ thêm\" (tích lũy tư bản).",
-    "explain": "Mục 1: Việc mua thêm máy móc, thuê công nhân từ một phần m chính là việc \"biến một bộ phận giá trị thặng dư thành tư bản phụ thêm\" (tích lũy tư bản)."
+    "explain": "Trích một phần lợi nhuận để mua thêm máy móc và thuê thêm công nhân chính là quá trình chuyển hóa giá trị thặng dư thành tư bản phụ thêm để tái sản xuất mở rộng."
   },
   {
     "id": 451,
@@ -7405,8 +7243,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d6",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ hai): \"Tập trung tư bản... tạo thành một tư bản cá biệt lớn hơn. Tập trung tư bản có thể được thực hiện thông qua sáp nhập các tư bản cá biệt với nhau.\"",
-    "explain": "Mục 3 (Hệ quả thứ hai): \"Tập trung tư bản... tạo thành một tư bản cá biệt lớn hơn. Tập trung tư bản có thể được thực hiện thông qua sáp nhập các tư bản cá biệt với nhau.\""
+    "explain": "Hai công ty sáp nhập lại với nhau để hình thành tập đoàn quy mô lớn hơn là biểu hiện điển hình của tập trung tư bản, không làm tăng tổng tư bản xã hội."
   },
   {
     "id": 452,
@@ -7422,8 +7259,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ ba): Máy móc hết khấu hao nhưng tính năng giữ nguyên sẽ hoạt động \"như lực lượng phục vụ không công trong sản xuất.\"",
-    "explain": "Mục 2 (Nhân tố thứ ba): Máy móc hết khấu hao nhưng tính năng giữ nguyên sẽ hoạt động \"như lực lượng phục vụ không công trong sản xuất.\""
+    "explain": "Khi máy móc đã khấu hao hết giá trị nhưng vẫn vận hành tốt với tính năng như cũ, chúng tiếp tục tham gia sản xuất giống như một lực lượng phục vụ không công."
   },
   {
     "id": 453,
@@ -7439,8 +7275,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba): \"Bần cùng hóa tuyệt đối thường xuất hiện đối với bộ phận giai cấp công nhân làm thuê đang thất nghiệp và đối với toàn bộ giai cấp công nhân làm thuê trong các điều kiện kinh tế khó khăn, đặc biệt trong khủng hoảng kinh tế.\"",
-    "explain": "Mục 3 (Hệ quả thứ ba): \"Bần cùng hóa tuyệt đối thường xuất hiện đối với bộ phận giai cấp công nhân làm thuê đang thất nghiệp và đối với toàn bộ giai cấp công nhân làm thuê trong các điều kiện kinh tế khó khăn, đặc biệt trong khủng hoảng kinh tế.\""
+    "explain": "Khi khủng hoảng kinh tế làm hàng loạt công nhân mất việc và mức sống giảm sút nghiêm trọng, đó là biểu hiện rõ nét nhất của hiện tượng bần cùng hóa tuyệt đối."
   },
   {
     "id": 454,
@@ -7456,8 +7291,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba): \"Cùng với sự gia tăng quy mô sản xuất và cấu tạo hữu cơ của tư bản, tư bản khả biến có xu hướng giảm tương đối so với tư bản bất biến, dẫn tới nguy cơ thừa nhân khẩu.\"",
-    "explain": "Mục 3 (Hệ quả thứ ba): \"Cùng với sự gia tăng quy mô sản xuất và cấu tạo hữu cơ của tư bản, tư bản khả biến có xu hướng giảm tương đối so với tư bản bất biến, dẫn tới nguy cơ thừa nhân khẩu.\""
+    "explain": "Khi tích lũy đi kèm ứng dụng công nghệ cao làm tăng cấu tạo hữu cơ (c/v), nhu cầu về sức lao động (v) giảm tương đối so với máy móc (c), dẫn tới nguy cơ thất nghiệp, thừa nhân khẩu."
   },
   {
     "id": 455,
@@ -7473,8 +7307,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ hai): \"Tích tụ và tập trung tư bản đều góp phần tạo tiền đề để có thể thu được nhiều giá trị thặng dư hơn cho người mua hàng hóa sức lao động.\"",
-    "explain": "Mục 3 (Hệ quả thứ hai): \"Tích tụ và tập trung tư bản đều góp phần tạo tiền đề để có thể thu được nhiều giá trị thặng dư hơn cho người mua hàng hóa sức lao động.\""
+    "explain": "Dù khác nhau về nguồn hình thành, cả tích tụ và tập trung tư bản đều giúp mở rộng quy mô sản xuất, tạo tiền đề để nhà tư bản thu được khối lượng giá trị thặng dư lớn hơn."
   },
   {
     "id": 456,
@@ -7490,8 +7323,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 (Nhân tố thứ ba): \"quỹ khấu hao trong khi chưa cần thiết phải đổi mới tư bản cố định cũng trở thành nguồn tài chính có thể sử dụng cho mở rộng sản xuất.\"",
-    "explain": "Mục 2 (Nhân tố thứ ba): \"quỹ khấu hao trong khi chưa cần thiết phải đổi mới tư bản cố định cũng trở thành nguồn tài chính có thể sử dụng cho mở rộng sản xuất.\""
+    "explain": "Quỹ khấu hao tích lũy lớn khi chưa cần thay mới máy móc đóng vai trò nguồn tài chính sẵn có, giúp doanh nghiệp chủ động dùng ngay để mở rộng quy mô sản xuất."
   },
   {
     "id": 457,
@@ -7507,8 +7339,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 (Hệ quả thứ ba): Tình huống mô tả chính xác định nghĩa về bần cùng hóa tương đối: sản phẩm của công nhân tăng tuyệt đối nhưng giảm tương đối so với giới tư sản.",
-    "explain": "Mục 3 (Hệ quả thứ ba): Tình huống mô tả chính xác định nghĩa về bần cùng hóa tương đối: sản phẩm của công nhân tăng tuyệt đối nhưng giảm tương đối so với giới tư sản."
+    "explain": "Đời sống công nhân có tăng về số lượng tuyệt đối nhưng khoảng cách giàu nghèo ngày càng giãn rộng so với giới chủ phản ánh đúng bản chất của bần cùng hóa tương đối."
   },
   {
     "id": 458,
@@ -7524,8 +7355,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1: Để tư bản không ngừng lớn lên, \"nhà tư bản phải biến một bộ phận giá trị thặng dư thành tư bản phụ thêm. Sự chuyển hóa một phần giá trị thặng dư thành tư bản gọi là tích lũy tư bản.\"",
-    "explain": "Mục 1: Để tư bản không ngừng lớn lên, \"nhà tư bản phải biến một bộ phận giá trị thặng dư thành tư bản phụ thêm. Sự chuyển hóa một phần giá trị thặng dư thành tư bản gọi là tích lũy tư bản.\""
+    "explain": "Để trụ vững trước cạnh tranh và làm tư bản không ngừng lớn mạnh, nhà tư bản tất yếu phải chuyển hóa một phần giá trị thặng dư thành tư bản phụ thêm để tái sản xuất mở rộng."
   },
   {
     "id": 459,
@@ -7541,8 +7371,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a nêu rõ chi phí sản xuất ký hiệu là k; về mặt lượng: k = c + v.",
-    "explain": "Mục 1.a nêu rõ chi phí sản xuất ký hiệu là k; về mặt lượng: k = c + v."
+    "explain": "Chi phí sản xuất tư bản chủ nghĩa (ký hiệu k) là phần chi phí nhà tư bản bỏ ra để mua tư liệu sản xuất và sức lao động, được tính theo công thức k = c + v."
   },
   {
     "id": 460,
@@ -7558,8 +7387,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "C. Mác khái quát ở mục 1.b: “Giá trị thặng dư, được quan niệm là con đẻ của toàn bộ tư bản ứng trước, mang hình thái chuyển hóa là lợi nhuận”.",
-    "explain": "C. Mác khái quát ở mục 1.b: “Giá trị thặng dư, được quan niệm là con đẻ của toàn bộ tư bản ứng trước, mang hình thái chuyển hóa là lợi nhuận”."
+    "explain": "Khi giá trị thặng dư được nhìn nhận bề ngoài như kết quả do toàn bộ tư bản ứng trước sinh ra, nó mang hình thái chuyển hóa là lợi nhuận."
   },
   {
     "id": 461,
@@ -7575,8 +7403,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c định nghĩa: Tỷ suất lợi nhuận là tỷ lệ phần trăm giữa lợi nhuận và toàn bộ giá trị của tư bản ứng trước.",
-    "explain": "Mục 1.c định nghĩa: Tỷ suất lợi nhuận là tỷ lệ phần trăm giữa lợi nhuận và toàn bộ giá trị của tư bản ứng trước."
+    "explain": "Tỷ suất lợi nhuận (p') được xác định bằng tỷ lệ phần trăm giữa lợi nhuận thu được và toàn bộ giá trị của tư bản ứng trước."
   },
   {
     "id": 462,
@@ -7592,8 +7419,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d định nghĩa: Lợi nhuận bình quân là số lợi nhuận bằng nhau của những tư bản như nhau đầu tư vào các ngành khác nhau.",
-    "explain": "Mục 1.d định nghĩa: Lợi nhuận bình quân là số lợi nhuận bằng nhau của những tư bản như nhau đầu tư vào các ngành khác nhau."
+    "explain": "Lợi nhuận bình quân là khoản lợi nhuận bằng nhau mà các lượng tư bản ngang nhau thu được dù đầu tư vào những ngành sản xuất kinh doanh khác nhau."
   },
   {
     "id": 463,
@@ -7609,8 +7435,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ khẳng định nguồn gốc lợi nhuận thương nghiệp chính là một phần giá trị thặng dư mà nhà tư bản sản xuất trả cho nhà tư bản thương nghiệp.",
-    "explain": "Mục 1.đ khẳng định nguồn gốc lợi nhuận thương nghiệp chính là một phần giá trị thặng dư mà nhà tư bản sản xuất trả cho nhà tư bản thương nghiệp."
+    "explain": "Lợi nhuận thương nghiệp không tự sinh ra trong lưu thông mà có nguồn gốc từ một phần giá trị thặng dư do nhà tư bản sản xuất nhượng lại cho khâu tiêu thụ."
   },
   {
     "id": 464,
@@ -7626,8 +7451,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 khẳng định: Tư bản cho vay là hình thái tư bản phiến diện nhất, song cũng được sùng bái nhất.",
-    "explain": "Mục 2 khẳng định: Tư bản cho vay là hình thái tư bản phiến diện nhất, song cũng được sùng bái nhất."
+    "explain": "C. Mác nhận định tư bản cho vay là hình thái tư bản phiến diện nhất nhưng lại được sùng bái nhất vì bề ngoài tạo ảo giác tiền tự đẻ ra tiền."
   },
   {
     "id": 465,
@@ -7643,8 +7467,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 phân loại: Địa tô chênh lệch II là địa tô mà địa chủ thu được do chỗ cho thuê mảnh đất đã được đầu tư, thâm canh.",
-    "explain": "Mục 3 phân loại: Địa tô chênh lệch II là địa tô mà địa chủ thu được do chỗ cho thuê mảnh đất đã được đầu tư, thâm canh."
+    "explain": "Địa tô chênh lệch II là khoản địa tô địa chủ thu được nhờ cho thuê những mảnh đất đã được người thuê đầu tư vốn thâm canh, cải tạo làm tăng độ màu mỡ."
   },
   {
     "id": 466,
@@ -7677,8 +7500,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.a nêu vai trò quan trọng: \"bù đắp tư bản về giá trị và hiện vật, đảm bảo điều kiện cho tái sản xuất trong kinh tế thị trường\".",
-    "explain": "Mục 1.a nêu vai trò quan trọng: \"bù đắp tư bản về giá trị và hiện vật, đảm bảo điều kiện cho tái sản xuất trong kinh tế thị trường\"."
+    "explain": "Vai trò quan trọng đầu tiên của chi phí sản xuất tư bản chủ nghĩa là bù đắp phần tư bản đã tiêu hao về giá trị và hiện vật, bảo đảm điều kiện để tái sản xuất."
   },
   {
     "id": 468,
@@ -7694,8 +7516,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b viết: \"Bán hàng hóa thấp hơn giá trị và cao hơn chi phí sản xuất cũng có thể đã có lợi nhuận. Trong trường hợp này, lợi nhuận nhỏ hơn giá trị thặng dư.\"",
-    "explain": "Mục 1.b viết: \"Bán hàng hóa thấp hơn giá trị và cao hơn chi phí sản xuất cũng có thể đã có lợi nhuận. Trong trường hợp này, lợi nhuận nhỏ hơn giá trị thặng dư.\""
+    "explain": "Miễn là giá bán hàng hóa cao hơn chi phí sản xuất (k), nhà tư bản vẫn có lãi; tuy nhiên vì bán thấp hơn giá trị (G) nên lợi nhuận thu được nhỏ hơn giá trị thặng dư."
   },
   {
     "id": 469,
@@ -7711,8 +7532,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c giải thích: \"so với lợi nhuận thì tỷ suất lợi nhuận phản ánh đầy đủ hơn mức độ hiệu quả kinh doanh\" vì nó là số đo tương đối phản ánh mức doanh lợi đầu tư.",
-    "explain": "Mục 1.c giải thích: \"so với lợi nhuận thì tỷ suất lợi nhuận phản ánh đầy đủ hơn mức độ hiệu quả kinh doanh\" vì nó là số đo tương đối phản ánh mức doanh lợi đầu tư."
+    "explain": "Khác với lợi nhuận chỉ cho thấy con số tuyệt đối, tỷ suất lợi nhuận là chỉ tiêu tương đối phản ánh mức sinh lời trên vốn đầu tư, nên đánh giá hiệu quả kinh doanh đầy đủ hơn."
   },
   {
     "id": 470,
@@ -7728,8 +7548,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c phân tích nhân tố thứ tư: \"tiết kiệm tư bản bất biến làm tăng tỷ suất lợi nhuận\" do làm giảm mẫu số (giảm c trong tổng tư bản ứng trước c+v).",
-    "explain": "Mục 1.c phân tích nhân tố thứ tư: \"tiết kiệm tư bản bất biến làm tăng tỷ suất lợi nhuận\" do làm giảm mẫu số (giảm c trong tổng tư bản ứng trước c+v)."
+    "explain": "Theo công thức p' = [m / (c + v)] × 100%, khi m và v không đổi, việc tiết kiệm tư bản bất biến (c) sẽ làm giảm mẫu số và trực tiếp làm tăng tỷ suất lợi nhuận."
   },
   {
     "id": 471,
@@ -7745,8 +7564,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d khẳng định: \"Cạnh tranh giữa các ngành là cơ chế cho sự hình thành lợi nhuận bình quân\" thông qua sự tự do di chuyển vốn.",
-    "explain": "Mục 1.d khẳng định: \"Cạnh tranh giữa các ngành là cơ chế cho sự hình thành lợi nhuận bình quân\" thông qua sự tự do di chuyển vốn."
+    "explain": "Cạnh tranh giữa các ngành với sự tự do di chuyển vốn từ ngành lãi thấp sang ngành lãi cao chính là cơ chế trực tiếp hình thành tỷ suất lợi nhuận bình quân."
   },
   {
     "id": 472,
@@ -7762,8 +7580,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d nêu rõ: \"Khi lợi nhuận chuyển hóa thành lợi nhuận bình quân thì giá trị của hàng hóa chuyển hóa thành giá cả sản xuất.\"",
-    "explain": "Mục 1.d nêu rõ: \"Khi lợi nhuận chuyển hóa thành lợi nhuận bình quân thì giá trị của hàng hóa chuyển hóa thành giá cả sản xuất.\""
+    "explain": "Khi cạnh tranh giữa các ngành làm lợi nhuận chuyển hóa thành lợi nhuận bình quân, giá trị của hàng hóa cũng chuyển hóa thành giá cả sản xuất (k + p̄)."
   },
   {
     "id": 473,
@@ -7779,8 +7596,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d chỉ ra: \"Những điều kiện hình thành tỷ suất lợi nhuận bình quân... bao gồm: tư bản tự do di chuyển và sức lao động tự do di chuyển.\"",
-    "explain": "Mục 1.d chỉ ra: \"Những điều kiện hình thành tỷ suất lợi nhuận bình quân... bao gồm: tư bản tự do di chuyển và sức lao động tự do di chuyển.\""
+    "explain": "Để tỷ suất lợi nhuận bình quân, lợi nhuận bình quân và giá cả sản xuất hình thành, nền kinh tế cần hai điều kiện là tư bản và sức lao động đều được tự do di chuyển."
   },
   {
     "id": 474,
@@ -7796,8 +7612,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ giải thích: Nhà sản xuất trả cho nhà tư bản thương nghiệp một phần m dưới dạng bán giá thấp \"do nhà tư bản thương nghiệp đã giúp cho việc tiêu thụ hàng hóa.\"",
-    "explain": "Mục 1.đ giải thích: Nhà sản xuất trả cho nhà tư bản thương nghiệp một phần m dưới dạng bán giá thấp \"do nhà tư bản thương nghiệp đã giúp cho việc tiêu thụ hàng hóa.\""
+    "explain": "Nhà tư bản sản xuất chấp nhận bán hàng thấp hơn giá trị để nhượng một phần giá trị thặng dư vì nhà tư bản thương nghiệp đã đảm nhận khâu tiêu thụ hàng hóa giúp họ."
   },
   {
     "id": 475,
@@ -7813,8 +7628,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 khẳng định: \"về thực chất, lợi tức đó là một phần của giá trị thặng dư mà người đi vay đã thu được thông qua sử dụng tiền vay đó.\"",
-    "explain": "Mục 2 khẳng định: \"về thực chất, lợi tức đó là một phần của giá trị thặng dư mà người đi vay đã thu được thông qua sử dụng tiền vay đó.\""
+    "explain": "Về bản chất, khoản lợi tức người đi vay trả cho người cho vay được trích từ một phần lợi nhuận bình quân, thực chất là một phần giá trị thặng dư tạo ra trong kinh doanh."
   },
   {
     "id": 476,
@@ -7830,8 +7644,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 giải thích: Công thức T - T' tạo ra ảo tưởng tiền đẻ ra tiền vì nó vận động phiến diện, không phản ánh rõ nguồn gốc từ sản xuất (quan hệ kinh tế bị che khuất).",
-    "explain": "Mục 2 giải thích: Công thức T - T' tạo ra ảo tưởng tiền đẻ ra tiền vì nó vận động phiến diện, không phản ánh rõ nguồn gốc từ sản xuất (quan hệ kinh tế bị che khuất)."
+    "explain": "Công thức T – T' chỉ thể hiện bề ngoài tiền đưa ra rồi thu về nhiều hơn mà bỏ qua khâu sản xuất ở giữa, nên dễ tạo ra ảo tưởng \"tiền đẻ ra tiền\"."
   },
   {
     "id": 477,
@@ -7847,8 +7660,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 2 định nghĩa cổ phiếu, trái phiếu được gọi là tư bản giả \"do nó được giao dịch tách biệt tương đối với quá trình sản xuất kinh doanh thực.\"",
-    "explain": "Mục 2 định nghĩa cổ phiếu, trái phiếu được gọi là tư bản giả \"do nó được giao dịch tách biệt tương đối với quá trình sản xuất kinh doanh thực.\""
+    "explain": "Cổ phiếu và trái phiếu được C. Mác gọi là tư bản giả vì chúng chỉ là giấy tờ chứng nhận quyền sở hữu vốn, được mua bán tách biệt tương đối với quá trình sản xuất thực."
   },
   {
     "id": 478,
@@ -7864,8 +7676,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d7",
     "chapter": "chuong3",
-    "explanation": "Mục 3 định nghĩa địa tô tuyệt đối là \"số chênh lệch giữa giá trị nông sản và giá cả sản xuất chung của nông sản.\"",
-    "explain": "Mục 3 định nghĩa địa tô tuyệt đối là \"số chênh lệch giữa giá trị nông sản và giá cả sản xuất chung của nông sản.\""
+    "explain": "Địa tô tuyệt đối là khoản địa tô thu trên mọi loại đất cho thuê, được xác định bằng phần chênh lệch giữa giá trị nông sản và giá cả sản xuất chung của nông sản."
   },
   {
     "id": 479,
@@ -7881,8 +7692,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Phần kết luận mục 3 khẳng định lý luận địa tô là \"cơ sở khoa học để xây dựng các chính sách kinh tế liên quan đến thuế, đến điều tiết các loại địa tô, đến giải quyết các quan hệ đất đai...\"",
-    "explain": "Phần kết luận mục 3 khẳng định lý luận địa tô là \"cơ sở khoa học để xây dựng các chính sách kinh tế liên quan đến thuế, đến điều tiết các loại địa tô, đến giải quyết các quan hệ đất đai...\""
+    "explain": "Lý luận địa tô tư bản chủ nghĩa của C. Mác cung cấp cơ sở khoa học quan trọng để nhà nước hoạch định chính sách thuế, quản lý đất đai và điều tiết các loại địa tô."
   },
   {
     "id": 480,
@@ -7915,8 +7725,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b chỉ ra khoản chênh lệch giữa giá trị hàng hóa bán được (G) và chi phí sản xuất (k) được gọi là lợi nhuận (p = G - k).",
-    "explain": "Mục 1.b chỉ ra khoản chênh lệch giữa giá trị hàng hóa bán được (G) và chi phí sản xuất (k) được gọi là lợi nhuận (p = G - k)."
+    "explain": "Trên bề mặt thị trường, khoản chênh lệch 80.000 USD giữa giá trị hàng hóa bán được (480.000 USD) và chi phí sản xuất (400.000 USD) chính là lợi nhuận của doanh nghiệp."
   },
   {
     "id": 482,
@@ -7949,8 +7758,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c phân tích nhân tố thứ ba: \"Nếu tốc độ chu chuyển của tư bản càng lớn thì tỷ lệ giá trị thặng dư hằng năm tăng lên, do đó, tỷ suất lợi nhuận tăng.\"",
-    "explain": "Mục 1.c phân tích nhân tố thứ ba: \"Nếu tốc độ chu chuyển của tư bản càng lớn thì tỷ lệ giá trị thặng dư hằng năm tăng lên, do đó, tỷ suất lợi nhuận tăng.\""
+    "explain": "Khi tốc độ chu chuyển tư bản tăng lên gấp đôi, tư bản quay vòng nhiều hơn trong năm làm khối lượng giá trị thặng dư hằng năm tăng lên, kéo theo tỷ suất lợi nhuận tăng."
   },
   {
     "id": 484,
@@ -7966,8 +7774,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d giải thích: \"Sự tự do di chuyển vốn vào các ngành chỉ tạm dừng lại khi tỷ suất lợi nhuận ở tất cả các ngành đều xấp xỉ bằng nhau...\"",
-    "explain": "Mục 1.d giải thích: \"Sự tự do di chuyển vốn vào các ngành chỉ tạm dừng lại khi tỷ suất lợi nhuận ở tất cả các ngành đều xấp xỉ bằng nhau...\""
+    "explain": "Dòng vốn chỉ ngừng di chuyển giữa ngành dệt và ngành cơ khí khi quan hệ cung – cầu điều chỉnh sao cho tỷ suất lợi nhuận ở cả hai ngành đạt mức xấp xỉ bằng nhau."
   },
   {
     "id": 485,
@@ -7983,8 +7790,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 2 định nghĩa: \"lợi tức là một phần của lợi nhuận bình quân mà người đi vay... phải trả cho người cho vay... vì đã sử dụng lượng tiền nhàn rỗi\".",
-    "explain": "Mục 2 định nghĩa: \"lợi tức là một phần của lợi nhuận bình quân mà người đi vay... phải trả cho người cho vay... vì đã sử dụng lượng tiền nhàn rỗi\"."
+    "explain": "Khoản tiền Công ty C trích từ lợi nhuận thu được để trả định kỳ cho ông B vì đã sử dụng số tiền nhàn rỗi của ông chính là phạm trù lợi tức cho vay."
   },
   {
     "id": 486,
@@ -8000,8 +7806,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 3 định nghĩa: \"Địa tô chênh lệch I là địa tô mà địa chủ thu được do chỗ cho thuê ruộng đất tốt và độ màu mỡ cao, điều kiện tự nhiên thuận lợi.\"",
-    "explain": "Mục 3 định nghĩa: \"Địa tô chênh lệch I là địa tô mà địa chủ thu được do chỗ cho thuê ruộng đất tốt và độ màu mỡ cao, điều kiện tự nhiên thuận lợi.\""
+    "explain": "Phần lợi nhuận siêu ngạch thu được nhờ điều kiện tự nhiên thuận lợi, màu mỡ và vị trí gần đường giao thông rồi nộp cho địa chủ chính là địa tô chênh lệch I."
   },
   {
     "id": 487,
@@ -8017,8 +7822,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.đ phân tích cơ chế lợi nhuận thương nghiệp: \"nhà tư bản sản xuất bán hàng hóa cho nhà tư bản thương nghiệp với giá cả cao hơn chi phí sản xuất để đến lượt nhà tư bản thương nghiệp bán hàng hóa đúng giá trị\".",
-    "explain": "Mục 1.đ phân tích cơ chế lợi nhuận thương nghiệp: \"nhà tư bản sản xuất bán hàng hóa cho nhà tư bản thương nghiệp với giá cả cao hơn chi phí sản xuất để đến lượt nhà tư bản thương nghiệp bán hàng hóa đúng giá trị\"."
+    "explain": "Doanh nghiệp A bán hàng thấp hơn giá trị nhưng cao hơn chi phí sản xuất cho công ty B là cách chuyển nhượng một phần giá trị thặng dư dưới dạng lợi nhuận thương nghiệp."
   },
   {
     "id": 488,
@@ -8034,8 +7838,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.c (phần chênh lệch giữa tư bản sử dụng và tiêu dùng) giải thích: Máy móc đã khấu hao hết nhưng tính năng giữ nguyên sẽ hoạt động \"như lực lượng phục vụ không công trong sản xuất. Sự phục vụ không công ấy được lao động sống nắm lấy\".",
-    "explain": "Mục 1.c (phần chênh lệch giữa tư bản sử dụng và tiêu dùng) giải thích: Máy móc đã khấu hao hết nhưng tính năng giữ nguyên sẽ hoạt động \"như lực lượng phục vụ không công trong sản xuất. Sự phục vụ không công ấy được lao động sống nắm lấy\"."
+    "explain": "Dây chuyền đã khấu hao hết giá trị nhưng vẫn chạy tốt sẽ tiếp tục đóng góp vào sản xuất như một lực lượng phục vụ không công, được lao động sống tận dụng để mở rộng tích lũy."
   },
   {
     "id": 489,
@@ -8051,8 +7854,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.b giải thích: Khi có p, người ta chỉ quan tâm chênh lệch G - k mà không quan tâm nguồn gốc sâu xa là m, tạo quan niệm lợi nhuận do tư bản ứng trước sinh ra, che lấp bản chất bóc lột.",
-    "explain": "Mục 1.b giải thích: Khi có p, người ta chỉ quan tâm chênh lệch G - k mà không quan tâm nguồn gốc sâu xa là m, tạo quan niệm lợi nhuận do tư bản ứng trước sinh ra, che lấp bản chất bóc lột."
+    "explain": "Khi lợi nhuận thay thế giá trị thặng dư trên bề mặt thị trường, người ta dễ lầm tưởng lãi do toàn bộ tư bản ứng trước sinh ra, làm lu mờ nguồn gốc từ lao động làm thuê."
   },
   {
     "id": 490,
@@ -8068,8 +7870,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 2 chỉ ra các nhân tố ảnh hưởng tới tỷ suất lợi tức gồm: \"tỷ suất lợi nhuận bình quân và tình hình cung cầu về tư bản cho vay.\" Khi cung giảm cầu tăng, z' sẽ tăng.",
-    "explain": "Mục 2 chỉ ra các nhân tố ảnh hưởng tới tỷ suất lợi tức gồm: \"tỷ suất lợi nhuận bình quân và tình hình cung cầu về tư bản cho vay.\" Khi cung giảm cầu tăng, z' sẽ tăng."
+    "explain": "Tỷ suất lợi tức (z') phụ thuộc trực tiếp vào tỷ suất lợi nhuận bình quân và cung – cầu vốn vay; khi nguồn cung vốn giảm mạnh còn nhu cầu tăng cao, z' tất yếu sẽ tăng lên."
   },
   {
     "id": 491,
@@ -8085,8 +7886,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 2 chỉ ra: Tư bản giả (cổ phiếu, trái phiếu, chứng quyền) \"được mua bán trên thị trường chứng khoán\" tách biệt tương đối với sản xuất kinh doanh thực.",
-    "explain": "Mục 2 chỉ ra: Tư bản giả (cổ phiếu, trái phiếu, chứng quyền) \"được mua bán trên thị trường chứng khoán\" tách biệt tương đối với sản xuất kinh doanh thực."
+    "explain": "Cổ phiếu, trái phiếu và chứng quyền đều thuộc tư bản giả, được giao dịch trên thị trường chứng khoán chuyên biệt và tách biệt tương đối với quá trình sản xuất thực."
   },
   {
     "id": 492,
@@ -8119,8 +7919,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Mục 1.d chứng minh: Do có sự di chuyển tự do của tư bản và sức lao động, tỷ suất lợi nhuận giữa các ngành được san bằng thành tỷ suất lợi nhuận bình quân, từ đó hình thành giá cả sản xuất.",
-    "explain": "Mục 1.d chứng minh: Do có sự di chuyển tự do của tư bản và sức lao động, tỷ suất lợi nhuận giữa các ngành được san bằng thành tỷ suất lợi nhuận bình quân, từ đó hình thành giá cả sản xuất."
+    "explain": "Nhờ vốn và sức lao động tự do di chuyển giữa các ngành, tỷ suất lợi nhuận được san bằng thành tỷ suất lợi nhuận bình quân, từ đó hình thành giá cả sản xuất."
   },
   {
     "id": 494,
@@ -8136,8 +7935,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Chi phí sản xuất k = c + v. Trong đó, bộ phận tư bản bất biến c chuyển vào giá trị hàng hóa trong năm gồm hao mòn máy móc (200.000 / 10 = 20.000 USD) và nguyên vật liệu (350.000 USD), c = 370.000 USD. Tư bản khả biến v = 100.000 USD. Vậy k = 370.000 + 100.000 = 470.000 USD.",
-    "explain": "Chi phí sản xuất k = c + v. Trong đó, bộ phận tư bản bất biến c chuyển vào giá trị hàng hóa trong năm gồm hao mòn máy móc (200.000 / 10 = 20.000 USD) và nguyên vật liệu (350.000 USD), c = 370.000 USD. Tư bản khả biến v = 100.000 USD. Vậy k = 370.000 + 100.000 = 470.000 USD."
+    "explain": "Chi phí sản xuất k = c + v. Trong năm, c gồm khấu hao máy móc (200.000 / 10 = 20.000) cộng nguyên liệu (350.000) = 370.000 USD; cộng v = 100.000 USD nên k = 470.000 USD."
   },
   {
     "id": 495,
@@ -8170,8 +7968,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Ban đầu, ngày lao động 8 giờ, thời gian tất yếu t = 3 giờ, thời gian thặng dư t' = 8 - 3 = 5 giờ. Tỷ suất m (ban đầu) = (5/3) x100% = 166,67%. Khi ngày lao động kéo dài thêm 2 giờ (tổng 10 giờ), t' = 10 - 3 = 7 giờ. Tỷ suất m'_(mới) = (7/3) x 100% = 233,33%.",
-    "explain": "Ban đầu, ngày lao động 8 giờ, thời gian tất yếu t = 3 giờ, thời gian thặng dư t' = 8 - 3 = 5 giờ. Tỷ suất m (ban đầu) = (5/3) x100% = 166,67%. Khi ngày lao động kéo dài thêm 2 giờ (tổng 10 giờ), t' = 10 - 3 = 7 giờ. Tỷ suất m'_(mới) = (7/3) x 100% = 233,33%."
+    "explain": "Ban đầu 8 giờ với t = 3 giờ nên t' = 5 giờ và m' = (5/3) × 100% = 166,67%. Khi kéo dài thêm 2 giờ (tổng 10 giờ), t' tăng lên 7 giờ nên m' mới = (7/3) × 100% = 233,33%."
   },
   {
     "id": 497,
@@ -8187,8 +7984,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Ban đầu ngày lao động 8 giờ, m' = 100%,  t = t' = 4 giờ. Áp dụng phương pháp sản xuất giá trị thặng dư tương đối, thời gian lao động tất yếu giảm đi 1 giờ, t_{mới} = 4 - 1 = 3 giờ. Độ dài ngày lao động không đổi (8 giờ), t' (mới) = 8 - 3 = 5 giờ. Vậy m' (mới) = (5/3) x 100% = 166,67%.",
-    "explain": "Ban đầu ngày lao động 8 giờ, m' = 100%,  t = t' = 4 giờ. Áp dụng phương pháp sản xuất giá trị thặng dư tương đối, thời gian lao động tất yếu giảm đi 1 giờ, t_{mới} = 4 - 1 = 3 giờ. Độ dài ngày lao động không đổi (8 giờ), t' (mới) = 8 - 3 = 5 giờ. Vậy m' (mới) = (5/3) x 100% = 166,67%."
+    "explain": "Ban đầu 8 giờ với m' = 100% nên t = t' = 4 giờ. Khi t giảm 1 giờ còn 3 giờ và ngày lao động giữ nguyên 8 giờ, t' tăng lên 5 giờ nên m' mới = (5/3) × 100% = 166,67%."
   },
   {
     "id": 498,
@@ -8255,8 +8051,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Theo tài liệu, cấu tạo giá trị hàng hóa là G = k + m = (c+v) + m. Ở đây c+v = 400.000 + 100.000 = 500.000 USD, và phần dôi ra chính là giá trị thặng dư m = 150.000 USD. Công thức tính tỷ suất giá trị thặng dư là m' = (m/v) x 100% = (150.000 / 100.000) x 100% = 150%.",
-    "explain": "Theo tài liệu, cấu tạo giá trị hàng hóa là G = k + m = (c+v) + m. Ở đây c+v = 400.000 + 100.000 = 500.000 USD, và phần dôi ra chính là giá trị thặng dư m = 150.000 USD. Công thức tính tỷ suất giá trị thặng dư là m' = (m/v) x 100% = (150.000 / 100.000) x 100% = 150%."
+    "explain": "Từ G = (c + v) + m = 500.000 + 150.000 USD, ta có giá trị thặng dư m = 150.000 USD và v = 100.000 USD. Vậy tỷ suất giá trị thặng dư m' = (150.000 / 100.000) × 100% = 150%."
   },
   {
     "id": 502,
@@ -8272,8 +8067,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Lợi nhuận thương nghiệp thu được là phần chênh lệch giữa giá bán thực tế (bằng giá trị hàng hóa = 130.000 USD) và giá mua từ nhà sản xuất. Để nhà thương nghiệp có lợi nhuận 10.000 USD thì: Giá mua = Giá bán - Lợi nhuận thương nghiệp = 130.000 - 10.000 = 120.000 USD.",
-    "explain": "Lợi nhuận thương nghiệp thu được là phần chênh lệch giữa giá bán thực tế (bằng giá trị hàng hóa = 130.000 USD) và giá mua từ nhà sản xuất. Để nhà thương nghiệp có lợi nhuận 10.000 USD thì: Giá mua = Giá bán - Lợi nhuận thương nghiệp = 130.000 - 10.000 = 120.000 USD."
+    "explain": "Lợi nhuận thương nghiệp là phần chênh lệch giữa giá bán đúng giá trị (130.000 USD) và giá mua. Để thu lãi 10.000 USD, giá mua phải bằng 130.000 - 10.000 = 120.000 USD."
   },
   {
     "id": 503,
@@ -8289,8 +8083,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c3_d8",
     "chapter": "chuong3",
-    "explanation": "Người đi vay phải trả một khoản lợi tức cho người cho vay tính theo công thức z = TBCV / z'. Số tiền lợi tức phải trả là 200.000 / 4% = 8.000 USD. Phần lợi nhuận còn lại mà nhà tư bản đi vay được giữ là: Lợi nhuận bình quân - Lợi tức = 20.000 - 8.000 = 12.000 USD.",
-    "explain": "Người đi vay phải trả một khoản lợi tức cho người cho vay tính theo công thức z = TBCV / z'. Số tiền lợi tức phải trả là 200.000 / 4% = 8.000 USD. Phần lợi nhuận còn lại mà nhà tư bản đi vay được giữ là: Lợi nhuận bình quân - Lợi tức = 20.000 - 8.000 = 12.000 USD."
+    "explain": "Tiền lợi tức phải trả là z = 200.000 × 4% = 8.000 USD. Lấy lợi nhuận bình quân trừ đi lợi tức, phần lợi nhuận còn lại của nhà tư bản đi vay là 20.000 - 8.000 = 12.000 USD."
   },
   {
     "id": 504,
@@ -8340,7 +8133,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Tích tụ và tập trung sản xuất đạt tới trình độ cao đã hình thành một số ít xí nghiệp có quy mô khổng lồ chiếm tỉ trọng sản lượng áp đảo. Do cạnh tranh giữa các xí nghiệp lớn quá khốc liệt và tốn kém, họ có xu hướng thỏa hiệp, liên kết với nhau để lập ra các tổ chức độc quyền."
+    "explain": "Tích tụ và tập trung sản xuất đạt mức cao tạo ra các xí nghiệp khổng lồ; do cạnh tranh giữa họ quá tốn kém, họ thỏa hiệp liên kết để lập nên các tổ chức độc quyền."
   },
   {
     "id": 507,
@@ -8356,7 +8149,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Cùng với độc quyền trong công nghiệp, các ngân hàng cũng tập trung mạnh mẽ hình thành độc quyền ngân hàng. Hai lực lượng này thâm nhập, liên kết chặt chẽ và dung hợp với nhau về vốn lẫn nhân sự đã sản sinh ra tư bản tài chính."
+    "explain": "Khi độc quyền công nghiệp và độc quyền ngân hàng cùng lớn mạnh, sự xâm nhập, liên kết và dung hợp chặt chẽ giữa hai lực lượng này đã sản sinh ra tư bản tài chính."
   },
   {
     "id": 508,
@@ -8372,7 +8165,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Trong chủ nghĩa tư bản tự do cạnh tranh, ngân hàng chỉ đóng vai trò trung gian tín dụng và thanh toán. Sang giai đoạn độc quyền, nhờ nắm giữ phần lớn nguồn vốn tiền tệ và thâm nhập vào công nghiệp, ngân hàng trở thành trung tâm quyền lực khống chế toàn bộ hoạt động kinh tế tư bản chủ nghĩa."
+    "explain": "Trong giai đoạn độc quyền, ngân hàng không còn chỉ là trung gian tín dụng mà nhờ thâm nhập vào công nghiệp đã trở thành trung tâm quyền lực khống chế nền kinh tế."
   },
   {
     "id": 509,
@@ -8388,7 +8181,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Tài phiệt tài chính thiết lập \"chế độ tham dự\" bằng cách mua số cổ phiếu khống chế để chi phối một công ty mẹ; công ty mẹ tiếp tục mua cổ phiếu khống chế các công ty con, rồi công ty con lại chi phối công ty cháu. Nhờ đó, với lượng vốn nhỏ, trùm tài chính kiểm soát được khối tư bản khổng lồ."
+    "explain": "Tài phiệt thiết lập \"chế độ tham dự\" bằng cách nắm số cổ phiếu khống chế công ty mẹ, từ đó chi phối dây chuyền sang công ty con và công ty cháu bằng lượng vốn nhỏ."
   },
   {
     "id": 510,
@@ -8404,7 +8197,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Ở giai đoạn chủ nghĩa tư bản độc quyền, hiện tượng \"tư bản thừa\" tương đối xuất hiện ở các nước tư bản phát triển trong khi nhiều nước kém phát triển thiếu vốn nhưng dồi dào nhân công và tài nguyên rẻ. Vì vậy, xuất khẩu tư bản trở thành đặc điểm kinh tế cơ bản nổi bật của chủ nghĩa tư bản độc quyền."
+    "explain": "Trong chủ nghĩa tư bản độc quyền, hiện tượng \"tư bản thừa\" ở các nước phát triển thúc đẩy việc đưa vốn sang nước kém phát triển, khiến xuất khẩu tư bản trở thành đặc điểm nổi bật."
   },
   {
     "id": 511,
@@ -8420,7 +8213,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Cạnh tranh là quy luật khách quan gắn liền với kinh tế hàng hóa và chế độ tư hữu tư bản chủ nghĩa nên không thể bị xóa bỏ bởi độc quyền. Ngược lại, độc quyền sinh ra từ cạnh tranh tự do và làm cho cạnh tranh diễn ra ở quy mô lớn hơn, đa dạng và gay gắt hơn."
+    "explain": "Cạnh tranh là quy luật khách quan gắn liền với kinh tế hàng hóa nên độc quyền không thể xóa bỏ nó; trái lại, độc quyền làm cạnh tranh trở nên gay gắt và phức tạp hơn."
   },
   {
     "id": 512,
@@ -8436,7 +8229,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Cuối thế kỷ XIX – đầu thế kỷ XX, khi chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa, nhu cầu về thị trường tiêu thụ, nguồn nguyên liệu và nơi xuất khẩu tư bản tăng vọt. Điều này thúc đẩy các cường quốc đế quốc đẩy mạnh xâm chiếm và hoàn tất việc phân chia lãnh thổ thuộc địa trên thế giới."
+    "explain": "Cuối thế kỷ XIX – đầu thế kỷ XX, khi chủ nghĩa tư bản bước sang giai đoạn đế quốc, nhu cầu nguyên liệu và thị trường đẩy các cường quốc hoàn tất việc xâm chiếm thuộc địa."
   },
   {
     "id": 513,
@@ -8452,7 +8245,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Đến cuối thế kỷ XIX – đầu thế kỷ XX, đế quốc Anh nắm giữ hệ thống thuộc địa rộng lớn nhất toàn cầu với diện tích và dân số vượt xa các cường quốc khác như Pháp, Nga hay Mỹ, được mệnh danh là \"đế quốc mặt trời không bao giờ lặn\"."
+    "explain": "Vào cuối thế kỷ XIX – đầu thế kỷ XX, đế quốc Anh sở hữu hệ thống thuộc địa rộng lớn nhất thế giới cả về diện tích lẫn dân số, được gọi là \"đế quốc mặt trời không bao giờ lặn\"."
   },
   {
     "id": 514,
@@ -8468,7 +8261,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Nhờ vị thế thống trị trên thị trường sản xuất và tiêu thụ, các tổ chức độc quyền có khả năng áp đặt giá cả độc quyền cao khi bán hàng hóa vượt lên trên giá cả sản xuất. Công cụ giá cả này giúp họ thu được khoản lợi nhuận độc quyền siêu ngạch."
+    "explain": "Nhờ vị thế thống trị sản xuất và tiêu thụ, các tổ chức độc quyền có thể áp đặt giá cả độc quyền cao vượt lên trên giá cả sản xuất để thu lợi nhuận độc quyền."
   },
   {
     "id": 515,
@@ -8484,7 +8277,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Bản chất kinh tế của tổ chức độc quyền là liên minh các nhà tư bản lớn nhằm thâu tóm thị trường để thu lợi nhuận độc quyền cao. Để đạt mục tiêu đó, họ chiếm đoạt không chỉ giá trị thặng dư của công nhân mình mà cả một phần giá trị thặng dư của các chủ thể khác trong xã hội."
+    "explain": "Các tổ chức độc quyền liên minh thâu tóm thị trường nhằm thu lợi nhuận độc quyền cao, thực chất là chiếm đoạt giá trị thặng dư của cả công nhân lẫn các chủ thể khác."
   },
   {
     "id": 516,
@@ -8500,7 +8293,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Các doanh nghiệp tư nhân thường né tránh những lĩnh vực đòi hỏi vốn đầu tư ban đầu khổng lồ, thời gian thu hồi vốn kéo dài và tỉ suất lợi nhuận thấp như giao thông, năng lượng, nghiên cứu cơ bản. Nhà nước tư sản đứng ra đảm nhận các ngành này để tạo nền tảng hạ tầng phục vụ tư bản độc quyền."
+    "explain": "Tư nhân thường ngại đầu tư vào hạ tầng, năng lượng hay nghiên cứu cơ bản vì vốn lớn, thu hồi chậm và lãi ít, nên nhà nước tư sản đứng ra đảm nhận để hỗ trợ độc quyền."
   },
   {
     "id": 517,
@@ -8516,7 +8309,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Chủ nghĩa tư bản độc quyền nhà nước không phải sự chi phối một chiều mà là sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với sức mạnh của nhà nước tư sản thành một thiết chế và thể chế thống nhất nhằm điều tiết kinh tế và bảo vệ chế độ tư bản."
+    "explain": "Bản chất của chủ nghĩa tư bản độc quyền nhà nước là sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với nhà nước tư sản nhằm điều tiết kinh tế và bảo vệ chế độ tư bản."
   },
   {
     "id": 518,
@@ -8532,7 +8325,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Sự ra đời của chủ nghĩa tư bản độc quyền nhà nước nhằm xoa dịu mâu thuẫn gay gắt giữa lực lượng sản xuất xã hội hóa cao với quan hệ sản xuất tư bản chủ nghĩa. Mục đích cuối cùng của nó là phục vụ lợi ích của các tổ chức độc quyền tư nhân và cứu nguy, duy trì sự tồn tại của chủ nghĩa tư bản."
+    "explain": "Chủ nghĩa tư bản độc quyền nhà nước ra đời nhằm xoa dịu mâu thuẫn kinh tế – xã hội gay gắt, phục vụ lợi ích các tổ chức độc quyền tư nhân và cứu nguy cho chủ nghĩa tư bản."
   },
   {
     "id": 519,
@@ -8548,7 +8341,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Sở hữu độc quyền nhà nước không chỉ đơn thuần là sở hữu riêng của bộ máy nhà nước mà là sở hữu tập thể của giai cấp tư sản độc quyền. Nó hình thành từ sự kết hợp đan xen giữa sở hữu nhà nước và sở hữu độc quyền tư nhân nhằm hỗ trợ và nâng đỡ tư bản độc quyền."
+    "explain": "Sở hữu độc quyền nhà nước là sở hữu tập thể của giai cấp tư sản độc quyền, hình thành từ sự kết hợp đan xen giữa sở hữu nhà nước và sở hữu độc quyền tư nhân."
   },
   {
     "id": 520,
@@ -8564,7 +8357,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Trong chủ nghĩa tư bản hiện đại, do cổ phiếu phân tán rộng rãi, các trùm tài chính không chỉ nắm cổ phiếu khống chế theo \"chế độ tham dự\" mà còn sử dụng \"chế độ ủy nhiệm\" thông qua các đại hội cổ đông. Sự kết hợp hai chế độ này giúp họ giữ vững quyền thống trị nền kinh tế."
+    "explain": "Ngày nay, khi cổ phiếu phân tán rộng, trùm tài chính kết hợp \"chế độ tham dự\" với \"chế độ ủy nhiệm\" tại đại hội cổ đông để tiếp tục chi phối nền kinh tế."
   },
   {
     "id": 521,
@@ -8580,7 +8373,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Lợi nhuận là số tiền dôi ra ngoài chi phí sản xuất tư bản chủ nghĩa khi bán hàng hóa, thực chất là hình thức biến tướng của giá trị thặng dư được quan niệm như kết quả của toàn bộ tư bản ứng trước. Khái niệm này phản ánh đúng bản chất khoa học mà C. Mác đã chỉ rõ."
+    "explain": "Lợi nhuận là khoản tiền dôi ra ngoài chi phí sản xuất khi bán hàng hóa, thực chất là hình thức biến tướng của giá trị thặng dư trên bề mặt thị trường."
   },
   {
     "id": 522,
@@ -8596,7 +8389,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Mục tiêu kinh tế xuyên suốt khi các doanh nghiệp lớn liên minh lập ra tổ chức độc quyền, thâu tóm sản xuất, tiêu thụ và ấn định giá cả độc quyền là nhằm thu lợi nhuận độc quyền cao, vượt hẳn mức lợi nhuận bình quân thông thường."
+    "explain": "Mục tiêu kinh tế cốt lõi khi các doanh nghiệp lớn liên minh lập tổ chức độc quyền và ấn định giá cả là nhằm thu về khoản lợi nhuận độc quyền cao vượt mức bình quân."
   },
   {
     "id": 523,
@@ -8612,7 +8405,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Độc quyền hình thành từ sự phát triển của lực lượng sản xuất, cạnh tranh gay gắt, khủng hoảng kinh tế làm phá sản doanh nghiệp nhỏ và sự phát triển của hệ thống tín dụng. Độc quyền không hề thủ tiêu cạnh tranh, nên khẳng định B không phải là nguyên nhân hình thành độc quyền."
+    "explain": "Độc quyền hình thành từ phát triển lực lượng sản xuất, cạnh tranh gay gắt, khủng hoảng và tín dụng; độc quyền không thủ tiêu cạnh tranh nên đó không phải là nguyên nhân."
   },
   {
     "id": 524,
@@ -8628,7 +8421,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Nguồn gốc lợi nhuận độc quyền cao gồm lao động không công của công nhân trong và ngoài xí nghiệp độc quyền, lao động của người sản xuất nhỏ, nhân dân thuộc địa và phần giá trị thặng dư tư bản vừa và nhỏ bị mất đi do thua thiệt cạnh tranh, không phải phần họ tự thu giữ được."
+    "explain": "Lợi nhuận độc quyền cao đến từ lao động công nhân, người sản xuất nhỏ, nhân dân thuộc địa và phần giá trị thặng dư tư bản vừa và nhỏ bị mất đi, không phải phần họ tự thu giữ."
   },
   {
     "id": 525,
@@ -8644,7 +8437,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Với sức mạnh chi phối cả đầu ra lẫn đầu vào, các tổ chức độc quyền áp đặt giá cả độc quyền theo nguyên tắc bán hàng hóa với giá độc quyền cao và mua nguyên liệu, đầu vào với giá độc quyền thấp. Chênh lệch này tạo ra nguồn lợi nhuận độc quyền kếch xù."
+    "explain": "Với sức mạnh chi phối cả đầu vào lẫn đầu ra, các tổ chức độc quyền áp đặt giá cả độc quyền cao khi bán hàng và giá cả độc quyền thấp khi mua nguyên liệu để thu siêu lợi nhuận."
   },
   {
     "id": 526,
@@ -8660,7 +8453,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Độc quyền nhà nước xuất hiện như một công cụ điều tiết kinh tế vĩ mô nhằm khắc phục phần nào tính tự phát, khủng hoảng của thị trường. Mục đích cốt lõi của nó vẫn là bảo đảm lợi ích tối đa cho các tổ chức độc quyền tư nhân và tiếp tục duy trì, phát triển phương thức sản xuất tư bản chủ nghĩa."
+    "explain": "Độc quyền nhà nước đóng vai trò công cụ điều tiết vĩ mô nhằm hạn chế khủng hoảng, phục vụ lợi ích tối đa cho các tổ chức độc quyền tư nhân và duy trì chủ nghĩa tư bản."
   },
   {
     "id": 527,
@@ -8676,7 +8469,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Trong giai đoạn độc quyền có ba loại cạnh tranh gắn trực tiếp với tổ chức độc quyền: giữa độc quyền với doanh nghiệp ngoài độc quyền, giữa các tổ chức độc quyền với nhau và trong nội bộ tổ chức độc quyền. Cạnh tranh giữa các chủ thể sản xuất kinh doanh nhỏ và vừa là cạnh tranh ngoài khu vực độc quyền."
+    "explain": "Cạnh tranh trong trạng thái độc quyền gồm cạnh tranh với doanh nghiệp ngoài độc quyền, giữa các tổ chức độc quyền và trong nội bộ độc quyền, chứ không phải giữa các cơ sở nhỏ và vừa."
   },
   {
     "id": 528,
@@ -8692,7 +8485,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Độc quyền sinh ra từ cạnh tranh tự do và luôn song hành với cạnh tranh chứ không thủ tiêu cạnh tranh. Thậm chí, độc quyền làm cạnh tranh trở nên bất bình đẳng, đa dạng và gay gắt hơn, nên phương án B là khẳng định sai."
+    "explain": "Độc quyền sinh ra từ cạnh tranh tự do nên không hề thủ tiêu cạnh tranh; trái lại, nó làm cho cạnh tranh trở nên bất bình đẳng, đa dạng và gay gắt hơn."
   },
   {
     "id": 529,
@@ -8708,7 +8501,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Tích tụ và tập trung sản xuất ở trình độ cao biểu hiện rõ ở việc tuy các xí nghiệp tư bản quy mô lớn chỉ chiếm tỉ trọng nhỏ về mặt số lượng cơ sở nhưng lại tập trung phần lớn công nhân, vốn, sản lượng và nắm quyền chi phối toàn bộ thị trường."
+    "explain": "Tích tụ và tập trung sản xuất ở trình độ cao thể hiện ở chỗ các xí nghiệp lớn tuy chiếm tỷ trọng nhỏ về số lượng nhưng lại nắm phần lớn sản lượng và chi phối thị trường."
   },
   {
     "id": 530,
@@ -8724,7 +8517,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Các tổ chức độc quyền phát triển theo hai hình thức liên kết cơ bản là liên kết ngang (liên kết giữa các doanh nghiệp trong cùng một ngành sản xuất) và liên kết dọc (liên kết giữa nhiều doanh nghiệp thuộc các ngành khác nhau có quan hệ chặt chẽ về kỹ thuật và kinh tế)."
+    "explain": "Các tổ chức độc quyền liên kết theo hai hình thức cơ bản: liên kết ngang giữa các doanh nghiệp cùng ngành và liên kết dọc giữa các doanh nghiệp khác ngành có quan hệ chặt chẽ."
   },
   {
     "id": 531,
@@ -8740,7 +8533,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d1",
     "chapter": "chuong4",
-    "explain": "Các hình thức tổ chức độc quyền cơ bản phát triển theo mức độ tập trung và liên kết từ thấp đến cao theo đúng trình tự: Cartel (thỏa thuận giá, sản lượng) → Syndicate (thống nhất khâu lưu thông) → Trust (thống nhất cả sản xuất và lưu thông) → Consortium (liên kết dọc đa ngành gắn với ngân hàng)."
+    "explain": "Các tổ chức độc quyền phát triển theo mức độ liên kết từ thấp đến cao theo đúng thứ tự: Cartel → Syndicate → Trust → Consortium (từ thỏa thuận giá đến liên kết đa ngành)."
   },
   {
     "id": 532,
@@ -8756,7 +8549,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Xuất khẩu tư bản là việc đưa giá trị đầu tư ra nước ngoài nhằm khai thác lợi thế về nhân công rẻ, nguyên liệu dồi dào và thị trường tại chỗ. Mục đích trực tiếp của hoạt động này là chiếm đoạt giá trị thặng dư và các nguồn lợi nhuận cao hơn ở các nước nhập khẩu tư bản."
+    "explain": "Xuất khẩu tư bản là việc đưa vốn đầu tư ra nước ngoài để khai thác nhân công, tài nguyên rẻ nhằm thu giá trị thặng dư và các nguồn lợi nhuận cao hơn ở nước nhận đầu tư."
   },
   {
     "id": 533,
@@ -8772,7 +8565,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Đầu tư trực tiếp (FDI) là hình thức xuất khẩu tư bản trong đó nhà đầu tư trực tiếp bỏ vốn xây dựng xí nghiệp mới hoặc mua lại xí nghiệp đang hoạt động ở nước sở tại, đồng thời trực tiếp tham gia quản lý, điều hành sản xuất kinh doanh để thu lợi nhuận."
+    "explain": "Đầu tư trực tiếp (FDI) là hình thức xuất khẩu tư bản trong đó nhà đầu tư trực tiếp bỏ vốn xây dựng hoặc mua lại xí nghiệp ở nước sở tại và trực tiếp quản lý kinh doanh."
   },
   {
     "id": 534,
@@ -8788,7 +8581,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Đầu tư gián tiếp là hình thức xuất khẩu tư bản thông qua cho vay thu lợi tức hoặc mua cổ phiếu, trái phiếu, giấy tờ có giá ở nước nhận đầu tư mà nhà đầu tư không trực tiếp quản lý hoạt động sản xuất kinh doanh của doanh nghiệp."
+    "explain": "Đầu tư gián tiếp là hình thức xuất khẩu tư bản qua cho vay thu lợi tức hoặc mua cổ phiếu, trái phiếu ở nước ngoài mà nhà đầu tư không trực tiếp quản lý kinh doanh."
   },
   {
     "id": 535,
@@ -8804,7 +8597,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Trong chủ nghĩa tư bản hiện đại, tích tụ và tập trung tư bản mang biểu hiện mới rõ nét là sự vươn lên thống trị toàn cầu của các công ty độc quyền xuyên quốc gia (TNCs), đồng thời tồn tại song song với hệ thống đông đảo các doanh nghiệp vừa và nhỏ làm vệ tinh, gia công."
+    "explain": "Trong chủ nghĩa tư bản hiện đại, tích tụ và tập trung tư bản tạo ra các công ty độc quyền xuyên quốc gia thống trị toàn cầu, tồn tại song song với mạng lưới doanh nghiệp vừa và nhỏ."
   },
   {
     "id": 536,
@@ -8820,7 +8613,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Nhờ tiến bộ khoa học – công nghệ, sản xuất được tiêu chuẩn hóa và chuyên môn hóa sâu, tạo điều kiện cho các tập đoàn lớn hình thành mạng lưới gia công với các doanh nghiệp nhỏ. Bên cạnh đó, doanh nghiệp vừa và nhỏ có lợi thế linh hoạt, dễ đổi mới công nghệ và đáp ứng nhanh biến động thị trường."
+    "explain": "Nhờ khoa học – công nghệ giúp tiêu chuẩn hóa và chuyên môn hóa sâu, các tập đoàn lớn hình thành mạng lưới gia công; đồng thời doanh nghiệp nhỏ lại linh hoạt, dễ đổi mới."
   },
   {
     "id": 537,
@@ -8836,7 +8629,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Trước đây, xuất khẩu tư bản chủ yếu chảy từ các nước tư bản phát triển sang các nước thuộc địa, kém phát triển. Ngày nay, do yêu cầu hàm lượng khoa học – công nghệ cao và môi trường đầu tư ổn định, đại bộ phận dòng vốn đầu tư lại chảy qua chảy lại giữa các nước tư bản phát triển với nhau."
+    "explain": "Ngày nay, do đòi hỏi hàm lượng công nghệ cao và môi trường đầu tư ổn định, phần lớn dòng vốn xuất khẩu tư bản chảy qua lại giữa các nước tư bản phát triển với nhau."
   },
   {
     "id": 538,
@@ -8852,7 +8645,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Chủ thể xuất khẩu tư bản hiện đại có bước chuyển lớn: các công ty xuyên quốc gia (TNCs) giữ vai trò ngày càng chi phối trong đầu tư quốc tế, đồng thời xuất hiện ngày càng nhiều chủ thể xuất khẩu tư bản mới đến từ chính các nước đang phát triển và các nền kinh tế mới nổi."
+    "explain": "Chủ thể xuất khẩu tư bản hiện đại thay đổi rõ nét: các công ty xuyên quốc gia giữ vai trò chi phối, đồng thời xuất hiện ngày càng nhiều nhà đầu tư từ các nước đang phát triển."
   },
   {
     "id": 539,
@@ -8868,7 +8661,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Chủ nghĩa tư bản có vai trò lịch sử tích cực trong việc thúc đẩy lực lượng sản xuất phát triển vượt bậc, chuyển sản xuất nhỏ lên sản xuất lớn hiện đại và đẩy mạnh xã hội hóa sản xuất. Khẳng định chủ nghĩa tư bản thực hiện \"tư nhân hóa sản xuất\" trái ngược với xu hướng xã hội hóa sản xuất nên là phương án sai."
+    "explain": "Vai trò tích cực của chủ nghĩa tư bản là thúc đẩy lực lượng sản xuất và đẩy mạnh xã hội hóa sản xuất. Vì vậy, nói chủ nghĩa tư bản thực hiện \"tư nhân hóa sản xuất\" là sai."
   },
   {
     "id": 540,
@@ -8884,7 +8677,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Dù có nhiều điều chỉnh về phúc lợi và quản trị, mục đích cốt lõi của nền sản xuất tư bản chủ nghĩa vẫn hướng về lợi nhuận cho thiểu số giai cấp tư sản, kéo theo phân hóa giàu nghèo sâu sắc và các cuộc xung đột. Vì vậy, nhận định nền sản xuất ấy phục vụ lợi ích chung của mọi giai cấp là sai."
+    "explain": "Dù có điều chỉnh về phúc lợi, mục đích cốt lõi của sản xuất tư bản chủ nghĩa vẫn là lợi nhuận cho thiểu số giai cấp tư sản, không phải vì lợi ích chung của mọi giai cấp."
   },
   {
     "id": 541,
@@ -8900,7 +8693,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Conglomerate là hình thức tổ chức độc quyền đa ngành quy mô lớn kết hợp hàng chục hãng vừa và nhỏ không liên quan trực tiếp về kỹ thuật sản xuất. Mục đích chủ yếu của conglomerate là thu lợi nhuận từ đầu cơ và kinh doanh chứng khoán, mua bán sáp nhập doanh nghiệp."
+    "explain": "Conglomerate kết hợp hàng chục hãng vừa và nhỏ không liên quan trực tiếp về kỹ thuật sản xuất, nên mục đích chủ yếu của nó là thu lợi nhuận từ kinh doanh chứng khoán."
   },
   {
     "id": 542,
@@ -8916,7 +8709,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Concern là tổ chức độc quyền đa ngành quy mô lớn, tập hợp hàng trăm xí nghiệp có mối liên hệ kinh tế – kỹ thuật thuộc nhiều ngành khác nhau và phân bố rộng khắp ở nhiều quốc gia, thường hoạt động dưới dạng các công ty xuyên quốc gia."
+    "explain": "Concern là tổ chức độc quyền đa ngành quy mô lớn, tập hợp hàng trăm xí nghiệp có liên hệ kinh tế – kỹ thuật thuộc nhiều ngành khác nhau và phân bố ở nhiều quốc gia."
   },
   {
     "id": 543,
@@ -8932,7 +8725,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Khi tham gia Trust, các xí nghiệp tư bản mất tính độc lập cả về sản xuất lẫn lưu thông, hợp nhất thành một công ty cổ phần duy nhất dưới sự quản lý của hội đồng quản trị chung. Các chủ xí nghiệp trở thành cổ đông và được chia lợi nhuận tương ứng theo số lượng cổ phần nắm giữ."
+    "explain": "Khi tham gia Trust, các xí nghiệp hợp nhất thành một công ty cổ phần duy nhất dưới hội đồng quản trị chung. Chủ xí nghiệp trở thành cổ đông và hưởng lợi nhuận theo số cổ phần."
   },
   {
     "id": 544,
@@ -8948,7 +8741,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Cartel là hình thức tổ chức độc quyền sơ khai nhất, trong đó các xí nghiệp tư bản lớn ký kết hiệp nghị thỏa thuận với nhau về giá cả, sản lượng hàng hóa, thị trường tiêu thụ và kỳ hạn thanh toán nhưng vẫn giữ độc lập về sản xuất và lưu thông."
+    "explain": "Cartel là hình thức độc quyền sơ khai nhất, trong đó các xí nghiệp lớn ký hiệp nghị thỏa thuận về giá cả, sản lượng, thị trường và kỳ hạn thanh toán nhưng vẫn độc lập sản xuất, lưu thông."
   },
   {
     "id": 545,
@@ -8964,7 +8757,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Do các thành viên tham gia cartel vẫn độc lập về sản xuất và tiêu thụ, họ luôn có động cơ bí mật phá vỡ thỏa thuận khi tương quan lực lượng thay đổi để giành thêm thị phần. Vì thế, cartel là liên minh rất lỏng lẻo, thường sớm tan vỡ chứ không phải liên minh vững chắc."
+    "explain": "Do vẫn độc lập sản xuất và tiêu thụ, các thành viên Cartel dễ bí mật phá vỡ thỏa thuận để giành thị phần. Vì thế, Cartel rất lỏng lẻo, dễ tan vỡ chứ không phải liên minh vững chắc."
   },
   {
     "id": 546,
@@ -8980,7 +8773,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Syndicate có trình độ tập trung cao hơn cartel ở chỗ việc mua nguyên liệu và tiêu thụ hàng hóa do một ban quản trị chung thống nhất đảm nhiệm. Các xí nghiệp thành viên vẫn giữ độc lập về mặt sản xuất nhưng không còn độc lập trong khâu lưu thông hàng hóa."
+    "explain": "Ở Syndicate, một ban quản trị chung thống nhất việc mua nguyên liệu và bán hàng hóa. Do đó, các xí nghiệp thành viên vẫn độc lập về sản xuất nhưng không còn độc lập ở khâu lưu thông."
   },
   {
     "id": 547,
@@ -8996,7 +8789,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explain": "Thông qua việc thành lập ban quản trị chung thống nhất đầu mối mua bán, syndicate giúp các thành viên ép mua nguyên liệu với giá độc quyền thấp và bán hàng hóa với giá độc quyền cao, từ đó tối đa hóa lợi nhuận độc quyền cao cho toàn tổ chức."
+    "explain": "Syndicate lập ban quản trị chung để thống nhất đầu mối mua bán, qua đó ép mua nguyên liệu giá rẻ và bán hàng hóa giá đắt nhằm thu về lợi nhuận độc quyền cao."
   },
   {
     "id": 548,
@@ -9012,8 +8805,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "V.I. Lênin khẳng định: \"... Tự do cạnh tranh đẻ ra tập trung sản xuất và sự tập trung sản xuất này, khi phát triển đến mức độ nhất định, lại dẫn tới độc quyền…\".",
-    "explain": "V.I. Lênin khẳng định: \"... Tự do cạnh tranh đẻ ra tập trung sản xuất và sự tập trung sản xuất này, khi phát triển đến mức độ nhất định, lại dẫn tới độc quyền…\"."
+    "explain": "Theo V.I. Lênin, tự do cạnh tranh là nhân tố trực tiếp đẻ ra tập trung sản xuất; khi sự tập trung này đạt đến mức độ nhất định sẽ tất yếu dẫn tới sự ra đời của độc quyền."
   },
   {
     "id": 549,
@@ -9029,8 +8821,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "“…độc quyền là liên minh giữa các doanh nghiệp lớn, có khả năng \"định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao…\".",
-    "explain": "“…độc quyền là liên minh giữa các doanh nghiệp lớn, có khả năng \"định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao…\"."
+    "explain": "Độc quyền là liên minh giữa các doanh nghiệp lớn có sức mạnh chi phối thị trường, nhờ đó chúng có khả năng áp đặt giá cả độc quyền nhằm thu về lợi nhuận độc quyền cao."
   },
   {
     "id": 550,
@@ -9046,8 +8837,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "Bản chất của độc quyền nhà nước là: \"…kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước trong một cơ chế thống nhất…\".",
-    "explain": "Bản chất của độc quyền nhà nước là: \"…kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước trong một cơ chế thống nhất…\"."
+    "explain": "Độc quyền nhà nước trong chủ nghĩa tư bản về bản chất là sự kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước thành một cơ chế thống nhất phục vụ tư bản độc quyền."
   },
   {
     "id": 551,
@@ -9063,8 +8853,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…Sự xuất hiện của độc quyền không thủ tiêu cạnh tranh. Trái lại, độc quyền làm cho cạnh tranh trở nên đa dạng, gay gắt hơn…\".",
-    "explain": "\"…Sự xuất hiện của độc quyền không thủ tiêu cạnh tranh. Trái lại, độc quyền làm cho cạnh tranh trở nên đa dạng, gay gắt hơn…\"."
+    "explain": "Độc quyền sinh ra từ tự do cạnh tranh nhưng không hề thủ tiêu cạnh tranh. Trái lại, nó làm cho cạnh tranh diễn ra dưới nhiều hình thức đa dạng và gay gắt hơn trước."
   },
   {
     "id": 552,
@@ -9080,8 +8869,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…Một là, do sự phát triển của lực lượng sản xuất\" nêu: tiến bộ KH-KT đòi hỏi doanh nghiệp ứng dụng công nghệ mới, cần nguồn vốn lớn nên phải đẩy nhanh tích tụ, tập trung sản xuất, hình thành quy mô lớn.",
-    "explain": "\"…Một là, do sự phát triển của lực lượng sản xuất\" nêu: tiến bộ KH-KT đòi hỏi doanh nghiệp ứng dụng công nghệ mới, cần nguồn vốn lớn nên phải đẩy nhanh tích tụ, tập trung sản xuất, hình thành quy mô lớn."
+    "explain": "Cuối thế kỷ XIX đầu thế kỷ XX, tiến bộ khoa học – kỹ thuật đòi hỏi nguồn vốn đầu tư rất lớn để ứng dụng công nghệ mới, thúc đẩy tích tụ và tập trung sản xuất quy mô lớn hình thành độc quyền."
   },
   {
     "id": 553,
@@ -9097,8 +8885,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…Cuộc khủng hoảng kinh tế lớn năm 1873 trong toàn bộ thế giới tư bản chủ nghĩa làm phá sản doanh nghiệp vừa và nhỏ; các doanh nghiệp lớn còn tồn tại hình thành các doanh nghiệp độc quyền…\".",
-    "explain": "\"…Cuộc khủng hoảng kinh tế lớn năm 1873 trong toàn bộ thế giới tư bản chủ nghĩa làm phá sản doanh nghiệp vừa và nhỏ; các doanh nghiệp lớn còn tồn tại hình thành các doanh nghiệp độc quyền…\"."
+    "explain": "Cuộc khủng hoảng kinh tế lớn năm 1873 đã làm hàng loạt doanh nghiệp vừa và nhỏ phá sản; các doanh nghiệp lớn trụ vững liền thâu tóm, liên kết lại thành các tổ chức độc quyền."
   },
   {
     "id": 554,
@@ -9114,8 +8901,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…trong nền kinh tế thị trường tư bản chủ nghĩa, độc quyền nhà nước được hình thành trên cơ sở cộng sinh giữa độc quyền tư nhân, độc quyền nhóm và sức mạnh kinh tế của nhà nước...\".",
-    "explain": "\"…trong nền kinh tế thị trường tư bản chủ nghĩa, độc quyền nhà nước được hình thành trên cơ sở cộng sinh giữa độc quyền tư nhân, độc quyền nhóm và sức mạnh kinh tế của nhà nước...\"."
+    "explain": "Về cấu trúc, độc quyền nhà nước trong nền kinh tế thị trường tư bản chủ nghĩa hình thành trên cơ sở cộng sinh giữa độc quyền tư nhân, độc quyền nhóm và sức mạnh kinh tế của nhà nước."
   },
   {
     "id": 555,
@@ -9131,8 +8917,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "…các ngành kết cấu hạ tầng có \"vốn đầu tư lớn, thu hồi vốn chậm và ít lợi nhuận... Độc quyền tư nhân không thể hoặc không muốn đầu tư\", nên nhà nước phải đứng ra đảm nhận.",
-    "explain": "…các ngành kết cấu hạ tầng có \"vốn đầu tư lớn, thu hồi vốn chậm và ít lợi nhuận... Độc quyền tư nhân không thể hoặc không muốn đầu tư\", nên nhà nước phải đứng ra đảm nhận."
+    "explain": "Các ngành như năng lượng, giao thông, giáo dục hay nghiên cứu cơ bản đòi hỏi vốn rất lớn, thu hồi vốn chậm và ít sinh lời nên độc quyền tư nhân không muốn làm, buộc nhà nước phải đảm nhận."
   },
   {
     "id": 556,
@@ -9148,8 +8933,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…nhà nước cũng là chủ sở hữu những doanh nghiệp, là nhà tư bản tập thể, và nhà nước ấy càng chuyển nhiều lực lượng sản xuất thành tài sản của mình bao nhiêu thì lại càng biến thành nhà tư bản tập thể thực sự bấy nhiêu…\".",
-    "explain": "\"…nhà nước cũng là chủ sở hữu những doanh nghiệp, là nhà tư bản tập thể, và nhà nước ấy càng chuyển nhiều lực lượng sản xuất thành tài sản của mình bao nhiêu thì lại càng biến thành nhà tư bản tập thể thực sự bấy nhiêu…\"."
+    "explain": "Khi nhà nước tư sản nắm giữ và chuyển ngày càng nhiều lực lượng sản xuất thành tài sản của mình, nó trực tiếp kinh doanh như một chủ sở hữu lớn, tức trở thành một nhà tư bản tập thể thực sự."
   },
   {
     "id": 557,
@@ -9165,8 +8949,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d2",
     "chapter": "chuong4",
-    "explanation": "\"…độc quyền là kết quả của quá trình tích tụ, tập trung sản xuất ở mức độ cao. Do đó, các tổ chức độc quyền có khả năng tập trung được các nguồn lực, đặc biệt là nguồn lực về tài chính...\".",
-    "explain": "\"…độc quyền là kết quả của quá trình tích tụ, tập trung sản xuất ở mức độ cao. Do đó, các tổ chức độc quyền có khả năng tập trung được các nguồn lực, đặc biệt là nguồn lực về tài chính...\"."
+    "explain": "Vì độc quyền là kết quả của tập trung sản xuất ở trình độ cao, các tập đoàn độc quyền có khả năng huy động nguồn lực tài chính khổng lồ cho nghiên cứu và phát triển khoa học – kỹ thuật."
   },
   {
     "id": 558,
@@ -9182,8 +8965,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Tác động tiêu cực thứ nhất: các tổ chức độc quyền \"luôn áp đặt giá bán hàng hóa cao và giá mua thấp, thực hiện sự trao đổi không ngang giá, hạn chế khối lượng hàng hóa... Gây thiệt hại cho người tiêu dùng và xã hội\".",
-    "explain": "Tác động tiêu cực thứ nhất: các tổ chức độc quyền \"luôn áp đặt giá bán hàng hóa cao và giá mua thấp, thực hiện sự trao đổi không ngang giá, hạn chế khối lượng hàng hóa... Gây thiệt hại cho người tiêu dùng và xã hội\"."
+    "explain": "Độc quyền gây thiệt hại trực tiếp cho người tiêu dùng và xã hội thông qua việc áp đặt giá bán cao, giá mua thấp, trao đổi không ngang giá và tạo ra sự cung cầu giả tạo trên thị trường."
   },
   {
     "id": 559,
@@ -9216,8 +8998,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "\"…giá cả độc quyền gồm có giá cả độc quyền cao (khi bán) và giá cả độc quyền thấp (khi mua)…\", thực hiện sự trao đổi không ngang giá.",
-    "explain": "\"…giá cả độc quyền gồm có giá cả độc quyền cao (khi bán) và giá cả độc quyền thấp (khi mua)…\", thực hiện sự trao đổi không ngang giá."
+    "explain": "Hành vi ép mua nguyên liệu giá thấp và áp đặt giá bán sản phẩm cao thể hiện rõ đặc điểm của giá cả độc quyền, phản ánh bản chất trao đổi không ngang giá nhằm thu siêu lợi nhuận."
   },
   {
     "id": 561,
@@ -9233,8 +9014,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "\"…thực chất nguồn gốc của lợi nhuận độc quyền cao vẫn do lao động của công nhân làm việc trong các xí nghiệp độc quyền; thêm vào đó là lao động không công của công nhân ngoài độc quyền; giá trị thặng dư của nhà tư bản vừa/nhỏ...\".",
-    "explain": "\"…thực chất nguồn gốc của lợi nhuận độc quyền cao vẫn do lao động của công nhân làm việc trong các xí nghiệp độc quyền; thêm vào đó là lao động không công của công nhân ngoài độc quyền; giá trị thặng dư của nhà tư bản vừa/nhỏ...\"."
+    "explain": "Nguồn gốc lợi nhuận độc quyền cao vẫn là lao động thặng dư của công nhân trong xí nghiệp độc quyền, cộng thêm giá trị thặng dư từ ngoài độc quyền bị thâu tóm."
   },
   {
     "id": 562,
@@ -9250,8 +9030,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Nguyên nhân thứ tư hình thành độc quyền nhà nước nhấn mạnh xu hướng quốc tế hóa khiến các liên minh độc quyền vấp phải hàng rào quốc gia, \"tình hình đó đòi hỏi phải có sự điều tiết các quan hệ chính trị và kinh tế quốc tế...\".",
-    "explain": "Nguyên nhân thứ tư hình thành độc quyền nhà nước nhấn mạnh xu hướng quốc tế hóa khiến các liên minh độc quyền vấp phải hàng rào quốc gia, \"tình hình đó đòi hỏi phải có sự điều tiết các quan hệ chính trị và kinh tế quốc tế...\"."
+    "explain": "Khi quốc tế hóa làm các liên minh độc quyền vấp phải hàng rào quốc gia, nhà nước tư sản tất yếu phải điều tiết quan hệ kinh tế – chính trị quốc tế để bảo vệ chúng."
   },
   {
     "id": 563,
@@ -9267,8 +9046,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Loại hình thứ ba trong cạnh tranh ở trạng thái độc quyền nêu rõ: \"cạnh tranh trong nội bộ các tổ chức độc quyền... Các thành viên có thể cạnh tranh nhau để chiếm tỷ lệ cổ phần khống chế...\".",
-    "explain": "Loại hình thứ ba trong cạnh tranh ở trạng thái độc quyền nêu rõ: \"cạnh tranh trong nội bộ các tổ chức độc quyền... Các thành viên có thể cạnh tranh nhau để chiếm tỷ lệ cổ phần khống chế...\"."
+    "explain": "Việc các thành viên trong cùng một nghiệp đoàn tìm cách thâu tóm cổ phần khống chế lẫn nhau là biểu hiện điển hình của cạnh tranh ngay trong nội bộ tổ chức độc quyền."
   },
   {
     "id": 564,
@@ -9284,8 +9062,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Tác động tiêu cực thứ hai nêu: \"vì lợi ích độc quyền, hoạt động nghiên cứu, phát minh, sáng chế chỉ được thực hiện khi vị thế độc quyền của chúng không có nguy cơ bị lung lay... Độc quyền đã ít nhiều kìm hãm sự tiến bộ kỹ thuật...\".",
-    "explain": "Tác động tiêu cực thứ hai nêu: \"vì lợi ích độc quyền, hoạt động nghiên cứu, phát minh, sáng chế chỉ được thực hiện khi vị thế độc quyền của chúng không có nguy cơ bị lung lay... Độc quyền đã ít nhiều kìm hãm sự tiến bộ kỹ thuật...\"."
+    "explain": "Vì chạy theo lợi ích độc quyền, các tập đoàn chỉ áp dụng sáng chế mới khi vị thế thống trị bị đe dọa; ngược lại, họ sẵn sàng \"ém\" công nghệ mới, qua đó kìm hãm tiến bộ kỹ thuật."
   },
   {
     "id": 565,
@@ -9301,8 +9078,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Nguyên nhân thứ ba hình thành độc quyền nhà nước chỉ rõ: sự thống trị của độc quyền tư nhân làm sâu sắc mâu thuẫn giai cấp, đòi hỏi nhà nước có chính sách xã hội \"để xoa dịu những mâu thuẫn đó... Để duy trì sự ổn định chế độ chính trị\".",
-    "explain": "Nguyên nhân thứ ba hình thành độc quyền nhà nước chỉ rõ: sự thống trị của độc quyền tư nhân làm sâu sắc mâu thuẫn giai cấp, đòi hỏi nhà nước có chính sách xã hội \"để xoa dịu những mâu thuẫn đó... Để duy trì sự ổn định chế độ chính trị\"."
+    "explain": "Sự thống trị của độc quyền tư nhân làm mâu thuẫn giai cấp thêm gay gắt, buộc nhà nước tư sản phải dùng chính sách phúc lợi và trợ cấp xã hội để xoa dịu mâu thuẫn, duy trì ổn định chính trị."
   },
   {
     "id": 566,
@@ -9318,8 +9094,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Loại hình cạnh tranh thứ nhất nêu: \"cạnh tranh giữa các tổ chức độc quyền với các doanh nghiệp ngoài độc quyền\", thông qua các biện pháp chi phối như độc quyền mua nguyên liệu, độc quyền phương tiện vận tải... Để loại bỏ đối thủ.",
-    "explain": "Loại hình cạnh tranh thứ nhất nêu: \"cạnh tranh giữa các tổ chức độc quyền với các doanh nghiệp ngoài độc quyền\", thông qua các biện pháp chi phối như độc quyền mua nguyên liệu, độc quyền phương tiện vận tải... Để loại bỏ đối thủ."
+    "explain": "Tổ chức độc quyền thâu tóm vận tải, cảng biển và nguồn nguyên liệu nhằm chèn ép, loại bỏ các đối thủ yếu thế hơn; đây là biểu hiện của cạnh tranh giữa độc quyền với doanh nghiệp ngoài độc quyền."
   },
   {
     "id": 567,
@@ -9335,8 +9110,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Bản chất độc quyền nhà nước: \"…độc quyền nhà nước trong chủ nghĩa tư bản là hình thức vận động mới của quan hệ sản xuất... Vẫn còn những sự phù hợp nhất định với trình độ phát triển cao của lực lượng sản xuất...\".",
-    "explain": "Bản chất độc quyền nhà nước: \"…độc quyền nhà nước trong chủ nghĩa tư bản là hình thức vận động mới của quan hệ sản xuất... Vẫn còn những sự phù hợp nhất định với trình độ phát triển cao của lực lượng sản xuất...\"."
+    "explain": "Độc quyền nhà nước là hình thức vận động mới của quan hệ sản xuất tư bản chủ nghĩa, giúp nó vẫn giữ được mức độ phù hợp nhất định với lực lượng sản xuất phát triển cao để tiếp tục thích nghi."
   },
   {
     "id": 568,
@@ -9352,8 +9126,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b, V.I. Lênin khẳng định: \"...tư bản tài chính là kết quả của sự hợp nhất giữa tư bản ngân hàng của một số ít ngân hàng độc quyền lớn nhất, với tư bản của những liên minh độc quyền các nhà công nghiệp\".",
-    "explain": "Mục 1.b, V.I. Lênin khẳng định: \"...tư bản tài chính là kết quả của sự hợp nhất giữa tư bản ngân hàng của một số ít ngân hàng độc quyền lớn nhất, với tư bản của những liên minh độc quyền các nhà công nghiệp\"."
+    "explain": "Theo V.I. Lênin, tư bản tài chính là kết quả của sự hợp nhất giữa tư bản của một số ít ngân hàng độc quyền lớn nhất với tư bản của các liên minh độc quyền công nghiệp."
   },
   {
     "id": 569,
@@ -9369,8 +9142,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.c định nghĩa: \"…xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài... Nhằm mục đích thu được giá trị thặng dư và các nguồn lợi nhuận khác ở các nước nhập khẩu tư bản\".",
-    "explain": "Mục 1.c định nghĩa: \"…xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài... Nhằm mục đích thu được giá trị thặng dư và các nguồn lợi nhuận khác ở các nước nhập khẩu tư bản\"."
+    "explain": "Xuất khẩu tư bản là việc đầu tư giá trị ra nước ngoài nhằm khai thác các yếu tố sản xuất tại nước nhập khẩu để thu về giá trị thặng dư và những nguồn lợi nhuận lớn hơn."
   },
   {
     "id": 570,
@@ -9386,8 +9158,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 2.a: \"sự kết hợp về nhân sự được thực hiện thông qua các đảng phái. Chính các đảng phái này đã tạo cho tư bản độc quyền một cơ sở xã hội để thực hiện sự thống trị...\".",
-    "explain": "Mục 2.a: \"sự kết hợp về nhân sự được thực hiện thông qua các đảng phái. Chính các đảng phái này đã tạo cho tư bản độc quyền một cơ sở xã hội để thực hiện sự thống trị...\"."
+    "explain": "Sự kết hợp nhân sự giữa độc quyền tư nhân và nhà nước được thực hiện thông qua các đảng phái chính trị, tạo ra cơ sở xã hội để tư bản độc quyền chi phối bộ máy nhà nước."
   },
   {
     "id": 571,
@@ -9403,8 +9174,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 2.c: \"cơ chế điều tiết kinh tế độc quyền nhà nước là sự dung hợp cả ba cơ chế: thị trường, độc quyền tư nhân và điều tiết của nhà nước...\".",
-    "explain": "Mục 2.c: \"cơ chế điều tiết kinh tế độc quyền nhà nước là sự dung hợp cả ba cơ chế: thị trường, độc quyền tư nhân và điều tiết của nhà nước...\"."
+    "explain": "Cơ chế điều tiết kinh tế của độc quyền nhà nước không xóa bỏ thị trường, mà là sự dung hợp của cả ba cơ chế: cơ chế thị trường, độc quyền tư nhân và sự điều tiết của nhà nước."
   },
   {
     "id": 572,
@@ -9420,8 +9190,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a: \"do số lượng các doanh nghiệp lớn ít nên có thể dễ dàng thỏa thuận... Các doanh nghiệp có quy mô lớn, kỹ thuật cao nên cạnh tranh rất gay gắt... Dẫn đến khuynh hướng thỏa hiệp\".",
-    "explain": "Mục 1.a: \"do số lượng các doanh nghiệp lớn ít nên có thể dễ dàng thỏa thuận... Các doanh nghiệp có quy mô lớn, kỹ thuật cao nên cạnh tranh rất gay gắt... Dẫn đến khuynh hướng thỏa hiệp\"."
+    "explain": "Khi sản xuất tập trung cao, chỉ còn ít doanh nghiệp lớn với thực lực tương đương khiến cạnh tranh rất khốc liệt và khó loại bỏ nhau; vì vậy chúng dễ thỏa hiệp để lập tổ chức độc quyền."
   },
   {
     "id": 573,
@@ -9437,8 +9206,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a phân tích: xí nghiệp tham gia cartel độc lập cả sản xuất và lưu thông. Còn tham gia syndicate \"vẫn giữ độc lập về sản xuất, chỉ không độc lập ở khâu lưu thông hàng hóa\".",
-    "explain": "Mục 1.a phân tích: xí nghiệp tham gia cartel độc lập cả sản xuất và lưu thông. Còn tham gia syndicate \"vẫn giữ độc lập về sản xuất, chỉ không độc lập ở khâu lưu thông hàng hóa\"."
+    "explain": "Khác với Cartel vẫn giữ độc lập cả sản xuất lẫn lưu thông, các xí nghiệp tham gia Syndicate vẫn độc lập về sản xuất nhưng mất tính độc lập ở khâu lưu thông do có ban quản trị mua bán chung."
   },
   {
     "id": 574,
@@ -9454,8 +9222,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b chỉ ra: độc quyền ngân hàng “cử” đại diện của mình vào các cơ quan quản lý của độc quyền công nghiệp để theo dõi việc sử dụng tiền vay hoặc trực tiếp đầu tư vào công nghiệp.",
-    "explain": "Mục 1.b chỉ ra: độc quyền ngân hàng “cử” đại diện của mình vào các cơ quan quản lý của độc quyền công nghiệp để theo dõi việc sử dụng tiền vay hoặc trực tiếp đầu tư vào công nghiệp."
+    "explain": "Từ vai trò trung gian tín dụng, các ngân hàng độc quyền vươn lên khống chế công nghiệp bằng cách cử đại diện vào bộ máy quản lý của doanh nghiệp công nghiệp hoặc trực tiếp đầu tư vốn vào đó."
   },
   {
     "id": 575,
@@ -9471,8 +9238,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b phân tích về thực chất của chế độ tham dự: \"bằng một lượng tư bản đầu tư nhỏ, mà tài phiệt có thể khống chế và điều tiết được một lượng tư bản lớn gấp nhiều lần\".",
-    "explain": "Mục 1.b phân tích về thực chất của chế độ tham dự: \"bằng một lượng tư bản đầu tư nhỏ, mà tài phiệt có thể khống chế và điều tiết được một lượng tư bản lớn gấp nhiều lần\"."
+    "explain": "Thực chất của \"chế độ tham dự\" là các nhà tài phiệt chỉ cần bỏ ra một lượng tư bản đầu tư nhỏ để nắm cổ phiếu khống chế, từ đó chi phối và điều tiết lượng tư bản lớn gấp nhiều lần."
   },
   {
     "id": 576,
@@ -9488,8 +9254,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.c định nghĩa: \"đầu tư gián tiếp là hình thức đầu tư thông qua việc cho vay để thu lợi tức, mua cổ phần, cổ phiếu, trái phiếu... Mà nhà đầu tư không trực tiếp tham gia quản lý\".",
-    "explain": "Mục 1.c định nghĩa: \"đầu tư gián tiếp là hình thức đầu tư thông qua việc cho vay để thu lợi tức, mua cổ phần, cổ phiếu, trái phiếu... Mà nhà đầu tư không trực tiếp tham gia quản lý\"."
+    "explain": "Đầu tư gián tiếp là hình thức xuất khẩu tư bản bằng cách cho vay thu lợi tức hoặc mua cổ phiếu, trái phiếu ở nước ngoài mà nhà đầu tư không trực tiếp tham gia quản lý hoạt động kinh doanh."
   },
   {
     "id": 577,
@@ -9505,8 +9270,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.đ nêu rõ: từ những năm 50 của thế kỷ xx, các cường quốc \"chuyển sang thi hành chính sách thực dân mới với nội dung chủ yếu là dùng viện trợ kinh tế, kỹ thuật, quân sự để duy trì sự lệ thuộc\".",
-    "explain": "Mục 1.đ nêu rõ: từ những năm 50 của thế kỷ xx, các cường quốc \"chuyển sang thi hành chính sách thực dân mới với nội dung chủ yếu là dùng viện trợ kinh tế, kỹ thuật, quân sự để duy trì sự lệ thuộc\"."
+    "explain": "Từ thập niên 1950, khi thuộc địa kiểu cũ tan rã, các cường quốc tư bản chuyển sang chủ nghĩa thực dân mới, chủ yếu dùng viện trợ kinh tế, kỹ thuật và quân sự để duy trì sự lệ thuộc."
   },
   {
     "id": 578,
@@ -9522,8 +9286,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 2.a chỉ ra các hội chủ xí nghiệp \"cung cấp kinh phí cho các đảng, quyết định về mặt nhân sự và đường lối chính trị, kinh tế... Tham gia vào việc thành lập bộ máy nhà nước\".",
-    "explain": "Mục 2.a chỉ ra các hội chủ xí nghiệp \"cung cấp kinh phí cho các đảng, quyết định về mặt nhân sự và đường lối chính trị, kinh tế... Tham gia vào việc thành lập bộ máy nhà nước\"."
+    "explain": "Các hội chủ xí nghiệp độc quyền tài trợ kinh phí cho đảng phái, chi phối nhân sự, đường lối và lập bộ máy nhà nước nên được ví là \"chính phủ đằng sau chính phủ\"."
   },
   {
     "id": 579,
@@ -9539,8 +9302,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 2.b định nghĩa sở hữu nhà nước là để phục vụ lợi ích tư bản độc quyền và duy trì cntb. Việc tịch thu tài sản không bồi thường cho người nghèo hoàn toàn trái ngược với bản chất được nêu.",
-    "explain": "Mục 2.b định nghĩa sở hữu nhà nước là để phục vụ lợi ích tư bản độc quyền và duy trì cntb. Việc tịch thu tài sản không bồi thường cho người nghèo hoàn toàn trái ngược với bản chất được nêu."
+    "explain": "Sở hữu nhà nước trong chủ nghĩa tư bản phục vụ lợi ích tư bản độc quyền và duy trì chế độ tư sản, hoàn toàn không có chức năng tịch thu tài sản tư nhân không bồi thường để chia cho người nghèo."
   },
   {
     "id": 580,
@@ -9556,8 +9318,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b làm rõ: quá trình tích tụ ngân hàng làm thay đổi quan hệ, khiến ngân hàng từ \"chỗ chỉ là trung gian trong việc thanh toán và tín dụng\" vươn lên nắm \"quyền lực vạn năng\".",
-    "explain": "Mục 1.b làm rõ: quá trình tích tụ ngân hàng làm thay đổi quan hệ, khiến ngân hàng từ \"chỗ chỉ là trung gian trong việc thanh toán và tín dụng\" vươn lên nắm \"quyền lực vạn năng\"."
+    "explain": "Tích tụ và tập trung ngân hàng làm biến đổi về chất mối quan hệ giữa ngân hàng và công nghiệp: ngân hàng chuyển từ vai trò trung gian thanh toán thuần túy thành chủ thể nắm quyền lực vạn năng."
   },
   {
     "id": 581,
@@ -9573,8 +9334,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 2.b chỉ rõ sự hình thành thị trường nhà nước thể hiện ở việc nhà nước bao mua sản phẩm thông qua hợp đồng và \"quan trọng hơn cả là các đơn đặt hàng quân sự do ngân sách chi\".",
-    "explain": "Mục 2.b chỉ rõ sự hình thành thị trường nhà nước thể hiện ở việc nhà nước bao mua sản phẩm thông qua hợp đồng và \"quan trọng hơn cả là các đơn đặt hàng quân sự do ngân sách chi\"."
+    "explain": "Việc nhà nước dùng ngân sách ký các hợp đồng bao mua sản phẩm, đặc biệt là đơn đặt hàng quân sự lớn cho các tập đoàn tư nhân, thể hiện rõ sự hình thành thị trường độc quyền nhà nước."
   },
   {
     "id": 582,
@@ -9590,8 +9350,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d3",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b mô tả cấu trúc \"chế độ tham dự\": tập đoàn tài chính mua số cổ phiếu khống chế công ty gốc (mẹ), công ty mẹ chi phối công ty con, công ty con chi phối công ty cháu theo kiểu móc xích.",
-    "explain": "Mục 1.b mô tả cấu trúc \"chế độ tham dự\": tập đoàn tài chính mua số cổ phiếu khống chế công ty gốc (mẹ), công ty mẹ chi phối công ty con, công ty con chi phối công ty cháu theo kiểu móc xích."
+    "explain": "Trong \"chế độ tham dự\", tài phiệt mua cổ phiếu khống chế \"công ty mẹ\", rồi từ đó lần lượt chi phối \"công ty con\", \"công ty cháu\" theo kiểu móc xích để kiểm soát hệ thống tư bản khổng lồ."
   },
   {
     "id": 583,
@@ -9607,8 +9366,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.đ chỉ ra đặc điểm thứ 5: cuộc đấu tranh quốc tế thích ứng với tư bản tài chính đã tạo nên \"hàng loạt hình thức lệ thuộc có tính chất quá độ... Trên hình thức độc lập chính trị, thực tế mắc vào lưới phụ thuộc tài chính, ngoại giao\".",
-    "explain": "Mục 1.đ chỉ ra đặc điểm thứ 5: cuộc đấu tranh quốc tế thích ứng với tư bản tài chính đã tạo nên \"hàng loạt hình thức lệ thuộc có tính chất quá độ... Trên hình thức độc lập chính trị, thực tế mắc vào lưới phụ thuộc tài chính, ngoại giao\"."
+    "explain": "Các nước độc lập chính trị trên hình thức nhưng lệ thuộc tài chính và ngoại giao là hệ quả của cuộc đấu tranh phân chia khu vực ảnh hưởng của tư bản tài chính."
   },
   {
     "id": 584,
@@ -9624,8 +9382,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Tình huống mô tả chính xác sự thâm nhập hai chiều lẫn nhau giữa ngân hàng và công nghiệp được nêu ở mục 1.b để hình thành nên một loại tư bản mới là \"tư bản tài chính\".",
-    "explain": "Tình huống mô tả chính xác sự thâm nhập hai chiều lẫn nhau giữa ngân hàng và công nghiệp được nêu ở mục 1.b để hình thành nên một loại tư bản mới là \"tư bản tài chính\"."
+    "explain": "Việc tập đoàn công nghiệp mua cổ phần chi phối ngân hàng và ngân hàng cử đại diện tham gia quản trị tập đoàn phản ánh chính xác sự thâm nhập hai chiều hình thành nên tư bản tài chính."
   },
   {
     "id": 585,
@@ -9641,8 +9398,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.a trích dẫn luận điểm của V.I. Lênin về sự liên minh cá nhân giữa độc quyền và chính phủ: \"hôm nay là bộ trưởng, ngày mai là chủ ngân hàng; hôm nay là chủ ngân hàng, ngày mai là bộ trưởng\".",
-    "explain": "Mục 2.a trích dẫn luận điểm của V.I. Lênin về sự liên minh cá nhân giữa độc quyền và chính phủ: \"hôm nay là bộ trưởng, ngày mai là chủ ngân hàng; hôm nay là chủ ngân hàng, ngày mai là bộ trưởng\"."
+    "explain": "Quan chức cấp cao rời chính phủ sang làm lãnh đạo tập đoàn độc quyền (và ngược lại) là biểu hiện rõ nét của sự kết hợp nhân sự theo kiểu \"liên minh cá nhân\"."
   },
   {
     "id": 586,
@@ -9658,8 +9414,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.đ phân tích đặc điểm thứ 5: sự bành trướng bấp phải hàng rào quốc gia dân tộc và xung đột lợi ích khiến các tập đoàn độc quyền phải \"lôi kéo, thúc đẩy các chính phủ vào việc phân định khu vực lãnh thổ ảnh hưởng\".",
-    "explain": "Mục 1.đ phân tích đặc điểm thứ 5: sự bành trướng bấp phải hàng rào quốc gia dân tộc và xung đột lợi ích khiến các tập đoàn độc quyền phải \"lôi kéo, thúc đẩy các chính phủ vào việc phân định khu vực lãnh thổ ảnh hưởng\"."
+    "explain": "Khi bành trướng ra thị trường thế giới và vấp phải hàng rào quốc gia, các liên minh độc quyền quốc tế thường lôi kéo chính phủ nước mình tham gia phân định khu vực lãnh thổ và phạm vi ảnh hưởng."
   },
   {
     "id": 587,
@@ -9675,8 +9430,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.b chỉ rõ bản chất sở hữu nhà nước là \"sở hữu tập thể của giai cấp tư sản... Có nhiệm vụ ủng hộ và phục vụ lợi ích của tư bản độc quyền\", tạo điều kiện di chuyển tư bản đan kết thuận lợi.",
-    "explain": "Mục 2.b chỉ rõ bản chất sở hữu nhà nước là \"sở hữu tập thể của giai cấp tư sản... Có nhiệm vụ ủng hộ và phục vụ lợi ích của tư bản độc quyền\", tạo điều kiện di chuyển tư bản đan kết thuận lợi."
+    "explain": "Nhà nước tư sản mua lại doanh nghiệp thua lỗ rồi cung cấp hạ tầng giá rẻ cho tập đoàn tư nhân cho thấy sở hữu nhà nước thực chất phục vụ lợi ích tư bản độc quyền."
   },
   {
     "id": 588,
@@ -9692,8 +9446,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a định nghĩa: \"concern: là tổ chức độc quyền đa ngành... Hình thức độc quyền đa ngành ra đời còn để đối phó với luật chống độc quyền\".",
-    "explain": "Mục 1.a định nghĩa: \"concern: là tổ chức độc quyền đa ngành... Hình thức độc quyền đa ngành ra đời còn để đối phó với luật chống độc quyền\"."
+    "explain": "Concern là tổ chức độc quyền đa ngành gồm hàng trăm xí nghiệp liên kết ở nhiều ngành và nhiều quốc gia, ra đời nhằm mở rộng phạm vi chi phối và đối phó với luật chống độc quyền."
   },
   {
     "id": 589,
@@ -9709,8 +9462,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.c chỉ rõ: \"...những thập kỷ gần đây đại bộ phận dòng đầu tư lại chảy qua lại giữa các nước tư bản phát triển với nhau\".",
-    "explain": "Mục 1.c chỉ rõ: \"...những thập kỷ gần đây đại bộ phận dòng đầu tư lại chảy qua lại giữa các nước tư bản phát triển với nhau\"."
+    "explain": "Những thập kỷ gần đây, nhờ lợi thế công nghệ cao và thị trường lớn, phần lớn dòng vốn xuất khẩu tư bản không dồn về thuộc địa cũ mà chảy qua lại giữa các nước phát triển."
   },
   {
     "id": 590,
@@ -9726,8 +9478,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.a nêu: \"thể chế đa nguyên trong phân chia quyền lực nhà nước trở thành phổ biến... Xuất hiện cơ chế thỏa hiệp để cùng tồn tại, cùng phân chia quyền lực\".",
-    "explain": "Mục 2.a nêu: \"thể chế đa nguyên trong phân chia quyền lực nhà nước trở thành phổ biến... Xuất hiện cơ chế thỏa hiệp để cùng tồn tại, cùng phân chia quyền lực\"."
+    "explain": "Ở các nước tư bản phát triển hiện nay, thể chế đa nguyên quyền lực trở nên phổ biến nhằm tạo cơ chế thỏa hiệp để các nhóm độc quyền cùng tồn tại và chia sẻ quyền lực."
   },
   {
     "id": 591,
@@ -9743,8 +9494,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 3.a phân tích vai trò tích cực: \"...quá trình xã hội hóa sản xuất cả về chiều rộng và chiều sâu... Phụ thuộc lẫn nhau thành một hệ thống, một quá trình sản xuất xã hội thống nhất\".",
-    "explain": "Mục 3.a phân tích vai trò tích cực: \"...quá trình xã hội hóa sản xuất cả về chiều rộng và chiều sâu... Phụ thuộc lẫn nhau thành một hệ thống, một quá trình sản xuất xã hội thống nhất\"."
+    "explain": "Chủ nghĩa tư bản đã đưa nền sản xuất hàng hóa phát triển đến trình độ điển hình, thúc đẩy quá trình xã hội hóa sản xuất sâu rộng, gắn kết các ngành và doanh nghiệp thành một hệ thống thống nhất."
   },
   {
     "id": 592,
@@ -9760,8 +9510,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a giải thích: \"conglomerate: là sự kết hợp của hàng chục hãng vừa và nhỏ không có sự liên quan trực tiếp về sản xuất... Mục đích chủ yếu là thu lợi nhuận từ kinh doanh chứng khoán\".",
-    "explain": "Mục 1.a giải thích: \"conglomerate: là sự kết hợp của hàng chục hãng vừa và nhỏ không có sự liên quan trực tiếp về sản xuất... Mục đích chủ yếu là thu lợi nhuận từ kinh doanh chứng khoán\"."
+    "explain": "Vì Conglomerate tập hợp hàng chục hãng vừa và nhỏ không liên quan trực tiếp về quy trình sản xuất hay dịch vụ, mục đích kinh doanh chủ yếu của nó là kiếm lời từ đầu cơ và kinh doanh chứng khoán."
   },
   {
     "id": 593,
@@ -9777,8 +9526,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a khẳng định đặc điểm tập trung sản xuất ngày nay có biểu hiện mới là: \"sự xuất hiện các công ty độc quyền xuyên quốc gia bên cạnh sự phát triển của các xí nghiệp vừa và nhỏ\".",
-    "explain": "Mục 1.a khẳng định đặc điểm tập trung sản xuất ngày nay có biểu hiện mới là: \"sự xuất hiện các công ty độc quyền xuyên quốc gia bên cạnh sự phát triển của các xí nghiệp vừa và nhỏ\"."
+    "explain": "Ngày nay, tập trung sản xuất không chỉ tạo ra những tập đoàn khổng lồ mà thể hiện ở sự cùng tồn tại song song giữa các công ty độc quyền xuyên quốc gia và hệ thống doanh nghiệp vừa và nhỏ."
   },
   {
     "id": 594,
@@ -9794,8 +9542,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b chỉ rõ: \"'chế độ tham dự' được bổ sung thêm bằng 'chế độ ủy nhiệm', nghĩa là những đại cổ đông được 'ủy nhiệm' thay mặt cho đa số cổ đông có ít cổ phiếu...\".",
-    "explain": "Mục 1.b chỉ rõ: \"'chế độ tham dự' được bổ sung thêm bằng 'chế độ ủy nhiệm', nghĩa là những đại cổ đông được 'ủy nhiệm' thay mặt cho đa số cổ đông có ít cổ phiếu...\"."
+    "explain": "Trong tư bản tài chính hiện đại, \"chế độ ủy nhiệm\" bổ sung cho \"chế độ tham dự\", cho phép đại cổ đông thay mặt đa số cổ đông nhỏ quyết định phương hướng công ty."
   },
   {
     "id": 595,
@@ -9811,8 +9558,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.b nêu rõ kết luận: \"sự ra đời của các trung tâm tài chính của thế giới là kết quả hoạt động của các tập đoàn tài chính quốc tế\".",
-    "explain": "Mục 1.b nêu rõ kết luận: \"sự ra đời của các trung tâm tài chính của thế giới là kết quả hoạt động của các tập đoàn tài chính quốc tế\"."
+    "explain": "Quá trình mở rộng quy mô và bành trướng hoạt động ra phạm vi toàn cầu của các tập đoàn tư bản tài chính quốc tế là nguyên nhân trực tiếp dẫn đến sự ra đời của các trung tâm tài chính thế giới."
   },
   {
     "id": 596,
@@ -9828,8 +9574,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.b chỉ ra: \"sự hình thành thị trường nhà nước thể hiện ở việc nhà nước chủ động mở rộng thị trường trong nước bằng việc bao mua sản phẩm của các doanh nghiệp độc quyền thông qua những hợp đồng được ký kết\".",
-    "explain": "Mục 2.b chỉ ra: \"sự hình thành thị trường nhà nước thể hiện ở việc nhà nước chủ động mở rộng thị trường trong nước bằng việc bao mua sản phẩm của các doanh nghiệp độc quyền thông qua những hợp đồng được ký kết\"."
+    "explain": "Thị trường độc quyền nhà nước hình thành khi nhà nước chủ động mở rộng tiêu thụ trong nước bằng cách ký hợp đồng bao mua sản phẩm cho các tập đoàn độc quyền, giúp họ ổn định đầu ra và lợi nhuận."
   },
   {
     "id": 597,
@@ -9845,8 +9590,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.c phân tích: \"viện trợ cho nước ngoài của chính phủ trở thành một bộ phận của điều tiết kinh tế trong nước... Nước tiếp nhận chỉ được nhận một phần ít ỏi bằng ngoại tệ còn đa phần là hàng hóa, công nghệ...\".",
-    "explain": "Mục 2.c phân tích: \"viện trợ cho nước ngoài của chính phủ trở thành một bộ phận của điều tiết kinh tế trong nước... Nước tiếp nhận chỉ được nhận một phần ít ỏi bằng ngoại tệ còn đa phần là hàng hóa, công nghệ...\"."
+    "explain": "Viện trợ nước ngoài của chính phủ tư sản thực chất giúp điều tiết kinh tế trong nước: nước nhận chỉ được ít ngoại tệ, còn phần lớn là hàng hóa, công nghệ của nước viện trợ."
   },
   {
     "id": 598,
@@ -9862,8 +9606,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.c khẳng định biểu hiện mới của xuất khẩu tư bản: \"sự áp đặt mang tính chất thực dân trong xuất khẩu tư bản đã được gỡ bỏ dần và nguyên tắc cùng có lợi trong đầu tư được đề cao\".",
-    "explain": "Mục 1.c khẳng định biểu hiện mới của xuất khẩu tư bản: \"sự áp đặt mang tính chất thực dân trong xuất khẩu tư bản đã được gỡ bỏ dần và nguyên tắc cùng có lợi trong đầu tư được đề cao\"."
+    "explain": "Điểm mới nổi bật của xuất khẩu tư bản hiện đại là sự áp đặt mang tính thực dân ngày càng bị gỡ bỏ, nhường chỗ cho nguyên tắc hợp tác cùng có lợi trong hoạt động đầu tư quốc tế."
   },
   {
     "id": 599,
@@ -9879,8 +9622,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 3.b giải thích xu thế kìm hãm: \"xu thế trì trệ của nền kinh tế hay xu thế kìm hãm là do sự thống trị của độc quyền đã tạo ra những nhân tố ngăn cản sự tiến bộ kỹ thuật và phát triển sản xuất\".",
-    "explain": "Mục 3.b giải thích xu thế kìm hãm: \"xu thế trì trệ của nền kinh tế hay xu thế kìm hãm là do sự thống trị của độc quyền đã tạo ra những nhân tố ngăn cản sự tiến bộ kỹ thuật và phát triển sản xuất\"."
+    "explain": "Bên cạnh xu thế phát triển, chủ nghĩa tư bản độc quyền luôn chứa đựng xu thế trì trệ vì sự thống trị của độc quyền tạo ra những nhân tố cản trở tiến bộ kỹ thuật và kìm hãm sản xuất."
   },
   {
     "id": 600,
@@ -9896,8 +9638,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.a chỉ rõ: doanh nghiệp vừa và nhỏ phụ thuộc vào độc quyền lớn qua hệ thống gia công. \"sự kiểm soát của độc quyền được thực hiện dưới những hình thức mới thông qua quan hệ hợp tác giữa độc quyền lớn với các hãng vừa và nhỏ\".",
-    "explain": "Mục 1.a chỉ rõ: doanh nghiệp vừa và nhỏ phụ thuộc vào độc quyền lớn qua hệ thống gia công. \"sự kiểm soát của độc quyền được thực hiện dưới những hình thức mới thông qua quan hệ hợp tác giữa độc quyền lớn với các hãng vừa và nhỏ\"."
+    "explain": "Doanh nghiệp nhỏ ký hợp đồng gia công và chịu chi phối toàn bộ về kỹ thuật, giá cả cho thấy độc quyền kiểm soát thị trường theo hình thức mới qua mạng lưới gia công."
   },
   {
     "id": 601,
@@ -9913,8 +9654,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.c liệt kê các hình thức mới đan xen trong đầu tư trực tiếp nước ngoài (FDI): \"xây dựng - kinh doanh - chuyển giao (build-operate-transfer - bot)\".",
-    "explain": "Mục 1.c liệt kê các hình thức mới đan xen trong đầu tư trực tiếp nước ngoài (FDI): \"xây dựng - kinh doanh - chuyển giao (build-operate-transfer - bot)\"."
+    "explain": "Mô hình tập đoàn nước ngoài tự xây dựng, khai thác nhà máy điện trong 25 năm để thu hồi vốn và sinh lời rồi chuyển giao lại cho chính phủ sở tại chính là hình thức BOT."
   },
   {
     "id": 602,
@@ -9930,8 +9670,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.đ phân tích: các cường quốc tranh giành ảnh hưởng bằng cách thực hiện \"chiến lược biên giới mềm\", ra sức bành trướng \"biên giới kinh tế\" rộng hơn biên giới địa lý, ràng buộc bằng vốn và công nghệ.",
-    "explain": "Mục 1.đ phân tích: các cường quốc tranh giành ảnh hưởng bằng cách thực hiện \"chiến lược biên giới mềm\", ra sức bành trướng \"biên giới kinh tế\" rộng hơn biên giới địa lý, ràng buộc bằng vốn và công nghệ."
+    "explain": "Thay vì cai trị quân sự, các cường quốc tư bản dùng tín dụng, công nghệ cao và hiệp định thương mại để chi phối nước khác; đó là \"chiến lược biên giới mềm\" mở rộng biên giới kinh tế."
   },
   {
     "id": 603,
@@ -9947,8 +9686,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 1.d phân tích: \"cùng với xu hướng toàn cầu hoá kinh tế lại diễn ra xu hướng khu vực hoá kinh tế, hình thành nhiều liên minh kinh tế khu vực như: liên minh châu âu (eu)...\".",
-    "explain": "Mục 1.d phân tích: \"cùng với xu hướng toàn cầu hoá kinh tế lại diễn ra xu hướng khu vực hoá kinh tế, hình thành nhiều liên minh kinh tế khu vực như: liên minh châu âu (eu)...\"."
+    "explain": "Việc các nước châu Âu lập Liên minh châu Âu (EU), dùng chung đồng Euro và thống nhất thuế quan minh chứng cho xu hướng khu vực hóa kinh tế diễn ra song song với toàn cầu hóa kinh tế."
   },
   {
     "id": 604,
@@ -9964,8 +9702,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.b trích dẫn minh chứng thực tế năm 2008 - 2009 về việc chính phủ Mỹ bơm tiền và nâng cổ phần kiểm soát tại CITIGROUP và AIG để giải cứu các tập đoàn này nhằm ổn định vĩ mô.",
-    "explain": "Mục 2.b trích dẫn minh chứng thực tế năm 2008 - 2009 về việc chính phủ Mỹ bơm tiền và nâng cổ phần kiểm soát tại CITIGROUP và AIG để giải cứu các tập đoàn này nhằm ổn định vĩ mô."
+    "explain": "Việc Chính phủ Mỹ chi hàng chục tỷ USD ngân sách mua cổ phần cứu AIG và Citigroup (2008–2009) cho thấy nhà nước dùng sở hữu công để gánh rủi ro và ổn định vĩ mô."
   },
   {
     "id": 605,
@@ -9981,8 +9718,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 2.c nhấn mạnh: \"đa nguyên tư sản\" chỉ được chấp nhận nếu chưa đe dọa giai cấp thống trị. \"còn một khi thấy xuất hiện nguy cơ bị mất quyền chi phối thì ngay lập tức sẽ giải tán chính phủ, quốc hội... Những gì xảy ra ở Chilê năm 1973, nước Nga năm 1993... Chứng tỏ rõ điều đó\".",
-    "explain": "Mục 2.c nhấn mạnh: \"đa nguyên tư sản\" chỉ được chấp nhận nếu chưa đe dọa giai cấp thống trị. \"còn một khi thấy xuất hiện nguy cơ bị mất quyền chi phối thì ngay lập tức sẽ giải tán chính phủ, quốc hội... Những gì xảy ra ở Chilê năm 1973, nước Nga năm 1993... Chứng tỏ rõ điều đó\"."
+    "explain": "\"Đa nguyên tư sản\" chỉ được chấp nhận khi chưa đe dọa quyền chi phối của tư bản độc quyền; nếu nguy cơ mất quyền xuất hiện, họ sẵn sàng giải tán chính phủ như ở Chile (1973) và Nga (1993)."
   },
   {
     "id": 606,
@@ -9998,8 +9734,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 3.b trích dẫn lời Donald J. Trump về sự bất bình đẳng và nghèo đói tại mỹ để minh chứng cho giới hạn lịch sử: \"sự phân hóa giàu - nghèo trong lòng các nước tư bản và có xu hướng ngày càng sâu sắc\" do nền sản xuất phục vụ thiểu số.",
-    "explain": "Mục 3.b trích dẫn lời Donald J. Trump về sự bất bình đẳng và nghèo đói tại mỹ để minh chứng cho giới hạn lịch sử: \"sự phân hóa giàu - nghèo trong lòng các nước tư bản và có xu hướng ngày càng sâu sắc\" do nền sản xuất phục vụ thiểu số."
+    "explain": "Hàng chục triệu người Mỹ sống trong nghèo đói giữa nước giàu minh chứng cho giới hạn của chủ nghĩa tư bản: phân hóa giàu – nghèo ngày càng sâu sắc vì sản xuất phục vụ thiểu số."
   },
   {
     "id": 607,
@@ -10015,8 +9750,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c4_d4",
     "chapter": "chuong4",
-    "explanation": "Mục 3.b giải thích biện chứng: những sự điều chỉnh về hình thức sở hữu \"đã có những sự phù hợp nhất định với trình độ xã hội hóa ngày càng cao của lực lượng sản xuất\" theo yêu cầu của quy luật khách quan này.",
-    "explain": "Mục 3.b giải thích biện chứng: những sự điều chỉnh về hình thức sở hữu \"đã có những sự phù hợp nhất định với trình độ xã hội hóa ngày càng cao của lực lượng sản xuất\" theo yêu cầu của quy luật khách quan này."
+    "explain": "Việc chuyển từ sở hữu tư nhân sang sở hữu tập thể rồi sở hữu nhà nước tư sản là sự tự điều chỉnh theo quy luật quan hệ sản xuất phải phù hợp với trình độ lực lượng sản xuất."
   },
   {
     "id": 608,
@@ -10032,7 +9766,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Kinh tế thị trường định hướng xã hội chủ nghĩa là nền kinh tế vận hành theo các quy luật khách quan của thị trường, đồng thời hướng tới xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh dưới sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo."
+    "explain": "Kinh tế thị trường định hướng xã hội chủ nghĩa vận hành theo quy luật thị trường, hướng tới dân giàu, nước mạnh, dân chủ, công bằng, văn minh dưới sự điều tiết của Nhà nước do Đảng lãnh đạo."
   },
   {
     "id": 609,
@@ -10048,7 +9782,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Mục tiêu phát triển của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam không chỉ là tăng trưởng kinh tế thuần túy mà hướng tới hệ giá trị toàn diện gồm năm yếu tố cốt lõi: dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    "explain": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam không chỉ hướng tới tăng trưởng mà hướng tới hệ giá trị toàn diện: dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
   },
   {
     "id": 610,
@@ -10064,7 +9798,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam vừa tuân thủ đầy đủ các quy luật và đặc trưng phổ biến của kinh tế thị trường hiện đại trên thế giới, vừa mang những đặc trưng riêng phù hợp với điều kiện lịch sử, chính trị và định hướng xã hội chủ nghĩa của Việt Nam."
+    "explain": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam vừa bao hàm các đặc trưng chung của kinh tế thị trường hiện đại, vừa mang đặc trưng riêng phù hợp điều kiện nước ta."
   },
   {
     "id": 611,
@@ -10080,7 +9814,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Tại Đại hội đại biểu toàn quốc lần thứ IX (năm 2001), Đảng Cộng sản Việt Nam lần đầu tiên chính thức xác định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của nước ta trong thời kỳ quá độ lên chủ nghĩa xã hội."
+    "explain": "Tại Đại hội đại biểu toàn quốc lần thứ IX (năm 2001), Đảng ta lần đầu tiên khẳng định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của thời kỳ quá độ."
   },
   {
     "id": 612,
@@ -10096,7 +9830,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Kinh tế thị trường tự bản thân nó luôn tồn tại những thất bại và khuyết tật như độc quyền, ô nhiễm, bất bình đẳng nên không thể tự khắc phục mà cần sự điều tiết của Nhà nước. Do đó, phương án D sai và không phải lý do khách quan để Việt Nam phát triển kinh tế thị trường định hướng xã hội chủ nghĩa."
+    "explain": "Kinh tế thị trường luôn tồn tại khuyết tật như độc quyền, ô nhiễm, bất bình đẳng và không thể tự khắc phục nếu thiếu Nhà nước điều tiết. Do đó, nhận định thị trường tự khắc phục là sai."
   },
   {
     "id": 613,
@@ -10112,7 +9846,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Việc phát triển lực lượng sản xuất, xây dựng cơ sở vật chất – kỹ thuật của chủ nghĩa xã hội và nâng cao đời sống nhân dân theo hệ giá trị \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" thể hiện trực tiếp đặc trưng về mục tiêu của nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam."
+    "explain": "Phát triển lực lượng sản xuất, xây dựng cơ sở vật chất – kỹ thuật cho chủ nghĩa xã hội và thực hiện \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" thể hiện đặc trưng về mục tiêu."
   },
   {
     "id": 614,
@@ -10128,7 +9862,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Sở hữu là quan hệ giữa người với người trong quá trình sản xuất và tái sản xuất xã hội trên cơ sở chiếm hữu các nguồn lực sản xuất và kết quả lao động tương ứng trong một điều kiện lịch sử nhất định. Đây là khái niệm rộng hơn chiếm hữu và là cơ sở nền tảng của quan hệ sản xuất."
+    "explain": "Sở hữu là quan hệ giữa người với người trong sản xuất và tái sản xuất xã hội trên cơ sở chiếm hữu các nguồn lực và kết quả lao động tương ứng trong một điều kiện lịch sử nhất định."
   },
   {
     "id": 615,
@@ -10144,7 +9878,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Khi phân tích phạm trù sở hữu, cấu trúc của nó bao gồm ba yếu tố cơ bản là chủ thể sở hữu (ai sở hữu), đối tượng sở hữu (sở hữu cái gì) và lợi ích từ đối tượng sở hữu (lợi ích kinh tế thu được). \"Tính chất sở hữu\" không phải là một bộ phận cấu thành trong ba yếu tố này."
+    "explain": "Phạm trù sở hữu bao gồm ba yếu tố cơ bản: chủ thể sở hữu, đối tượng sở hữu và lợi ích thu được từ đối tượng sở hữu. \"Tính chất sở hữu\" không nằm trong ba yếu tố cấu thành này."
   },
   {
     "id": 616,
@@ -10192,7 +9926,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Do trình độ lực lượng sản xuất còn không đồng đều trong thời kỳ quá độ, nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam tồn tại nhiều hình thức sở hữu đan xen (công hữu, tư hữu, hỗn hợp), tương ứng với nhiều thành phần kinh tế cùng phát triển."
+    "explain": "Do trình độ lực lượng sản xuất trong thời kỳ quá độ chưa đồng đều, kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam tồn tại nhiều hình thức sở hữu và nhiều thành phần kinh tế."
   },
   {
     "id": 619,
@@ -10224,7 +9958,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Trong cơ cấu kinh tế nhiều thành phần ở Việt Nam, hai thành phần kinh tế được xây dựng trực tiếp trên nền tảng chế độ công hữu về tư liệu sản xuất là kinh tế nhà nước (sở hữu toàn dân do Nhà nước đại diện) và kinh tế tập thể (sở hữu tập thể)."
+    "explain": "Trong cơ cấu kinh tế nhiều thành phần ở Việt Nam, hai thành phần kinh tế dựa trực tiếp trên chế độ công hữu về tư liệu sản xuất là kinh tế nhà nước (sở hữu toàn dân) và kinh tế tập thể."
   },
   {
     "id": 621,
@@ -10304,7 +10038,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Kinh tế nhà nước không đứng tách biệt mà gắn bó mật thiết với toàn bộ nền kinh tế quốc dân, giữ vai trò mở đường, hỗ trợ, dẫn dắt các thành phần kinh tế khác cùng phát triển và là công cụ vật chất để Nhà nước điều tiết vĩ mô. Do đó, phương án B là nhận định sai."
+    "explain": "Kinh tế nhà nước không hề tách rời mà gắn bó hữu cơ với toàn nền kinh tế, giữ vai trò mở đường, dẫn dắt các thành phần khác và giúp Nhà nước điều tiết vĩ mô. Vì vậy, nói nó độc lập là sai."
   },
   {
     "id": 626,
@@ -10320,7 +10054,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Các thành phần kinh tế ở Việt Nam đều là bộ phận hữu cơ của nền kinh tế quốc dân thống nhất, cùng tồn tại lâu dài, bình đẳng trước pháp luật, vừa hợp tác vừa cạnh tranh lành mạnh. Khẳng định chúng tách biệt, đối lập và bất bình đẳng trước pháp luật là sai."
+    "explain": "Các thành phần kinh tế ở Việt Nam đều là bộ phận hữu cơ của nền kinh tế thống nhất, bình đẳng trước pháp luật, vừa hợp tác vừa cạnh tranh. Khẳng định chúng đối lập, bất bình đẳng là sai."
   },
   {
     "id": 627,
@@ -10336,7 +10070,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Việc xác định Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân quản lý nền kinh tế dưới sự lãnh đạo của Đảng Cộng sản và chịu sự giám sát của nhân dân thể hiện đặc trưng về quan hệ quản lý nền kinh tế."
+    "explain": "Nhà nước pháp quyền xã hội chủ nghĩa của dân, do dân, vì dân quản lý nền kinh tế dưới sự lãnh đạo của Đảng và giám sát của nhân dân thể hiện đặc trưng về quan hệ quản lý."
   },
   {
     "id": 628,
@@ -10352,7 +10086,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Trong nền kinh tế thị trường hiện đại, Nhà nước sử dụng pháp luật, chiến lược và công cụ kinh tế vĩ mô để bảo đảm cân đối lớn, khắc phục khuyết tật thị trường và hỗ trợ thị trường khi cần, chứ không quay lại điều tiết bằng cơ chế kế hoạch hóa tập trung quan liêu bao cấp."
+    "explain": "Trong kinh tế thị trường hiện đại, Nhà nước dùng pháp luật và công cụ vĩ mô để định hướng, khắc phục khuyết tật thị trường, chứ không quay lại cơ chế kế hoạch hóa tập trung."
   },
   {
     "id": 629,
@@ -10368,7 +10102,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Đảng Cộng sản Việt Nam thực hiện vai trò lãnh đạo nền kinh tế thị trường định hướng xã hội chủ nghĩa thông qua cương lĩnh, đường lối phát triển kinh tế – xã hội cùng các chủ trương, quyết sách lớn; còn Nhà nước thể chế hóa đường lối đó bằng pháp luật và chính sách quản lý."
+    "explain": "Đảng Cộng sản Việt Nam lãnh đạo nền kinh tế qua cương lĩnh, đường lối và các quyết sách lớn; Nhà nước thể chế hóa đường lối đó thành pháp luật và chính sách quản lý."
   },
   {
     "id": 630,
@@ -10384,7 +10118,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Để kết hợp hiệu quả kinh tế với công bằng xã hội, kết quả đầu ra ở nước ta được phân phối đa dạng, chủ yếu theo kết quả lao động, hiệu quả kinh tế, mức độ đóng góp vốn cùng các nguồn lực khác và thông qua hệ thống an sinh xã hội, phúc lợi xã hội."
+    "explain": "Để gắn hiệu quả kinh tế với công bằng xã hội, đầu ra được phân phối chủ yếu theo kết quả lao động, hiệu quả kinh tế, mức đóng góp vốn cùng các nguồn lực khác và qua phúc lợi xã hội."
   },
   {
     "id": 631,
@@ -10416,7 +10150,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Các hình thức phân phối đa dạng (theo lao động, theo vốn, theo phúc lợi) nhằm bảo đảm mỗi chủ thể khi tham gia đóng góp vào quá trình sản xuất đều nhận được phần tương xứng, tức thực chất là thực hiện các lợi ích kinh tế của họ."
+    "explain": "Thực hiện nhiều hình thức phân phối (theo lao động, vốn, phúc lợi) bảo đảm mỗi chủ thể nhận phần tương xứng với đóng góp của mình, tức thực chất là thực hiện các lợi ích kinh tế."
   },
   {
     "id": 633,
@@ -10432,7 +10166,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Thực hiện nhiều hình thức phân phối giúp khai thác mọi nguồn lực, thúc đẩy tăng trưởng gắn với tiến bộ xã hội, nâng cao đời sống nhân dân và bảo đảm công bằng xã hội. Nó hoàn toàn không nhằm phục vụ \"lợi ích nhóm\" tiêu cực, nên phương án D không phải tác dụng của cơ chế phân phối này."
+    "explain": "Phân phối đa dạng giúp phát huy mọi nguồn lực, thúc đẩy tăng trưởng gắn với công bằng xã hội và nâng cao đời sống nhân dân, hoàn toàn không nhằm phục vụ \"lợi ích nhóm\" tiêu cực."
   },
   {
     "id": 634,
@@ -10448,7 +10182,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Phân phối theo mức đóng góp vốn là đặc điểm phổ biến ở mọi nền kinh tế thị trường có sở hữu tư nhân. Điểm phản ánh rõ nhất định hướng xã hội chủ nghĩa ở Việt Nam là coi trọng phân phối theo lao động, hiệu quả kinh tế gắn liền với phân phối thông qua hệ thống phúc lợi và an sinh xã hội."
+    "explain": "Phân phối theo vốn có ở mọi nền kinh tế thị trường; điểm phản ánh rõ định hướng xã hội chủ nghĩa ở Việt Nam là phân phối theo lao động, hiệu quả kinh tế gắn với phúc lợi xã hội."
   },
   {
     "id": 635,
@@ -10464,7 +10198,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d1",
     "chapter": "chuong5",
-    "explain": "Gắn tăng trưởng kinh tế với công bằng xã hội ngay trong từng bước và từng chính sách phát triển là thuộc tính đặc trưng quan trọng nhất phân biệt kinh tế thị trường định hướng xã hội chủ nghĩa với kinh tế thị trường tư bản chủ nghĩa."
+    "explain": "Gắn tăng trưởng kinh tế với công bằng xã hội ngay trong từng bước và từng chính sách phát triển là thuộc tính cốt lõi mang tính định hướng xã hội chủ nghĩa của kinh tế thị trường Việt Nam."
   },
   {
     "id": 636,
@@ -10512,7 +10246,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Thể chế kinh tế gồm ba bộ phận cơ bản: hệ thống pháp luật về kinh tế cùng các quy tắc xã hội được nhà nước thừa nhận; hệ thống các chủ thể kinh tế; và các cơ chế, phương pháp vận hành nền kinh tế. Những quy tắc xã hội không được nhà nước thừa nhận không thuộc thể chế kinh tế chính thức."
+    "explain": "Thể chế kinh tế gồm pháp luật và quy tắc xã hội được nhà nước thừa nhận, các chủ thể kinh tế và cơ chế vận hành; quy tắc không được nhà nước thừa nhận không thuộc thể chế này."
   },
   {
     "id": 639,
@@ -10528,7 +10262,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Hệ thống đường lối, pháp luật, chính sách và cơ chế vận hành điều chỉnh các chủ thể kinh tế nhằm xây dựng đồng bộ các yếu tố, loại hình thị trường hiện đại phục vụ mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh chính là khái niệm thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+    "explain": "Hệ thống đường lối, luật pháp, chính sách và cơ chế vận hành nhằm xây dựng đồng bộ các loại thị trường vì mục tiêu dân giàu, nước mạnh là thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
   },
   {
     "id": 640,
@@ -10560,7 +10294,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Hoàn thiện thể chế về sở hữu tập trung vào quyền tài sản, pháp luật quản lý đất đai, tài nguyên thiên nhiên và sử dụng hiệu quả vốn, tài sản công. Trong khi đó, phát triển đồng bộ và vận hành thông suốt các loại thị trường thuộc một nhóm nội dung riêng về hoàn thiện thể chế thị trường."
+    "explain": "Hoàn thiện thể chế sở hữu tập trung vào quyền tài sản, đất đai, tài nguyên và vốn nhà nước; còn phát triển đồng bộ các loại thị trường thuộc nhóm nội dung riêng về thể chế thị trường."
   },
   {
     "id": 642,
@@ -10576,7 +10310,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Để tạo hành lang pháp lý minh bạch cho mọi chủ thể đầu tư và kinh doanh, việc thể chế hóa đầy đủ quyền tài sản của Nhà nước, tổ chức và cá nhân bao gồm bốn quyền cơ bản: quyền sở hữu, quyền sử dụng, quyền định đoạt và quyền hưởng lợi từ tài sản."
+    "explain": "Để tạo hành lang pháp lý minh bạch cho đầu tư và kinh doanh, thể chế hóa đầy đủ quyền tài sản của Nhà nước, tổ chức và cá nhân gồm bốn quyền: sở hữu, sử dụng, định đoạt và hưởng lợi."
   },
   {
     "id": 643,
@@ -10592,7 +10326,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Yêu cầu cốt lõi khi hoàn thiện thể chế phát triển doanh nghiệp là xây dựng khung pháp lý kinh doanh thống nhất, bảo đảm mọi doanh nghiệp thuộc các thành phần kinh tế đều bình đẳng và cạnh tranh lành mạnh theo cơ chế thị trường, không phân biệt hình thức sở hữu. Vì vậy, phương án C là sai."
+    "explain": "Hoàn thiện thể chế doanh nghiệp yêu cầu một khung pháp lý kinh doanh thống nhất, bình đẳng cho mọi thành phần kinh tế. Vì vậy, nói có sự phân biệt hình thức sở hữu là sai."
   },
   {
     "id": 644,
@@ -10608,7 +10342,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Hoàn thiện thể chế kinh tế thị trường đòi hỏi phải phát triển đồng bộ các yếu tố thị trường và các loại thị trường để nguồn lực lưu thông thông suốt. Chủ trương \"hạn chế sự đồng bộ\" ở phương án B đi ngược hoàn toàn với yêu cầu cải cách thể chế."
+    "explain": "Cải cách thể chế kinh tế thị trường hướng tới xây dựng đồng bộ các yếu tố và loại hình thị trường để nguồn lực lưu thông hiệu quả, hoàn toàn trái ngược với việc \"hạn chế sự đồng bộ\"."
   },
   {
     "id": 645,
@@ -10624,7 +10358,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Định hướng mới trong thu hút FDI của Việt Nam là chuyển từ thu hút theo chiều rộng sang chọn lọc chất lượng cao: ưu tiên công nghệ tiên tiến, quản trị hiện đại, có trung tâm R&D và kết nối doanh nghiệp nội địa vào chuỗi giá trị toàn cầu, chứ không tập trung vào khai thác tài nguyên hay công nghiệp nặng gây ô nhiễm."
+    "explain": "Chủ trương thu hút FDI hiện nay của Việt Nam là ưu tiên công nghệ cao, quản trị hiện đại và thân thiện môi trường, chứ không tập trung vào công nghiệp nặng hay khai thác tài nguyên thô."
   },
   {
     "id": 646,
@@ -10672,7 +10406,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Lợi ích kinh tế là lợi ích vật chất thu được khi các chủ thể thực hiện các hoạt động kinh tế. Xét về bản chất, lợi ích kinh tế phản ánh trực tiếp mục đích và động cơ của các quan hệ kinh tế giữa các chủ thể trong nền sản xuất xã hội."
+    "explain": "Lợi ích kinh tế là lợi ích vật chất mà các chủ thể thu được từ hoạt động kinh tế; xét về bản chất, nó phản ánh trực tiếp mục đích và động cơ của các quan hệ kinh tế trong xã hội."
   },
   {
     "id": 649,
@@ -10720,7 +10454,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Mỗi chủ thể kinh tế giữ vị trí và vai trò khác nhau trong quá trình sản xuất nên có những lợi ích kinh tế tương ứng khác nhau (chủ doanh nghiệp là lợi nhuận, người lao động là thu nhập). Khẳng định các chủ thể khác nhau đều có lợi ích giống nhau là sai."
+    "explain": "Mỗi chủ thể kinh tế có vị trí khác nhau nên lợi ích kinh tế cũng khác nhau (chủ doanh nghiệp cần lợi nhuận, người lao động cần tiền lương). Nói mọi chủ thể có lợi ích giống nhau là sai."
   },
   {
     "id": 652,
@@ -10752,7 +10486,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Lợi ích kinh tế giữ hai vai trò lớn đối với các chủ thể kinh tế – xã hội: một là động lực trực tiếp thúc đẩy hoạt động của các chủ thể và phát triển kinh tế – xã hội; hai là cơ sở vật chất thúc đẩy sự hình thành và phát triển các lợi ích chính trị, văn hóa, xã hội khác."
+    "explain": "Lợi ích kinh tế giữ hai vai trò lớn: là động lực trực tiếp thúc đẩy các chủ thể và hoạt động kinh tế – xã hội, đồng thời là cơ sở thúc đẩy sự phát triển của các lợi ích khác."
   },
   {
     "id": 654,
@@ -10800,7 +10534,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Lợi ích kinh tế chỉ trở thành động lực tích cực khi được thực hiện một cách chính đáng và hợp pháp. Việc chạy theo lợi ích phi pháp, bất hợp lý như tham nhũng, buôn lậu hay làm hàng giả sẽ phá vỡ trật tự thị trường và gây trở ngại cho sự phát triển kinh tế – xã hội."
+    "explain": "Lợi ích kinh tế chỉ tạo động lực khi chính đáng và hợp pháp. Chạy theo lợi ích phi pháp như tham nhũng, buôn lậu hay làm hàng giả sẽ phá vỡ trật tự thị trường và cản trở phát triển."
   },
   {
     "id": 657,
@@ -10832,7 +10566,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Sự thiết lập các mối tương tác đa chiều giữa cá nhân, cộng đồng, tổ chức kinh tế và quốc gia nhằm xác lập lợi ích kinh tế trong điều kiện lịch sử cụ thể của lực lượng sản xuất và kiến trúc thượng tầng chính là nội dung khái niệm quan hệ lợi ích kinh tế."
+    "explain": "Sự tương tác đa chiều giữa cá nhân, cộng đồng, tổ chức kinh tế và quốc gia nhằm xác lập các lợi ích kinh tế trong điều kiện lịch sử nhất định chính là khái niệm quan hệ lợi ích kinh tế."
   },
   {
     "id": 659,
@@ -10848,7 +10582,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Quan hệ lợi ích kinh tế biểu hiện theo chiều dọc (giữa tổ chức kinh tế với cá nhân trong tổ chức đó), chiều ngang (giữa các chủ thể, tổ chức, bộ phận của nền kinh tế) và giữa các quốc gia, nên không gồm quan hệ với cá nhân đứng ngoài tổ chức."
+    "explain": "Quan hệ lợi ích kinh tế thể hiện theo chiều dọc (giữa tổ chức với cá nhân trong tổ chức đó), chiều ngang (giữa các tổ chức) và giữa các quốc gia, không gồm cá nhân đứng ngoài tổ chức."
   },
   {
     "id": 660,
@@ -10864,7 +10598,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Quan hệ lợi ích kinh tế có tính thống nhất vì các chủ thể gắn kết chặt chẽ và có thể là bộ phận cấu thành của nhau; khi lợi ích của chủ thể này được thực hiện tốt thì cũng tạo điều kiện để lợi ích của chủ thể kia được đáp ứng."
+    "explain": "Quan hệ lợi ích kinh tế thống nhất với nhau vì một chủ thể có thể là bộ phận cấu thành của chủ thể khác; lợi ích chủ thể này được đáp ứng cũng tạo điều kiện thực hiện lợi ích chủ thể kia."
   },
   {
     "id": 661,
@@ -10880,7 +10614,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Các phương án A, B, D đều minh họa cho sự thống nhất khi lợi ích của doanh nghiệp, người lao động và xã hội cùng được nâng cao. Trái lại, việc chủ sử dụng lao động tìm cách ép giảm tiền lương để tăng lợi nhuận là biểu hiện điển hình của sự mâu thuẫn lợi ích."
+    "explain": "Việc chủ sử dụng lao động tìm cách ép giảm tiền lương của người lao động để tăng lợi nhuận là biểu hiện điển hình của sự mâu thuẫn lợi ích, không phải sự thống nhất lợi ích kinh tế."
   },
   {
     "id": 662,
@@ -10896,7 +10630,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Khi doanh nghiệp cải tiến kỹ thuật và nâng cao chất lượng sản phẩm, bản thân doanh nghiệp tăng được doanh thu, lợi nhuận đồng thời người tiêu dùng được hưởng hàng hóa tốt hơn và nền kinh tế phát triển. Đây là trường hợp lợi ích doanh nghiệp và lợi ích xã hội thống nhất với nhau."
+    "explain": "Khi doanh nghiệp cải tiến kỹ thuật và nâng chất lượng sản phẩm, doanh nghiệp tăng lợi nhuận còn người tiêu dùng hưởng hàng tốt hơn; đó là sự thống nhất lợi ích doanh nghiệp và xã hội."
   },
   {
     "id": 663,
@@ -10928,7 +10662,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Hành vi làm hàng giả, buôn lậu, trốn thuế mang lại nguồn thu bất chính cho cá nhân hoặc doanh nghiệp nhưng gây thất thu ngân sách, tổn hại sức khỏe người tiêu dùng và rối loạn thị trường. Khi đó, lợi ích cá nhân, doanh nghiệp mâu thuẫn gay gắt với lợi ích xã hội."
+    "explain": "Làm hàng giả, buôn lậu, trốn thuế đem lại thu nhập bất chính cho cá nhân, doanh nghiệp nhưng gây thất thu ngân sách và hại người tiêu dùng, làm lợi ích của họ mâu thuẫn với xã hội."
   },
   {
     "id": 665,
@@ -10944,7 +10678,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d2",
     "chapter": "chuong5",
-    "explain": "Trong trạng thái mâu thuẫn lợi ích kinh tế (như tăng giá bất hợp lý, cắt giảm chất lượng hay gây ô nhiễm để hạ chi phí), phần lợi nhuận tăng thêm của chủ doanh nghiệp đạt được bằng cách đánh đổi và làm tổn hại trực tiếp đến lợi ích của người tiêu dùng và xã hội."
+    "explain": "Khi lợi ích kinh tế mâu thuẫn nhau (như tăng giá vô lý hay giảm chất lượng để kiếm lời), lợi nhuận chủ doanh nghiệp thu thêm càng lớn thì lợi ích của người tiêu dùng và xã hội càng bị tổn hại."
   },
   {
     "id": 666,
@@ -10976,7 +10710,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Quan hệ lợi ích kinh tế chịu sự tác động của bốn nhân tố cơ bản: trình độ phát triển của lực lượng sản xuất (quyết định quy mô của cải), địa vị của chủ thể trong hệ thống quan hệ sản xuất, chính sách phân phối thu nhập của Nhà nước và quá trình hội nhập kinh tế quốc tế."
+    "explain": "Quan hệ lợi ích kinh tế chịu tác động của bốn nhân tố: trình độ lực lượng sản xuất, địa vị chủ thể trong quan hệ sản xuất, chính sách phân phối thu nhập của Nhà nước và hội nhập quốc tế."
   },
   {
     "id": 668,
@@ -10992,7 +10726,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Khi quốc gia mở cửa hội nhập kinh tế quốc tế, hàng hóa và doanh nghiệp nước ngoài tham gia mạnh vào thị trường nội địa tạo ra áp lực cạnh tranh lớn, tác động trực tiếp đến thị phần, doanh thu và lợi ích kinh tế của các doanh nghiệp trong nước."
+    "explain": "Hội nhập kinh tế quốc tế đưa hàng hóa và doanh nghiệp nước ngoài vào thị trường nội địa, tạo sức ép cạnh tranh trực tiếp tác động tới thị phần và lợi ích của doanh nghiệp trong nước."
   },
   {
     "id": 669,
@@ -11008,7 +10742,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Bốn quan hệ lợi ích kinh tế cơ bản trong kinh tế thị trường gồm: giữa người lao động với người sử dụng lao động; giữa những người sử dụng lao động; giữa những người lao động; và giữa lợi ích cá nhân, lợi ích nhóm với lợi ích xã hội. Quan hệ giữa các lợi ích tinh thần không thuộc phạm trù quan hệ lợi ích kinh tế."
+    "explain": "Bốn quan hệ lợi ích kinh tế cơ bản xoay quanh người lao động, người sử dụng lao động, cá nhân, nhóm và xã hội trong lĩnh vực kinh tế; quan hệ giữa các lợi ích tinh thần không thuộc phạm trù này."
   },
   {
     "id": 670,
@@ -11088,7 +10822,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Người lao động và người sử dụng lao động vừa thống nhất vừa dễ mâu thuẫn về tiền lương và lợi nhuận. Do đó, điều kiện quan trọng để hài hòa và thực hiện tốt lợi ích của cả hai bên là xây dựng sự đồng thuận thông qua đối thoại, thỏa ước lao động và hợp tác cùng có lợi."
+    "explain": "Người lao động và người sử dụng lao động vừa hợp tác vừa dễ xung đột về lương và lợi nhuận, nên điều kiện quan trọng để thực hiện lợi ích hai bên là tạo lập sự đồng thuận."
   },
   {
     "id": 675,
@@ -11104,7 +10838,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Trong tổng giá trị mới tạo ra, tiền lương của người lao động và lợi nhuận của chủ doanh nghiệp biến đổi ngược chiều nhau. Vì vậy, khi người sử dụng lao động tìm cách ép giảm tiền lương để tối đa hóa lợi nhuận thì quan hệ lợi ích giữa hai bên trở nên mâu thuẫn."
+    "explain": "Trong giá trị mới tạo ra, tiền lương và lợi nhuận biến động ngược chiều nhau. Khi người sử dụng lao động ép giảm tiền lương để tăng lợi nhuận, quan hệ lợi ích hai bên trở nên mâu thuẫn."
   },
   {
     "id": 676,
@@ -11120,7 +10854,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Trong quan hệ lao động trên thị trường, người lao động thường ở vị thế yếu thế hơn so với chủ doanh nghiệp. Do đó, công đoàn là tổ chức đại diện quan trọng nhất có chức năng bảo vệ quyền và lợi ích hợp pháp, chính đáng của người lao động."
+    "explain": "Trên thị trường lao động, người lao động thường yếu thế hơn chủ doanh nghiệp; vì vậy công đoàn là tổ chức đại diện quan trọng nhất có nhiệm vụ bảo vệ quyền lợi hợp pháp của người lao động."
   },
   {
     "id": 677,
@@ -11136,7 +10870,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Song song với công đoàn của người lao động, những người sử dụng lao động cũng thành lập các tổ chức đại diện như nghiệp đoàn, hiệp hội doanh nghiệp để liên kết, đàm phán và bảo vệ quyền lợi kinh tế của giới chủ sử dụng lao động."
+    "explain": "Song song với công đoàn của người lao động, giới chủ doanh nghiệp thành lập các tổ chức đại diện như nghiệp đoàn, hiệp hội để liên kết, đàm phán và bảo vệ quyền lợi của người sử dụng lao động."
   },
   {
     "id": 678,
@@ -11152,7 +10886,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Trên thị trường, những người sử dụng lao động vừa có thể hợp tác, liên kết trong chuỗi cung ứng với tư cách đối tác, vừa phải cạnh tranh quyết liệt về thị phần và nguồn lực với tư cách đối thủ. Đây là đặc trưng của quan hệ lợi ích giữa những người sử dụng lao động."
+    "explain": "Trên thị trường, những người sử dụng lao động vừa có thể hợp tác kinh doanh với nhau như đối tác, vừa cạnh tranh thị phần và nguồn lực như đối thủ; đó là đặc trưng quan hệ lợi ích giữa họ."
   },
   {
     "id": 679,
@@ -11168,7 +10902,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Khi nguồn cung lao động dồi dào vượt cầu việc làm, những người lao động phải cạnh tranh gay gắt với nhau để giành việc làm và mức lương tốt hơn. Hiện tượng này phản ánh trực tiếp quan hệ lợi ích giữa những người lao động với nhau."
+    "explain": "Khi nhiều người bán sức lao động cùng tìm việc, họ phải cạnh tranh với nhau về việc làm và tiền lương; đây là biểu hiện trực tiếp của quan hệ lợi ích giữa những người lao động."
   },
   {
     "id": 680,
@@ -11200,7 +10934,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Khác với \"lợi ích nhóm\" (cùng ngành), \"nhóm lợi ích\" hình thành từ sự liên kết giữa các cá nhân, tổ chức thuộc những ngành, lĩnh vực khác nhau nhưng có mối quan hệ gắn kết về lợi ích để cùng thúc đẩy lợi ích riêng của mỗi bên."
+    "explain": "Khác với \"lợi ích nhóm\" (cùng ngành), \"nhóm lợi ích\" hình thành từ sự liên kết của các cá nhân, tổ chức ở nhiều ngành, lĩnh vực khác nhau nhưng có liên hệ mật thiết nhằm thúc đẩy lợi ích riêng."
   },
   {
     "id": 682,
@@ -11216,7 +10950,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Mô hình liên kết giữa doanh nghiệp bất động sản – ngân hàng thương mại – người mua nhà tập hợp các chủ thể thuộc những ngành, lĩnh vực khác nhau có liên hệ mật thiết nên là biểu hiện của \"nhóm lợi ích\", không phải \"lợi ích nhóm\"."
+    "explain": "Liên kết giữa doanh nghiệp bất động sản, ngân hàng thương mại và người mua nhà gồm các chủ thể thuộc nhiều lĩnh vực khác nhau có quan hệ lợi ích gắn kết, nên là \"nhóm lợi ích\"."
   },
   {
     "id": 683,
@@ -11232,7 +10966,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Mô hình liên kết \"4 nhà\" trong nông nghiệp (nhà nông – nhà doanh nghiệp – nhà khoa học – nhà nước) quy tụ các chủ thể thuộc bốn lĩnh vực hoạt động khác nhau cùng phối hợp để tạo lợi ích chung, nên là ví dụ tiêu biểu cho \"nhóm lợi ích\"."
+    "explain": "Mô hình liên kết \"4 nhà\" (nhà nông – doanh nghiệp – nhà khoa học – nhà nước) kết nối các chủ thể ở bốn lĩnh vực khác nhau cùng hợp tác vì lợi ích chung, là ví dụ tiêu biểu của \"nhóm lợi ích\"."
   },
   {
     "id": 684,
@@ -11248,7 +10982,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa, lợi ích kinh tế được thực hiện thông qua hai phương thức kết hợp: một là theo các nguyên tắc và quy luật thị trường, hai là theo chính sách điều tiết của Nhà nước cùng sự tham gia của các tổ chức xã hội."
+    "explain": "Trong kinh tế thị trường định hướng xã hội chủ nghĩa, lợi ích kinh tế được thực hiện bằng hai phương thức: theo nguyên tắc thị trường và theo chính sách Nhà nước cùng các tổ chức xã hội."
   },
   {
     "id": 685,
@@ -11264,7 +10998,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Bản thân cơ chế thị trường tạo động lực tìm kiếm lợi ích nhưng dễ gây phân hóa và xung đột, do đó cần có sự can thiệp điều tiết của Nhà nước. Sự kết hợp giữa kinh tế thị trường và vai trò của Nhà nước là yếu tố bảo đảm hài hòa các lợi ích kinh tế."
+    "explain": "Cơ chế thị trường tạo động lực kinh tế nhưng dễ gây phân hóa, xung đột nên cần Nhà nước điều tiết. Do đó, kinh tế thị trường kết hợp sự can thiệp của Nhà nước mới bảo đảm hài hòa lợi ích."
   },
   {
     "id": 686,
@@ -11280,7 +11014,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explain": "Nhà nước đóng vai trò bảo vệ lợi ích hợp pháp, tạo môi trường thuận lợi, ngăn ngừa quan hệ lợi ích tiêu cực và giải quyết mâu thuẫn lợi ích. Do vậy, việc \"gia tăng xung đột lợi ích\" đi ngược hoàn toàn với chức năng điều hòa của Nhà nước."
+    "explain": "Nhà nước có vai trò bảo vệ lợi ích hợp pháp, tạo môi trường thuận lợi, kiểm soát lợi ích tiêu cực và giải quyết mâu thuẫn, hoàn toàn trái ngược với việc \"gia tăng xung đột lợi ích\"."
   },
   {
     "id": 687,
@@ -11397,8 +11131,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c5_d3",
     "chapter": "chuong5",
-    "explanation": "Mục I.1 nhấn mạnh: Có quốc gia dân rất giàu nhưng nước chưa mạnh, thiếu công bằng... do đó hệ giá trị toàn diện mới phản ánh sự phát triển đầy đủ.",
-    "explain": "Mục I.1 nhấn mạnh: Có quốc gia dân rất giàu nhưng nước chưa mạnh, thiếu công bằng... do đó hệ giá trị toàn diện mới phản ánh sự phát triển đầy đủ."
+    "explain": "Một nước thu nhập cao nhưng mất công bằng xã hội mới chỉ đạt tăng trưởng kinh tế đơn thuần, chưa đạt hệ giá trị phát triển toàn diện dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
   },
   {
     "id": 694,
@@ -11618,8 +11351,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d4",
     "chapter": "chuong5",
-    "explanation": "Mục I.3.a nêu mục tiêu: Phát triển LLSX, xây dựng cơ sở vật chất - kỹ thuật của XHCN, nâng cao đời sống nhân dân, thực hiện \"dân giàu...\".",
-    "explain": "Mục I.3.a nêu mục tiêu: Phát triển LLSX, xây dựng cơ sở vật chất - kỹ thuật của XHCN, nâng cao đời sống nhân dân, thực hiện \"dân giàu...\"."
+    "explain": "Mục tiêu của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là phát triển lực lượng sản xuất, xây dựng cơ sở vật chất – kỹ thuật cho chủ nghĩa xã hội và nâng cao đời sống nhân dân."
   },
   {
     "id": 707,
@@ -12213,8 +11945,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c5_d5",
     "chapter": "chuong5",
-    "explanation": "Hệ thống thị trường hợp pháp ở Việt Nam bao gồm thị trường hàng hóa - dịch vụ, vốn, công nghệ, sức lao động... Việc \"mua bán ngạch chức danh quản lý nhà nước\" là hành vi vi phạm pháp luật và tiêu cực, không thuộc nội dung thể chế thị trường.",
-    "explain": "Hệ thống thị trường hợp pháp ở Việt Nam bao gồm thị trường hàng hóa - dịch vụ, vốn, công nghệ, sức lao động... Việc \"mua bán ngạch chức danh quản lý nhà nước\" là hành vi vi phạm pháp luật và tiêu cực, không thuộc nội dung thể chế thị trường."
+    "explain": "Hệ thống thị trường hợp pháp gồm thị trường hàng hóa, vốn, công nghệ, sức lao động. Việc \"mua bán ngạch chức danh quản lý nhà nước\" là hành vi phạm pháp, không phải một loại thị trường."
   },
   {
     "id": 742,
@@ -12723,8 +12454,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c5_d6",
     "chapter": "chuong5",
-    "explanation": "Nhà nước bắt buộc phải can thiệp vì bản thân cơ chế thị trường tự phát chứa đựng những \"thất bại thị trường\" như phân hóa giàu nghèo sâu sắc, bất bình đẳng và xung đột lợi ích nội tại.",
-    "explain": "Nhà nước bắt buộc phải can thiệp vì bản thân cơ chế thị trường tự phát chứa đựng những \"thất bại thị trường\" như phân hóa giàu nghèo sâu sắc, bất bình đẳng và xung đột lợi ích nội tại."
+    "explain": "Nhà nước phải can thiệp điều tiết vì cơ chế thị trường tự phát luôn tiềm ẩn những khuyết tật như phân hóa giàu nghèo sâu sắc, bất bình đẳng và xung đột lợi ích giữa các chủ thể."
   },
   {
     "id": 772,
@@ -12842,7 +12572,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Cách mạng công nghiệp là những bước phát triển nhảy vọt về chất trình độ tư liệu lao động dựa trên các phát minh đột phá về kỹ thuật – công nghệ, qua đó làm thay đổi căn bản phân công lao động xã hội và tạo ra bước nhảy vọt về năng suất lao động."
+    "explain": "Cách mạng công nghiệp là bước phát triển nhảy vọt về chất của tư liệu lao động nhờ các phát minh đột phá về kỹ thuật – công nghệ, làm thay đổi phân công lao động và tăng vọt năng suất."
   },
   {
     "id": 779,
@@ -12858,7 +12588,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Cách mạng công nghiệp lần thứ nhất khởi phát đầu tiên ở nước Anh vào giữa thế kỷ XVIII nhờ các điều kiện thuận lợi về tích lũy vốn, nguồn lao động tự do, thị trường thuộc địa rộng lớn và các phát minh kỹ thuật trong ngành dệt, máy hơi nước."
+    "explain": "Cách mạng công nghiệp lần thứ nhất khởi phát ở nước Anh giữa thế kỷ XVIII nhờ tích lũy vốn lớn, lao động tự do dồi dào, thị trường rộng và các phát minh kỹ thuật trong ngành dệt, máy hơi nước."
   },
   {
     "id": 780,
@@ -12890,7 +12620,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Tiền đề và điểm khởi phát của Cách mạng công nghiệp lần thứ nhất diễn ra trước hết trong ngành công nghiệp nhẹ, cụ thể là lĩnh vực dệt vải ở nước Anh với các phát minh nổi tiếng như thoi bay, máy kéo sợi Jenny và máy dệt chạy bằng sức nước."
+    "explain": "Tiền đề của Cách mạng công nghiệp lần thứ nhất xuất phát từ công nghiệp nhẹ, cụ thể là ngành dệt vải ở Anh với các phát minh như thoi bay, máy kéo sợi Jenny và máy dệt chạy sức nước."
   },
   {
     "id": 782,
@@ -12922,7 +12652,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Đặc trưng nổi bật phân biệt Cách mạng công nghiệp lần thứ nhất với các cuộc cách mạng sau là việc sử dụng năng lượng nước và hơi nước để cơ khí hóa sản xuất; các đặc trưng về điện, máy tính và thế giới thực – ảo lần lượt thuộc các cuộc cách mạng thứ hai, thứ ba và thứ tư."
+    "explain": "Đặc trưng nổi bật của Cách mạng công nghiệp lần thứ nhất là sử dụng năng lượng nước và hơi nước để cơ khí hóa sản xuất, mở đầu cho quá trình thay thế lao động thủ công bằng máy móc."
   },
   {
     "id": 784,
@@ -12938,7 +12668,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Khi nghiên cứu sự phát triển của sản xuất tư bản chủ nghĩa gắn với Cách mạng công nghiệp lần thứ nhất, C. Mác khái quát tính quy luật qua ba giai đoạn kế tiếp từ thấp đến cao: hiệp tác giản đơn → công trường thủ công → đại công nghiệp cơ khí."
+    "explain": "Khi phân tích Cách mạng công nghiệp lần thứ nhất, C. Mác khái quát quy luật phát triển của sản xuất qua ba giai đoạn từ thấp đến cao: hiệp tác giản đơn, công trường thủ công và đại công nghiệp."
   },
   {
     "id": 785,
@@ -12970,7 +12700,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Nội dung trọng tâm của Cách mạng công nghiệp lần thứ hai là ứng dụng năng lượng điện và động cơ điện để hình thành các dây chuyền sản xuất chuyên môn hóa cao, chuyển nền sản xuất cơ khí sang nền sản xuất điện – cơ khí và bước đầu tự động hóa cục bộ."
+    "explain": "Cách mạng công nghiệp lần thứ hai nổi bật ở việc dùng năng lượng điện tạo ra các dây chuyền sản xuất chuyên môn hóa cao, chuyển sản xuất cơ khí sang điện – cơ khí và tự động hóa cục bộ."
   },
   {
     "id": 787,
@@ -13050,7 +12780,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Khái niệm Cách mạng công nghiệp lần thứ tư (Industrie 4.0) được đề cập lần đầu tiên tại Hội chợ triển lãm công nghệ Hannover (Cộng hòa Liên bang Đức) vào năm 2011 và sau đó được Chính phủ Đức đưa vào chiến lược công nghệ cao."
+    "explain": "Thuật ngữ Cách mạng công nghiệp lần thứ tư (Industrie 4.0) lần đầu được đề cập tại Hội chợ triển lãm công nghệ Hannover (Đức) năm 2011, sau đó được đưa vào chiến lược công nghệ cao."
   },
   {
     "id": 792,
@@ -13066,7 +12796,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Cách mạng công nghiệp lần thứ tư hình thành trên nền tảng của cuộc cách mạng số gắn với sự phát triển và phổ biến của Internet kết nối vạn vật (IoT), giúp kết nối sâu rộng giữa thế giới vật lý, thế giới số và thế giới sinh học."
+    "explain": "Cách mạng công nghiệp lần thứ tư hình thành trên nền tảng của cuộc cách mạng số gắn với sự phát triển rộng khắp của Internet kết nối vạn vật (IoT), liên kết chặt chẽ thế giới thực và thế giới số."
   },
   {
     "id": 793,
@@ -13130,7 +12860,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Các nước tư bản cổ điển tích lũy nguồn vốn công nghiệp hóa chủ yếu từ bóc lột lao động làm thuê trong nước, làm phá sản nông dân sản xuất nhỏ và xâm chiếm, cướp bóc tài nguyên thuộc địa, chứ không dựa vào nguồn viện trợ từ các quốc gia phát triển khác."
+    "explain": "Các nước tư bản cổ điển huy động vốn công nghiệp hóa từ bóc lột lao động làm thuê, làm phá sản nông dân và cướp bóc thuộc địa, chứ không phải từ viện trợ của các nước phát triển."
   },
   {
     "id": 797,
@@ -13178,7 +12908,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Đặc trưng nổi bật của con đường công nghiệp hóa kiểu Liên Xô là tập trung huy động mọi nguồn lực thông qua cơ chế kế hoạch hóa tập trung để ưu tiên phát triển ngành công nghiệp nặng, đặc biệt là cơ khí chế tạo máy và quốc phòng."
+    "explain": "Đặc trưng nổi bật của mô hình công nghiệp hóa kiểu Liên Xô là huy động tập trung mọi nguồn lực để ưu tiên phát triển ngành công nghiệp nặng, đặc biệt là cơ khí chế tạo máy."
   },
   {
     "id": 800,
@@ -13194,7 +12924,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Hàn Quốc cùng với Nhật Bản và các nước công nghiệp mới châu Á (NICs) đã lựa chọn mô hình công nghiệp hóa rút ngắn bằng cách đẩy mạnh xuất khẩu, kết hợp khai thác lợi thế trong nước với tiếp thu công nghệ hiện đại từ bên ngoài."
+    "explain": "Hàn Quốc cùng Nhật Bản và các nước công nghiệp mới châu Á (NICs) đã chọn mô hình công nghiệp hóa rút ngắn bằng cách đẩy mạnh xuất khẩu và tận dụng công nghệ hiện đại từ bên ngoài."
   },
   {
     "id": 801,
@@ -13226,7 +12956,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Nhờ chiến lược \"đi tắt, đón đầu\", tận dụng tốt thành tựu khoa học – công nghệ thế giới và đẩy mạnh xuất khẩu, các nước công nghiệp mới (NICs) chỉ mất trung bình khoảng 20 đến 30 năm để hoàn thành quá trình công nghiệp hóa, hiện đại hóa."
+    "explain": "Nhờ chiến lược đi tắt, đón đầu, tiếp thu công nghệ tiên tiến và hướng mạnh ra xuất khẩu, các nước công nghiệp mới (NICs) chỉ mất trung bình khoảng 20 đến 30 năm để hoàn thành công nghiệp hóa."
   },
   {
     "id": 803,
@@ -13242,7 +12972,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Để rút ngắn thời gian công nghiệp hóa, Nhật Bản và các nước công nghiệp mới (NICs) đã tận dụng lợi thế của nước đi sau thông qua việc tích cực tiếp nhận đầu tư và chuyển giao công nghệ hiện đại từ các nước tư bản phát triển hơn, rồi cải tiến để làm chủ công nghệ."
+    "explain": "Để rút ngắn công nghiệp hóa, Nhật Bản và các nước NICs đã tận dụng lợi thế nước đi sau bằng cách tiếp nhận đầu tư, chuyển giao công nghệ hiện đại từ nước phát triển hơn rồi cải tiến."
   },
   {
     "id": 804,
@@ -13258,7 +12988,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Các nước đi sau muốn rút ngắn tiến trình công nghiệp hóa, hiện đại hóa không thể khép kín hay đi tuần tự chậm chạp, mà phải kết hợp phát huy hiệu quả nguồn lực nội tại với tận dụng, tiếp thu nguồn lực và thành tựu khoa học – công nghệ mới của các nước tiên tiến."
+    "explain": "Các nước đi sau muốn rút ngắn công nghiệp hóa, hiện đại hóa phải kết hợp khai thác tốt lợi thế trong nước với tận dụng, tiếp thu nguồn lực và khoa học – công nghệ mới của nước tiên tiến."
   },
   {
     "id": 805,
@@ -13274,7 +13004,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Ba vai trò cơ bản của cách mạng công nghiệp là thúc đẩy phát triển lực lượng sản xuất, hoàn thiện quan hệ sản xuất và đổi mới quản trị phát triển (nguồn đề chọn A, dù xét chặt chẽ về học thuật thì sự ra đời của tổ chức độc quyền mới là hệ quả của tích tụ sản xuất)."
+    "explain": "Ba vai trò chính của cách mạng công nghiệp là phát triển lực lượng sản xuất, hoàn thiện quan hệ sản xuất và đổi mới quản trị phát triển (đáp án nguồn giữ theo khóa chấm gốc của ngân hàng đề)."
   },
   {
     "id": 806,
@@ -13290,7 +13020,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d1",
     "chapter": "chuong6",
-    "explain": "Sự bùng nổ của công nghệ kỹ thuật số, công nghệ thông tin và Internet đã thúc đẩy các nền kinh tế công nghiệp truyền thống chuyển dịch mạnh mẽ sang nền kinh tế tri thức, nơi tri thức và thông tin trở thành động lực tăng trưởng chủ đạo."
+    "explain": "Sự phát triển mạnh mẽ của công nghệ kỹ thuật số, công nghệ thông tin và Internet đã thúc đẩy các nền kinh tế công nghiệp truyền thống chuyển dần sang nền kinh tế tri thức."
   },
   {
     "id": 807,
@@ -13338,7 +13068,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Công nghiệp hóa, hiện đại hóa ở Việt Nam diễn ra theo định hướng xã hội chủ nghĩa, gắn với phát triển kinh tế tri thức, trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa và bối cảnh toàn cầu hóa, tích cực hội nhập kinh tế quốc tế. Do đó, phương án D (hạn chế hợp tác, hội nhập) là sai."
+    "explain": "Công nghiệp hóa, hiện đại hóa ở Việt Nam diễn ra theo định hướng xã hội chủ nghĩa, gắn với kinh tế tri thức và hội nhập quốc tế sâu rộng; vì vậy, nói hạn chế hợp tác, hội nhập là sai."
   },
   {
     "id": 810,
@@ -13354,7 +13084,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Công nghiệp hóa, hiện đại hóa là quá trình chuyển đổi căn bản, toàn diện các hoạt động kinh tế – xã hội từ sử dụng sức lao động thủ công là chính sang sử dụng phổ biến sức lao động kết hợp với công nghệ, phương tiện, phương pháp tiên tiến nhằm tạo ra năng suất lao động xã hội cao."
+    "explain": "Công nghiệp hóa, hiện đại hóa là quá trình chuyển đổi căn bản, toàn diện từ lao động thủ công là chính sang sử dụng phổ biến lao động với công nghệ, phương tiện tiên tiến để đạt năng suất cao."
   },
   {
     "id": 811,
@@ -13370,7 +13100,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Công nghiệp hóa, hiện đại hóa ở Việt Nam là tất yếu nhằm đáp ứng quy luật phát triển lực lượng sản xuất, xây dựng cơ sở vật chất – kỹ thuật cho chủ nghĩa xã hội và củng cố liên minh công – nông – trí thức. Nó gắn với kinh tế thị trường hiện đại chứ không nhằm phát triển cơ chế quan liêu, bao cấp."
+    "explain": "Công nghiệp hóa, hiện đại hóa ở nước ta nhằm phát triển lực lượng sản xuất và xây dựng cơ sở vật chất cho chủ nghĩa xã hội trong kinh tế thị trường, không phải phát triển cơ chế bao cấp."
   },
   {
     "id": 812,
@@ -13418,7 +13148,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Nền kinh tế tri thức đặc trưng bởi công nghệ thông tin phổ cập rộng rãi, học tập suốt đời gắn với phát triển con người và các ngành dựa vào tri thức chiếm đa số. Vì vậy, nhận định các ngành thủ công dựa vào sức lao động cơ bắp tăng lên và chiếm đa số là hoàn toàn trái ngược."
+    "explain": "Trong kinh tế tri thức, tri thức và công nghệ thông tin giữ vai trò chủ đạo, các ngành dựa vào tri thức chiếm đa số; vì vậy nói các ngành thủ công dựa vào lao động cơ bắp tăng lên là sai."
   },
   {
     "id": 815,
@@ -13434,7 +13164,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Nội dung công nghiệp hóa, hiện đại hóa ở Việt Nam gồm hai mặt lớn là tạo lập đầy đủ những điều kiện cần thiết (về vốn, nhân lực, thể chế, hạ tầng) và thực hiện đồng bộ các nhiệm vụ nhằm chuyển đổi nền sản xuất – xã hội lạc hậu sang nền sản xuất – xã hội hiện đại."
+    "explain": "Nội dung công nghiệp hóa, hiện đại hóa ở Việt Nam gồm hai mặt lớn: tạo lập các điều kiện cần thiết và thực hiện đồng bộ các nhiệm vụ để chuyển đổi nền sản xuất – xã hội lạc hậu sang hiện đại."
   },
   {
     "id": 816,
@@ -13450,7 +13180,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Theo quy luật biện chứng của sản xuất xã hội, phải từng bước hoàn thiện quan hệ sản xuất cho phù hợp với trình độ phát triển của lực lượng sản xuất. Phương án C đảo ngược mối quan hệ này thành \"hoàn thiện lực lượng sản xuất phù hợp với quan hệ sản xuất\" nên không đúng."
+    "explain": "Theo quy luật xã hội, phải hoàn thiện quan hệ sản xuất cho phù hợp với trình độ lực lượng sản xuất; khẳng định đảo ngược thành hoàn thiện lực lượng sản xuất theo quan hệ sản xuất là sai."
   },
   {
     "id": 817,
@@ -13498,7 +13228,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Trong hệ thống cơ cấu kinh tế, cơ cấu ngành kinh tế giữ vị trí quan trọng nhất vì nó trực tiếp phản ánh trình độ phát triển của lực lượng sản xuất, phân công lao động xã hội và chi phối sự biến đổi của cơ cấu vùng cũng như thành phần kinh tế."
+    "explain": "Trong hệ thống cơ cấu kinh tế, cơ cấu ngành kinh tế giữ vị trí quan trọng nhất vì nó trực tiếp phản ánh trình độ lực lượng sản xuất, phân công lao động xã hội và chi phối các cơ cấu khác."
   },
   {
     "id": 820,
@@ -13514,7 +13244,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Xu hướng chuyển dịch cơ cấu ngành kinh tế hiện đại và hiệu quả trong quá trình công nghiệp hóa, hiện đại hóa là tăng dần tỉ trọng ngành công nghiệp và dịch vụ (có giá trị gia tăng cao), đồng thời giảm dần tỉ trọng ngành nông nghiệp trong GDP."
+    "explain": "Chuyển dịch cơ cấu ngành kinh tế theo hướng hiện đại, hiệu quả thể hiện ở việc tăng dần tỉ trọng công nghiệp và dịch vụ có giá trị gia tăng cao, đồng thời giảm dần tỉ trọng nông nghiệp."
   },
   {
     "id": 821,
@@ -13530,7 +13260,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Một cơ cấu kinh tế hợp lý phải khai thác tốt nguồn lực trong và ngoài nước, tạo điều kiện ứng dụng khoa học – công nghệ mới và phù hợp xu thế hội nhập. Tuy nhiên, mỗi quốc gia có điều kiện tự nhiên, lịch sử khác nhau nên không thể sao chép rập khuôn cơ cấu kinh tế của tất cả các nước tiên tiến."
+    "explain": "Một cơ cấu kinh tế hợp lý phải khai thác tốt nguồn lực, ứng dụng công nghệ mới và phù hợp điều kiện riêng của đất nước, chứ không thể rập khuôn cơ cấu kinh tế của tất cả các nước tiên tiến."
   },
   {
     "id": 822,
@@ -13546,7 +13276,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Để chủ động thích ứng với Cách mạng công nghiệp lần thứ tư, công nghiệp hóa, hiện đại hóa ở Việt Nam phải ưu tiên hoàn thiện thể chế và chuyển đổi mô hình tăng trưởng sang nền kinh tế dựa trên nền tảng đổi mới, sáng tạo và công nghệ số."
+    "explain": "Để chủ động thích ứng với Cách mạng công nghiệp lần thứ tư, Việt Nam cần hoàn thiện thể chế và xây dựng nền kinh tế dựa trên nền tảng đổi mới, sáng tạo cùng công nghệ số."
   },
   {
     "id": 823,
@@ -13562,7 +13292,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Cơ cấu ngành kinh tế giữ vị trí trung tâm và quan trọng nhất trong hệ thống cơ cấu kinh tế bởi sự chuyển dịch tỉ trọng giữa nông nghiệp, công nghiệp và dịch vụ phản ánh trực tiếp trình độ phát triển của nền kinh tế cũng như kết quả thực chất của công nghiệp hóa, hiện đại hóa."
+    "explain": "Cơ cấu ngành kinh tế giữ vị trí quan trọng nhất vì sự chuyển dịch giữa nông nghiệp, công nghiệp và dịch vụ phản ánh trực tiếp trình độ nền kinh tế và kết quả công nghiệp hóa, hiện đại hóa."
   },
   {
     "id": 824,
@@ -13578,7 +13308,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Để ứng phó hiệu quả với thách thức của Cách mạng công nghiệp lần thứ tư, Việt Nam cần chuyển đổi số nền kinh tế và quản trị xã hội, công nghiệp hóa nông nghiệp – nông thôn và phát triển nhân lực chất lượng cao, chứ không trông chờ vào việc huy động tối đa vốn viện trợ nước ngoài."
+    "explain": "Để ứng phó thách thức của Cách mạng công nghiệp 4.0, Việt Nam cần chuyển đổi số, hiện đại hóa nông nghiệp và phát triển nhân lực chất lượng cao, chứ không trông chờ huy động tối đa viện trợ."
   },
   {
     "id": 825,
@@ -13594,7 +13324,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Trong kỷ nguyên Cách mạng công nghiệp lần thứ tư, yếu tố con người làm chủ công nghệ quyết định năng lực cạnh tranh quốc gia. Do đó, phát triển nguồn nhân lực, đặc biệt là nguồn nhân lực chất lượng cao, có vai trò đặc biệt quan trọng trong công nghiệp hóa, hiện đại hóa ở Việt Nam."
+    "explain": "Trong Cách mạng công nghiệp 4.0, con người làm chủ công nghệ mới quyết định năng lực cạnh tranh; vì vậy phát triển nguồn nhân lực, nhất là nhân lực chất lượng cao, có vai trò đặc biệt quan trọng."
   },
   {
     "id": 826,
@@ -13610,7 +13340,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Quy hoạch lại mạng lưới cơ sở giáo dục nghề nghiệp và giáo dục đại học gắn chặt với quy hoạch phát triển kinh tế – xã hội và nhu cầu nhân lực là giải pháp cơ bản để khắc phục sự mất cân đối cung – cầu lao động và nâng cao chất lượng đào tạo nhân lực, nhân tài."
+    "explain": "Quy hoạch lại mạng lưới giáo dục nghề nghiệp và đại học gắn với quy hoạch kinh tế – xã hội là giải pháp căn bản giúp đào tạo sát nhu cầu thị trường và nâng cao chất lượng nhân lực, nhân tài."
   },
   {
     "id": 827,
@@ -13626,7 +13356,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Để nâng cao trình độ đào tạo và sử dụng nhân tài, cần gắn kết chặt chẽ giữa nghiên cứu khoa học, cơ sở đào tạo và doanh nghiệp nhằm đưa tri thức nhanh chóng vào thực tiễn sản xuất. Chủ trương \"tách rời giữa nghiên cứu, đào tạo với doanh nghiệp\" là sai lầm và không phải giải pháp đúng."
+    "explain": "Để nâng cao chất lượng đào tạo và sử dụng nhân tài, cần gắn kết chặt chẽ giữa nghiên cứu khoa học, cơ sở đào tạo và doanh nghiệp; chủ trương tách rời các khâu này là đi ngược yêu cầu thực tiễn."
   },
   {
     "id": 828,
@@ -13642,7 +13372,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Hội nhập kinh tế quốc tế của một quốc gia là quá trình quốc gia đó chủ động gắn kết nền kinh tế của mình với nền kinh tế thế giới trên cơ sở chia sẻ lợi ích song phương, đa phương và tuân thủ các chuẩn mực, luật chơi quốc tế chung."
+    "explain": "Hội nhập kinh tế quốc tế của một quốc gia là quá trình gắn kết nền kinh tế nước mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích và tuân thủ các chuẩn mực quốc tế chung."
   },
   {
     "id": 829,
@@ -13658,7 +13388,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Toàn cầu hóa diễn ra trên nhiều lĩnh vực, nhưng toàn cầu hóa kinh tế là xu thế nổi trội nhất vì sản xuất và lưu thông vật chất mang tính quốc tế hóa cao, vừa đóng vai trò trung tâm vừa là cơ sở và động lực thúc đẩy toàn cầu hóa văn hóa, chính trị, xã hội."
+    "explain": "Trong các phương diện toàn cầu hóa, toàn cầu hóa kinh tế nổi trội nhất vì sản xuất, thương mại quốc tế hóa sâu rộng, vừa là trung tâm vừa là cơ sở và động lực thúc đẩy các lĩnh vực khác."
   },
   {
     "id": 830,
@@ -13674,7 +13404,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Tác động tích cực của hội nhập kinh tế quốc tế đối với Việt Nam gồm mở rộng thị trường xuất nhập khẩu, tiếp thu vốn và công nghệ tiên tiến, thúc đẩy chuyển dịch cơ cấu kinh tế, nâng cao chất lượng nhân lực và lan tỏa hội nhập sang văn hóa, chính trị, quốc phòng."
+    "explain": "Hội nhập kinh tế quốc tế đem lại nhiều lợi ích: mở rộng thị trường, thu hút vốn và công nghệ, chuyển dịch cơ cấu kinh tế, nâng cao chất lượng nhân lực và thúc đẩy hội nhập các lĩnh vực khác."
   },
   {
     "id": 831,
@@ -13706,7 +13436,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d2",
     "chapter": "chuong6",
-    "explain": "Sự gia tăng cạnh tranh gay gắt từ doanh nghiệp nước ngoài khiến nhiều doanh nghiệp và ngành kinh tế trong nước gặp khó khăn, thậm chí bị đào thải là một tác động tiêu cực điển hình chứ không phải tác động tích cực của hội nhập kinh tế quốc tế."
+    "explain": "Sự cạnh tranh gay gắt từ doanh nghiệp nước ngoài khiến nhiều doanh nghiệp và ngành kinh tế trong nước gặp khó khăn là tác động tiêu cực, thách thức lớn chứ không phải tác động tích cực."
   },
   {
     "id": 833,
@@ -13786,7 +13516,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Quan điểm xây dựng nền kinh tế tự chủ trên cơ sở làm chủ công nghệ, chủ động tích cực hội nhập, đa dạng hóa thị trường và nâng cao khả năng thích ứng được Đảng ta đề ra tại Đại hội XIII trong Chiến lược phát triển kinh tế – xã hội 10 năm 2021 – 2030."
+    "explain": "Quan điểm xây dựng nền kinh tế tự chủ nhờ làm chủ công nghệ, chủ động hội nhập, đa dạng hóa thị trường và tăng khả năng thích ứng nằm trong Chiến lược phát triển kinh tế – xã hội 2021 – 2030."
   },
   {
     "id": 838,
@@ -13818,7 +13548,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Hội nhập kinh tế quốc tế là xu hướng khách quan chung của tất cả các nước trên thế giới nhằm tận dụng phân công lao động quốc tế và giải quyết vấn đề toàn cầu, không phải xu hướng riêng của các nước lớn. Do đó, phương án B là nhận định không đúng."
+    "explain": "Hội nhập kinh tế quốc tế là xu thế khách quan chung của tất cả các quốc gia trong bối cảnh toàn cầu hóa, không phải là xu hướng phát triển riêng của các nước lớn."
   },
   {
     "id": 840,
@@ -13834,7 +13564,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Đối với các nước đang và kém phát triển, nguồn lực nội tại về vốn, công nghệ và kinh nghiệm quản trị còn hạn chế. Hội nhập kinh tế quốc tế mở ra cơ hội trực tiếp tiếp cận và sử dụng các nguồn lực bên ngoài đó để rút ngắn khoảng cách phát triển."
+    "explain": "Do các nước đang và kém phát triển còn thiếu vốn, công nghệ và kinh nghiệm quản trị, hội nhập kinh tế quốc tế là cơ hội quan trọng để họ tiếp cận và tận dụng các nguồn lực bên ngoài."
   },
   {
     "id": 841,
@@ -13850,7 +13580,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Trong bối cảnh toàn cầu hóa hiện nay, không quốc gia nào có thể phát triển bền vững nếu đứng ngoài dòng chảy kinh tế thế giới. Vì vậy, hội nhập kinh tế quốc tế là xu hướng khách quan chung của tất cả các nước, cả nước phát triển lẫn đang phát triển."
+    "explain": "Trong thế giới toàn cầu hóa, mọi quốc gia đều gắn kết trong phân công lao động quốc tế; do đó, hội nhập kinh tế quốc tế là xu hướng tất yếu chung của tất cả các nước trên thế giới."
   },
   {
     "id": 842,
@@ -13866,7 +13596,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Nội dung cơ bản của hội nhập kinh tế quốc tế ở Việt Nam gồm hai nhóm lớn: chuẩn bị đầy đủ các điều kiện nội lực (thể chế, nhân lực, doanh nghiệp) để hội nhập hiệu quả và thực hiện đa dạng hóa các hình thức, mức độ hội nhập kinh tế quốc tế."
+    "explain": "Nội dung hội nhập kinh tế quốc tế ở Việt Nam gồm hai nhiệm vụ chính: chuẩn bị tốt các điều kiện bên trong để hội nhập hiệu quả và triển khai đa dạng các hình thức, mức độ hội nhập."
   },
   {
     "id": 843,
@@ -13882,7 +13612,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Tiến trình hội nhập kinh tế quốc tế phát triển từ mức độ liên kết thấp đến cao theo đúng thứ tự: Thỏa thuận thương mại ưu đãi (PTA) → Khu vực mậu dịch tự do (FTA) → Liên minh thuế quan (CU) → Thị trường chung → Liên minh kinh tế – tiền tệ."
+    "explain": "Mức độ hội nhập kinh tế quốc tế đi từ thấp đến cao: Thỏa thuận thương mại ưu đãi (PTA), Khu vực mậu dịch tự do (FTA), Liên minh thuế quan (CU), Thị trường chung, Liên minh kinh tế – tiền tệ."
   },
   {
     "id": 844,
@@ -13898,7 +13628,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Xây dựng nền kinh tế độc lập, tự chủ gắn với hội nhập đòi hỏi hoàn thiện đường lối, mở rộng kinh tế đối ngoại và nâng cao năng lực cạnh tranh trên nguyên tắc bình đẳng, tôn trọng chủ quyền. Việc hợp tác \"bằng mọi giá\" sẽ đánh mất độc lập, tự chủ nên phương án B là sai."
+    "explain": "Xây dựng nền kinh tế độc lập, tự chủ gắn với hội nhập đòi hỏi hợp tác bình đẳng, giữ vững chủ quyền. Hợp tác \"bằng mọi giá\" sẽ dẫn tới lệ thuộc nên không phải biện pháp đúng."
   },
   {
     "id": 845,
@@ -13946,7 +13676,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Nền kinh tế độc lập, tự chủ là nền kinh tế không bị lệ thuộc vào nước khác hay tổ chức bên ngoài về đường lối, chính sách phát triển, không để bất kỳ thế lực nào dùng điều kiện kinh tế, tài chính, thương mại hay viện trợ để áp đặt, khống chế làm tổn hại chủ quyền quốc gia và lợi ích cơ bản của dân tộc."
+    "explain": "Nền kinh tế độc lập, tự chủ không bị lệ thuộc vào bên ngoài về đường lối, chính sách phát triển và không để ai dùng điều kiện kinh tế, tài chính áp đặt, làm tổn hại chủ quyền, lợi ích dân tộc."
   },
   {
     "id": 848,
@@ -13962,7 +13692,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explain": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước là nhiệm vụ trọng tâm để xây dựng cơ sở vật chất – kỹ thuật hiện đại, nâng cao nội lực sản xuất, giúp Việt Nam chủ động đi tắt, đón đầu, tránh nguy cơ tụt hậu và giữ vững nền kinh tế độc lập, tự chủ."
+    "explain": "Đẩy mạnh công nghiệp hóa, hiện đại hóa là nhiệm vụ trọng tâm để xây dựng cơ sở vật chất hiện đại, tăng nội lực giúp Việt Nam đi tắt đón đầu, tránh tụt hậu và giữ vững độc lập, tự chủ."
   },
   {
     "id": 849,
@@ -13978,8 +13708,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a chỉ rõ c. Mác khái quát tính quy luật qua 3 giai đoạn: hiệp tác giản đơn, công trường thủ công và đại công nghiệp.",
-    "explain": "Mục 1.a chỉ rõ c. Mác khái quát tính quy luật qua 3 giai đoạn: hiệp tác giản đơn, công trường thủ công và đại công nghiệp."
+    "explain": "Theo quy luật lịch sử được C. Mác khái quát, sản xuất công nghiệp phát triển tuần tự qua ba giai đoạn từ thấp đến cao: hiệp tác giản đơn, công trường thủ công và đại công nghiệp."
   },
   {
     "id": 850,
@@ -13995,8 +13724,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a khẳng định phát minh máy hơi nước của james watt (1784) là mốc mở đầu quá trình cơ giới hóa sản xuất.",
-    "explain": "Mục 1.a khẳng định phát minh máy hơi nước của james watt (1784) là mốc mở đầu quá trình cơ giới hóa sản xuất."
+    "explain": "Phát minh máy hơi nước của James Watt năm 1784 tạo ra nguồn động lực mới cho máy móc, được xem là dấu mốc khởi đầu quá trình cơ giới hóa của Cách mạng công nghiệp lần thứ nhất."
   },
   {
     "id": 851,
@@ -14012,8 +13740,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a nêu nội dung cách mạng lần hai: chuyển nền sản xuất cơ khí sang nền sản xuất điện - cơ khí và tự động hóa cục bộ.",
-    "explain": "Mục 1.a nêu nội dung cách mạng lần hai: chuyển nền sản xuất cơ khí sang nền sản xuất điện - cơ khí và tự động hóa cục bộ."
+    "explain": "Nội dung cơ bản của Cách mạng công nghiệp lần thứ hai là ứng dụng năng lượng điện để chuyển nền sản xuất cơ khí sang nền sản xuất điện – cơ khí và bước sang giai đoạn tự động hóa cục bộ."
   },
   {
     "id": 852,
@@ -14029,8 +13756,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a xác định cách mạng 4.0 được đề cập lần đầu tại hội chợ triển lãm công nghệ hannover (đức) năm 2011.",
-    "explain": "Mục 1.a xác định cách mạng 4.0 được đề cập lần đầu tại hội chợ triển lãm công nghệ hannover (đức) năm 2011."
+    "explain": "Thuật ngữ \"Cách mạng công nghiệp lần thứ tư\" được giới thiệu lần đầu tiên tại Hội chợ triển lãm công nghệ Hannover (Cộng hòa Liên bang Đức) vào năm 2011."
   },
   {
     "id": 853,
@@ -14046,8 +13772,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b nêu mô hình cổ điển của anh được bắt đầu từ ngành công nghiệp nhẹ, trực tiếp là ngành công nghiệp dệt.",
-    "explain": "Mục 1.b nêu mô hình cổ điển của anh được bắt đầu từ ngành công nghiệp nhẹ, trực tiếp là ngành công nghiệp dệt."
+    "explain": "Mô hình công nghiệp hóa cổ điển ở Anh khởi đầu từ ngành công nghiệp nhẹ, trực tiếp là ngành công nghiệp dệt, vì ngành này cần ít vốn ban đầu, thu hồi vốn nhanh và thị trường tiêu thụ rộng."
   },
   {
     "id": 854,
@@ -14063,8 +13788,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b xác định mô hình kiểu liên xô bắt đầu từ đầu những năm 1930, con đường là ưu tiên phát triển công nghiệp nặng.",
-    "explain": "Mục 1.b xác định mô hình kiểu liên xô bắt đầu từ đầu những năm 1930, con đường là ưu tiên phát triển công nghiệp nặng."
+    "explain": "Mô hình công nghiệp hóa kiểu Liên Xô được triển khai từ đầu những năm 1930 với đặc trưng cốt lõi là huy động tập trung nguồn lực để ưu tiên phát triển công nghiệp nặng."
   },
   {
     "id": 855,
@@ -14080,8 +13804,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b định nghĩa: \"công nghiệp hóa là quá trình chuyển đổi... Sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc\".",
-    "explain": "Mục 1.b định nghĩa: \"công nghiệp hóa là quá trình chuyển đổi... Sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc\"."
+    "explain": "Xét về bản chất kinh tế, công nghiệp hóa là quá trình chuyển đổi nền sản xuất xã hội từ dựa trên lao động thủ công là chính sang nền sản xuất dựa chủ yếu trên lao động bằng máy móc."
   },
   {
     "id": 856,
@@ -14097,8 +13820,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b trích định nghĩa oecd năm 1995: sự sản sinh ra, phổ cập và sử dụng tri thức giữ vai trò quyết định nhất.",
-    "explain": "Mục 2.b trích định nghĩa oecd năm 1995: sự sản sinh ra, phổ cập và sử dụng tri thức giữ vai trò quyết định nhất."
+    "explain": "Theo định nghĩa của Tổ chức Hợp tác và Phát triển Kinh tế (OECD) năm 1995, trong nền kinh tế tri thức, sự sản sinh, phổ cập và sử dụng tri thức giữ vai trò quyết định nhất."
   },
   {
     "id": 857,
@@ -14114,8 +13836,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b khẳng định: trong hệ thống cơ cấu kinh tế, cơ cấu ngành kinh tế giữ vị trí quan trọng nhất.",
-    "explain": "Mục 2.b khẳng định: trong hệ thống cơ cấu kinh tế, cơ cấu ngành kinh tế giữ vị trí quan trọng nhất."
+    "explain": "Trong hệ thống cơ cấu kinh tế, cơ cấu ngành kinh tế giữ vị trí quan trọng nhất vì nó phản ánh trực tiếp trình độ phát triển lực lượng sản xuất và kết quả của công nghiệp hóa, hiện đại hóa."
   },
   {
     "id": 858,
@@ -14131,8 +13852,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b nêu giải pháp: \"coi phát triển và ứng dụng công nghệ thông tin là khâu đột phá trong cách mạng công nghiệp lần thứ tư\".",
-    "explain": "Mục 2.b nêu giải pháp: \"coi phát triển và ứng dụng công nghệ thông tin là khâu đột phá trong cách mạng công nghiệp lần thứ tư\"."
+    "explain": "Để chủ động thích ứng với Cách mạng công nghiệp lần thứ tư ở Việt Nam, phát triển và ứng dụng công nghệ thông tin được xác định là khâu đột phá mở đường cho chuyển đổi số toàn diện."
   },
   {
     "id": 859,
@@ -14148,8 +13868,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a chỉ rõ máy móc thay thủ công làm gia tăng thất nghiệp, cường độ lao động tăng, mức bóc lột tăng làm mâu thuẫn đối kháng gay gắt.",
-    "explain": "Mục 1.a chỉ rõ máy móc thay thủ công làm gia tăng thất nghiệp, cường độ lao động tăng, mức bóc lột tăng làm mâu thuẫn đối kháng gay gắt."
+    "explain": "Trong Cách mạng công nghiệp lần thứ nhất, máy móc thay thế lao động thủ công khiến thất nghiệp tăng, cường độ lao động và mức độ bóc lột nặng nề hơn, làm mâu thuẫn tư sản – vô sản thêm gay gắt."
   },
   {
     "id": 860,
@@ -14165,8 +13884,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a xác định biểu hiện đặc trưng của cách mạng 4.0 là các công nghệ đột phá về chất như trí tuệ nhân tạo, big data, in 3d.",
-    "explain": "Mục 1.a xác định biểu hiện đặc trưng của cách mạng 4.0 là các công nghệ đột phá về chất như trí tuệ nhân tạo, big data, in 3d."
+    "explain": "Bước ngoặt về lực lượng sản xuất trong Cách mạng công nghiệp lần thứ tư biểu hiện ở sự ra đời hàng loạt công nghệ đột phá về chất như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data) và in 3D."
   },
   {
     "id": 861,
@@ -14182,8 +13900,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a trích dẫn dự báo của c. Mác về sự phát triển của tư bản cố định là chỉ số tri thức xã hội biến thành lực lượng sản xuất trực tiếp.",
-    "explain": "Mục 1.a trích dẫn dự báo của c. Mác về sự phát triển của tư bản cố định là chỉ số tri thức xã hội biến thành lực lượng sản xuất trực tiếp."
+    "explain": "Luận điểm của C. Mác cho thấy khi đại công nghiệp phát triển, của cải phụ thuộc chủ yếu vào trình độ khoa học hơn là thời gian lao động: tri thức xã hội đã thành lực lượng sản xuất trực tiếp."
   },
   {
     "id": 862,
@@ -14199,8 +13916,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a phân tích: tư bản buộc phải liên kết dưới hình thức công ty cổ phần cho phép mở rộng chủ thể sở hữu ra các thành phần xã hội.",
-    "explain": "Mục 1.a phân tích: tư bản buộc phải liên kết dưới hình thức công ty cổ phần cho phép mở rộng chủ thể sở hữu ra các thành phần xã hội."
+    "explain": "Quy mô sản xuất ngày càng lớn khiến vốn của từng nhà tư bản riêng lẻ không đủ đáp ứng; vì vậy công ty cổ phần phát triển để huy động vốn lớn và mở rộng chủ thể sở hữu tư bản ra toàn xã hội."
   },
   {
     "id": 863,
@@ -14216,8 +13932,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a chỉ ra tác động tiêu cực của cách mạng 4.0: nạn thất nghiệp và phân hóa thu nhập gay gắt hơn là nguyên nhân gia tăng bất bình đẳng.",
-    "explain": "Mục 1.a chỉ ra tác động tiêu cực của cách mạng 4.0: nạn thất nghiệp và phân hóa thu nhập gay gắt hơn là nguyên nhân gia tăng bất bình đẳng."
+    "explain": "Bên cạnh tăng năng suất, Cách mạng công nghiệp 4.0 tác động tiêu cực trực tiếp đến khâu phân phối khi tự động hóa làm gia tăng nạn thất nghiệp và phân hóa thu nhập gay gắt hơn."
   },
   {
     "id": 864,
@@ -14233,8 +13948,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d3",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b giải thích thất bại kiểu liên xô: cơ chế kế hoạch hóa tập trung mệnh lệnh được duy trì quá lâu đã dẫn đến sự trì trệ.",
-    "explain": "Mục 1.b giải thích thất bại kiểu liên xô: cơ chế kế hoạch hóa tập trung mệnh lệnh được duy trì quá lâu đã dẫn đến sự trì trệ."
+    "explain": "Một nguyên nhân sâu xa khiến mô hình công nghiệp hóa kiểu Liên Xô và Đông Âu trì trệ, sụp đổ là duy trì quá lâu cơ chế kế hoạch hóa tập trung, mệnh lệnh làm mất động lực đổi mới."
   },
   {
     "id": 865,
@@ -14250,8 +13964,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b nêu thực chất chiến lược của nhật và nics là chiến lược công nghiệp hóa rút ngắn, đẩy mạnh xuất khẩu, thay thế hàng nhập khẩu.",
-    "explain": "Mục 1.b nêu thực chất chiến lược của nhật và nics là chiến lược công nghiệp hóa rút ngắn, đẩy mạnh xuất khẩu, thay thế hàng nhập khẩu."
+    "explain": "Nhật Bản và các nước công nghiệp mới (NICs) đã lựa chọn chiến lược công nghiệp hóa rút ngắn, kết hợp đẩy mạnh xuất khẩu với phát triển sản xuất trong nước thay thế hàng nhập khẩu."
   },
   {
     "id": 866,
@@ -14267,8 +13980,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b định nghĩa con đường thứ ba của nhật và nics: chiến lược phát triển công nghệ nhiều tầng, kết hợp truyền thống và hiện đại.",
-    "explain": "Mục 1.b định nghĩa con đường thứ ba của nhật và nics: chiến lược phát triển công nghệ nhiều tầng, kết hợp truyền thống và hiện đại."
+    "explain": "Chiến lược khoa học – công nghệ nhiều tầng của Nhật Bản và NICs là kết hợp giữa công nghệ truyền thống với hiện đại, vừa tự nghiên cứu chế tạo vừa tiếp nhận chuyển giao từ bên ngoài."
   },
   {
     "id": 867,
@@ -14284,8 +13996,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b khẳng định quy luật của lênin: cần phải ưu tiên phát triển sản xuất tư liệu sản xuất để chế tạo ra tư liệu sản xuất.",
-    "explain": "Mục 2.b khẳng định quy luật của lênin: cần phải ưu tiên phát triển sản xuất tư liệu sản xuất để chế tạo ra tư liệu sản xuất."
+    "explain": "Từ lý luận tái sản xuất, V.I. Lênin rút ra quy luật xây dựng kinh tế độc lập, tự chủ là ưu tiên phát triển sản xuất tư liệu sản xuất để chế tạo tư liệu sản xuất (như ngành cơ khí máy cái)."
   },
   {
     "id": 868,
@@ -14301,8 +14012,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b định nghĩa: chuyển dịch cơ cấu ngành kinh tế theo hướng hiện đại là quá trình tăng tỷ trọng công nghiệp, dịch vụ và giảm nông nghiệp.",
-    "explain": "Mục 2.b định nghĩa: chuyển dịch cơ cấu ngành kinh tế theo hướng hiện đại là quá trình tăng tỷ trọng công nghiệp, dịch vụ và giảm nông nghiệp."
+    "explain": "Chuyển dịch cơ cấu ngành kinh tế theo hướng hiện đại, hiệu quả trong công nghiệp hóa, hiện đại hóa biểu hiện ở xu hướng tăng tỉ trọng công nghiệp, dịch vụ và giảm tỉ trọng nông nghiệp trong GDP."
   },
   {
     "id": 869,
@@ -14318,8 +14028,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b định nghĩa kinh tế tri thức: hàm lượng lao động cơ bắp giảm đi vô cùng nhiều trong khi hàm lượng tri thức tăng lên vô cùng lớn.",
-    "explain": "Mục 2.b định nghĩa kinh tế tri thức: hàm lượng lao động cơ bắp giảm đi vô cùng nhiều trong khi hàm lượng tri thức tăng lên vô cùng lớn."
+    "explain": "Trong nền kinh tế tri thức, giá trị sản phẩm chủ yếu đến từ trí tuệ và sáng tạo: hao phí lao động cơ bắp giảm đi rất nhiều trong khi hàm lượng tri thức kết tinh trong sản phẩm tăng lên vượt bậc."
   },
   {
     "id": 870,
@@ -14335,8 +14044,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a khẳng định đặc điểm đầu tiên của cnh, hđh ở việt nam là theo định hướng xhcn, thực hiện mục tiêu dân giàu, nước mạnh...",
-    "explain": "Mục 2.a khẳng định đặc điểm đầu tiên của cnh, hđh ở việt nam là theo định hướng xhcn, thực hiện mục tiêu dân giàu, nước mạnh..."
+    "explain": "Về định hướng chính trị – xã hội, đặc trưng cốt lõi của công nghiệp hóa, hiện đại hóa ở Việt Nam là theo định hướng xã hội chủ nghĩa vì mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
   },
   {
     "id": 871,
@@ -14352,8 +14060,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b nêu đặc điểm kinh tế tri thức: công nghệ thông tin ứng dụng rộng rãi, thông tin trở thành tài nguyên quan trọng nhất của nền kinh tế.",
-    "explain": "Mục 2.b nêu đặc điểm kinh tế tri thức: công nghệ thông tin ứng dụng rộng rãi, thông tin trở thành tài nguyên quan trọng nhất của nền kinh tế."
+    "explain": "Trong nền kinh tế tri thức, công nghệ thông tin được ứng dụng rộng khắp mọi lĩnh vực và thông tin trở thành nguồn tài nguyên quan trọng nhất thúc đẩy tăng trưởng."
   },
   {
     "id": 872,
@@ -14369,8 +14076,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a lập luận: với nước kém phát triển quá độ lên chủ nghĩa xã hội, xây dựng cơ sở vật chất - kỹ thuật phải thực hiện từ đầu qua cnh, hđh.",
-    "explain": "Mục 2.a lập luận: với nước kém phát triển quá độ lên chủ nghĩa xã hội, xây dựng cơ sở vật chất - kỹ thuật phải thực hiện từ đầu qua cnh, hđh."
+    "explain": "Xuất phát từ nền kinh tế kém phát triển quá độ lên chủ nghĩa xã hội, Việt Nam chưa có nền đại công nghiệp nên phải xây dựng cơ sở vật chất – kỹ thuật từ đầu qua công nghiệp hóa, hiện đại hóa."
   },
   {
     "id": 873,
@@ -14386,8 +14092,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b phần nội dung thứ nhất: hoàn thiện thể chế để xây dựng hệ thống đổi mới sáng tạo quốc gia nhằm nâng cao năng suất, chất lượng.",
-    "explain": "Mục 2.b phần nội dung thứ nhất: hoàn thiện thể chế để xây dựng hệ thống đổi mới sáng tạo quốc gia nhằm nâng cao năng suất, chất lượng."
+    "explain": "Trong bối cảnh Cách mạng công nghiệp 4.0, hoàn thiện thể chế ở Việt Nam hướng tới mục tiêu cốt lõi là xây dựng hệ thống đổi mới sáng tạo quốc gia để nâng cao năng suất và hiệu quả."
   },
   {
     "id": 874,
@@ -14403,8 +14108,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Tình huống áp dụng định nghĩa cnh, hđh tại mục 2.a: chuyển đổi từ lao động thủ công sang lao động với công nghệ, phương tiện hiện đại.",
-    "explain": "Tình huống áp dụng định nghĩa cnh, hđh tại mục 2.a: chuyển đổi từ lao động thủ công sang lao động với công nghệ, phương tiện hiện đại."
+    "explain": "Việc xí nghiệp cơ khí thay máy tiện, phay vận hành tay bằng máy CNC điều khiển tự động thể hiện đúng nội dung chuyển từ lao động thủ công sang lao động dùng máy móc, công nghệ hiện đại."
   },
   {
     "id": 875,
@@ -14420,8 +14124,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Tình huống áp dụng luận điểm mục 1.a và 2.b: kết hợp tuần tự với đi tắt đón đầu, tận dụng lợi thế nước đi sau để bứt phá rút ngắn.",
-    "explain": "Tình huống áp dụng luận điểm mục 1.a và 2.b: kết hợp tuần tự với đi tắt đón đầu, tận dụng lợi thế nước đi sau để bứt phá rút ngắn."
+    "explain": "Việc Việt Nam tận dụng công nghệ của Cách mạng 3.0 kết hợp đi thẳng vào ứng dụng AI của Cách mạng 4.0 thể hiện lợi thế nước đi sau để thực hiện công nghiệp hóa rút ngắn, đi tắt đón đầu."
   },
   {
     "id": 876,
@@ -14437,8 +14140,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Tình huống minh chứng đặc điểm mục 2.b: số hóa các quá trình quản trị, kinh doanh, bán hàng sẽ tiết giảm chi phí quản lý, điều hành.",
-    "explain": "Tình huống minh chứng đặc điểm mục 2.b: số hóa các quá trình quản trị, kinh doanh, bán hàng sẽ tiết giảm chi phí quản lý, điều hành."
+    "explain": "Doanh nghiệp bán lẻ dùng ứng dụng di động và dữ liệu lớn (Big Data) để tối ưu kho hàng, giao nhận là minh chứng cho xu hướng số hóa quản trị, kinh doanh nhằm giảm chi phí và tăng sức cạnh tranh."
   },
   {
     "id": 877,
@@ -14454,8 +14156,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Liên hệ thực tiễn từ mục 1.a (mất lợi thế nhân công rẻ) và mục 2.b: giải pháp đột phá là đổi mới mạnh mẽ giáo dục để phát triển nhân lực chất lượng cao.",
-    "explain": "Liên hệ thực tiễn từ mục 1.a (mất lợi thế nhân công rẻ) và mục 2.b: giải pháp đột phá là đổi mới mạnh mẽ giáo dục để phát triển nhân lực chất lượng cao."
+    "explain": "Khi Cách mạng công nghiệp 4.0 làm mất dần lợi thế nhân công giá rẻ, Việt Nam cần đổi mới giáo dục theo hướng phát triển năng lực để xây dựng đội ngũ nhân lực chất lượng cao."
   },
   {
     "id": 878,
@@ -14471,8 +14172,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Thực tiễn hóa mục 2.b: đẩy mạnh cnh, hđh nông nghiệp nông thôn cần ứng dụng công nghệ sinh học, cơ giới hóa, gắn với công nghiệp chế biến.",
-    "explain": "Thực tiễn hóa mục 2.b: đẩy mạnh cnh, hđh nông nghiệp nông thôn cần ứng dụng công nghệ sinh học, cơ giới hóa, gắn với công nghiệp chế biến."
+    "explain": "Công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn Đồng bằng sông Cửu Long cần đẩy mạnh công nghệ sinh học, cơ giới hóa, thủy lợi hóa gắn chặt với phát triển công nghiệp chế biến."
   },
   {
     "id": 879,
@@ -14488,8 +14188,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Liên hệ thực tiễn mục 1.a và 2.b: cơ quan công quyền dựa trên công nghệ số để tối ưu hóa điều hành xã hội theo mô hình \"chính phủ điện tử\".",
-    "explain": "Liên hệ thực tiễn mục 1.a và 2.b: cơ quan công quyền dựa trên công nghệ số để tối ưu hóa điều hành xã hội theo mô hình \"chính phủ điện tử\"."
+    "explain": "Việc Chính phủ triển khai Cổng dịch vụ công quốc gia, khai thuế và đăng ký doanh nghiệp trực tuyến là biểu hiện điển hình của số hóa quản trị quốc gia, xây dựng mô hình \"Chính phủ điện tử\"."
   },
   {
     "id": 880,
@@ -14505,8 +14204,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Tình huống mô phỏng con đường thứ ba của nhật bản tại mục 1.b: chiến lược nhiều tầng, kết hợp vừa nghiên cứu chế tạo vừa nhận chuyển giao.",
-    "explain": "Tình huống mô phỏng con đường thứ ba của nhật bản tại mục 1.b: chiến lược nhiều tầng, kết hợp vừa nghiên cứu chế tạo vừa nhận chuyển giao."
+    "explain": "Doanh nghiệp vừa nhập dây chuyền hiện đại của Đức vừa lập trung tâm R&D để cải tiến là đang áp dụng chiến lược công nghệ nhiều tầng: kết hợp tự nghiên cứu với tiếp nhận chuyển giao."
   },
   {
     "id": 881,
@@ -14522,8 +14220,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Ứng dụng số liệu thực tiễn vào nguyên lý mục 2.b: chuyển dịch cơ cấu ngành theo hướng tăng công nghiệp, dịch vụ và giảm nông nghiệp.",
-    "explain": "Ứng dụng số liệu thực tiễn vào nguyên lý mục 2.b: chuyển dịch cơ cấu ngành theo hướng tăng công nghiệp, dịch vụ và giảm nông nghiệp."
+    "explain": "Khi tỉ trọng nông nghiệp trong GDP giảm từ 20% xuống 12% còn công nghiệp và dịch vụ tăng mạnh, nền kinh tế đang chuyển dịch cơ cấu ngành đúng hướng hiện đại, hợp lý và hiệu quả."
   },
   {
     "id": 882,
@@ -14539,8 +14236,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a khẳng định cách mạng 4.0 vẽ lại bản đồ kinh tế thế giới qua sự suy giảm quyền lực dựa vào tài nguyên, gia tăng sức mạnh dựa vào công nghệ.",
-    "explain": "Mục 1.a khẳng định cách mạng 4.0 vẽ lại bản đồ kinh tế thế giới qua sự suy giảm quyền lực dựa vào tài nguyên, gia tăng sức mạnh dựa vào công nghệ."
+    "explain": "Cách mạng công nghiệp 4.0 \"vẽ lại bản đồ kinh tế thế giới\" theo hướng giảm ưu thế của các nước dựa vào tài nguyên thiên nhiên và gia tăng sức mạnh của các nước làm chủ công nghệ."
   },
   {
     "id": 883,
@@ -14556,8 +14252,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Tình huống phản ánh giải pháp số (4) của mục 2.b về phát triển nhân lực: gắn kết giữa nghiên cứu, đào tạo với doanh nghiệp theo cơ chế cùng có lợi.",
-    "explain": "Tình huống phản ánh giải pháp số (4) của mục 2.b về phát triển nhân lực: gắn kết giữa nghiên cứu, đào tạo với doanh nghiệp theo cơ chế cùng có lợi."
+    "explain": "Trường đại học hợp tác với tập đoàn công nghệ lập phòng thí nghiệm và đưa phần mềm vào sản xuất thể hiện giải pháp gắn kết giữa nghiên cứu, đào tạo với doanh nghiệp theo cơ chế cùng có lợi."
   },
   {
     "id": 884,
@@ -14573,8 +14268,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a phân tích sâu luận điểm kinh điển: cuộc cách mạng này tạo ra cơ sở vật chất kỹ thuật cho chủ nghĩa tư bản và khẳng định sự thắng lợi của nó.",
-    "explain": "Mục 1.a phân tích sâu luận điểm kinh điển: cuộc cách mạng này tạo ra cơ sở vật chất kỹ thuật cho chủ nghĩa tư bản và khẳng định sự thắng lợi của nó."
+    "explain": "Luận điểm của C. Mác và Ph. Ăngghen khẳng định vai trò bước ngoặt của cách mạng công nghiệp thời tư bản: tạo cơ sở vật chất – kỹ thuật vững chắc giúp lực lượng sản xuất phát triển nhảy vọt."
   },
   {
     "id": 885,
@@ -14590,8 +14284,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a lập luận: cách mạng lần hai làm thay đổi tương quan lực lượng, gia tăng mâu thuẫn giữa các nước phát triển dẫn đến chiến tranh thế giới i và ii.",
-    "explain": "Mục 1.a lập luận: cách mạng lần hai làm thay đổi tương quan lực lượng, gia tăng mâu thuẫn giữa các nước phát triển dẫn đến chiến tranh thế giới i và ii."
+    "explain": "Cách mạng công nghiệp lần thứ hai làm thay đổi tương quan sức mạnh giữa các cường quốc tư bản, đẩy mâu thuẫn tranh giành thị trường, thuộc địa lên đỉnh điểm và làm bùng nổ hai cuộc Thế chiến."
   },
   {
     "id": 886,
@@ -14607,8 +14300,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a phân tích quy luật: sở hữu tư nhân không đủ đáp ứng, tư bản buộc phải liên kết thành công ty cổ phần, thúc đẩy điều chỉnh đa dạng hóa sở hữu.",
-    "explain": "Mục 1.a phân tích quy luật: sở hữu tư nhân không đủ đáp ứng, tư bản buộc phải liên kết thành công ty cổ phần, thúc đẩy điều chỉnh đa dạng hóa sở hữu."
+    "explain": "Tư liệu lao động phát triển nhảy vọt đòi hỏi vốn rất lớn vượt quá sức tư bản cá nhân, buộc quan hệ sở hữu phải đa dạng hóa và phát triển công ty cổ phần để mở rộng chủ thể sở hữu."
   },
   {
     "id": 887,
@@ -14624,8 +14316,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b chỉ rõ tính cấp bách: không có nghĩa là chờ chuẩn bị đầy đủ mới thực hiện cnh, hđh mà phải thực hiện các nhiệm vụ một cách đồng thời.",
-    "explain": "Mục 2.b chỉ rõ tính cấp bách: không có nghĩa là chờ chuẩn bị đầy đủ mới thực hiện cnh, hđh mà phải thực hiện các nhiệm vụ một cách đồng thời."
+    "explain": "Trước tốc độ bùng nổ của Cách mạng công nghiệp 4.0, Việt Nam không thể chờ chuẩn bị đủ hết điều kiện mới chuyển đổi sản xuất mà phải làm đồng thời các nhiệm vụ để tránh bị bỏ lại phía sau."
   },
   {
     "id": 888,
@@ -14641,8 +14332,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a khẳng định bản chất: cơ sở vật chất kỹ thuật của chủ nghĩa xã hội phải là nền kinh tế hiện đại: có cơ cấu hợp lý, trình độ xã hội hóa cao...",
-    "explain": "Mục 2.a khẳng định bản chất: cơ sở vật chất kỹ thuật của chủ nghĩa xã hội phải là nền kinh tế hiện đại: có cơ cấu hợp lý, trình độ xã hội hóa cao..."
+    "explain": "Vì cơ sở vật chất – kỹ thuật đo lường trình độ kinh tế, cơ sở vật chất của chủ nghĩa xã hội ở Việt Nam phải là nền kinh tế hiện đại, cơ cấu hợp lý, xã hội hóa cao dựa trên công nghệ."
   },
   {
     "id": 889,
@@ -14658,8 +14348,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a giải thích bản chất điều tiết phân phối: do công nghệ gây thất nghiệp, phân hóa thu nhập nên buộc các nước điều chỉnh để giải quyết mâu thuẫn cố hữu.",
-    "explain": "Mục 1.a giải thích bản chất điều tiết phân phối: do công nghệ gây thất nghiệp, phân hóa thu nhập nên buộc các nước điều chỉnh để giải quyết mâu thuẫn cố hữu."
+    "explain": "Công nghệ số và tự động hóa làm gia tăng thất nghiệp và chênh lệch giàu nghèo, buộc các nước phải điều chỉnh chính sách phân phối thu nhập và an sinh xã hội để giải quyết mâu thuẫn cố hữu này."
   },
   {
     "id": 890,
@@ -14675,8 +14364,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b kết luận giải pháp phát triển nhân tài: tổ chức nghiên cứu và đào tạo phải thay đổi phương thức, gắn kết với doanh nghiệp theo cơ chế cùng có lợi.",
-    "explain": "Mục 2.b kết luận giải pháp phát triển nhân tài: tổ chức nghiên cứu và đào tạo phải thay đổi phương thức, gắn kết với doanh nghiệp theo cơ chế cùng có lợi."
+    "explain": "Để trọng dụng nhân tài hiệu quả trong thời đại công nghệ mới, giải pháp đột phá là đổi mới phương thức hoạt động khoa học, gắn kết chặt chẽ giữa nghiên cứu, đào tạo với doanh nghiệp cùng có lợi."
   },
   {
     "id": 891,
@@ -14692,8 +14380,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a phân tích: giúp nước lạc hậu hội nhập sâu rộng, huy động cao nhất nguồn lực bên ngoài, nâng cao sức cạnh tranh của nền kinh tế.",
-    "explain": "Mục 1.a phân tích: giúp nước lạc hậu hội nhập sâu rộng, huy động cao nhất nguồn lực bên ngoài, nâng cao sức cạnh tranh của nền kinh tế."
+    "explain": "Tham gia chuỗi giá trị toàn cầu qua công nghiệp hóa, hiện đại hóa giúp Việt Nam huy động nguồn lực bên ngoài, nâng cao sức cạnh tranh, phát triển mô hình kinh doanh mới và rút ngắn khoảng cách."
   },
   {
     "id": 892,
@@ -14709,8 +14396,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d4",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b liên kết logic: ngành sản xuất máy cái quyết định sự phát triển các ngành khác, tạo nền tảng thiết bị để hiện đại hóa nông nghiệp nông thôn.",
-    "explain": "Mục 2.b liên kết logic: ngành sản xuất máy cái quyết định sự phát triển các ngành khác, tạo nền tảng thiết bị để hiện đại hóa nông nghiệp nông thôn."
+    "explain": "Ưu tiên sản xuất tư liệu sản xuất (như cơ khí, máy móc, vật tư) tạo nền tảng thiết bị hiện đại để nông nghiệp thực hiện cơ giới hóa, tăng năng suất và xây dựng nền nông nghiệp xanh, sạch."
   },
   {
     "id": 893,
@@ -14726,8 +14412,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Đối chiếu định nghĩa mục 1.a và 2.b: kinh tế cũ dựa trên tài nguyên và lao động phổ thông; kinh tế tri thức lấy công nghệ và đổi mới sáng tạo làm động lực.",
-    "explain": "Đối chiếu định nghĩa mục 1.a và 2.b: kinh tế cũ dựa trên tài nguyên và lao động phổ thông; kinh tế tri thức lấy công nghệ và đổi mới sáng tạo làm động lực."
+    "explain": "Điểm khác biệt cốt lõi về động lực tăng trưởng là kinh tế truyền thống dựa nhiều vào vốn, tài nguyên và lao động phổ thông, còn kinh tế tri thức dựa chủ yếu vào công nghệ và đổi mới sáng tạo."
   },
   {
     "id": 894,
@@ -14743,8 +14428,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Tình huống vận dụng tổng hợp mục 2.b: hiện đại hóa nông nghiệp bằng cách ứng dụng công nghệ thông tin và cảm biến của cách mạng 4.0.",
-    "explain": "Tình huống vận dụng tổng hợp mục 2.b: hiện đại hóa nông nghiệp bằng cách ứng dụng công nghệ thông tin và cảm biến của cách mạng 4.0."
+    "explain": "Lắp cảm biến IoT theo dõi độ ẩm đất và dùng máy bay không người lái phun thuốc cho cây ăn quả là minh họa rõ nét cho hiện đại hóa nông nghiệp gắn với công nghệ cao của Cách mạng 4.0."
   },
   {
     "id": 895,
@@ -14760,8 +14444,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Ứng dụng quan điểm thực tiễn mục 2.b: phải có sự lựa chọn phù hợp khả năng, trình độ trong từng giai đoạn, kết hợp phát triển tuần tự với đi tắt đón đầu.",
-    "explain": "Ứng dụng quan điểm thực tiễn mục 2.b: phải có sự lựa chọn phù hợp khả năng, trình độ trong từng giai đoạn, kết hợp phát triển tuần tự với đi tắt đón đầu."
+    "explain": "Do robot tự động quá đắt trong khi lao động tại chỗ dồi dào, doanh nghiệp may mặc cần chọn công nghệ phù hợp từng giai đoạn, kết hợp tuần tự với đi tắt đón đầu, không chủ quan nóng vội."
   },
   {
     "id": 896,
@@ -14777,8 +14460,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Phân tích tư duy chiến lược mục 2.b: kết hợp phát triển tuần tự với đi tắt đón đầu, tranh thủ ứng dụng công nghệ hiện đại để rút ngắn khoảng cách.",
-    "explain": "Phân tích tư duy chiến lược mục 2.b: kết hợp phát triển tuần tự với đi tắt đón đầu, tranh thủ ứng dụng công nghệ hiện đại để rút ngắn khoảng cách."
+    "explain": "Các doanh nghiệp viễn thông sớm thử nghiệm 5G và xây trung tâm dữ liệu lớn trước khi phổ cập máy tính cá nhân thể hiện cách kết hợp tuần tự với đi tắt đón đầu để nhanh chóng rút ngắn khoảng cách."
   },
   {
     "id": 897,
@@ -14794,8 +14476,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b chỉ rõ nhược điểm của con đường thứ nhất: thường diễn ra trong thời gian dài và tổn thất nhiều trong quá trình thử nghiệm.",
-    "explain": "Mục 1.b chỉ rõ nhược điểm của con đường thứ nhất: thường diễn ra trong thời gian dài và tổn thất nhiều trong quá trình thử nghiệm."
+    "explain": "Con đường tự đầu tư nghiên cứu, chế tạo công nghệ từ thấp đến cao giúp chủ động kỹ thuật nhưng có nhược điểm lớn là tốn nhiều thời gian và dễ chịu tổn thất, lãng phí trong quá trình thử nghiệm."
   },
   {
     "id": 898,
@@ -14811,8 +14492,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b khẳng định đặc điểm kinh tế tri thức: phát triển con người trở thành nhiệm vụ trung tâm của xã hội; cnh, hđh ở việt nam phải do con người quyết định.",
-    "explain": "Mục 2.b khẳng định đặc điểm kinh tế tri thức: phát triển con người trở thành nhiệm vụ trung tâm của xã hội; cnh, hđh ở việt nam phải do con người quyết định."
+    "explain": "Trong nền kinh tế tri thức và công nghiệp hóa, hiện đại hóa ở Việt Nam, con người và nguồn nhân lực được tri thức hóa, phát triển toàn diện vừa là động lực quyết định vừa là mục tiêu trung tâm."
   },
   {
     "id": 899,
@@ -14828,8 +14508,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a định nghĩa: \"hội nhập kinh tế quốc tế của một quốc gia là quá trình quốc gia đó thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung.\"",
-    "explain": "Mục 1.a định nghĩa: \"hội nhập kinh tế quốc tế của một quốc gia là quá trình quốc gia đó thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung.\""
+    "explain": "Hội nhập kinh tế quốc tế của một quốc gia là quá trình gắn kết nền kinh tế nước mình với nền kinh tế thế giới dựa trên nguyên tắc chia sẻ lợi ích và tuân thủ các chuẩn mực quốc tế chung."
   },
   {
     "id": 900,
@@ -14845,8 +14524,7 @@ window.QUESTIONS = [
     "correctIndex": 3,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a nêu rõ: \"toàn cầu hoá kinh tế là xu thế nổi trội nhất, vừa là trung tâm vừa là cơ sở và cũng là động lực thúc đẩy toàn cầu hoá các lĩnh vực khác.\"",
-    "explain": "Mục 1.a nêu rõ: \"toàn cầu hoá kinh tế là xu thế nổi trội nhất, vừa là trung tâm vừa là cơ sở và cũng là động lực thúc đẩy toàn cầu hoá các lĩnh vực khác.\""
+    "explain": "Trong các lĩnh vực của toàn cầu hóa, toàn cầu hóa kinh tế là xu thế nổi trội nhất, giữ vai trò trung tâm, đồng thời là cơ sở và động lực thúc đẩy quá trình toàn cầu hóa ở các lĩnh vực khác."
   },
   {
     "id": 901,
@@ -14862,8 +14540,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b phân loại mức độ từ thấp đến cao gồm: thỏa thuận thương mại ưu đãi (pta), khu vực mậu dịch tự do (fta), liên minh thuế quan (cu), thị trường chung, liên minh kinh tế - tiền tệ.",
-    "explain": "Mục 1.b phân loại mức độ từ thấp đến cao gồm: thỏa thuận thương mại ưu đãi (pta), khu vực mậu dịch tự do (fta), liên minh thuế quan (cu), thị trường chung, liên minh kinh tế - tiền tệ."
+    "explain": "Hội nhập kinh tế quốc tế đi từ thấp đến cao: Thỏa thuận thương mại ưu đãi (PTA), Khu vực mậu dịch tự do (FTA), Liên minh thuế quan (CU), Thị trường chung và Liên minh kinh tế – tiền tệ."
   },
   {
     "id": 902,
@@ -14879,8 +14556,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b xác định các hình thức kinh tế đối ngoại gồm: ngoại thương, đầu tư quốc tế, hợp tác quốc tế, dịch vụ thu ngoại tệ. Quản lý hành chính nội bộ không thuộc phạm vi này.",
-    "explain": "Mục 1.b xác định các hình thức kinh tế đối ngoại gồm: ngoại thương, đầu tư quốc tế, hợp tác quốc tế, dịch vụ thu ngoại tệ. Quản lý hành chính nội bộ không thuộc phạm vi này."
+    "explain": "Các hình thức kinh tế đối ngoại gồm ngoại thương, đầu tư quốc tế, hợp tác quốc tế và dịch vụ thu ngoại tệ; hoạt động quản lý hành chính nội bộ của cơ quan tư pháp không thuộc phạm vi này."
   },
   {
     "id": 903,
@@ -14896,8 +14572,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a nêu: \"nhờ đẩy mạnh hợp tác giáo dục - đào tạo và nghiên cứu khoa học với các nước mà nâng cao khả năng hấp thu khoa học - công nghệ hiện đại...\"",
-    "explain": "Mục 2.a nêu: \"nhờ đẩy mạnh hợp tác giáo dục - đào tạo và nghiên cứu khoa học với các nước mà nâng cao khả năng hấp thu khoa học - công nghệ hiện đại...\""
+    "explain": "Đẩy mạnh hợp tác giáo dục – đào tạo và nghiên cứu khoa học với các nước là con đường trực tiếp giúp hội nhập kinh tế quốc tế nâng cao trình độ nhân lực và năng lực tiếp thu công nghệ hiện đại."
   },
   {
     "id": 904,
@@ -14930,8 +14605,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e định nghĩa: \"nền kinh tế độc lập, tự chủ là nền kinh tế không bị lệ thuộc... Về đường lối, chính sách phát triển, không bị bất cứ ai dùng những điều kiện kinh tế... để áp đặt, khống chế, làm tổn hại chủ quyền quốc gia...\"",
-    "explain": "Mục 3.e định nghĩa: \"nền kinh tế độc lập, tự chủ là nền kinh tế không bị lệ thuộc... Về đường lối, chính sách phát triển, không bị bất cứ ai dùng những điều kiện kinh tế... để áp đặt, khống chế, làm tổn hại chủ quyền quốc gia...\""
+    "explain": "Nền kinh tế độc lập, tự chủ không bị lệ thuộc vào bên ngoài về đường lối, chính sách phát triển và không để thế lực nào dùng điều kiện kinh tế, tài chính áp đặt làm tổn hại chủ quyền quốc gia."
   },
   {
     "id": 906,
@@ -14947,8 +14621,7 @@ window.QUESTIONS = [
     "correctIndex": 2,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e trích dẫn văn kiện: \"chiến lược phát triển kinh tế - xã hội 2021 - 2030 cũng nêu rõ: 'xây dựng nền kinh tế tự chủ phải trên cơ sở làm chủ công nghệ và chủ động, tích cực hội nhập...' \"",
-    "explain": "Mục 3.e trích dẫn văn kiện: \"chiến lược phát triển kinh tế - xã hội 2021 - 2030 cũng nêu rõ: 'xây dựng nền kinh tế tự chủ phải trên cơ sở làm chủ công nghệ và chủ động, tích cực hội nhập...' \""
+    "explain": "Quan điểm xây dựng kinh tế tự chủ trên cơ sở làm chủ công nghệ, chủ động hội nhập, đa dạng hóa thị trường và tăng khả năng thích ứng nằm trong Chiến lược phát triển kinh tế – xã hội 2021 – 2030."
   },
   {
     "id": 907,
@@ -14998,8 +14671,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a giải thích: \"toàn cầu hóa kinh tế đã lôi cuốn tất cả các nước vào hệ thống phân công lao động quốc tế... Các yếu tố sản xuất được lưu thông trên phạm vi toàn cầu.\"",
-    "explain": "Mục 1.a giải thích: \"toàn cầu hóa kinh tế đã lôi cuốn tất cả các nước vào hệ thống phân công lao động quốc tế... Các yếu tố sản xuất được lưu thông trên phạm vi toàn cầu.\""
+    "explain": "Toàn cầu hóa đưa mọi nước vào phân công lao động quốc tế với các yếu tố sản xuất lưu thông toàn cầu; nên nếu không hội nhập, không nước nào tự bảo đảm đủ điều kiện cho sản xuất trong nước."
   },
   {
     "id": 910,
@@ -15015,8 +14687,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a nêu rõ đối với các nước đang và kém phát triển thì hội nhập \"là cơ hội để tiếp cận và sử dụng được các nguồn lực bên ngoài như tài chính, khoa học - công nghệ, kinh nghiệm của các nước cho phát triển.\"",
-    "explain": "Mục 1.a nêu rõ đối với các nước đang và kém phát triển thì hội nhập \"là cơ hội để tiếp cận và sử dụng được các nguồn lực bên ngoài như tài chính, khoa học - công nghệ, kinh nghiệm của các nước cho phát triển.\""
+    "explain": "Với các nước đang và kém phát triển, hội nhập kinh tế quốc tế là phương thức phát triển phổ biến vì giúp họ tiếp cận và tận dụng các nguồn lực bên ngoài như vốn, công nghệ và kinh nghiệm quản lý."
   },
   {
     "id": 911,
@@ -15032,8 +14703,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a cảnh báo: \"chủ nghĩa tư bản hiện đại... Đang ráo riết thực hiện ý đồ chiến lược biến quá trình toàn cầu hoá thành quá trình tự do hoá kinh tế và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa.\"",
-    "explain": "Mục 1.a cảnh báo: \"chủ nghĩa tư bản hiện đại... Đang ráo riết thực hiện ý đồ chiến lược biến quá trình toàn cầu hoá thành quá trình tự do hoá kinh tế và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa.\""
+    "explain": "Khi thúc đẩy toàn cầu hóa kinh tế, chủ nghĩa tư bản hiện đại theo đuổi ý đồ chiến lược biến nó thành quá trình tự do hóa kinh tế và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa."
   },
   {
     "id": 912,
@@ -15049,8 +14719,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.a chỉ ra thách thức: \"đó là gia tăng sự phụ thuộc do nợ nước ngoài, tình trạng bất bình đẳng trong trao đổi mậu dịch - thương mại giữa các nước đang phát triển và phát triển.\"",
-    "explain": "Mục 1.a chỉ ra thách thức: \"đó là gia tăng sự phụ thuộc do nợ nước ngoài, tình trạng bất bình đẳng trong trao đổi mậu dịch - thương mại giữa các nước đang phát triển và phát triển.\""
+    "explain": "Trong toàn cầu hóa do chủ nghĩa tư bản hiện đại chi phối, rủi ro thương mại lớn nhất với các nước đang phát triển là gia tăng phụ thuộc do nợ nước ngoài và bất bình đẳng trong trao đổi."
   },
   {
     "id": 913,
@@ -15066,8 +14735,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b viết: \"đối với việt nam, hội nhập không phải bằng mọi giá. Quá trình hội nhập phải được cân nhắc với lộ trình và cách thức tối ưu. Quá trình này đòi hỏi phải có sự chuẩn bị các điều kiện trong nội bộ...\"",
-    "explain": "Mục 1.b viết: \"đối với việt nam, hội nhập không phải bằng mọi giá. Quá trình hội nhập phải được cân nhắc với lộ trình và cách thức tối ưu. Quá trình này đòi hỏi phải có sự chuẩn bị các điều kiện trong nội bộ...\""
+    "explain": "Việt Nam chủ trương hội nhập không phải \"bằng mọi giá\" mà phải tính toán lộ trình, cách thức tối ưu và chuẩn bị đầy đủ điều kiện bên trong để tối đa hóa lợi ích, hạn chế rủi ro cho nền kinh tế."
   },
   {
     "id": 914,
@@ -15083,8 +14751,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 1.b xác định các điều kiện chủ yếu trong nội bộ bao gồm: \"sẵn sàng về tư duy, sự tham gia của toàn xã hội, sự hoàn thiện và hiệu lực của thể chế, nguồn nhân lực... Nền kinh tế có năng lực sản xuất thực...\"",
-    "explain": "Mục 1.b xác định các điều kiện chủ yếu trong nội bộ bao gồm: \"sẵn sàng về tư duy, sự tham gia của toàn xã hội, sự hoàn thiện và hiệu lực của thể chế, nguồn nhân lực... Nền kinh tế có năng lực sản xuất thực...\""
+    "explain": "Điều kiện bên trong quyết định hội nhập thành công gồm: sẵn sàng về tư duy, sự tham gia của toàn xã hội, thể chế hiệu lực, nguồn nhân lực tốt và nền kinh tế có năng lực sản xuất thực."
   },
   {
     "id": 915,
@@ -15100,8 +14767,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a nêu bản chất: \"hội nhập kinh tế quốc tế thực chất là mở rộng thị trường để thúc đẩy thương mại phát triển... Tận dụng các lợi thế kinh tế của nước ta trong phân công lao động quốc tế...\"",
-    "explain": "Mục 2.a nêu bản chất: \"hội nhập kinh tế quốc tế thực chất là mở rộng thị trường để thúc đẩy thương mại phát triển... Tận dụng các lợi thế kinh tế của nước ta trong phân công lao động quốc tế...\""
+    "explain": "Thực chất của hội nhập kinh tế quốc tế là mở rộng thị trường thúc đẩy thương mại, giúp nước ta tận dụng lợi thế trong phân công lao động quốc tế để tăng trưởng nhanh và bền vững."
   },
   {
     "id": 916,
@@ -15117,8 +14783,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a ghi nhận tác động: \"thúc đẩy chuyển dịch cơ cấu kinh tế theo hướng hợp lý, hiện đại và hiệu quả hơn, qua đó hình thành các lĩnh vực kinh tế mũi nhọn để nâng cao hiệu quả và năng lực cạnh tranh...\"",
-    "explain": "Mục 2.a ghi nhận tác động: \"thúc đẩy chuyển dịch cơ cấu kinh tế theo hướng hợp lý, hiện đại và hiệu quả hơn, qua đó hình thành các lĩnh vực kinh tế mũi nhọn để nâng cao hiệu quả và năng lực cạnh tranh...\""
+    "explain": "Hội nhập kinh tế quốc tế tạo sức ép và động lực chuyển dịch cơ cấu kinh tế trong nước theo hướng hợp lý, hiện đại và hiệu quả hơn, hình thành các ngành mũi nhọn để nâng cao sức cạnh tranh."
   },
   {
     "id": 917,
@@ -15134,8 +14799,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a nêu rõ lợi ích tiêu dùng: \"người dân được thụ hưởng các sản phẩm hàng hóa... Đa dạng... Giá cạnh tranh; được tiếp cận và giao lưu... Có cơ hội tìm kiếm việc làm cả ở trong nước lẫn ngoài nước.\"",
-    "explain": "Mục 2.a nêu rõ lợi ích tiêu dùng: \"người dân được thụ hưởng các sản phẩm hàng hóa... Đa dạng... Giá cạnh tranh; được tiếp cận và giao lưu... Có cơ hội tìm kiếm việc làm cả ở trong nước lẫn ngoài nước.\""
+    "explain": "Về mặt tiêu dùng và việc làm, hội nhập giúp người dân Việt Nam tiếp cận sản phẩm đa dạng, chất lượng với giá cạnh tranh hơn, đồng thời mở ra cơ hội việc làm cả trong nước và nước ngoài."
   },
   {
     "id": 918,
@@ -15151,8 +14815,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a chỉ ra: \"hội nhập kinh tế quốc tế tạo điều kiện để các nhà hoạch định chính sách nắm bắt tốt hơn tình hình và xu thế phát triển của thế giới, từ đó xây dựng và điều chỉnh chiến lược phát triển hợp lý...\"",
-    "explain": "Mục 2.a chỉ ra: \"hội nhập kinh tế quốc tế tạo điều kiện để các nhà hoạch định chính sách nắm bắt tốt hơn tình hình và xu thế phát triển của thế giới, từ đó xây dựng và điều chỉnh chiến lược phát triển hợp lý...\""
+    "explain": "Hội nhập kinh tế quốc tế giúp các nhà hoạch định chính sách Việt Nam nắm bắt kịp thời tình hình và xu thế thế giới, qua đó xây dựng và điều chỉnh chiến lược phát triển hợp lý hơn."
   },
   {
     "id": 919,
@@ -15168,8 +14831,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a nêu: \"hội nhập kinh tế quốc tế là tiền đề cho hội nhập về văn hóa, tạo điều kiện để tiếp thu những giá trị tinh hoa của thế giới... Để làm giàu thêm văn hóa dân tộc...\"",
-    "explain": "Mục 2.a nêu: \"hội nhập kinh tế quốc tế là tiền đề cho hội nhập về văn hóa, tạo điều kiện để tiếp thu những giá trị tinh hoa của thế giới... Để làm giàu thêm văn hóa dân tộc...\""
+    "explain": "Hội nhập kinh tế quốc tế là tiền đề thúc đẩy hội nhập văn hóa, giúp Việt Nam tiếp thu có chọn lọc những giá trị tinh hoa và thành tựu văn minh nhân loại để làm giàu thêm bản sắc văn hóa dân tộc."
   },
   {
     "id": 920,
@@ -15185,8 +14847,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d5",
     "chapter": "chuong6",
-    "explanation": "Mục 2.a khẳng định hội nhập mở ra khả năng phối hợp nguồn lực giải quyết các vấn đề chung: \"môi trường, biến đổi khí hậu, phòng, chống tội phạm và buôn lậu quốc tế.\"",
-    "explain": "Mục 2.a khẳng định hội nhập mở ra khả năng phối hợp nguồn lực giải quyết các vấn đề chung: \"môi trường, biến đổi khí hậu, phòng, chống tội phạm và buôn lậu quốc tế.\""
+    "explain": "Về an ninh – quốc phòng, hội nhập kinh tế quốc tế mở ra cơ chế phối hợp nguồn lực với các nước để giải quyết vấn đề chung như môi trường, biến đổi khí hậu, tội phạm và buôn lậu quốc tế."
   },
   {
     "id": 921,
@@ -15202,8 +14863,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b nêu tác động tiêu cực: \"hội nhập kinh tế quốc tế có thể dẫn đến phân phối không công bằng về lợi ích và rủi ro... Do vậy có nguy cơ làm tăng khoảng cách giàu - nghèo và bất bình đẳng xã hội.\"",
-    "explain": "Mục 2.b nêu tác động tiêu cực: \"hội nhập kinh tế quốc tế có thể dẫn đến phân phối không công bằng về lợi ích và rủi ro... Do vậy có nguy cơ làm tăng khoảng cách giàu - nghèo và bất bình đẳng xã hội.\""
+    "explain": "Một thách thức xã hội lớn khi hội nhập là sự phân phối lợi ích và rủi ro không công bằng giữa các nhóm dân cư, làm tăng nguy cơ nới rộng khoảng cách giàu – nghèo và bất bình đẳng xã hội."
   },
   {
     "id": 922,
@@ -15219,8 +14879,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 2.b giải thích nguy cơ do: \"thiên hướng tập trung vào các ngành sử dụng nhiều tài nguyên, nhiều sức lao động, nhưng có giá trị gia tăng thấp. Có vị trí bất lợi và thua thiệt trong chuỗi giá trị toàn cầu.\"",
-    "explain": "Mục 2.b giải thích nguy cơ do: \"thiên hướng tập trung vào các ngành sử dụng nhiều tài nguyên, nhiều sức lao động, nhưng có giá trị gia tăng thấp. Có vị trí bất lợi và thua thiệt trong chuỗi giá trị toàn cầu.\""
+    "explain": "Các nước đang phát triển dễ thành \"bãi thải công nghiệp\" và công nghệ thấp vì thường rơi vào các ngành tốn nhiều tài nguyên, lao động nhưng giá trị gia tăng thấp và bất lợi trong chuỗi giá trị."
   },
   {
     "id": 923,
@@ -15236,8 +14895,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.a quán triệt nhận thức: \"trước hết cần phải thấy rằng hội nhập kinh tế là một thực tiễn khách quan, là xu thế khách quan của thời đại, không một quốc gia nào có thể né tránh hoặc quay lưng...\"",
-    "explain": "Mục 3.a quán triệt nhận thức: \"trước hết cần phải thấy rằng hội nhập kinh tế là một thực tiễn khách quan, là xu thế khách quan của thời đại, không một quốc gia nào có thể né tránh hoặc quay lưng...\""
+    "explain": "Nhận thức đúng đắn nhất hiện nay là xem hội nhập kinh tế quốc tế như một thực tiễn và xu thế khách quan của thời đại mà không quốc gia nào có thể né tránh hay đứng ngoài nếu muốn phát triển."
   },
   {
     "id": 924,
@@ -15253,8 +14911,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.a xác định chủ thể: \"trong đó doanh nghiệp và đội ngũ doanh nhân sẽ là lực lượng nòng cốt... Doanh nhân, doanh nghiệp, đội ngũ trí thức, đó là những lực lượng đi đầu trong tiến trình này...\"",
-    "explain": "Mục 3.a xác định chủ thể: \"trong đó doanh nghiệp và đội ngũ doanh nhân sẽ là lực lượng nòng cốt... Doanh nhân, doanh nghiệp, đội ngũ trí thức, đó là những lực lượng đi đầu trong tiến trình này...\""
+    "explain": "Hội nhập quốc tế là sự nghiệp của toàn dân, trong đó doanh nghiệp, đội ngũ doanh nhân và đội ngũ trí thức được xác định là lực lượng nòng cốt, đi đầu trực tiếp hiện thực hóa các cam kết hội nhập."
   },
   {
     "id": 925,
@@ -15270,8 +14927,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.b chỉ rõ hạn chế bên trong: \"hầu hết các doanh nghiệp việt nam còn nhận thức khá mơ hồ, thiếu sự quan tâm, thiếu thông tin về hội nhập kinh tế quốc tế. Chưa nắm bắt được các luật chơi...\"",
-    "explain": "Mục 3.b chỉ rõ hạn chế bên trong: \"hầu hết các doanh nghiệp việt nam còn nhận thức khá mơ hồ, thiếu sự quan tâm, thiếu thông tin về hội nhập kinh tế quốc tế. Chưa nắm bắt được các luật chơi...\""
+    "explain": "Hạn chế lớn nhất từ bên trong của nhiều doanh nghiệp Việt Nam là nhận thức về hội nhập còn mơ hồ, thiếu thông tin và chưa nắm vững các luật chơi, tiêu chuẩn trên thị trường quốc tế."
   },
   {
     "id": 926,
@@ -15287,8 +14943,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.c nêu ý nghĩa: \"góp phần nâng cao uy tín, vai trò của việt nam... Tạo được sự tin cậy, tôn trọng của cộng đồng quốc tế, đồng thời giúp chúng ta nâng tầm hội nhập quốc tế trên các tầng nấc...\"",
-    "explain": "Mục 3.c nêu ý nghĩa: \"góp phần nâng cao uy tín, vai trò của việt nam... Tạo được sự tin cậy, tôn trọng của cộng đồng quốc tế, đồng thời giúp chúng ta nâng tầm hội nhập quốc tế trên các tầng nấc...\""
+    "explain": "Tích cực tham gia các liên kết kinh tế quốc tế và giữ nghiêm cam kết giúp nâng cao uy tín, vai trò của Việt Nam, tạo niềm tin với thế giới và đưa hội nhập lên cấp độ cao hơn."
   },
   {
     "id": 927,
@@ -15304,8 +14959,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.d định hướng: \"để nâng cao hiệu quả hội nhập kinh tế quốc tế, cần hoàn thiện cơ chế thị trường trên cơ sở đổi mới mạnh mẽ về sở hữu, coi trọng khu vực tư nhân và doanh nghiệp nhà nước... Cạnh tranh bình đẳng...\"",
-    "explain": "Mục 3.d định hướng: \"để nâng cao hiệu quả hội nhập kinh tế quốc tế, cần hoàn thiện cơ chế thị trường trên cơ sở đổi mới mạnh mẽ về sở hữu, coi trọng khu vực tư nhân và doanh nghiệp nhà nước... Cạnh tranh bình đẳng...\""
+    "explain": "Để nâng cao hiệu quả hội nhập, Việt Nam cần hoàn thiện cơ chế thị trường bằng cách đổi mới mạnh về sở hữu, coi trọng cả kinh tế tư nhân và doanh nghiệp nhà nước trong cạnh tranh bình đẳng."
   },
   {
     "id": 928,
@@ -15321,8 +14975,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.đ chỉ ra 6 kỹ năng doanh nghiệp phải học: tìm kiếm cơ hội; kết nối cùng chấp nhận cạnh tranh; huy động vốn; quản trị sự bất định; đồng hành với chính phủ; đối thoại pháp lý.",
-    "explain": "Mục 3.đ chỉ ra 6 kỹ năng doanh nghiệp phải học: tìm kiếm cơ hội; kết nối cùng chấp nhận cạnh tranh; huy động vốn; quản trị sự bất định; đồng hành với chính phủ; đối thoại pháp lý."
+    "explain": "Để trụ vững khi hội nhập, doanh nghiệp cần rèn sáu kỹ năng: tìm cơ hội, kết nối cùng cạnh tranh, huy động vốn, quản trị sự bất định, đồng hành cùng Chính phủ và đối thoại pháp lý."
   },
   {
     "id": 929,
@@ -15338,8 +14991,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.b phân tích hạn chế vĩ mô: \"những vấn đề mang tính vĩ mô như khung khổ pháp lý, năng lực thể chế... Như là nút thắt của nền kinh tế, cản trở cạnh tranh ở nhiều cấp độ.\" mục 3.d bổ sung việc này cản trở tham gia tầng nấc cao.",
-    "explain": "Mục 3.b phân tích hạn chế vĩ mô: \"những vấn đề mang tính vĩ mô như khung khổ pháp lý, năng lực thể chế... Như là nút thắt của nền kinh tế, cản trở cạnh tranh ở nhiều cấp độ.\" mục 3.d bổ sung việc này cản trở tham gia tầng nấc cao."
+    "explain": "Khung pháp lý mâu thuẫn, thiếu minh bạch và không tương thích chuẩn mực WTO sẽ trở thành nút thắt cản trở đầu tư, cạnh tranh và khiến quốc gia khó tham gia khâu giá trị cao của chuỗi cung ứng."
   },
   {
     "id": 930,
@@ -15355,8 +15007,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Tình huống thể hiện tác động tiêu cực tại mục 2.b: \"hội nhập kinh tế quốc tế làm gia tăng sự cạnh tranh gay gắt khiến nhiều doanh nghiệp và ngành kinh tế của nước ta gặp khó khăn trong phát triển...\"",
-    "explain": "Tình huống thể hiện tác động tiêu cực tại mục 2.b: \"hội nhập kinh tế quốc tế làm gia tăng sự cạnh tranh gay gắt khiến nhiều doanh nghiệp và ngành kinh tế của nước ta gặp khó khăn trong phát triển...\""
+    "explain": "Doanh nghiệp gỗ giảm đơn hàng vì không kịp đổi mới công nghệ theo chuẩn bền vững của EU minh họa tác động tiêu cực của hội nhập: cạnh tranh gay gắt khiến nhiều doanh nghiệp trong nước gặp khó."
   },
   {
     "id": 931,
@@ -15372,8 +15023,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Tình huống phản ánh nguy cơ tại mục 2.b: các nước đang phát triển dễ có thiên hướng tập trung ngành giá trị gia tăng thấp, \"dễ trở thành bãi thải công nghiệp và công nghệ thấp... Và hủy hoại môi trường ở mức độ cao.\"",
-    "explain": "Tình huống phản ánh nguy cơ tại mục 2.b: các nước đang phát triển dễ có thiên hướng tập trung ngành giá trị gia tăng thấp, \"dễ trở thành bãi thải công nghiệp và công nghệ thấp... Và hủy hoại môi trường ở mức độ cao.\""
+    "explain": "Địa phương chỉ thu hút dự án FDI công nghệ lạc hậu gây ô nhiễm để tăng GDP ngắn hạn đã rơi vào nguy cơ chuyển dịch cơ cấu bất lợi, thành \"bãi thải công nghiệp\" và hủy hoại môi trường."
   },
   {
     "id": 932,
@@ -15389,8 +15039,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.b nhấn mạnh tầm quan trọng của lộ trình: \"đây là việc làm cần thiết... Nhằm tránh những cú sốc không cần thiết, gây tổn hại cho nền kinh tế và các doanh nghiệp.\"",
-    "explain": "Mục 3.b nhấn mạnh tầm quan trọng của lộ trình: \"đây là việc làm cần thiết... Nhằm tránh những cú sốc không cần thiết, gây tổn hại cho nền kinh tế và các doanh nghiệp.\""
+    "explain": "Mở cửa ồ ạt mọi ngành mà không có lộ trình hợp lý sẽ khiến doanh nghiệp trong nước chưa kịp thích ứng bị đánh bật, gây ra những cú sốc và tổn hại nghiêm trọng cho nền kinh tế."
   },
   {
     "id": 933,
@@ -15406,8 +15055,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.đ xác định giải pháp của nhà nước: \"hỗ trợ các doanh nghiệp... Triển khai các dự án xây dựng nguồn nhân lực... Hoàn thiện hạ tầng cơ sở sản xuất... Giúp giảm chi phí sản xuất và tăng năng suất lao động.\"",
-    "explain": "Mục 3.đ xác định giải pháp của nhà nước: \"hỗ trợ các doanh nghiệp... Triển khai các dự án xây dựng nguồn nhân lực... Hoàn thiện hạ tầng cơ sở sản xuất... Giúp giảm chi phí sản xuất và tăng năng suất lao động.\""
+    "explain": "Khi cắt giảm thuế theo WTO và FTA tạo áp lực lên ngành chăn nuôi, Nhà nước cần hỗ trợ doanh nghiệp qua đào tạo nhân lực chất lượng cao và hoàn thiện hạ tầng để giảm chi phí, tăng năng suất."
   },
   {
     "id": 934,
@@ -15423,8 +15071,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e nêu rõ nội hàm tự chủ: \"không bị bất cứ ai dùng những điều kiện kinh tế, tài chính, thương mại, viện trợ... để áp đặt, khống chế, làm tổn hại chủ quyền quốc gia và lợi ích cơ bản của dân tộc.\"",
-    "explain": "Mục 3.e nêu rõ nội hàm tự chủ: \"không bị bất cứ ai dùng những điều kiện kinh tế, tài chính, thương mại, viện trợ... để áp đặt, khống chế, làm tổn hại chủ quyền quốc gia và lợi ích cơ bản của dân tộc.\""
+    "explain": "Giữ vững nền kinh tế độc lập, tự chủ là không bị lệ thuộc đường lối và kiên quyết không để nước lớn dùng viện trợ hay ưu đãi thương mại áp đặt, khống chế làm tổn hại chủ quyền quốc gia."
   },
   {
     "id": 935,
@@ -15440,8 +15087,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e phần giải pháp công nghiệp hóa nêu: \"mở rộng và tìm kiếm thị trường mới, đa dạng hóa thị trường, nguồn vốn đầu tư và đối tác, tránh phụ thuộc vào một thị trường, một đối tác...\"",
-    "explain": "Mục 3.e phần giải pháp công nghiệp hóa nêu: \"mở rộng và tìm kiếm thị trường mới, đa dạng hóa thị trường, nguồn vốn đầu tư và đối tác, tránh phụ thuộc vào một thị trường, một đối tác...\""
+    "explain": "Mở rộng xuất khẩu nông sản sang Trung Đông, châu Phi, Nam Mỹ bên cạnh thị trường truyền thống là biện pháp đa dạng hóa thị trường, đối tác và nguồn vốn, tránh phụ thuộc vào một đầu ra duy nhất."
   },
   {
     "id": 936,
@@ -15457,8 +15103,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Phần cuối tài liệu cảnh báo thách thức đối với tự chủ: \"hội nhập quốc tế còn có thể làm cho lợi ích nhóm nổi trội hơn, từ đó làm cho quá trình quyết sách thêm phức tạp, nhất là trong trường hợp lợi ích nhóm liên kết với nước ngoài.\"",
-    "explain": "Phần cuối tài liệu cảnh báo thách thức đối với tự chủ: \"hội nhập quốc tế còn có thể làm cho lợi ích nhóm nổi trội hơn, từ đó làm cho quá trình quyết sách thêm phức tạp, nhất là trong trường hợp lợi ích nhóm liên kết với nước ngoài.\""
+    "explain": "Nhóm lợi ích câu kết với tập đoàn nước ngoài để vận động chính sách trục lợi tài nguyên cho thấy hội nhập có thể làm nổi trội lợi ích nhóm và gây phức tạp cho quá trình quyết sách."
   },
   {
     "id": 937,
@@ -15474,8 +15119,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Phần cuối tài liệu phân tích: \"hội nhập quá nhanh, quá rộng trong khi năng lực tự chủ còn yếu thì không thể có hiệu quả... Quá trình hội nhập sẽ chuyển hóa thành 'hòa tan'...\"",
-    "explain": "Phần cuối tài liệu phân tích: \"hội nhập quá nhanh, quá rộng trong khi năng lực tự chủ còn yếu thì không thể có hiệu quả... Quá trình hội nhập sẽ chuyển hóa thành 'hòa tan'...\""
+    "explain": "Nếu năng lực tự chủ còn yếu mà mở cửa quá nhanh, quá rộng thì hội nhập sẽ thiếu hiệu quả, dễ bị lệ thuộc hoặc \"hòa tan\", khiến cả mục tiêu phát triển lẫn an ninh đều không đạt được."
   },
   {
     "id": 938,
@@ -15491,8 +15135,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Phần cuối tài liệu phê phán tư duy cứng nhắc: \"để hội nhập có hiệu quả, không thể tuyệt đối hóa độc lập, tự chủ và quan niệm về độc lập, tự chủ là bất biến. Tuyệt đối hóa... Sẽ ngăn cản hội nhập, bỏ lỡ thời cơ...\"",
-    "explain": "Phần cuối tài liệu phê phán tư duy cứng nhắc: \"để hội nhập có hiệu quả, không thể tuyệt đối hóa độc lập, tự chủ và quan niệm về độc lập, tự chủ là bất biến. Tuyệt đối hóa... Sẽ ngăn cản hội nhập, bỏ lỡ thời cơ...\""
+    "explain": "Đòi đóng cửa, hạn chế ký FTA như CPTPP là sai lầm vì độc lập, tự chủ không phải bất biến hay tuyệt đối hóa; tư duy khép kín sẽ cản trở hội nhập và làm đất nước bỏ lỡ thời cơ phát triển."
   },
   {
     "id": 939,
@@ -15508,8 +15151,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Tổng hợp từ mục 1.a và mục 3.a, bối cảnh toàn cầu hóa đòi hỏi các nước đang phát triển phải nhận thức tính tất yếu khách quan để vừa tận dụng ngoại lực vừa chủ động ứng phó thách thức.",
-    "explain": "Tổng hợp từ mục 1.a và mục 3.a, bối cảnh toàn cầu hóa đòi hỏi các nước đang phát triển phải nhận thức tính tất yếu khách quan để vừa tận dụng ngoại lực vừa chủ động ứng phó thách thức."
+    "explain": "Toàn cầu hóa kinh tế tạo ra sự phụ thuộc lẫn nhau, vừa là thời cơ tiếp cận nguồn lực bên ngoài vừa là thách thức buộc các nước đang phát triển chủ động hội nhập để không bị gạt ra lề."
   },
   {
     "id": 940,
@@ -15525,8 +15167,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Dựa trên toàn bộ mục 2 (tác động đa chiều) và mục 3.a, hội nhập là một quá trình đa bình diện và đầy nghịch lý, tác động tích cực là cơ bản nhưng phải khắc chế mặt trái cạnh tranh, biến động.",
-    "explain": "Dựa trên toàn bộ mục 2 (tác động đa chiều) và mục 3.a, hội nhập là một quá trình đa bình diện và đầy nghịch lý, tác động tích cực là cơ bản nhưng phải khắc chế mặt trái cạnh tranh, biến động."
+    "explain": "Hội nhập kinh tế quốc tế có tính hai mặt: vừa tạo động lực mạnh mẽ nâng sức cạnh tranh, vừa tiềm ẩn rủi ro làm kinh tế dễ tổn thương trước biến động bên ngoài nên cần chủ động kiểm soát."
   },
   {
     "id": 941,
@@ -15542,8 +15183,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Kết hợp từ mục 3.a (nhà nước dẫn dắt, toàn dân tham gia, doanh nghiệp là nòng cốt) và mục 3.d, đ (hoàn thiện thể chế của nhà nước, doanh nghiệp tự đổi mới công nghệ và năng lực quản trị).",
-    "explain": "Kết hợp từ mục 3.a (nhà nước dẫn dắt, toàn dân tham gia, doanh nghiệp là nòng cốt) và mục 3.d, đ (hoàn thiện thể chế của nhà nước, doanh nghiệp tự đổi mới công nghệ và năng lực quản trị)."
+    "explain": "Mô hình tối ưu là Nhà nước dẫn dắt, hoàn thiện thể chế, tạo môi trường và hỗ trợ pháp lý; còn doanh nghiệp làm nòng cốt, chủ động nâng sức cạnh tranh và nắm vững luật chơi quốc tế."
   },
   {
     "id": 942,
@@ -15559,8 +15199,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e chỉ ra giải pháp cụ thể: \"huy động mọi nguồn lực để thực hiện thành công ba đột phá chiến lược: cải cách thể chế, phát triển hạ tầng cơ sở, phát triển nguồn nhân lực.\"",
-    "explain": "Mục 3.e chỉ ra giải pháp cụ thể: \"huy động mọi nguồn lực để thực hiện thành công ba đột phá chiến lược: cải cách thể chế, phát triển hạ tầng cơ sở, phát triển nguồn nhân lực.\""
+    "explain": "Để gỡ nút thắt thể chế, pháp lý và nhân lực nhằm nâng hiệu quả hội nhập, cần làm đồng bộ ba đột phá chiến lược: cải cách thể chế, phát triển hạ tầng và đào tạo nguồn nhân lực chất lượng cao."
   },
   {
     "id": 943,
@@ -15576,8 +15215,7 @@ window.QUESTIONS = [
     "correctIndex": 0,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Mục 3.e trích dẫn chiến lược 2021 - 2030: \"xây dựng nền kinh tế tự chủ phải trên cơ sở làm chủ công nghệ và chủ động, tích cực hội nhập, đa dạng hóa thị trường...\", không đồng nghĩa với biệt lập đóng cửa.",
-    "explain": "Mục 3.e trích dẫn chiến lược 2021 - 2030: \"xây dựng nền kinh tế tự chủ phải trên cơ sở làm chủ công nghệ và chủ động, tích cực hội nhập, đa dạng hóa thị trường...\", không đồng nghĩa với biệt lập đóng cửa."
+    "explain": "Đề xuất hạn chế FDI và rời chuỗi cung ứng toàn cầu là sai vì kinh tế tự chủ phải dựa trên làm chủ công nghệ, chủ động hội nhập và đa dạng hóa thị trường, không phải đóng cửa biệt lập."
   },
   {
     "id": 944,
@@ -15593,8 +15231,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Phần cuối tài liệu phân tích mối quan hệ biện chứng: \"có giữ vững độc lập, tự chủ thì mới có thể đẩy mạnh hội nhập quốc tế... Đồng thời, càng hội nhập quốc tế có hiệu quả thì càng có thêm điều kiện... Giữ vững độc lập, tự chủ...\"",
-    "explain": "Phần cuối tài liệu phân tích mối quan hệ biện chứng: \"có giữ vững độc lập, tự chủ thì mới có thể đẩy mạnh hội nhập quốc tế... Đồng thời, càng hội nhập quốc tế có hiệu quả thì càng có thêm điều kiện... Giữ vững độc lập, tự chủ...\""
+    "explain": "Độc lập, tự chủ và hội nhập quốc tế gắn bó biện chứng: giữ vững độc lập, tự chủ là nền tảng để hội nhập hiệu quả; ngược lại, hội nhập thành công tạo thêm nguồn lực để củng cố độc lập, tự chủ."
   },
   {
     "id": 945,
@@ -15610,8 +15247,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Biện pháp tổng hợp từ mục 3.d (hoàn thiện thể chế, đổi mới cơ chế quản lý nhà nước, thực hiện đúng chức năng, tăng tính minh bạch) để phòng ngừa mặt trái và bảo vệ lợi ích quốc gia tối cao.",
-    "explain": "Biện pháp tổng hợp từ mục 3.d (hoàn thiện thể chế, đổi mới cơ chế quản lý nhà nước, thực hiện đúng chức năng, tăng tính minh bạch) để phòng ngừa mặt trái và bảo vệ lợi ích quốc gia tối cao."
+    "explain": "Để ngăn lợi ích nhóm câu kết với bên ngoài chi phối quyết sách, Nhà nước cần hoàn thiện thể chế minh bạch, quản lý đúng chức năng định hướng, giám sát và đặt lợi ích quốc gia lên tối cao."
   },
   {
     "id": 946,
@@ -15644,8 +15280,7 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Đoạn cuối cùng tài liệu đúc kết thành tựu: \"việc quán triệt, xử lý thành công mối quan hệ... Đã góp phần quan trọng giúp đất nước ta đạt được những thành tựu... Độc lập dân tộc được củng cố, năng lực tự chủ quốc gia được tăng cường.\"",
-    "explain": "Đoạn cuối cùng tài liệu đúc kết thành tựu: \"việc quán triệt, xử lý thành công mối quan hệ... Đã góp phần quan trọng giúp đất nước ta đạt được những thành tựu... Độc lập dân tộc được củng cố, năng lực tự chủ quốc gia được tăng cường.\""
+    "explain": "Hơn 35 năm Đổi mới chứng minh việc xử lý hài hòa giữa độc lập, tự chủ và hội nhập quốc tế đã mang lại thành tựu to lớn, vừa hội nhập sâu rộng vừa củng cố vững chắc độc lập, tự chủ quốc gia."
   },
   {
     "id": 948,
@@ -15661,7 +15296,6 @@ window.QUESTIONS = [
     "correctIndex": 1,
     "category": "c6_d6",
     "chapter": "chuong6",
-    "explanation": "Tổng hợp từ mục 3.b (tác động của cách mạng công nghiệp 4.0, đa tầng nấc) và mục 3.d (hoàn thiện hệ thống pháp luật, cải cách hành chính minh bạch, hoàn thiện pháp luật về tương trợ tư pháp, phòng ngừa tranh chấp).",
-    "explain": "Tổng hợp từ mục 3.b (tác động của cách mạng công nghiệp 4.0, đa tầng nấc) và mục 3.d (hoàn thiện hệ thống pháp luật, cải cách hành chính minh bạch, hoàn thiện pháp luật về tương trợ tư pháp, phòng ngừa tranh chấp)."
+    "explain": "Trước Cách mạng 4.0 và các FTA thế hệ mới, Chính phủ cần cải cách mạnh thể chế hành chính minh bạch và hoàn thiện luật tương trợ tư pháp để phòng ngừa, giải quyết tốt tranh chấp thương mại."
   }
 ];

@@ -714,35 +714,22 @@
 
         const negMatch = stem.match(/(không đúng|không phải|không thuộc|không phản ánh|không bao gồm|không phải là|ngoại trừ|sai khi nói về|nhận định nào sau đây là sai)/i);
         if (negMatch) {
-            return `Câu hỏi dạng phủ định ("${negMatch[1]}"). Lựa chọn ${chosenLetter} ("${chosenClean}") thực tế là nội dung đúng với kiến thức bài học nên không phải phương án cần tìm; phương án ngoại trừ / không đúng cần chọn là ${correctLetter} ("${correctClean}").`;
+            return `Lưu ý câu hỏi tìm ý "${negMatch[1]}": ý ${chosenLetter} là phát biểu đúng nên cần loại; ý không đúng cần chọn là ${correctLetter}.`;
         }
 
         if (/^(tất cả|cả a|cả ba|cả 3|cả hai|bao gồm cả|a, b, c đều đúng|a và b đều đúng|b và c đều đúng)/i.test(correctClean)) {
-            return `Lựa chọn ${chosenLetter} ("${chosenClean}") mới chỉ nêu một khía cạnh đúng nhưng chưa đầy đủ, vì các nội dung còn lại cũng chính xác. Do đó cần chọn phương án tổng hợp ${correctLetter} ("${correctClean}").`;
+            return `Ý ${chosenLetter} đúng nhưng chưa đủ vì các ý còn lại cũng đúng, nên cần chọn đáp án tổng hợp ${correctLetter}.`;
         }
 
         if (/^(tất cả|cả a|cả ba|cả 3|cả hai|bao gồm cả)/i.test(chosenClean)) {
-            return `Lựa chọn ${chosenLetter} ("${chosenClean}") gộp cả những phương án gây nhiễu chưa chính xác. Đáp án đúng duy nhất phù hợp yêu cầu đề bài là ${correctLetter} ("${correctClean}").`;
+            return `Không phải tất cả các ý đều đúng — chỉ có đáp án ${correctLetter} khớp với câu hỏi.`;
         }
 
         if (/(\.{3,}|…|___)/.test(stem)) {
-            return `Khi điền lựa chọn ${chosenLetter} ("${chosenClean}") vào chỗ trống thì mệnh đề không khớp với nội dung chuẩn của giáo trình/văn kiện. Cụm từ chính xác cần điền là ${correctLetter} ("${correctClean}").`;
+            return `Cụm từ đúng cần điền vào chỗ trống là "${correctClean}" (${correctLetter}).`;
         }
 
-        const supMatch = stem.match(/(quan trọng nhất|cơ bản nhất|quyết định nhất|chủ yếu nhất|cao nhất|lớn nhất|hàng đầu|then chốt|trung tâm|đầu tiên|sâu xa nhất|cốt lõi nhất|trực tiếp nhất)/i);
-        if (supMatch) {
-            return `Đề bài hỏi yếu tố "${supMatch[1]}". Lựa chọn ${chosenLetter} ("${chosenClean}") có thể liên quan đến chủ đề nhưng chưa đúng vai trò/mức độ đề bài nhấn mạnh; phương án chính xác là ${correctLetter} ("${correctClean}").`;
-        }
-
-        if (/\b(năm|thế kỷ|thế kỉ|giai đoạn|thời gian|khi nào|bao nhiêu|mấy)\b/i.test(stem) && /\d/.test(chosenClean) && /\d/.test(correctClean)) {
-            return `Lựa chọn ${chosenLetter} ("${chosenClean}") là mốc thời gian hoặc con số gây nhiễu dễ nhầm lẫn. Mốc/số liệu chính xác tương ứng với câu hỏi là ${correctLetter} ("${correctClean}").`;
-        }
-
-        if (/\b(ai là|tác giả|nhà tư tưởng|tác phẩm nào|văn kiện nào|hội nghị nào|đại hội nào)\b/i.test(stem)) {
-            return `Lựa chọn ${chosenLetter} ("${chosenClean}") bị nhầm lẫn sang nhân vật, tác phẩm hoặc sự kiện khác. Đối tượng chính xác gắn với nội dung câu hỏi là ${correctLetter} ("${correctClean}").`;
-        }
-
-        return `Lựa chọn ${chosenLetter} ("${chosenClean}") chưa khớp với bản chất khái niệm hoặc yêu cầu câu hỏi đặt ra; đáp án chính xác là ${correctLetter} ("${correctClean}").`;
+        return '';
     }
 
     function buildDynamicFeedbackHtml(q, chosenIdx, topic) {
@@ -756,18 +743,24 @@
         const sourceMeta = FEEDBACK_INFO(q, topic);
 
         const titleHtml = ok
-            ? `<div class="fb-title is-ok">Chính xác! Phương án đúng là ${correctLetter}</div>`
+            ? `<div class="fb-title is-ok">Chính xác! Đáp án đúng là ${correctLetter}.</div>`
             : unans
-                ? `<div class="fb-title is-bad">Chưa chọn đáp án. Phương án đúng là ${correctLetter}</div>`
-                : `<div class="fb-title is-bad">Chưa chính xác (Bạn chọn ${chosenLetter}). Phương án đúng là ${correctLetter}</div>`;
+                ? `<div class="fb-title is-bad">Bạn chưa chọn đáp án. Đáp án đúng là ${correctLetter}.</div>`
+                : `<div class="fb-title is-bad">Chưa đúng (bạn chọn ${chosenLetter}). Đáp án đúng là ${correctLetter}.</div>`;
 
-        const analysisHtml = (!ok && !unans)
-            ? `<div class="fb-block fb-analysis"><span class="fb-label">Phân tích lựa chọn ${chosenLetter}:</span> ${esc(analyzeWrongChoice(q, chosenIdx, chosenText, correctLetter, correctText))}</div>`
+        const wrongHint = (!ok && !unans)
+            ? analyzeWrongChoice(q, chosenIdx, chosenText, correctLetter, correctText)
+            : '';
+
+        const analysisHtml = wrongHint
+            ? `<div class="fb-block fb-analysis"><span class="fb-label">Gợi ý nhanh:</span> ${esc(wrongHint)}</div>`
             : '';
 
         const explainHtml = explainText
-            ? `<div class="fb-block fb-explain"><span class="fb-label">Giải thích kiến thức:</span> ${esc(explainText)}</div>`
-            : '';
+            ? `<div class="fb-block fb-explain"><span class="fb-label">Giải thích:</span> ${esc(explainText)}</div>`
+            : (!ok && !unans && !wrongHint)
+                ? `<div class="fb-block fb-explain"><span class="fb-label">Đáp án đúng:</span> ${esc(correctText)}</div>`
+                : '';
 
         const metaHtml = sourceMeta
             ? `<div class="fb-meta">${esc(sourceMeta)}</div>`
