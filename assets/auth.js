@@ -1474,7 +1474,6 @@
                 <div class="navbar-user-area">
                     <button type="button" class="btn-theme-toggle" onclick="QuizAuth.toggleTheme()" aria-label="${getTheme() === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}" title="${getTheme() === 'dark' ? 'Chế độ sáng' : 'Chế độ tối'}">
                         <span class="theme-toggle-icon" aria-hidden="true">${getTheme() === 'dark' ? '☀' : '☾'}</span>
-                        <span class="theme-toggle-label">${getTheme() === 'dark' ? 'Sáng' : 'Tối'}</span>
                     </button>
 
                     <div class="user-menu-wrap" id="user-menu-wrap">
@@ -1665,14 +1664,6 @@
                                 ${courseOptionsHtml}
                             </select>
                         </div>
-                        <div class="filter-group">
-                            <span class="filter-label">Chế độ:</span>
-                            <select id="history-mode-filter" class="filter-select" onchange="QuizAuth.renderHistoryModalList()">
-                                <option value="all">Tất cả chế độ</option>
-                                <option value="test">Thi thử</option>
-                                <option value="practice">Luyện tập</option>
-                            </select>
-                        </div>
                     </div>
 
                     <div class="history-list" id="history-list"></div>
@@ -1762,14 +1753,6 @@
                                     ${courseOptionsHtml}
                                 </select>
                             </div>
-                            <div class="filter-group">
-                                <span class="filter-label">Chế độ:</span>
-                                <select id="admin-attempt-mode-filter" class="filter-select" onchange="QuizAuth.renderAdminAttemptsList()">
-                                    <option value="all">Tất cả chế độ</option>
-                                    <option value="test">Thi thử</option>
-                                    <option value="practice">Luyện tập</option>
-                                </select>
-                            </div>
                         </div>
                         <div class="history-list admin-list" id="admin-attempts-list"></div>
                     </div>
@@ -1853,7 +1836,7 @@
                     <div class="account-form-section">
                         <div class="form-group">
                             <label for="exp-modal-months">Chọn thời hạn mới</label>
-                            <select id="exp-modal-months" class="filter-select" style="width:100%; height:42px;">
+                            <select id="exp-modal-months" class="filter-select" style="width:100%; height:42px;" onchange="QuizAuth.syncAdminExpiryModeVisibility()">
                                 <option value="unlimited">Không giới hạn</option>
                                 <option value="1">1 tháng</option>
                                 <option value="2">2 tháng</option>
@@ -2394,6 +2377,12 @@
 
     let expiryTargetUsername = '';
 
+    function syncAdminExpiryModeVisibility() {
+        const monthsVal = ($('exp-modal-months') && $('exp-modal-months').value) || 'unlimited';
+        const grp = $('exp-modal-mode-group');
+        if (grp) grp.style.display = monthsVal === 'unlimited' ? 'none' : 'block';
+    }
+
     function openAdminExpiryModal(username) {
         const u = (adminCache.users || []).find(x => x.username === username);
         if (!u) return;
@@ -2403,6 +2392,7 @@
         setTxt('exp-modal-current', expInfo.label);
         if ($('exp-modal-months')) $('exp-modal-months').value = u.expiresAt ? '1' : 'unlimited';
         if ($('exp-modal-mode')) $('exp-modal-mode').value = 'from_now';
+        syncAdminExpiryModeVisibility();
         $('account-expiry-modal').style.display = 'flex';
     }
 
@@ -2658,6 +2648,7 @@
         adminCreateAccount,
         adminUpdateUserExpiry,
         openAdminExpiryModal,
+        syncAdminExpiryModeVisibility,
         submitAdminExpiryUpdate,
         adminToggleDisableUser,
         adminKickSession,

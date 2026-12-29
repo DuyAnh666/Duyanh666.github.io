@@ -137,19 +137,7 @@
     }
 
     function isShuffleOptsEnabled() {
-        try { return localStorage.getItem(PREF_SHUFFLE_KEY) !== '0'; } catch (e) { return true; }
-    }
-
-    function toggleShuffleOpts(checked) {
-        try { localStorage.setItem(PREF_SHUFFLE_KEY, checked ? '1' : '0'); } catch (e) {}
-    }
-
-    function isAutoNextEnabled() {
-        try { return localStorage.getItem(PREF_AUTONEXT_KEY) === '1'; } catch (e) { return false; }
-    }
-
-    function toggleAutoNext(checked) {
-        try { localStorage.setItem(PREF_AUTONEXT_KEY, checked ? '1' : '0'); } catch (e) {}
+        return true;
     }
 
     function shouldSkipOptionShuffle(q) {
@@ -477,7 +465,7 @@
                             </div>
                             <div class="q-meta-actions">
                                 <button type="button" class="btn-report-q" id="btn-report-q" onclick="Quiz.openReportModal()" title="Báo sai đáp án hoặc lỗi câu hỏi">Báo lỗi</button>
-                                <button class="btn-flag" id="btn-flag" onclick="Quiz.toggleFlag()">Đặt cờ xem lại</button>
+                                <button class="btn-flag" id="btn-flag" onclick="Quiz.toggleFlag()">Đặt cờ</button>
                             </div>
                         </div>
                         <div class="q-text" id="q-text"></div>
@@ -485,10 +473,6 @@
                         <div class="practice-feedback" id="practice-feedback"></div>
                         <div class="q-nav-actions">
                             <button class="btn-nav btn-prev" id="btn-prev" onclick="Quiz.nav(-1)">← Câu trước</button>
-                            <label class="practice-autonext-row" id="practice-autonext-wrap" style="display: none;">
-                                <input type="checkbox" id="toggle-autonext" onchange="Quiz.toggleAutoNext(this.checked)">
-                                <span>Tự chuyển câu khi đúng</span>
-                            </label>
                             <button class="btn-nav btn-next" id="btn-next" onclick="Quiz.nav(1)">Câu tiếp →</button>
                         </div>
                     </div>
@@ -626,13 +610,9 @@
         });
         const pct = totalTopics > 0 ? Math.round((practicedTopics / totalTopics) * 100) : 0;
         const mistakes = loadMistakes();
-        const shuffleChecked = isShuffleOptsEnabled() ? ' checked' : '';
 
         const mistakesHtml = mistakes.length > 0
-            ? `<div class="mistakes-btn-group">
-                   <button type="button" class="btn-mistakes-review" onclick="Quiz.startMistakesReview()">Ôn lại ${mistakes.length} câu từng làm sai</button>
-                   <button type="button" class="btn-mistakes-clear" onclick="Quiz.clearMistakes()" title="Xóa danh sách câu làm sai">×</button>
-               </div>`
+            ? `<button type="button" class="btn-mistakes-review btn-mistakes-solo" onclick="Quiz.startMistakesReview()">Ôn lại ${mistakes.length} câu từng làm sai</button>`
             : '';
 
         slot.innerHTML = `
@@ -646,13 +626,7 @@
                         <div class="course-progress-fill" style="width: ${pct}%;"></div>
                     </div>
                 </div>
-                <div class="course-progress-controls">
-                    ${mistakesHtml}
-                    <label class="shuffle-toggle-label" title="Tự động đảo vị trí đáp án A/B/C/D để tránh học vẹt theo chữ cái">
-                        <input type="checkbox" id="toggle-shuffle-opts"${shuffleChecked} onchange="Quiz.toggleShuffleOpts(this.checked)">
-                        <span>Đảo đáp án A/B/C/D</span>
-                    </label>
-                </div>
+                ${mistakesHtml ? `<div class="course-progress-controls">${mistakesHtml}</div>` : ''}
             </div>`;
     }
 
@@ -1031,9 +1005,11 @@
         document.querySelectorAll('#report-chips .report-chip').forEach(b => b.classList.remove('active'));
         if (btn) btn.classList.add('active');
         const ta = $('report-note');
-        if (ta && !ta.value.trim()) {
-            ta.value = `${reason}: `;
-            ta.focus();
+        if (ta) {
+            const cur = ta.value.trim();
+            if (!cur || ['Sai đáp án', 'Lỗi chính tả / thiếu chữ', 'Đáp án mơ hồ', 'Giải thích chưa rõ'].includes(cur)) {
+                ta.value = reason;
+            }
         }
     }
 
@@ -1080,12 +1056,7 @@
         setTimeout(() => closeModal('report-modal'), 1100);
     }
 
-    function syncAutoNextUI() {
-        const wrap = $('practice-autonext-wrap');
-        const cb = $('toggle-autonext');
-        if (wrap) wrap.style.display = (!reviewing && mode === 'practice') ? 'inline-flex' : 'none';
-        if (cb) cb.checked = isAutoNextEnabled();
-    }
+    function syncAutoNextUI() {}
 
     function closeModal(id) { show(id, 'none'); }
 
@@ -1264,7 +1235,7 @@
 
         const flagBtn = $('btn-flag');
         flagBtn.classList.toggle('active', flags[i]);
-        flagBtn.textContent = flags[i] ? 'Bỏ cờ đánh dấu' : 'Đặt cờ xem lại';
+        flagBtn.textContent = flags[i] ? 'Đã đặt cờ' : 'Đặt cờ';
 
         const fb = $('practice-feedback');
         fb.classList.remove('is-correct', 'is-incorrect');
@@ -1511,18 +1482,8 @@
             loadQuestion(idx);
         }
         if (revealed) {
-            if (k === q.correctIndex) {
-                resolveMistake(q._origIdx);
-                if (isAutoNextEnabled() && idx < quiz.length - 1) {
-                    const curIdx = idx;
-                    clearAutoNext();
-                    autoNextTimer = setTimeout(() => {
-                        if (!reviewing && mode === 'practice' && idx === curIdx) nav(1);
-                    }, 650);
-                }
-            } else {
-                recordMistake(q._origIdx);
-            }
+            if (k === q.correctIndex) resolveMistake(q._origIdx);
+            else recordMistake(q._origIdx);
         }
         saveDraft();
         deferSessionCheck();
@@ -1607,7 +1568,7 @@
         const flagBtn = $('btn-flag');
         if (flagBtn) {
             flagBtn.classList.toggle('active', flags[idx]);
-            flagBtn.textContent = flags[idx] ? 'Bỏ cờ đánh dấu' : 'Đặt cờ xem lại';
+            flagBtn.textContent = flags[idx] ? 'Đã đặt cờ' : 'Đặt cờ';
         }
         updatePaletteItemInPlace(idx);
         saveDraft();
@@ -1964,7 +1925,6 @@
         submit, enterReview, setReviewFilter, restart, toTopics, exit,
         openHistory, reviewAttempt,
         startMistakesReview, clearMistakes, startCustomPractice, getCurrentState,
-        toggleShuffleOpts, toggleAutoNext,
         resumeDraft, discardDraft,
         openReportModal, pickReportReason, submitReport
     };
