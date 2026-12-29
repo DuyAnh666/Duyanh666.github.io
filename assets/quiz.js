@@ -422,7 +422,6 @@
             </div>
             <div class="course-subbanner-right">
                 <span class="course-header-meta">${IS_GUEST ? `Trải nghiệm: ${displayExamTotal} câu / ${displayExamMinutes} phút` : `Đề chuẩn: ${EXAM.total} câu / ${EXAM.minutes} phút`}</span>
-                <a href="home.html" class="back-home">Danh mục học phần</a>
             </div>
         </div>
     </div>
@@ -461,7 +460,7 @@
                 </div>
                 <div class="topbar-right">
                     <span class="badge-timer" id="quiz-timer" style="display: none;">00:00</span>
-                    <button class="btn-exit-quiz" onclick="Quiz.exit()">Thoát</button>
+                    <button class="btn-exit-quiz" id="btn-exit-quiz" onclick="Quiz.exit()">Thoát</button>
                 </div>
             </div>
 
@@ -541,7 +540,6 @@
             <div id="report-msg-success" class="success-msg"></div>
             <div class="account-modal-actions">
                 <button type="button" class="btn-modal-primary" id="btn-submit-report" onclick="Quiz.submitReport()">Gửi báo lỗi</button>
-                <button type="button" class="btn-modal-secondary" onclick="Quiz.closeModal('report-modal')">Hủy</button>
             </div>
         </div>
     </div>
@@ -914,7 +912,9 @@
     }
 
     function discardDraft() {
-        if (!confirm('Hủy bài làm dở đang lưu tạm?')) return;
+        const draft = loadDraft();
+        const hasProgress = draft && Array.isArray(draft.answers) && draft.answers.some(a => a !== null && a !== undefined);
+        if (hasProgress && !confirm('Hủy bài làm dở đang lưu tạm?')) return;
         clearDraft();
         renderResumeBanner();
     }
@@ -953,6 +953,7 @@
         show('quiz-section', 'block');
         show('review-filters', 'none');
         show('btn-submit', 'block');
+        if ($('btn-exit-quiz')) $('btn-exit-quiz').textContent = 'Thoát';
         $('btn-submit').textContent = mode === 'test' ? 'Nộp bài & Chấm điểm' : 'Kết thúc & Xem thống kê';
         $('quiz-mode-badge').textContent = mode === 'test' ? 'Thi thử' : 'Luyện tập';
         $('quiz-topic-title').textContent = draft.title || C.title;
@@ -1089,6 +1090,7 @@
         show('quiz-section', 'block');
         show('review-filters', 'none');
         show('btn-submit', 'block');
+        if ($('btn-exit-quiz')) $('btn-exit-quiz').textContent = 'Thoát';
         $('btn-submit').textContent = mode === 'test' ? 'Nộp bài & Chấm điểm' : 'Kết thúc & Xem thống kê';
         $('quiz-mode-badge').textContent = mode === 'test' ? 'Thi thử' : 'Luyện tập';
         $('quiz-topic-title').textContent = cfg.title;
@@ -1702,8 +1704,9 @@
         document.querySelectorAll('.review-pill').forEach((p, idxPill) => p.classList.toggle('active', idxPill === 0));
         show('quiz-timer', 'none');
         show('review-filters', 'flex');
+        show('btn-submit', 'none');
+        if ($('btn-exit-quiz')) $('btn-exit-quiz').textContent = 'Về danh sách';
         $('quiz-mode-badge').textContent = 'Xem lại bài làm';
-        $('btn-submit').textContent = 'Trở về danh sách';
         syncAutoNextUI();
         updateSideLegend();
         loadQuestion(0);
@@ -1725,6 +1728,8 @@
         flags = new Array(quiz.length).fill(false);
         reviewing = false;
         show('review-filters', 'none');
+        show('btn-submit', 'block');
+        if ($('btn-exit-quiz')) $('btn-exit-quiz').textContent = 'Thoát';
         $('btn-submit').textContent = mode === 'test' ? 'Nộp bài & Chấm điểm' : 'Kết thúc & Xem thống kê';
         $('quiz-mode-badge').textContent = mode === 'test' ? 'Thi thử' : 'Luyện tập';
         startedAt = Date.now();
@@ -1756,6 +1761,11 @@
 
     function exit() {
         if (reviewing) {
+            toTopics();
+            return;
+        }
+        const answeredCount = quiz.filter((q, i) => isQuestionAnswered(q, answers[i]) || isQuestionPartial(q, answers[i])).length;
+        if (answeredCount === 0) {
             toTopics();
             return;
         }
@@ -1821,10 +1831,11 @@
         show('quiz-section', 'block');
         show('quiz-timer', 'none');
         show('review-filters', 'flex');
+        show('btn-submit', 'none');
+        if ($('btn-exit-quiz')) $('btn-exit-quiz').textContent = 'Về danh sách';
         document.querySelectorAll('.review-pill').forEach((p, idxPill) => p.classList.toggle('active', idxPill === 0));
         $('quiz-mode-badge').textContent = `Xem lại lịch sử (${att.score}/10)`;
         $('quiz-topic-title').textContent = att.title;
-        $('btn-submit').textContent = 'Trở về danh sách';
         syncAutoNextUI();
         updateSideLegend();
         loadQuestion(0);

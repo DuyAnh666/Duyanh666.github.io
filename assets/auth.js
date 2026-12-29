@@ -1510,26 +1510,15 @@
                                 </div>
                             </div>
 
+                            ${!isGuest(user) ? `
                             <div class="user-dropdown-list">
-                                ${isAdmin(user) ? `
-                                <button type="button" class="user-dropdown-item user-dropdown-admin" onclick="QuizAuth.openAdminModal()">
-                                    <span class="dropdown-item-title">Quản trị &amp; Thống kê hệ thống</span>
-                                </button>
-                                ` : ''}
-                                ${!isGuest(user) ? `
                                 <button type="button" class="user-dropdown-item" onclick="QuizAuth.openProfileModal()">
                                     <span class="dropdown-item-title">Thông tin cá nhân</span>
                                 </button>
-                                ` : ''}
-                                <button type="button" class="user-dropdown-item" onclick="QuizAuth.openHistoryModal()">
-                                    <span class="dropdown-item-title">Lịch sử làm bài</span>
-                                </button>
-                                ${!isGuest(user) ? `
                                 <button type="button" class="user-dropdown-item" onclick="QuizAuth.openPasswordModal()">
                                     <span class="dropdown-item-title">Đổi mật khẩu</span>
                                 </button>
-                                ` : ''}
-                            </div>
+                            </div>` : ''}
 
                             <div class="user-dropdown-footer">
                                 <button type="button" class="user-dropdown-logout" onclick="QuizAuth.logout()">${isGuest(user) ? 'Đăng nhập tài khoản chính thức' : 'Đăng xuất tài khoản'}</button>
@@ -1608,7 +1597,6 @@
                         <div id="prof-msg-success" class="success-msg"></div>
                         <div class="account-modal-actions">
                             <button type="button" class="btn-modal-primary" id="btn-save-profile" onclick="QuizAuth.submitProfileUpdate()">Lưu thay đổi</button>
-                            <button type="button" class="btn-modal-secondary" onclick="QuizAuth.switchToPasswordModal()">Đổi mật khẩu</button>
                         </div>
                     </div>
                 </div>
@@ -1642,7 +1630,6 @@
                         <div id="pwd-msg-success" class="success-msg"></div>
                         <div class="account-modal-actions">
                             <button type="button" class="btn-modal-primary" id="btn-save-password" onclick="QuizAuth.submitPasswordChange()">Cập nhật mật khẩu mới</button>
-                            <button type="button" class="btn-modal-secondary" onclick="QuizAuth.closeAccountModal('account-password-modal')">Hủy bỏ</button>
                         </div>
                     </div>
                 </div>
@@ -1884,7 +1871,6 @@
                         </div>
                         <div class="account-modal-actions">
                             <button type="button" class="btn-modal-primary" id="btn-save-expiry" onclick="QuizAuth.submitAdminExpiryUpdate()">Lưu thời hạn</button>
-                            <button type="button" class="btn-modal-secondary" onclick="QuizAuth.closeAccountModal('account-expiry-modal')">Hủy</button>
                         </div>
                     </div>
                 </div>
@@ -2548,7 +2534,7 @@
                         ${breakdownHtml}
                     </div>
                     <div class="history-item-right admin-user-actions">
-                        ${u.count > 0 ? `<button type="button" class="btn-history-review" onclick="QuizAuth.inspectUserAttempts('${escHtml(u.username)}')">Xem lịch sử (${u.count})</button>` : '<span class="history-score-badge">0 bài</span>'}
+                        ${u.count > 0 ? `<button type="button" class="btn-history-review" onclick="QuizAuth.inspectUserAttempts('${escHtml(u.username)}')">Xem lịch sử (${u.count})</button>` : ''}
                         ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.openAdminExpiryModal('${escHtml(u.username)}')">Hạn dùng</button>` : ''}
                         ${u.username !== 'admin' && u.hasActiveSession ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.adminKickSession('${escHtml(u.username)}')">Đá phiên</button>` : ''}
                         ${u.username !== 'admin' ? `<button type="button" class="btn-admin-action" onclick="QuizAuth.adminResetPassword('${escHtml(u.username)}')">Đặt lại MK</button>` : ''}
@@ -2643,6 +2629,14 @@
         if (e.target && e.target.classList && e.target.classList.contains('modal-overlay')) {
             e.target.style.display = 'none';
         }
+    });
+
+    document.addEventListener('keydown', e => {
+        if (e.key !== 'Escape') return;
+        closeUserDropdown();
+        document.querySelectorAll('.modal-overlay').forEach(m => {
+            if (m.style.display === 'flex') m.style.display = 'none';
+        });
     });
 
     window.QuizAuth = {
