@@ -4,11 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Đăng nhập - Cổng Ôn tập HNUE</title>
-    <link rel="icon" type="image/png" href="Logo/favicon.png?v=63">
-    <link rel="apple-touch-icon" href="Logo/favicon.png?v=63">
-    <link rel="stylesheet" href="assets/quiz.css?v=63">
+    <link rel="icon" type="image/png" href="Logo/favicon.png?v=64">
+    <link rel="apple-touch-icon" href="Logo/favicon.png?v=64">
+    <link rel="stylesheet" href="assets/quiz.css?v=64">
 </head>
 <body class="login-page">
+
+    <button type="button" class="btn-theme-toggle login-theme-toggle" onclick="QuizAuth.toggleTheme()" aria-label="Đổi giao diện sáng/tối">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Tối</span>
+    </button>
 
     <div class="login-card">
         <div class="login-brand">
@@ -43,8 +48,8 @@
         <div id="success-msg" class="success-msg"></div>
     </div>
 
-    <script src="assets/cloud-config.js?v=63"></script>
-    <script src="assets/auth.js?v=63"></script>
+    <script src="assets/cloud-config.js?v=64"></script>
+    <script src="assets/auth.js?v=64"></script>
     <script>
         window.onload = function() {
             const params = new URLSearchParams(window.location.search);
@@ -54,6 +59,7 @@
                     other_device: 'Phiên đăng nhập đã kết thúc vì tài khoản này vừa được đăng nhập trên một thiết bị khác.',
                     admin: 'Phiên đăng nhập của bạn đã bị ngắt kết nối bởi quản trị viên.',
                     disabled: 'Tài khoản này đang bị tạm khóa. Vui lòng liên hệ quản trị viên.',
+                    account_expired: 'Tài khoản của bạn đã hết hạn sử dụng. Vui lòng liên hệ quản trị viên để gia hạn.',
                     expired: 'Phiên đăng nhập đã hết hạn hoặc cần đăng nhập lại để tiếp tục.'
                 };
                 showError(kickMessages[kicked] || kickMessages.expired);
