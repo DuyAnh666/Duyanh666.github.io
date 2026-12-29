@@ -1449,11 +1449,11 @@
                 <nav class="navbar-menu" aria-label="Điều hướng chính">
                     <a href="home.html" class="nav-item-link${isHome ? ' active' : ''}">Trang chủ</a>
 
-                    <div class="nav-item-dropdown">
-                        <button type="button" class="nav-item-link nav-dropdown-trigger">
+                    <div class="nav-item-dropdown" id="nav-quick-exam-wrap">
+                        <button type="button" class="nav-item-link nav-dropdown-trigger" onclick="QuizAuth.toggleQuickExamDropdown(event)" aria-expanded="false">
                             <span>Thi thử nhanh</span>
                         </button>
-                        <div class="nav-dropdown-menu nav-dropdown-wide">
+                        <div class="nav-dropdown-menu nav-dropdown-wide" id="nav-quick-exam-menu">
                             <div class="nav-quick-list">${quickExamHtml}</div>
                         </div>
                     </div>
@@ -2613,9 +2613,39 @@
         }
     }
 
+    function closeQuickExamDropdown() {
+        const wrap = $('nav-quick-exam-wrap');
+        if (!wrap) return;
+        wrap.classList.remove('is-open');
+        const btn = wrap.querySelector('.nav-dropdown-trigger');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function toggleQuickExamDropdown(e) {
+        if (e) e.stopPropagation();
+        closeUserDropdown();
+        const wrap = $('nav-quick-exam-wrap');
+        if (!wrap) return;
+        const isOpen = wrap.classList.toggle('is-open');
+        const btn = wrap.querySelector('.nav-dropdown-trigger');
+        if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        const menu = $('nav-quick-exam-menu');
+        if (menu) {
+            if (isOpen && window.innerWidth <= 920) {
+                const nav = document.querySelector('.site-navbar');
+                const topPx = nav ? Math.round(nav.getBoundingClientRect().bottom + 6) : 108;
+                menu.style.top = `${topPx}px`;
+            } else {
+                menu.style.top = '';
+            }
+        }
+    }
+
     document.addEventListener('click', e => {
         const wrap = $('user-menu-wrap');
         if (wrap && !wrap.contains(e.target)) closeUserDropdown();
+        const qWrap = $('nav-quick-exam-wrap');
+        if (qWrap && !qWrap.contains(e.target)) closeQuickExamDropdown();
         if (e.target && e.target.classList && e.target.classList.contains('modal-overlay')) {
             e.target.style.display = 'none';
         }
@@ -2624,6 +2654,7 @@
     document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
         closeUserDropdown();
+        closeQuickExamDropdown();
         document.querySelectorAll('.modal-overlay').forEach(m => {
             if (m.style.display === 'flex') m.style.display = 'none';
         });
@@ -2674,6 +2705,8 @@
         refreshNavbarHistoryCount,
         toggleUserDropdown,
         closeUserDropdown,
+        toggleQuickExamDropdown,
+        closeQuickExamDropdown,
         openHistoryModal,
         renderHistoryModalList,
         handleReviewAttempt,

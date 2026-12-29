@@ -53,6 +53,11 @@
     box-sizing: border-box;
 }
 
+html {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
 body {
     font-family: var(--font-sans);
     background-color: var(--bg-page);
@@ -61,6 +66,8 @@ body {
     padding: 0;
     line-height: 1.65;
     min-height: 100vh;
+    max-width: 100%;
+    overflow-x: clip;
     display: flex;
     flex-direction: column;
     -webkit-font-smoothing: antialiased;
@@ -1134,7 +1141,7 @@ body.login-page {
 .home-container,
 .topics-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
     gap: 16px;
     align-content: start;
 }
@@ -4139,7 +4146,7 @@ body.login-page {
 
 .atlas-congress-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
     gap: 14px;
 }
 
@@ -4852,5 +4859,470 @@ body.login-page {
     }
     .atlas-ray-year-mobile {
         display: inline-flex;
+    }
+}
+
+/* ==========================================================================
+   12. COMPREHENSIVE MOBILE FLUIDITY & ZERO-OVERFLOW GUARANTEE
+   ========================================================================== */
+.nav-item-dropdown.is-open > .nav-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.user-dropdown {
+    width: min(296px, calc(100vw - 24px));
+}
+
+.course-card,
+.topic-card,
+.question-card,
+.exam-banner-card,
+.home-hero-banner,
+.course-progress-strip,
+.resume-draft-banner,
+.atlas-card,
+.atlas-congress-card,
+.atlas-ray-node-card,
+.atlas-cmp-card,
+.quiz-topbar,
+.quiz-side-column,
+.quiz-main-column,
+.history-item {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.q-text,
+.option-content,
+.topic-title,
+.topic-desc,
+.course-card h2,
+.course-card p,
+.exam-banner-info h2,
+.exam-banner-info p,
+.quiz-topic-heading,
+.history-item-title,
+.report-preview-q,
+.report-note-box,
+.atlas-card-title,
+.atlas-ray-title,
+.atlas-congress-headline,
+.tf-statement-text {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.q-image {
+    max-width: min(260px, 100%);
+}
+
+.atlas-table-wrap {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 920px) {
+    .site-navbar {
+        padding: 0 14px;
+    }
+    .navbar-inner {
+        gap: 10px;
+    }
+    .navbar-brand {
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+    .navbar-brand-text {
+        min-width: 0;
+    }
+    .navbar-title,
+    .navbar-eyebrow {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .navbar-menu {
+        overflow-x: auto;
+        overflow-y: visible;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 4px;
+    }
+    .navbar-menu::-webkit-scrollbar {
+        display: none;
+    }
+    .nav-item-dropdown {
+        position: static;
+    }
+    .nav-dropdown-menu,
+    .nav-dropdown-wide {
+        position: fixed;
+        top: 108px;
+        left: 12px;
+        right: 12px;
+        min-width: 0;
+        width: auto;
+        max-width: calc(100vw - 24px);
+        max-height: 68svh;
+        overflow-y: auto;
+        z-index: 650;
+    }
+    .nav-quick-link {
+        white-space: normal;
+        align-items: center;
+        gap: 10px;
+    }
+    .nav-sublink-title {
+        white-space: normal;
+        line-height: 1.35;
+    }
+    .palette-grid {
+        grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    body.login-page {
+        padding: 18px 12px;
+    }
+    .login-card {
+        padding: 24px 18px 22px;
+    }
+    .login-theme-toggle {
+        top: 10px;
+        right: 10px;
+    }
+    .navbar-logo {
+        width: 30px;
+        height: 30px;
+    }
+    .navbar-eyebrow {
+        font-size: 0.6rem;
+    }
+    .navbar-title {
+        font-size: 0.86rem;
+    }
+    .nav-item-link {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+    .home-wrapper,
+    .content-container,
+    #quiz-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .course-subbanner {
+        padding: 16px 12px 4px;
+    }
+    .course-subbanner-right {
+        width: 100%;
+    }
+    .course-header-meta {
+        white-space: normal;
+        line-height: 1.35;
+    }
+    .home-hero-banner {
+        padding: 18px 16px;
+        gap: 14px;
+        margin-bottom: 16px;
+    }
+    .hero-stat-box {
+        padding: 10px 12px;
+    }
+    .exam-banner-card {
+        padding: 18px 16px;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+    .exam-banner-card > div:last-child {
+        width: 100%;
+    }
+    .exam-banner-info h2 {
+        font-size: 1.08rem;
+    }
+    .exam-spec-pill {
+        white-space: normal;
+        font-size: 0.74rem;
+    }
+    .card-body {
+        padding: 16px 16px 14px;
+    }
+    .card-footer,
+    .topic-footer {
+        padding: 12px 16px 14px;
+    }
+    .topic-actions {
+        width: 100%;
+        margin-left: 0;
+    }
+    .topic-actions > button {
+        flex: 1;
+        text-align: center;
+        padding: 8px 10px;
+    }
+    .card-progress-chip {
+        white-space: normal;
+        line-height: 1.35;
+    }
+    .course-progress-strip {
+        padding: 13px 14px;
+        gap: 12px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .course-progress-main {
+        min-width: 0;
+        width: 100%;
+    }
+    .course-progress-controls,
+    .btn-mistakes-review {
+        width: 100%;
+        text-align: center;
+        white-space: normal;
+    }
+    .resume-draft-banner {
+        padding: 13px 14px;
+        gap: 12px;
+    }
+    .resume-draft-info {
+        flex: 1 1 100%;
+    }
+    .resume-draft-actions {
+        width: 100%;
+    }
+    .resume-draft-actions > button {
+        flex: 1;
+        text-align: center;
+    }
+    .home-category-tabs {
+        gap: 6px;
+    }
+    .cat-tab {
+        padding: 6px 11px;
+        font-size: 0.79rem;
+    }
+
+    /* Active Quiz Screen on Mobile */
+    .quiz-topbar {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    .topbar-left {
+        width: 100%;
+        min-width: 0;
+    }
+    .quiz-topic-heading {
+        font-size: 0.86rem;
+        line-height: 1.4;
+    }
+    .topbar-right {
+        width: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .question-card {
+        padding: 18px 14px;
+    }
+    .q-meta {
+        margin-bottom: 14px;
+        padding-bottom: 10px;
+        gap: 8px;
+    }
+    .q-text {
+        font-size: 0.98rem;
+        line-height: 1.68;
+        margin-bottom: 16px;
+    }
+    .option-item {
+        padding: 12px 13px;
+        gap: 10px;
+        font-size: 0.91rem;
+    }
+    .option-letter {
+        width: 26px;
+        height: 26px;
+        font-size: 0.76rem;
+    }
+    .practice-feedback {
+        padding: 13px 14px;
+        font-size: 0.85rem;
+    }
+    .q-nav-actions {
+        margin-top: 18px;
+        padding-top: 14px;
+        gap: 8px;
+    }
+    .btn-nav {
+        flex: 1;
+        min-height: 44px;
+        padding: 10px 12px;
+        text-align: center;
+        font-size: 0.85rem;
+    }
+    .quiz-side-column {
+        padding: 16px 14px;
+    }
+    .palette-grid {
+        max-height: 240px;
+        gap: 5px;
+    }
+
+    /* LSD Atlas & Vertical Ray on Mobile */
+    .lsd-mode-switcher {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+    .lsd-mode-tab {
+        padding: 8px 8px;
+        font-size: 0.79rem;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.3;
+    }
+    .atlas-toolbar {
+        padding: 10px 12px;
+        gap: 10px;
+    }
+    .atlas-subtab {
+        padding: 6px 11px;
+        font-size: 0.78rem;
+    }
+    .atlas-ray-legend-bar {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    .atlas-ray-legend {
+        gap: 6px 12px;
+        font-size: 0.73rem;
+    }
+    .atlas-ray-stage-banner {
+        padding: 8px 11px;
+        font-size: 0.82rem;
+    }
+    .atlas-ray-node-card {
+        padding: 11px 12px;
+    }
+    .atlas-ray-title {
+        font-size: 0.89rem;
+    }
+    .atlas-ray-summary {
+        font-size: 0.81rem;
+    }
+    .atlas-loc-pill {
+        white-space: normal;
+    }
+    .atlas-cmp-card {
+        padding: 14px 12px;
+    }
+    .atlas-cmp-table {
+        min-width: 500px;
+        font-size: 0.78rem;
+    }
+    .atlas-cmp-table th,
+    .atlas-cmp-table td {
+        padding: 8px 9px;
+    }
+    .atlas-cmp-label {
+        white-space: normal;
+        min-width: 92px;
+    }
+    .atlas-drawer-panel {
+        width: 100%;
+        max-width: 100vw;
+        border-left: none;
+    }
+    .atlas-drawer-header,
+    .atlas-drawer-controls {
+        padding: 12px 14px;
+    }
+    .atlas-drawer-body {
+        padding: 12px 14px 24px;
+    }
+
+    /* Modals & Forms on Mobile (prevent horizontal overflow & iOS input zoom) */
+    .modal-overlay {
+        padding: 10px;
+    }
+    .modal-content,
+    .modal-content.modal-history,
+    .modal-content.modal-account,
+    .modal-admin {
+        width: 100%;
+        max-width: calc(100vw - 20px);
+        max-height: 92svh;
+        padding: 18px 15px;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+    .history-modal-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .history-modal-header h3 {
+        font-size: 1.02rem;
+    }
+    .admin-header-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    .admin-tabs {
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding-bottom: 8px;
+    }
+    .admin-tabs::-webkit-scrollbar {
+        display: none;
+    }
+    .admin-tab-btn {
+        padding: 6px 11px;
+        font-size: 0.78rem;
+    }
+    .history-filter-bar,
+    .admin-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+    .filter-group {
+        width: 100%;
+        min-width: 0 !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+    .filter-select,
+    .filter-search,
+    .admin-search-input {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+    .admin-user-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    .admin-pwd-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .guest-trial-inner {
+        padding: 10px 12px;
+        gap: 10px;
+    }
+    .btn-guest-login {
+        width: 100%;
+        text-align: center;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="search"],
+    select,
+    textarea {
+        font-size: 16px;
     }
 }
