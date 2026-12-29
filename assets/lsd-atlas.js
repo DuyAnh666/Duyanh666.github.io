@@ -1,6 +1,6 @@
 /*
- * Truc thoi gian, 13 ky Dai hoi Dang, Bang doi chieu van kien & So tay tra cuu trong luc on tap
- * Chi nap rieng cho hoc phan Lich su Dang Cong san Viet Nam (lsd.html).
+ * Tia thoi gian truc doc, 13 ky Dai hoi Dang, Bang doi chieu van kien & So tay tra cuu khi on tap
+ * Thiet ke toi gian — han che toi da input va button thua. Chi nap cho lsd.html.
  */
 (function () {
     'use strict';
@@ -24,17 +24,11 @@
     const state = {
         mainView: 'topics',       // 'topics' | 'atlas'
         atlasTab: 'timeline',     // 'timeline' | 'congresses' | 'comparisons'
-        timelineLayout: 'ray',    // 'ray' (Trục dọc - tia & điểm) | 'cards' (Thẻ chi tiết)
-        expandedRayIds: new Set(),
         stageFilter: 'all',
-        typeFilter: 'all',
-        searchQuery: '',
+        expandedRayIds: new Set(),
         flashcardMode: false,
-        cmpLeft: 'dh6',
-        cmpRight: 'dh7',
         drawerOpen: false,
-        drawerTab: 'suggest',     // 'suggest' | 'timeline' | 'congresses' | 'comparisons'
-        drawerQuery: ''
+        drawerTab: 'suggest'      // 'suggest' | 'timeline' | 'congresses' | 'comparisons'
     };
 
     function normText(s) {
@@ -61,7 +55,6 @@
             }
         });
 
-        // Neu so cau khop tu khoa qua it (< 6), bo sung them tu cung giai doan fallback
         if (matched.length < 6 && fallbacks.size > 0) {
             allQ.forEach((q, idx) => {
                 if (!used.has(idx) && fallbacks.has(q.category) && matched.length < 15) {
@@ -108,6 +101,25 @@
         return `<span class="${cls} is-masked" title="Bấm để lật xem" onclick="event.stopPropagation(); LsdAtlas.revealMask(this)">${esc(text)}</span>`;
     }
 
+    function renderTimelineCard(item) {
+        const typeLabel = TYPE_MAP[item.type] || 'Mốc lịch sử';
+        const pointsHtml = (item.points || []).map(p => `<li>${esc(p)}</li>`).join('');
+        return `
+        <article class="atlas-card">
+            <div class="atlas-card-head">
+                <div class="atlas-card-badges">
+                    <span class="atlas-year-badge">${esc(item.year)}</span>
+                    <span class="atlas-ray-type-badge is-${esc(item.type)}">${esc(typeLabel)}</span>
+                    ${item.location ? `<span class="atlas-loc-pill">${esc(item.location)}</span>` : ''}
+                </div>
+            </div>
+            <h3 class="atlas-card-title">${esc(item.title)}</h3>
+            <p class="atlas-card-summary">${esc(item.summary)}</p>
+            <ul class="atlas-card-points">${pointsHtml}</ul>
+            ${item.significance ? `<div class="atlas-card-sig"><strong>Ý nghĩa / Từ khóa thi:</strong> ${esc(item.significance)}</div>` : ''}
+        </article>`;
+    }
+
     function renderRayNode(item, opts) {
         const compact = Boolean(opts && opts.compact);
         const isOpen = state.expandedRayIds.has(item.id);
@@ -121,7 +133,7 @@
                 <span class="atlas-ray-year">${renderFlashSpan(item.year)}</span>
             </div>
             <div class="atlas-ray-axis-col" aria-hidden="true">
-                <button type="button" class="atlas-ray-dot" tabindex="-1" onclick="LsdAtlas.toggleRayNode('${esc(item.id)}')" title="Bấm để mở/thu gọn"></button>
+                <span class="atlas-ray-dot" onclick="LsdAtlas.toggleRayNode('${esc(item.id)}')"></span>
                 <span class="atlas-ray-tick"></span>
             </div>
             <div class="atlas-ray-content-col">
@@ -150,28 +162,15 @@
         </div>`;
     }
 
-    function renderVerticalRay(filtered, opts) {
+    function renderVerticalRay(items, opts) {
         const compact = Boolean(opts && opts.compact);
-        if (!filtered || filtered.length === 0) {
-            return '<div class="empty-state">Không tìm thấy mốc lịch sử nào khớp với điều kiện lọc.</div>';
+        if (!items || items.length === 0) {
+            return '<div class="empty-state">Chưa có mốc lịch sử nào trong giai đoạn này.</div>';
         }
-        const legendHtml = `
-            <div class="atlas-ray-legend-bar">
-                <div class="atlas-ray-legend">
-                    <span class="atlas-legend-item"><i class="atlas-legend-dot is-congress"></i>Đại hội Đảng</span>
-                    <span class="atlas-legend-item"><i class="atlas-legend-dot is-resolution"></i>Hội nghị TW &amp; NQ</span>
-                    <span class="atlas-legend-item"><i class="atlas-legend-dot is-platform"></i>Cương lĩnh &amp; Chỉ thị</span>
-                    <span class="atlas-legend-item"><i class="atlas-legend-dot is-turning_point"></i>Chiến dịch &amp; Bước ngoặt</span>
-                </div>
-                <div class="atlas-ray-bulk-actions">
-                    <button type="button" class="atlas-filter-pill" onclick="LsdAtlas.expandAllRay()">Mở tất cả</button>
-                    <button type="button" class="atlas-filter-pill" onclick="LsdAtlas.collapseAllRay()">Thu gọn</button>
-                </div>
-            </div>`;
 
         const stagesHtml = (ATLAS.stages || []).map(st => {
-            const items = filtered.filter(i => i.stage === st.id);
-            if (items.length === 0) return '';
+            const group = items.filter(i => i.stage === st.id);
+            if (group.length === 0) return '';
             return `
                 <div class="atlas-ray-stage-row">
                     <div class="atlas-ray-year-col">
@@ -183,20 +182,19 @@
                     <div class="atlas-ray-content-col">
                         <div class="atlas-ray-stage-banner">
                             <span>${esc(st.label)}</span>
-                            <span class="atlas-stage-count">${items.length} mốc</span>
+                            <span class="atlas-stage-count">${group.length} mốc</span>
                         </div>
                     </div>
                 </div>
-                ${items.map(item => renderRayNode(item, { compact })).join('')}`;
+                ${group.map(item => renderRayNode(item, { compact })).join('')}`;
         }).join('');
 
         return `
-            ${legendHtml}
             <div class="atlas-ray-container${compact ? ' is-compact' : ''}">
                 <div class="atlas-ray-origin">
                     <div class="atlas-ray-year-col"></div>
                     <div class="atlas-ray-axis-col" aria-hidden="true"><span class="atlas-ray-cap-start"></span></div>
-                    <div class="atlas-ray-content-col"><span class="atlas-ray-cap-label">Khởi nguồn dòng lịch sử (Bấm vào từng điểm trên tia để xem chi tiết)</span></div>
+                    <div class="atlas-ray-content-col"><span class="atlas-ray-cap-label">Bấm vào từng điểm trên tia để mở chi tiết sự kiện</span></div>
                 </div>
                 ${stagesHtml}
                 <div class="atlas-ray-end">
@@ -205,29 +203,6 @@
                     <div class="atlas-ray-content-col"><span class="atlas-ray-cap-label">Tiếp nối phát triển — Hướng tới mục tiêu 2030 &amp; 2045</span></div>
                 </div>
             </div>`;
-    }
-
-    function renderTimelineCard(item, opts) {
-        const compact = Boolean(opts && opts.compact);
-        const typeLabel = TYPE_MAP[item.type] || 'Mốc lịch sử';
-        const relatedQs = getQuestionsForItem(item);
-        const pointsHtml = (item.points || []).map(p => `<li>${renderFlashSpan(p)}</li>`).join('');
-
-        return `
-        <article class="atlas-card atlas-type-${esc(item.type)}">
-            <div class="atlas-card-head">
-                <div class="atlas-card-badges">
-                    <span class="atlas-year-badge">${renderFlashSpan(item.year)}</span>
-                    <span class="atlas-type-pill">${esc(typeLabel)}</span>
-                    ${item.location ? `<span class="atlas-loc-pill">${esc(item.location)}</span>` : ''}
-                </div>
-                ${!compact && relatedQs.length > 0 ? `<button type="button" class="btn-atlas-practice" onclick="LsdAtlas.practiceItem('timeline','${esc(item.id)}')">Luyện ${relatedQs.length} câu liên quan</button>` : ''}
-            </div>
-            <h3 class="atlas-card-title">${esc(item.title)}</h3>
-            <p class="atlas-card-summary">${esc(item.summary)}</p>
-            <ul class="atlas-card-points">${pointsHtml}</ul>
-            ${item.significance ? `<div class="atlas-card-sig"><strong>Ý nghĩa / Từ khóa thi:</strong> ${renderFlashSpan(item.significance)}</div>` : ''}
-        </article>`;
     }
 
     function renderCongressCard(c, opts) {
@@ -253,17 +228,8 @@
         </article>`;
     }
 
-    function renderComparisonsHtml(query) {
-        const q = normText(query);
-        const list = (ATLAS.comparisons || []).filter(cmp => {
-            if (!q) return true;
-            const hay = normText([cmp.title, cmp.subtitle, ...cmp.columns, ...cmp.rows.flat()].join(' '));
-            return hay.includes(q);
-        });
-        if (list.length === 0) {
-            return '<div class="empty-state">Không tìm thấy bảng đối chiếu phù hợp.</div>';
-        }
-        return list.map(cmp => {
+    function renderComparisonsHtml() {
+        return (ATLAS.comparisons || []).map(cmp => {
             const thead = `<tr>${cmp.columns.map(col => `<th>${esc(col)}</th>`).join('')}</tr>`;
             const tbody = cmp.rows.map(row => `<tr>${row.map((cell, ci) =>
                 ci === 0 ? `<td class="atlas-cmp-label">${esc(cell)}</td>` : `<td>${renderFlashSpan(cell)}</td>`
@@ -289,119 +255,46 @@
         const body = $('lsd-atlas-body');
         if (!body) return;
 
-        // Sync sub-tab active states
         document.querySelectorAll('#lsd-atlas-subtabs .atlas-subtab').forEach(btn => {
             btn.classList.toggle('active', btn.getAttribute('data-atlas-tab') === state.atlasTab);
         });
         const fcCb = $('atlas-flashcard-toggle');
         if (fcCb) fcCb.checked = state.flashcardMode;
 
-        const q = normText(state.searchQuery);
-
         if (state.atlasTab === 'timeline') {
             const stagePills = [
-                { id: 'all', label: 'Tất cả giai đoạn' },
+                { id: 'all', label: 'Tất cả' },
                 ...(ATLAS.stages || []).map(s => ({ id: s.id, label: s.shortLabel }))
             ].map(s => `<button type="button" class="atlas-filter-pill${state.stageFilter === s.id ? ' active' : ''}" onclick="LsdAtlas.setStage('${esc(s.id)}')">${esc(s.label)}</button>`).join('');
 
-            const typePills = [
-                { id: 'all', label: 'Mọi loại mốc' },
-                ...(ATLAS.types || []).map(t => ({ id: t.id, label: t.label }))
-            ].map(t => `<button type="button" class="atlas-filter-pill${state.typeFilter === t.id ? ' active' : ''}" onclick="LsdAtlas.setType('${esc(t.id)}')">${esc(t.label)}</button>`).join('');
-
-            const filtered = (ATLAS.timeline || []).filter(item => {
-                if (state.stageFilter !== 'all' && item.stage !== state.stageFilter) return false;
-                if (state.typeFilter !== 'all' && item.type !== state.typeFilter) return false;
-                if (q) {
-                    const hay = normText([item.year, item.title, item.location, item.summary, ...(item.points || []), item.significance, ...(item.keywords || [])].join(' '));
-                    if (!hay.includes(q)) return false;
-                }
-                return true;
-            });
-
-            const layoutBarHtml = `
-                <div class="atlas-layout-switch">
-                    <button type="button" class="atlas-layout-btn${state.timelineLayout === 'ray' ? ' active' : ''}" onclick="LsdAtlas.setTimelineLayout('ray')">Tia thời gian (Trục dọc)</button>
-                    <button type="button" class="atlas-layout-btn${state.timelineLayout === 'cards' ? ' active' : ''}" onclick="LsdAtlas.setTimelineLayout('cards')">Thẻ chi tiết</button>
-                </div>`;
-
-            let timelineBodyHtml = '';
-            if (state.timelineLayout === 'ray') {
-                timelineBodyHtml = renderVerticalRay(filtered, { compact: false });
-            } else {
-                const groupedHtml = (ATLAS.stages || []).map(st => {
-                    const items = filtered.filter(i => i.stage === st.id);
-                    if (items.length === 0) return '';
-                    return `
-                    <section class="atlas-stage-section">
-                        <div class="atlas-stage-header">
-                            <h3>${esc(st.label)}</h3>
-                            <span class="atlas-stage-count">${items.length} mốc</span>
-                        </div>
-                        <div class="atlas-timeline-list">
-                            ${items.map(i => renderTimelineCard(i, { compact: false })).join('')}
-                        </div>
-                    </section>`;
-                }).join('');
-                timelineBodyHtml = groupedHtml || '<div class="empty-state">Không tìm thấy mốc lịch sử nào khớp với điều kiện lọc.</div>';
-            }
+            const filtered = (ATLAS.timeline || []).filter(item =>
+                state.stageFilter === 'all' || item.stage === state.stageFilter
+            );
 
             body.innerHTML = `
-                <div class="atlas-filters-wrap">
-                    <div class="atlas-filters-top-row">
-                        <div class="atlas-pill-row">${stagePills}</div>
-                        ${layoutBarHtml}
+                <div class="atlas-ray-legend-bar">
+                    <div class="atlas-pill-row">${stagePills}</div>
+                    <div class="atlas-ray-legend">
+                        <span class="atlas-legend-item"><i class="atlas-legend-dot is-congress"></i>Đại hội</span>
+                        <span class="atlas-legend-item"><i class="atlas-legend-dot is-resolution"></i>Hội nghị TW</span>
+                        <span class="atlas-legend-item"><i class="atlas-legend-dot is-platform"></i>Cương lĩnh &amp; Chỉ thị</span>
+                        <span class="atlas-legend-item"><i class="atlas-legend-dot is-turning_point"></i>Bước ngoặt</span>
                     </div>
-                    <div class="atlas-pill-row">${typePills}</div>
                 </div>
-                ${timelineBodyHtml}`;
+                ${renderVerticalRay(filtered, { compact: false })}`;
             return;
         }
 
         if (state.atlasTab === 'congresses') {
             const allC = ATLAS.congresses || [];
-            const optionsHtml = selectedId => allC.map(c =>
-                `<option value="${esc(c.id)}"${c.id === selectedId ? ' selected' : ''}>Đại hội ${esc(c.roman)} (${esc(c.year)})</option>`
-            ).join('');
-
-            const leftC = allC.find(c => c.id === state.cmpLeft) || allC[5];
-            const rightC = allC.find(c => c.id === state.cmpRight) || allC[6];
-
-            const filtered = allC.filter(c => {
-                if (!q) return true;
-                const hay = normText([`đại hội ${c.roman}`, c.year, c.location, c.leader, c.headline, ...(c.keyTakeaways || []), c.examTag].join(' '));
-                return hay.includes(q);
-            });
-
             body.innerHTML = `
-                <section class="atlas-compare-box">
-                    <div class="atlas-compare-bar">
-                        <div class="atlas-compare-title">So sánh nhanh 2 kỳ Đại hội</div>
-                        <div class="atlas-compare-selects">
-                            <select class="filter-select" aria-label="Chọn Đại hội thứ nhất" onchange="LsdAtlas.setCompare('left', this.value)">${optionsHtml(leftC.id)}</select>
-                            <span class="atlas-vs-pill">VS</span>
-                            <select class="filter-select" aria-label="Chọn Đại hội thứ hai" onchange="LsdAtlas.setCompare('right', this.value)">${optionsHtml(rightC.id)}</select>
-                        </div>
-                    </div>
-                    <div class="atlas-compare-grid">
-                        ${renderCongressCard(leftC, { compact: false })}
-                        ${renderCongressCard(rightC, { compact: false })}
-                    </div>
-                </section>
-
-                <div class="atlas-stage-header" style="margin-top: 22px;">
-                    <h3>Toàn bộ 13 kỳ Đại hội Đảng Cộng sản Việt Nam (1935 – 2021)</h3>
-                    <span class="atlas-stage-count">${filtered.length} / 13 kỳ</span>
-                </div>
                 <div class="atlas-congress-grid">
-                    ${filtered.length > 0
-                        ? filtered.map(c => renderCongressCard(c, { compact: false })).join('')
-                        : '<div class="empty-state">Không tìm thấy kỳ Đại hội nào khớp với từ khóa.</div>'}
+                    ${allC.map(c => renderCongressCard(c, { compact: false })).join('')}
                 </div>`;
             return;
         }
 
-        body.innerHTML = `<div class="atlas-cmp-stack">${renderComparisonsHtml(q)}</div>`;
+        body.innerHTML = `<div class="atlas-cmp-stack">${renderComparisonsHtml()}</div>`;
     }
 
     function switchMainView(view) {
@@ -427,48 +320,34 @@
             btn.classList.toggle('active', btn.getAttribute('data-drawer-tab') === state.drawerTab);
         });
 
-        const q = normText(state.drawerQuery);
         const quizState = window.Quiz && Quiz.getCurrentState ? Quiz.getCurrentState() : null;
         const curQ = quizState ? quizState.question : null;
 
-        if (state.drawerTab === 'suggest' && !q) {
+        if (state.drawerTab === 'suggest') {
             const suggested = findSuggestedItemsForQuestion(curQ);
             if (suggested.length === 0) {
                 container.innerHTML = `
-                    <div class="atlas-drawer-note">Không có mốc gợi ý tự động cho câu này. Bạn có thể chuyển sang tab <strong>Trục thời gian</strong>, <strong>13 Đại hội</strong> hoặc gõ từ khóa vào ô tìm kiếm phía trên.</div>
-                    <div class="atlas-timeline-list">${(ATLAS.timeline || []).slice(0, 6).map(i => renderTimelineCard(i, { compact: true })).join('')}</div>`;
+                    <div class="atlas-drawer-note">Chưa có mốc gợi ý riêng cho câu này — bạn có thể xem nhanh ở tab <strong>Tia thời gian</strong> hoặc <strong>13 Đại hội</strong>.</div>
+                    ${renderVerticalRay(ATLAS.timeline || [], { compact: true })}`;
                 return;
             }
             container.innerHTML = `
-                <div class="atlas-drawer-note">Gợi ý ${suggested.length} mốc lịch sử liên quan trực tiếp tới <strong>Câu ${(quizState.idx || 0) + 1}</strong> đang làm:</div>
-                <div class="atlas-timeline-list">${suggested.map(i => renderTimelineCard(i, { compact: true })).join('')}</div>`;
+                <div class="atlas-drawer-note">Mốc lịch sử liên quan tới <strong>Câu ${(quizState.idx || 0) + 1}</strong>:</div>
+                <div class="atlas-timeline-list">${suggested.map(i => renderTimelineCard(i)).join('')}</div>`;
             return;
         }
 
         if (state.drawerTab === 'congresses') {
-            const list = (ATLAS.congresses || []).filter(c => {
-                if (!q) return true;
-                const hay = normText([`đại hội ${c.roman}`, c.year, c.location, c.leader, c.headline, ...(c.keyTakeaways || []), c.examTag].join(' '));
-                return hay.includes(q);
-            });
-            container.innerHTML = list.length > 0
-                ? `<div class="atlas-drawer-stack">${list.map(c => renderCongressCard(c, { compact: true })).join('')}</div>`
-                : '<div class="empty-state">Không tìm thấy kỳ Đại hội nào phù hợp.</div>';
+            container.innerHTML = `<div class="atlas-drawer-stack">${(ATLAS.congresses || []).map(c => renderCongressCard(c, { compact: true })).join('')}</div>`;
             return;
         }
 
         if (state.drawerTab === 'comparisons') {
-            container.innerHTML = `<div class="atlas-cmp-stack">${renderComparisonsHtml(q)}</div>`;
+            container.innerHTML = `<div class="atlas-cmp-stack">${renderComparisonsHtml()}</div>`;
             return;
         }
 
-        // timeline or global search from suggest tab
-        const list = (ATLAS.timeline || []).filter(item => {
-            if (!q) return true;
-            const hay = normText([item.year, item.title, item.location, item.summary, ...(item.points || []), item.significance, ...(item.keywords || [])].join(' '));
-            return hay.includes(q);
-        });
-        container.innerHTML = renderVerticalRay(list, { compact: true });
+        container.innerHTML = renderVerticalRay(ATLAS.timeline || [], { compact: true });
     }
 
     function openDrawer() {
@@ -478,8 +357,6 @@
         if (!drawer) return;
         state.drawerOpen = true;
         state.drawerTab = 'suggest';
-        state.drawerQuery = '';
-        if ($('lsd-drawer-search')) $('lsd-drawer-search').value = '';
         drawer.classList.add('open');
         drawer.setAttribute('aria-hidden', 'false');
         renderDrawerBody();
@@ -512,7 +389,6 @@
         const examBanner = topicsView ? topicsView.querySelector('.exam-banner-card') : null;
         if (!topicsView || !examBanner || $('lsd-mode-switcher')) return;
 
-        // 1. Wrap everything after exam-banner-card inside #lsd-topics-body-wrap so switching tabs is instant
         const topicsWrap = document.createElement('div');
         topicsWrap.id = 'lsd-topics-body-wrap';
         while (examBanner.nextSibling) {
@@ -524,7 +400,7 @@
         switcher.className = 'lsd-mode-switcher';
         switcher.innerHTML = `
             <button type="button" class="lsd-mode-tab active" data-lsd-view="topics" onclick="LsdAtlas.switchMainView('topics')">Đề ôn tập (23 đề)</button>
-            <button type="button" class="lsd-mode-tab" data-lsd-view="atlas" onclick="LsdAtlas.switchMainView('atlas')">Trục thời gian &amp; Sổ tay Đại hội</button>
+            <button type="button" class="lsd-mode-tab" data-lsd-view="atlas" onclick="LsdAtlas.switchMainView('atlas')">Tia thời gian &amp; Sổ tay Đại hội</button>
         `;
 
         const atlasView = document.createElement('div');
@@ -534,17 +410,14 @@
         atlasView.innerHTML = `
             <div class="atlas-toolbar">
                 <div class="atlas-subtabs" id="lsd-atlas-subtabs">
-                    <button type="button" class="atlas-subtab active" data-atlas-tab="timeline" onclick="LsdAtlas.setAtlasTab('timeline')">Trục thời gian</button>
+                    <button type="button" class="atlas-subtab active" data-atlas-tab="timeline" onclick="LsdAtlas.setAtlasTab('timeline')">Tia thời gian</button>
                     <button type="button" class="atlas-subtab" data-atlas-tab="congresses" onclick="LsdAtlas.setAtlasTab('congresses')">13 kỳ Đại hội</button>
                     <button type="button" class="atlas-subtab" data-atlas-tab="comparisons" onclick="LsdAtlas.setAtlasTab('comparisons')">Đối chiếu văn kiện</button>
                 </div>
-                <div class="atlas-toolbar-right">
-                    <input type="search" id="atlas-search-input" class="filter-search atlas-search-input" placeholder="Tìm nhanh năm, Đại hội, Nghị quyết..." oninput="LsdAtlas.setSearch(this.value)">
-                    <label class="shuffle-toggle-label atlas-flash-toggle" title="Ẩn năm và từ khóa trọng tâm để tự kiểm tra trí nhớ">
-                        <input type="checkbox" id="atlas-flashcard-toggle" onchange="LsdAtlas.toggleFlashcard(this.checked)">
-                        <span>Tự nhẩm (che từ khóa)</span>
-                    </label>
-                </div>
+                <label class="shuffle-toggle-label atlas-flash-toggle" title="Ẩn năm và từ khóa trọng tâm để tự kiểm tra trí nhớ">
+                    <input type="checkbox" id="atlas-flashcard-toggle" onchange="LsdAtlas.toggleFlashcard(this.checked)">
+                    <span>Tự nhẩm (che từ khóa)</span>
+                </label>
             </div>
             <div id="lsd-atlas-body"></div>
         `;
@@ -553,7 +426,6 @@
         topicsView.appendChild(topicsWrap);
         topicsView.appendChild(atlasView);
 
-        // 2. Inject "Sổ tay lịch sử" button into quiz topbar (only shown in practice & review modes)
         const topbarRight = document.querySelector('#quiz-section .topbar-right');
         const exitBtn = $('btn-exit-quiz');
         if (topbarRight && !$('btn-open-lsd-atlas')) {
@@ -568,7 +440,6 @@
             else topbarRight.appendChild(btn);
         }
 
-        // 3. Mount floating slide-over drawer for in-quiz reference
         if (!$('lsd-atlas-drawer')) {
             const drawer = document.createElement('div');
             drawer.id = 'lsd-atlas-drawer';
@@ -577,17 +448,13 @@
             drawer.innerHTML = `
                 <div class="atlas-drawer-panel" role="dialog" aria-label="Sổ tay Lịch sử Đảng">
                     <div class="atlas-drawer-header">
-                        <div>
-                            <h3>Sổ tay Lịch sử Đảng</h3>
-                            <p class="atlas-drawer-sub">Tra cứu nhanh trục thời gian, 13 Đại hội &amp; Nghị quyết</p>
-                        </div>
+                        <h3>Sổ tay Lịch sử Đảng</h3>
                         <button type="button" class="btn-exit-quiz" onclick="LsdAtlas.closeDrawer()">Đóng</button>
                     </div>
                     <div class="atlas-drawer-controls">
-                        <input type="search" id="lsd-drawer-search" class="filter-search" placeholder="Tìm nhanh: 1951, TW 8, Khoán 10, Đại hội VI..." oninput="LsdAtlas.setDrawerQuery(this.value)">
                         <div class="atlas-subtabs" id="lsd-drawer-tabs">
                             <button type="button" class="atlas-subtab active" data-drawer-tab="suggest" onclick="LsdAtlas.setDrawerTab('suggest')">Gợi ý câu này</button>
-                            <button type="button" class="atlas-subtab" data-drawer-tab="timeline" onclick="LsdAtlas.setDrawerTab('timeline')">Trục thời gian</button>
+                            <button type="button" class="atlas-subtab" data-drawer-tab="timeline" onclick="LsdAtlas.setDrawerTab('timeline')">Tia thời gian</button>
                             <button type="button" class="atlas-subtab" data-drawer-tab="congresses" onclick="LsdAtlas.setDrawerTab('congresses')">13 Đại hội</button>
                             <button type="button" class="atlas-subtab" data-drawer-tab="comparisons" onclick="LsdAtlas.setDrawerTab('comparisons')">Đối chiếu</button>
                         </div>
@@ -617,39 +484,17 @@
             state.atlasTab = tab;
             renderAtlasContent();
         },
-        setTimelineLayout(layout) {
-            state.timelineLayout = layout === 'cards' ? 'cards' : 'ray';
+        setStage(stageId) {
+            state.stageFilter = stageId;
             renderAtlasContent();
         },
         toggleRayNode(id) {
             if (state.expandedRayIds.has(id)) state.expandedRayIds.delete(id);
             else state.expandedRayIds.add(id);
             if (state.drawerOpen) renderDrawerBody();
-            if (state.mainView === 'atlas' && state.atlasTab === 'timeline' && state.timelineLayout === 'ray') {
+            if (state.mainView === 'atlas' && state.atlasTab === 'timeline') {
                 renderAtlasContent();
             }
-        },
-        expandAllRay() {
-            (ATLAS.timeline || []).forEach(i => state.expandedRayIds.add(i.id));
-            if (state.drawerOpen) renderDrawerBody();
-            if (state.mainView === 'atlas') renderAtlasContent();
-        },
-        collapseAllRay() {
-            state.expandedRayIds.clear();
-            if (state.drawerOpen) renderDrawerBody();
-            if (state.mainView === 'atlas') renderAtlasContent();
-        },
-        setStage(stageId) {
-            state.stageFilter = stageId;
-            renderAtlasContent();
-        },
-        setType(typeId) {
-            state.typeFilter = typeId;
-            renderAtlasContent();
-        },
-        setSearch(val) {
-            state.searchQuery = val || '';
-            renderAtlasContent();
         },
         toggleFlashcard(checked) {
             state.flashcardMode = Boolean(checked);
@@ -658,11 +503,6 @@
         revealMask(el) {
             if (!el) return;
             el.classList.toggle('is-revealed');
-        },
-        setCompare(side, id) {
-            if (side === 'left') state.cmpLeft = id;
-            else state.cmpRight = id;
-            renderAtlasContent();
         },
         practiceItem(kind, id) {
             const list = kind === 'congress' ? (ATLAS.congresses || []) : (ATLAS.timeline || []);
@@ -678,10 +518,6 @@
         closeDrawer,
         setDrawerTab(tab) {
             state.drawerTab = tab;
-            renderDrawerBody();
-        },
-        setDrawerQuery(val) {
-            state.drawerQuery = val || '';
             renderDrawerBody();
         }
     };
