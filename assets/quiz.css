@@ -3803,3 +3803,623 @@ body.login-page {
 [data-theme="dark"] .side-legend .legend-dot {
     border-color: var(--border-hover) !important;
 }
+
+/* ==========================================================================
+   11. LSD TIMELINE, 13 CONGRESSES, COMPARISONS & IN-QUIZ DRAWER
+   ========================================================================== */
+.lsd-mode-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    margin-bottom: 18px;
+    box-shadow: var(--shadow-xs);
+    flex-wrap: wrap;
+}
+
+.lsd-mode-tab {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-secondary);
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lsd-mode-tab:hover {
+    color: var(--text-main);
+    background: var(--bg-subtle);
+}
+
+.lsd-mode-tab.active {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.atlas-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 16px;
+    flex-wrap: wrap;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow-xs);
+}
+
+.atlas-subtabs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.atlas-subtab {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 7px 14px;
+    border-radius: var(--radius-pill);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.atlas-subtab:hover {
+    border-color: var(--primary-border);
+    color: var(--primary);
+}
+
+.atlas-subtab.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+}
+
+.atlas-toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    flex: 1 1 300px;
+    justify-content: flex-end;
+}
+
+.atlas-search-input {
+    max-width: 280px;
+    min-width: 200px;
+}
+
+.atlas-filters-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.atlas-pill-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.atlas-filter-pill {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.atlas-filter-pill:hover {
+    border-color: var(--primary-border);
+    color: var(--primary);
+}
+
+.atlas-filter-pill.active {
+    background: var(--primary-soft);
+    border-color: var(--primary-border);
+    color: var(--primary);
+}
+
+.atlas-stage-section {
+    margin-bottom: 28px;
+}
+
+.atlas-stage-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.atlas-stage-header h3 {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: -0.015em;
+}
+
+.atlas-stage-count {
+    font-size: 0.79rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.atlas-timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.atlas-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-xs);
+}
+
+.atlas-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.atlas-card-badges {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.atlas-year-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.atlas-type-pill,
+.atlas-loc-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: var(--radius-pill);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.74rem;
+    font-weight: 600;
+}
+
+.atlas-card-title {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.42;
+}
+
+.atlas-card-summary {
+    margin: 0 0 10px;
+    font-size: 0.87rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.atlas-card-points {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.58;
+}
+
+.atlas-card-sig {
+    margin-top: 12px;
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.atlas-card-sig strong {
+    color: var(--text-main);
+}
+
+.btn-atlas-practice {
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    color: var(--primary);
+    padding: 5px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 0.77rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.btn-atlas-practice:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+/* 13 Congresses Grid & Compare Box */
+.atlas-compare-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-xs);
+}
+
+.atlas-compare-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.atlas-compare-title {
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.atlas-compare-selects {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.atlas-vs-pill {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 3px 8px;
+    border-radius: var(--radius-pill);
+}
+
+.atlas-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.atlas-congress-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 14px;
+}
+
+.atlas-congress-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: var(--shadow-xs);
+}
+
+.atlas-congress-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.atlas-roman-badge {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-main);
+    background: var(--bg-muted);
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+}
+
+.atlas-congress-headline {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.42;
+}
+
+.atlas-congress-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.atlas-congress-meta strong {
+    color: var(--text-secondary);
+}
+
+.atlas-congress-footer {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.atlas-exam-tag {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* Comparison Matrices */
+.atlas-cmp-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.atlas-cmp-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-xs);
+}
+
+.atlas-cmp-head h3 {
+    margin: 0 0 4px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.atlas-cmp-head p {
+    margin: 0 0 12px;
+    font-size: 0.83rem;
+    color: var(--text-muted);
+}
+
+.atlas-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+
+.atlas-cmp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+    min-width: 620px;
+}
+
+.atlas-cmp-table th,
+.atlas-cmp-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+
+.atlas-cmp-table th:last-child,
+.atlas-cmp-table td:last-child {
+    border-right: none;
+}
+
+.atlas-cmp-table tr:last-child td {
+    border-bottom: none;
+}
+
+.atlas-cmp-table thead th {
+    background: var(--bg-subtle);
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.atlas-cmp-label {
+    font-weight: 700;
+    color: var(--text-main) !important;
+    background: var(--bg-subtle);
+    white-space: nowrap;
+}
+
+/* Flashcard Self-Test Masking */
+.atlas-maskable.is-masked {
+    background: var(--bg-muted);
+    color: transparent !important;
+    border-radius: 5px;
+    padding: 0 4px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.atlas-maskable.is-masked:hover {
+    background: var(--primary-soft);
+}
+
+.atlas-maskable.is-masked.is-revealed {
+    background: var(--success-bg);
+    color: var(--text-main) !important;
+}
+
+/* In-Quiz Reference Button & Slide-Over Drawer */
+.btn-open-atlas {
+    display: inline-flex;
+    align-items: center;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid var(--primary-border);
+    padding: 6px 13px;
+    border-radius: var(--radius-sm);
+    font-size: 0.81rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.btn-open-atlas:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+.atlas-drawer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.42);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    z-index: 1100;
+    display: none;
+    justify-content: flex-end;
+}
+
+.atlas-drawer-overlay.open {
+    display: flex;
+}
+
+.atlas-drawer-panel {
+    width: min(100%, 560px);
+    height: 100%;
+    background: var(--bg-page);
+    border-left: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-md);
+}
+
+.atlas-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+}
+
+.atlas-drawer-header h3 {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.atlas-drawer-sub {
+    margin: 2px 0 0;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.atlas-drawer-controls {
+    padding: 12px 20px;
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.atlas-drawer-body {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    padding: 16px 20px 28px;
+}
+
+.atlas-drawer-note {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    background: var(--primary-soft);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 9px 12px;
+    margin-bottom: 12px;
+}
+
+.atlas-drawer-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+[data-theme="dark"] .lsd-mode-tab.active,
+[data-theme="dark"] .atlas-subtab.active,
+[data-theme="dark"] .btn-atlas-practice:hover,
+[data-theme="dark"] .btn-open-atlas:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+[data-theme="dark"] .atlas-drawer-overlay {
+    background: rgba(2, 6, 23, 0.72);
+}
+
+@media (max-width: 820px) {
+    .atlas-compare-grid {
+        grid-template-columns: 1fr;
+    }
+    .atlas-congress-grid {
+        grid-template-columns: 1fr;
+    }
+    .atlas-toolbar-right {
+        justify-content: flex-start;
+    }
+    .atlas-search-input {
+        max-width: none;
+        width: 100%;
+    }
+}

@@ -886,6 +886,41 @@
         prepareExamSession(null);
     }
 
+    function getCurrentState() {
+        const active = Boolean($('quiz-section') && $('quiz-section').style.display === 'block');
+        return {
+            active,
+            mode,
+            reviewing,
+            idx,
+            question: active && quiz[idx] ? quiz[idx] : null
+        };
+    }
+
+    function notifyQuizState() {
+        if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
+            window.dispatchEvent(new CustomEvent('quiz:statechange', { detail: getCurrentState() }));
+        }
+    }
+
+    function startCustomPractice(title, rawQuestions) {
+        if (!Array.isArray(rawQuestions) || rawQuestions.length === 0) {
+            alert('Chưa có câu hỏi phù hợp cho mục này.');
+            return;
+        }
+        let qs = rawQuestions.filter(Boolean);
+        if (IS_GUEST && qs.length > GUEST_TOPIC_LIMIT) {
+            qs = qs.slice(0, GUEST_TOPIC_LIMIT);
+        }
+        pending = {
+            title: String(title || C.title) + (IS_GUEST ? ' (Trải nghiệm)' : ''),
+            questions: shuffle(qs),
+            mode: 'practice',
+            timeMinutes: 0
+        };
+        launchPendingSession();
+    }
+
     function startMistakesReview() {
         const mistakeIndices = loadMistakes();
         if (mistakeIndices.length === 0) {
@@ -1356,6 +1391,7 @@
             ? (reviewing ? 'Hoàn tất xem lại' : (mode === 'test' ? 'Nộp bài' : 'Xem kết quả'))
             : 'Câu tiếp →';
         renderPalette();
+        notifyQuizState();
     }
 
     function paletteClassFor(q, i) {
@@ -1757,6 +1793,7 @@
         show('quiz-section', 'none');
         show('topics-view', 'block');
         renderTopics();
+        notifyQuizState();
     }
 
     function exit() {
@@ -1880,7 +1917,10 @@
             if ($('quiz-section').style.display !== 'block') return;
             const resModal = $('result-modal');
             const repModal = $('report-modal');
-            if ((resModal && resModal.style.display === 'flex') || (repModal && repModal.style.display === 'flex')) return;
+            const atlasDrawer = $('lsd-atlas-drawer');
+            if ((resModal && resModal.style.display === 'flex') ||
+                (repModal && repModal.style.display === 'flex') ||
+                (atlasDrawer && atlasDrawer.classList.contains('open'))) return;
             const tag = (e.target && e.target.tagName || '').toLowerCase();
             if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
 
@@ -1923,7 +1963,7 @@
         select, selectTF, toggleFlag, nav, go: loadQuestion,
         submit, enterReview, setReviewFilter, restart, toTopics, exit,
         openHistory, reviewAttempt,
-        startMistakesReview, clearMistakes,
+        startMistakesReview, clearMistakes, startCustomPractice, getCurrentState,
         toggleShuffleOpts, toggleAutoNext,
         resumeDraft, discardDraft,
         openReportModal, pickReportReason, submitReport
